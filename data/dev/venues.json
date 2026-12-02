@@ -533,6 +533,10 @@
     "name": "41-04 31st Ave, Astoria, NY 11103",
     "verified": false
   },
+  "55th and 7th Ave. N Train, 7th Ave, New York, NY, USA": {
+    "lat": null,
+    "tried": "2026-12-02"
+  },
   "82nd St & 34th Ave, 82nd St & 34th Ave, Jackson Heights": {
     "lat": 40.753692,
     "lng": -73.885047,
@@ -923,6 +927,13 @@
     "name": "Astoria Park Pool, Astoria",
     "verified": false
   },
+  "Astoria Park Running Track": {
+    "lat": 40.776754,
+    "lng": -73.925897,
+    "source": "google",
+    "name": "Astoria Park Running Track",
+    "verified": false
+  },
   "Astoria Park Tennis Courts, Astoria": {
     "lat": 40.775629,
     "lng": -73.924397,
@@ -1019,6 +1030,13 @@
     "lng": -73.922834,
     "source": "google",
     "name": "Astoria Park, Hoyt Ave N x 19th Street, Astoria",
+    "verified": false
+  },
+  "Astoria Park, Q3HG+CV, 19th St, Astoria, NY 11105, USA": {
+    "lat": 40.778536,
+    "lng": -73.922834,
+    "source": "google",
+    "name": "Astoria Park, Q3HG+CV, 19th St, Astoria, NY 11105, USA",
     "verified": false
   },
   "Astoria Park, Queens": {
@@ -1344,6 +1362,13 @@
     "lng": -73.914316,
     "source": "google",
     "name": "Boske, 28-43 Steinway St, Astoria, NY, 11103, United States",
+    "verified": false
+  },
+  "Boyce Technologies Inc, 47-22 Pearson Pl, Long Island City, NY 11101, USA, Long Island City": {
+    "lat": 40.742439,
+    "lng": -73.942781,
+    "source": "google",
+    "name": "Boyce Technologies Inc, 47-22 Pearson Pl, Long Island City, NY 11101, USA, Long Island City",
     "verified": false
   },
   "Brandon Sines Art Studio, Astoria": {
@@ -1817,6 +1842,13 @@
     "lng": -73.915638,
     "source": "google",
     "name": "DIWINE BAR, 41-15 31st Avenue",
+    "verified": false
+  },
+  "DK PubLIC Restaurant Bar, 3840 29th Street, Long Island City": {
+    "lat": 40.753714,
+    "lng": -73.934544,
+    "source": "google",
+    "name": "DK PubLIC Restaurant Bar, 3840 29th Street, Long Island City",
     "verified": false
   },
   "DK PubLIC, 38-40 29th Street, Long Island City, New York, 11101": {
@@ -3585,6 +3617,13 @@
     "name": "Mettra, 28-17 Jackson Ave, Long Island City, NY, 11101",
     "verified": false
   },
+  "Mighty Oak Roasters, 28-01 24th Ave, Astoria, NY 11102, USA": {
+    "lat": 40.773509,
+    "lng": -73.916886,
+    "source": "google",
+    "name": "Mighty Oak Roasters, 28-01 24th Ave, Astoria, NY 11102, USA",
+    "verified": false
+  },
   "Millie's Coffee Co, 25-83 31st St, 1st Floor, Astoria, NY 11102": {
     "lat": 40.768381,
     "lng": -73.919472,
@@ -4778,6 +4817,13 @@
     "lng": -73.940828,
     "source": "google",
     "name": "SculptureCenter, 44-19 Purves Street, Long Island City",
+    "verified": false
+  },
+  "SculptureCenter, 44-19 Purves Street, Long Island City, New York, 11101": {
+    "lat": 40.74693,
+    "lng": -73.940828,
+    "source": "google",
+    "name": "SculptureCenter, 44-19 Purves Street, Long Island City, New York, 11101",
     "verified": false
   },
   "Secret Theatre, 1010 44th Avenue, Long Island City, NY, 11101": {
@@ -6281,6 +6327,13 @@
     "lng": -73.91785,
     "source": "google",
     "name": "VIVA, Astoria",
+    "verified": false
+  },
+  "VIVA, Steinway St, Astoria": {
+    "lat": 40.760054,
+    "lng": -73.91785,
+    "source": "google",
+    "name": "VIVA, Steinway St, Astoria",
     "verified": false
   },
   "Various venues in Astoria, Astoria": {
