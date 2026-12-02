@@ -1,0 +1,35 @@
+[Unit]
+# Daily self-healing duplicate job. A headless `claude` agent runs the
+# calendar-dupe-check skill on DEV only. The runner (src/dupes_job.py) checks the
+# changed files against an allow-list, re-verifies the suite + a dupe audit + an
+# event-count bound on dev, promotes to PROD, re-checks prod, and commits; any
+# failed gate rolls the whole run back.
+# `make dupes-job` wraps the runner with the dev ASTORIA_BASE/DATA env (TOOL).
+# Needs the `claude` CLI authenticated for the user the unit runs as.
+Description=Astoria Calendar — daily self-healing duplicate job (dev agent, prod-on-green)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=@USER@
+WorkingDirectory=@REPO_DIR@
+Environment=HOME=@HOME@
+Environment=PYTHONDONTWRITEBYTECODE=1
+# KUMA_PUSH_URL — the job self-reports to uptime-kuma (up on ok/noop, down on
+# rollback/abort/scope); optional, so a missing file is fine (leading '-').
+EnvironmentFile=-@REPO_DIR@/.notify.env
+ExecStart=/usr/bin/make -C @REPO_DIR@ dupes-job
+TimeoutStartSec=3600
+Nice=10
+# Sandboxing. The agent reads scraped (untrusted) text, so it never gets a path
+# to cloud or SSH credentials, and nothing it runs can gain privileges (the
+# service user may hold sudo rights). Deliberately NOT ProtectSystem/PrivateTmp:
+# the claude CLI writes all over $HOME and /tmp, and an unattended 05:00 run
+# breaking on a sandbox edge is worse than the residual risk. Verified the CLI
+# still answers under exactly these two properties (systemd-run, 2026-10-02).
+NoNewPrivileges=yes
+InaccessiblePaths=-@HOME@/.aws -@HOME@/.ssh
+
+[Install]
+WantedBy=multi-user.target

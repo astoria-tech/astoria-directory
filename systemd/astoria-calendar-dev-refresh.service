@@ -1,0 +1,25 @@
+[Unit]
+# Dev deterministic refresh (no LLM). Runs inside the deployed dist/dev using the
+# shared venv; regenerates dist/dev/data. A failed run leaves the data untouched.
+Description=Astoria Calendar (dev) — deterministic refresh of known sources (no LLM)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=@USER@
+WorkingDirectory=@REPO_DIR@/dist/dev
+Environment=HOME=@HOME@
+Environment=PYTHONDONTWRITEBYTECODE=1
+# Geocode new locations in-job: write pins to the TRACKED cache (persists across
+# rebuilds) and load the Google key (optional file — free Nominatim if absent).
+Environment=ASTORIA_VENUES=@REPO_DIR@/data/dev/venues.json
+EnvironmentFile=-@REPO_DIR@/.geocode.env
+ExecStart=@REPO_DIR@/.venv/bin/python refresh.py
+# Same ~3min wall time as prod (sources fetched in parallel, FETCH_WORKERS=6).
+# 600s headroom over the old 300s ceiling; keeps dev matching prod.
+TimeoutStartSec=600
+Nice=10
+
+[Install]
+WantedBy=multi-user.target

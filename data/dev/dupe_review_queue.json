@@ -1,0 +1,1223 @@
+[
+  {
+    "date": "2026-09-12",
+    "members": [
+      {
+        "title": "The Brood",
+        "community": "Museum of the Moving Image",
+        "time": "18:00",
+        "url": "https://movingimage.org/event/the-brood/",
+        "source_url": "https://movingimage.org/events/?ical=1"
+      },
+      {
+        "title": "MoMI After Dark",
+        "community": "Museum of the Moving Image",
+        "time": "18:00",
+        "url": "https://movingimage.org/event/momi-after-dark-2026/2026-09-12/",
+        "source_url": "https://movingimage.org/events/?ical=1"
+      }
+    ],
+    "reason": "dupe-scan guessed 'MoMI After Dark' was a series wrapper around that night's film, 'The Brood' — same venue, same date, same 18:00 start.",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. Both event pages were fetched and read on 2026-09-06: 'The Brood' is a 35mm Cronenberg screening in the Redstone Theater (part of Overexposed / Science on Screen, $17.50); 'MoMI After Dark' is a $50 guided lantern gallery tour with a 5:30 PM pre-tour drink, running Sat Sep 12, Sep 26, Oct 17, Oct 24 and Oct 31. Two genuinely distinct programs that happen to both start at 6 PM. Logged so a later pass doesn't re-litigate the same same-venue+time collision.",
+    "deferred_on": "2026-09-06"
+  },
+  {
+    "date": "2026-09-30",
+    "members": [
+      {
+        "title": "Dads Book Club: Neuromancer",
+        "community": "Raising Astoria",
+        "time": "20:00",
+        "url": "https://www.raisingastoria.org/event-details/dads-book-club-neuromancer",
+        "source_url": "https://www.raisingastoria.org/event-list"
+      },
+      {
+        "title": "Moms' Book Club: The Road to Tender Hearts",
+        "community": "Raising Astoria",
+        "time": "20:00",
+        "url": "https://www.raisingastoria.org/event-details/moms-book-club-the-road-to-tender-hearts",
+        "source_url": "https://www.raisingastoria.org/event-list"
+      }
+    ],
+    "reason": "check-dupes flagged same venue + exact 20:00 time with a run-together name match below the auto-merge floor (both share the tokens 'book' and 'club').",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. Two different book clubs reading two different books, each with its own event-details page on the venue's own authoritative Wix listing. The only overlap is the generic phrase 'Book Club', which is exactly what the >=3-significant-token merge floor exists to reject. Expect check-dupes to keep flagging this pair each run; it is benign.",
+    "deferred_on": "2026-09-06"
+  },
+  {
+    "date": "2026-09-26",
+    "members": [
+      {
+        "title": "QED Presents (9/26 5 pm)",
+        "community": "Q.E.D. Astoria",
+        "time": "17:00",
+        "url": "http://qedastoria.com/products/qed-presents-9-26-5-pm",
+        "source_url": "http://qedastoria.com/products/qed-presents-9-26-5-pm"
+      },
+      {
+        "title": "Relationsh*t!",
+        "community": "Q.E.D. Astoria",
+        "time": "17:00",
+        "url": "http://qedastoria.com/products/relationsh-t-1",
+        "source_url": "http://qedastoria.com/products/relationsh-t-1"
+      }
+    ],
+    "reason": "dupe-scan guessed 'QED Presents (9/26 5 pm)' was a generic placeholder ticket page for the show already named 'Relationsh*t!' — same venue, same date, same 17:00 start.",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. Both product pages were fetched and read on 2026-09-09: 'QED Presents (9/26 5 pm)' is a house-booked All-Pro stand-up showcase (Woodlief McCabe, Grant Sheffield, Dave Lester; host Hannah Lieberman, headliner Chloe Radcliffe), while 'Relationsh*t!' is a storytelling/live-therapy show hosted by Lynn Bixenspan and Morgan Pielli. Also note there is no aggregator here to defer to: BOTH entries come from Q.E.D.'s own FullCalendar widget, which really does list two 5p anchors on 9/26 (re-rendered and confirmed), so QED is running concurrent shows in its two rooms. 'QED Presents (<date> <time>)' is a real recurring house series, not a placeholder — the same night carries a separate 'QED Presents (9/26 9:30)' with its own lineup. Logged so a later pass doesn't re-litigate the same same-venue+time collision.",
+    "deferred_on": "2026-09-09"
+  },
+  {
+    "date": "2026-09-11",
+    "members": [
+      {
+        "title": "Open Mic (Free w/ $5 Bar Purchase!)",
+        "community": "Q.E.D. Astoria",
+        "time": "18:00",
+        "url": "http://qedastoria.com/products/open-mic-free-monday-mic",
+        "source_url": "http://qedastoria.com/products/open-mic-free-monday-mic",
+        "date": "2026-09-11"
+      },
+      {
+        "title": "Open Mic (Free w/ $5 Bar Purchase!)",
+        "community": "Q.E.D. Astoria",
+        "time": "23:00",
+        "url": "http://qedastoria.com/products/open-mic-free-monday-mic",
+        "source_url": "http://qedastoria.com/products/open-mic-free-monday-mic",
+        "date": "2026-09-12"
+      }
+    ],
+    "reason": "dupe-scan flagged QED's open mic as one listing captured twice (identical product URL + title).",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. The two copies are on DIFFERENT DATES; dupe-scan grouped them because they share one ticket/product URL and an identical title, and read that as 'one listing scraped twice'. A venue's product page legitimately covers a multi-date run, so a URL match across dates is not evidence of a dup — merging here would DELETE a real occurrence. No deterministic pass can fire either: every venue-scoped pass keys on date. Recorded so the nightly job stops re-litigating it. Here: a recurring QED open mic on 9/11 18:00 and 9/12 23:00 — two separate nights the venue's own calendar lists.",
+    "deferred_on": "2026-09-11"
+  },
+  {
+    "date": "2026-09-12",
+    "members": [
+      {
+        "title": "Queens Storytelling Festival 2026",
+        "community": "Q.E.D. Astoria",
+        "time": "17:00",
+        "url": "http://qedastoria.com/products/queens-storytelling-festival-2026",
+        "source_url": "http://qedastoria.com/products/queens-storytelling-festival-2026",
+        "date": "2026-09-12"
+      },
+      {
+        "title": "Queens Storytelling Festival 2026",
+        "community": "Q.E.D. Astoria",
+        "time": "15:00",
+        "url": "http://qedastoria.com/products/queens-storytelling-festival-2026",
+        "source_url": "http://qedastoria.com/products/queens-storytelling-festival-2026",
+        "date": "2026-09-13"
+      }
+    ],
+    "reason": "dupe-scan flagged the festival as one page scraped into two entries (identical product URL + title).",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. The two copies are on DIFFERENT DATES; dupe-scan grouped them because they share one ticket/product URL and an identical title, and read that as 'one listing scraped twice'. A venue's product page legitimately covers a multi-date run, so a URL match across dates is not evidence of a dup — merging here would DELETE a real occurrence. No deterministic pass can fire either: every venue-scoped pass keys on date. Recorded so the nightly job stops re-litigating it. Here: a MULTI-DAY festival — 9/12 17:00 and 9/13 15:00 are its two sessions, sold from one QED product page.",
+    "deferred_on": "2026-09-11"
+  },
+  {
+    "date": "2026-09-12",
+    "members": [
+      {
+        "title": "Live in The Lot! at Culture Lab LIC",
+        "community": "Culture Lab LIC",
+        "time": "15:30",
+        "url": "https://events.humanitix.com/live-in-the-lot",
+        "source_url": "https://events.humanitix.com/live-in-the-lot",
+        "date": "2026-09-12"
+      },
+      {
+        "title": "Live in The Lot! at Culture Lab LIC",
+        "community": "Culture Lab LIC",
+        "time": "15:00",
+        "url": "https://events.humanitix.com/live-in-the-lot",
+        "source_url": "https://events.humanitix.com/live-in-the-lot",
+        "date": "2026-09-13"
+      }
+    ],
+    "reason": "dupe-scan flagged the series as one listing captured twice (identical Humanitix URL + title).",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. The two copies are on DIFFERENT DATES; dupe-scan grouped them because they share one ticket/product URL and an identical title, and read that as 'one listing scraped twice'. A venue's product page legitimately covers a multi-date run, so a URL match across dates is not evidence of a dup — merging here would DELETE a real occurrence. No deterministic pass can fire either: every venue-scoped pass keys on date. Recorded so the nightly job stops re-litigating it. Here: consecutive days of an outdoor series — 9/12 15:30 and 9/13 15:00 — ticketed from one Humanitix page.",
+    "deferred_on": "2026-09-11"
+  },
+  {
+    "date": "2026-11-14",
+    "members": [
+      {
+        "title": "Turning Leaves 10th Anniversary Festival",
+        "community": "Astoria Instagram Events",
+        "time": null,
+        "url": "https://www.instagram.com/p/DdFSGB4tUhM/",
+        "source_url": "https://www.instagram.com/p/DdFSGB4tUhM/",
+        "date": "2026-11-14"
+      },
+      {
+        "title": "Turning Leaves 10th Anniversary Festival",
+        "community": "Astoria Instagram Events",
+        "time": null,
+        "url": "https://www.instagram.com/p/DdFSGB4tUhM/",
+        "source_url": "https://www.instagram.com/p/DdFSGB4tUhM/",
+        "date": "2026-11-15"
+      }
+    ],
+    "reason": "dupe-scan flagged the same Instagram permalink + identical title on two adjacent dates as a duplicate date-extraction of one post.",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. Same class as the QED / Culture Lab entries already in this queue: identical URL + title on DIFFERENT DATES is not evidence of a dup, and merging would DELETE a real occurrence. This is a MULTI-DAY festival, not a double-extraction: ig-parser emits seven events off this one post (@astoriamusiccollectivenyc, a PRIMARY handle, not a curator) on 11/06, 11/07, 11/13, 11/14, 11/15, 11/20 and 11/21 — three consecutive Fri/Sat weekends plus a Sunday — and the 11/06 copy carries a distinct description ('Opening night of the Turning Leaves 10th Anniversary Festival'), which is what a real date list off a flyer looks like. dedupe_same_source correctly declines: it keys on venue+date+time, and the dates differ. The flood guard also passes it deliberately — cap_series(max_per=8) treats a 7-instance same-title series as legitimate. Standing judgement so the nightly job stops re-litigating it. The real (non-dupe) weakness here is information quality: all seven are timeless with location 'Astoria' and 'Lineups and venues TBA', so /curate may want a location_override or to wait for AMC to publish the lineup.",
+    "deferred_on": "2026-09-14"
+  },
+  {
+    "date": "2026-11-21",
+    "members": [
+      {
+        "title": "2026 Leaf Fest Day Two - Community Volunteer Day",
+        "community": "Astoria Park Alliance",
+        "time": "10:00",
+        "url": "https://www.astoriaparkalliance.org/events/2026-11-21/astoria-park-leaffest-th2ff-ggyph-4ek75-s8mhc",
+        "source_url": "https://www.astoriaparkalliance.org/events/2026-11-21/astoria-park-leaffest-th2ff-ggyph-4ek75-s8mhc",
+        "date": "2026-11-21"
+      },
+      {
+        "title": "Turning Leaves 10th Anniversary Festival",
+        "community": "Astoria Instagram Events",
+        "time": null,
+        "url": "https://www.instagram.com/p/DdFSGB4tUhM/",
+        "source_url": "https://www.instagram.com/p/DdFSGB4tUhM/",
+        "date": "2026-11-21"
+      }
+    ],
+    "reason": "dupe-scan flagged these as one fall festival under two brandings, asserting both are the Astoria Park Alliance's annual event ('Turning Leaves' on Instagram, 'Leaf Fest' officially).",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. The finder's stated reason is factually wrong: the two events have DIFFERENT ORGANIZERS. The Instagram post is from @astoriamusiccollectivenyc (Astoria Music Collective, a PRIMARY handle on the ig-events source, not one of its curators) and describes a music festival — 'Lineups and venues TBA'. '2026 Leaf Fest Day Two - Community Volunteer Day' comes from Astoria Park Alliance's own squarespace source, is a 10:00 AM volunteer day in Astoria Park, and is one of a Day One / Day Two pair (11/14 + 11/21). They share only an autumn-leaf theme and a date. The AMC festival also runs on five dates Leaf Fest does not (11/06, 11/07, 11/13, 11/15, 11/20), which a single shared event could not. Superseding either would drop a real event from a distinct organizer. Standing judgement so the nightly job stops re-litigating it.",
+    "deferred_on": "2026-09-14"
+  },
+  {
+    "date": "2026-09-30",
+    "members": [
+      {
+        "title": "Zumba on the Waterfront",
+        "community": "Hunters Point Parks Conservancy",
+        "time": "18:30",
+        "url": "https://www.hunterspointparks.org/events/wxdkchhar7g4hfd-wz9t4-245wd-grknb",
+        "source_url": "https://www.hunterspointparks.org/events/wxdkchhar7g4hfd-wz9t4-245wd-grknb"
+      },
+      {
+        "title": "Watercolors on the Waterfront",
+        "community": "Hunters Point Parks Conservancy",
+        "time": "18:30",
+        "url": "https://www.hunterspointparks.org/events/watercolors-on-the-waterfront-gbk39-94ng3-9cpwr-dl67n-wxw4e-j4ryw-r62ft-yr4kz-gzt6k-yg5g9-baj28-9dy78-jdttf",
+        "source_url": "https://www.hunterspointparks.org/events/watercolors-on-the-waterfront-gbk39-94ng3-9cpwr-dl67n-wxw4e-j4ryw-r62ft-yr4kz-gzt6k-yg5g9-baj28-9dy78-jdttf"
+      }
+    ],
+    "reason": "check-dupes flagged same venue + exact 18:30 with a run-together name match below the auto-merge floor (both end 'on the Waterfront').",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. Two different programs from the conservancy's own Squarespace calendar, each with its own event page: a Zumba class and a watercolor session. The only overlap is the series suffix 'on the Waterfront', which the conservancy puts on many programs (Yoga, Morning Meditation, Zumba, Watercolors). Expect check-dupes to keep flagging same-slot pairs like this; they are benign.",
+    "deferred_on": "2026-09-25"
+  },
+  {
+    "date": "2026-09-29",
+    "members": [
+      {
+        "title": "Open Mic (Free w/ $5 Bar Purchase!)",
+        "community": "Q.E.D. Astoria",
+        "time": "18:00",
+        "url": "http://qedastoria.com/products/open-mic-free-monday-mic",
+        "source_url": "http://qedastoria.com/products/open-mic-free-monday-mic",
+        "date": "2026-09-29"
+      },
+      {
+        "title": "Open Mic (Free w/ $5 Bar Purchase!)",
+        "community": "Q.E.D. Astoria",
+        "time": "18:00",
+        "url": "http://qedastoria.com/products/open-mic-free-monday-mic",
+        "source_url": "http://qedastoria.com/products/open-mic-free-monday-mic",
+        "date": "2026-09-30"
+      },
+      {
+        "title": "Open Mic (Free w/ $5 Bar Purchase!)",
+        "community": "Q.E.D. Astoria",
+        "time": "18:00",
+        "url": "http://qedastoria.com/products/open-mic-free-monday-mic",
+        "source_url": "http://qedastoria.com/products/open-mic-free-monday-mic",
+        "date": "2026-10-01"
+      },
+      {
+        "title": "Open Mic (Free w/ $5 Bar Purchase!)",
+        "community": "Q.E.D. Astoria",
+        "time": "18:00",
+        "url": "http://qedastoria.com/products/open-mic-free-monday-mic",
+        "source_url": "http://qedastoria.com/products/open-mic-free-monday-mic",
+        "date": "2026-10-02"
+      },
+      {
+        "title": "Open Mic (Free w/ $5 Bar Purchase!)",
+        "community": "Q.E.D. Astoria",
+        "time": "23:00",
+        "url": "http://qedastoria.com/products/open-mic-free-monday-mic",
+        "source_url": "http://qedastoria.com/products/open-mic-free-monday-mic",
+        "date": "2026-10-03"
+      }
+    ],
+    "reason": "dupe-scan flagged QED's open mic listing repeated on five consecutive non-Monday dates (identical title + product URL) as one Monday listing erroneously duplicated onto every date.",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. Same class as the existing 2026-09-11 QED-open-mic entry in this queue, just a wider run. Re-rendered qedastoria.com/apps/events/calendar directly (2026-09-29): the venue runs an open mic most nights, and each night's fc-event anchor carries a distinct '?event=<ISO datetime>' query param proving they're separate calendar instances (e.g. ?event=2026-09-29T18:00:00, ?event=2026-09-30T21:15:00) — our fullcalendar.py fetcher strips that query string when building url/source_url (href.split('?')[0]), so every night's link collapses to the same generic info page, but date/time are read correctly per-cell and differ. Some nights even carry TWO showings (an early 6pm set and a later 9:15/10:45/11pm set) under the identical generic title, confirmed live — e.g. 2026-09-30 has both 18:00 and 21:15 entries. Merging on URL+title would delete real distinct open-mic nights. A real (non-dupe) improvement would be to stop stripping the query param so each night's link/canonical id is unique, but that's a scraper-quality fix, not a dedupe rule — noted here for a future pass.",
+    "deferred_on": "2026-09-29"
+  },
+  {
+    "date": "2026-10-11",
+    "members": [
+      {
+        "title": "No Crowd Work Allowed",
+        "community": "Q.E.D. Astoria",
+        "time": "20:30",
+        "url": "http://qedastoria.com/products/no-crowd-work-allowed",
+        "source_url": "http://qedastoria.com/products/no-crowd-work-allowed"
+      },
+      {
+        "title": "Open Mic (Free w/ $5 Bar Purchase!)",
+        "community": "Q.E.D. Astoria",
+        "time": "20:30",
+        "url": "http://qedastoria.com/products/open-mic-free-monday-mic",
+        "source_url": "http://qedastoria.com/products/open-mic-free-monday-mic"
+      }
+    ],
+    "reason": "dupe-scan guessed QED's generic open-mic listing and the named show are the same 8:30 PM Sunday slot (same venue, exact minute, both from QED's own feed).",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. Peter ruled 2026-10-03: keep both. 'No Crowd Work Allowed' is a ticketed comedy show; the open mic is QED's own feed listing (its page text describes a Wednesday mic, so the slot may be stale, but it is QED's listing). Logged so a later pass doesn't re-litigate it.",
+    "deferred_on": "2026-10-03",
+    "resolved": "keep-both (Peter, 2026-10-03)"
+  },
+  {
+    "date": "2026-10-07",
+    "members": [
+      {
+        "title": "Roast Battle",
+        "community": "Grove 34",
+        "time": "20:30",
+        "url": "https://www.instagram.com/p/DeIjufmFB-u/",
+        "source_url": "https://www.instagram.com/p/DeIjufmFB-u/"
+      },
+      {
+        "title": "Peter Wong - Comedy Headliner",
+        "community": "Grove 34",
+        "time": null,
+        "url": "https://www.instagram.com/p/DeIjufmFB-u/",
+        "source_url": "https://www.instagram.com/p/DeIjufmFB-u/"
+      }
+    ],
+    "reason": "dupe-scan grouped them because both were extracted from the same Instagram post (p/DeIjufmFB-u) for Grove 34.",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. The two copies are on DIFFERENT DATES (Wed 2026-10-07 20:30 roast battle, Thu 2026-10-08 Peter Wong headliner): one weekly-lineup post announcing two separate shows. Same class as the QED / Culture Lab 'different dates' entries above. Grove34's own site lists neither date, so there is no keeper to supersede onto anyway. Logged so the next pass doesn't re-chase it.",
+    "deferred_on": "2026-10-06"
+  },
+  {
+    "date": "2026-10-17",
+    "members": [
+      {
+        "title": "A Coordinated Meet Cute: Gay Speed Dating",
+        "community": "31st Ave Open Street Astoria",
+        "time": null,
+        "url": "https://www.instagram.com/p/DeR_bFvjvbp/",
+        "source_url": "https://www.instagram.com/p/DeR_bFvjvbp/"
+      },
+      {
+        "title": "NY LGBT Network Coming Out Street Fair",
+        "community": "31st Ave Open Street Astoria",
+        "time": null,
+        "url": "https://www.instagram.com/p/DeR_bFvjvbp/",
+        "source_url": "https://www.instagram.com/p/DeR_bFvjvbp/"
+      }
+    ],
+    "reason": "dupe-scan: both extracted from the same @31staveopenstreet post for the same date",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. The post is a season schedule; ig-parser's extraction (cache.json) lists the two as separate upcoming items for 10/17 alongside Harvest Fest, Trick or Streets and Anime Fest. The LGBT Network's own fair page (lgbtnetwork.org/coming-out-street-fair, 12:30-5 PM, 31st Ave 33rd-35th St) does not mention the speed dating, so it is a separate activity on the same block, not a second name for the fair. Checked 2026-10-11.",
+    "deferred_on": "2026-10-11"
+  },
+  {
+    "date": "2026-10-31",
+    "members": [
+      {
+        "title": "MoMI After Dark",
+        "community": "Museum of the Moving Image",
+        "time": "18:00",
+        "url": "https://movingimage.org/event/momi-after-dark-2026/2026-10-31/",
+        "source_url": "https://movingimage.org/event/momi-after-dark-2026/2026-10-31/"
+      },
+      {
+        "title": "Poltergeist",
+        "community": "Museum of the Moving Image",
+        "time": "18:00",
+        "url": "https://movingimage.org/event/poltergeist/",
+        "source_url": "https://movingimage.org/event/poltergeist/"
+      }
+    ],
+    "reason": "dupe-scan: same venue, date and 18:00 start; finder guessed After Dark is the branding for the screening",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. Same class as the 2026-09-12 'The Brood' vs 'MoMI After Dark' entry above: After Dark is MoMI's guided lantern gallery tour with a pre-tour drink (Sat Sep 12, Sep 26, Oct 17, Oct 24, Oct 31), with its own event page; Poltergeist is a screening with its own page. Two programs that both start at 6 PM. Checked 2026-10-11.",
+    "deferred_on": "2026-10-11"
+  },
+  {
+    "date": "2026-10-17",
+    "members": [
+      {
+        "title": "SATURDAY Morning Run - 6 & 12 mi - Randall's Is South & Roosevelt Is North",
+        "community": "Astoria Runners",
+        "time": "08:00",
+        "url": "https://www.meetup.com/astoriarunners/events/316764950/",
+        "source_url": "https://www.meetup.com/astoriarunners/"
+      },
+      {
+        "title": "NYRR Open Run: Astoria Park",
+        "community": "Astoria Park",
+        "time": "08:45",
+        "url": "http://www.nycgovparks.org/events/2026/10/17/nyrr-open-run-astoria-park",
+        "source_url": "https://www.nycgovparks.org/xml/events_300_rss.xml"
+      }
+    ],
+    "reason": "dupe-scan guessed the club's Saturday run is organized around that week's NYRR Open Run at Astoria Park.",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. Different start times (8:00 vs 8:45) and different runs: the Astoria Runners' Saturday long run heads out to Randall's Island and Roosevelt Island (6 and 12 mile routes), while NYRR's Open Run is a separate weekly event at the Astoria Park track. Expect dupe-scan to pair them on other Saturdays too; the class is benign.",
+    "deferred_on": "2026-10-11"
+  },
+  {
+    "date": "2026-10-19",
+    "members": [
+      {
+        "title": "Open Mic (Free w/ $5 Bar Purchase!)",
+        "community": "Q.E.D. Astoria",
+        "time": "18:00",
+        "url": "http://qedastoria.com/products/open-mic-free-monday-mic",
+        "source_url": "http://qedastoria.com/products/open-mic-free-monday-mic",
+        "date": "2026-10-19"
+      },
+      {
+        "title": "Open Mic (Free w/ $5 Bar Purchase!)",
+        "community": "Q.E.D. Astoria",
+        "time": "18:00",
+        "url": "http://qedastoria.com/products/open-mic-free-monday-mic",
+        "source_url": "http://qedastoria.com/products/open-mic-free-monday-mic",
+        "date": "2026-10-20"
+      }
+    ],
+    "reason": "dupe-scan flagged identical product URL + title + time on two adjacent dates as one listing scraped twice.",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. Same known class as the 2026-09-11 and 2026-09-29 QED-open-mic entries above: the fullcalendar.py fetcher strips the per-instance '?event=<ISO datetime>' query param when building url/source_url, so every night's generic info-page link collapses to one URL even though date/time are read correctly per calendar cell and represent genuinely separate nights. Logging this occurrence so the nightly job doesn't re-litigate it; no fix applied here since the real fix (stop stripping the query param) is a scraper change outside normalize.py/sources.json.",
+    "deferred_on": "2026-10-12"
+  },
+  {
+    "date": "2026-10-21",
+    "members": [
+      {
+        "title": "Astoria Chess Club at Bohemian Beer Garden",
+        "community": "Bohemian Hall & Beer Garden",
+        "time": "18:00",
+        "url": "https://www.instagram.com/p/DcwqvbOFGQF/",
+        "source_url": "https://www.instagram.com/p/DcwqvbOFGQF/"
+      },
+      {
+        "title": "October Blitz Tournament - Astoria Chess Club",
+        "community": "Bohemian Hall & Beer Garden",
+        "time": "19:15",
+        "url": "https://www.instagram.com/p/Decu9BwlPAF/",
+        "source_url": "https://www.instagram.com/p/Decu9BwlPAF/"
+      }
+    ],
+    "reason": "dupe-scan guessed both IG posts describe the same Oct 21 gathering at Bohemian Hall & Beer Garden, one framed as the general meetup and the other as that night's blitz tournament.",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. Ruled by Peter 2026-10-14: the regular club night at Bohemian Beer Garden (18:00) with the October Blitz Tournament starting later that evening (19:15). Two listings, both kept.",
+    "deferred_on": "2026-10-14"
+  },
+  {
+    "date": "2026-10-16",
+    "members": [
+      {
+        "title": "SUNBATHER 3:00AM",
+        "community": "3AM Theatre",
+        "date": "2026-10-16",
+        "time": "19:30",
+        "url": "https://ticketstripe.com/events/4886109553116876",
+        "source_url": "https://www.3amtheatre.com/whats-on"
+      },
+      {
+        "title": "SUNBATHER 3:00AM",
+        "community": "3AM Theatre",
+        "date": "2026-10-17",
+        "time": "19:30",
+        "url": "https://ticketstripe.com/events/4886109553116876",
+        "source_url": "https://www.3amtheatre.com/whats-on"
+      }
+    ],
+    "reason": "dupe-scan flagged identical ticketing URL + title on two dates as one show duplicated across dates.",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. Same 'different dates' class as the QED / Culture Lab entries above: 3AM Theatre's What's On page lists 'SUNBATHER 3:00AM 10/16 + 10/17 - 7:30PM' and the one TicketStripe page sells both nights (Fri Oct 16 and Sat Oct 17, 7:30 PM). Two real performances; merging would delete one.",
+    "deferred_on": "2026-10-14"
+  },
+  {
+    "date": "2026-10-22",
+    "members": [
+      {
+        "title": "Yoko Nips",
+        "community": "Fifth Hammer Brewing",
+        "time": "18:00",
+        "url": "https://www.fifthhammerbrewing.com/fifth-hammer-calendar/9jwzy78c8lbhxag-wa53p",
+        "source_url": "https://www.fifthhammerbrewing.com/fifth-hammer-calendar/9jwzy78c8lbhxag-wa53p"
+      },
+      {
+        "title": "Fifth Hammertime Thursdays",
+        "community": "Fifth Hammer Brewing co.",
+        "time": "18:30",
+        "url": "https://www.longislandcityqueens.com/event/fifth-hammertime-thursdays/2026-10-22/",
+        "source_url": "https://www.longislandcityqueens.com/event/fifth-hammertime-thursdays/2026-10-22/"
+      }
+    ],
+    "reason": "dupe-scan guessed 'Yoko Nips' was the act playing that Thursday's 'Fifth Hammertime Thursdays' (same venue, 18:00 vs 18:30).",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. The finder's premise is wrong: the venue's own event page reads 'YOKO NIPS TAKOYAKI POP-UP — a savory Japanese snack', a food vendor (18:00-22:00) like the Empanadas Bochas / Makan Fusion pop-ups the brewery lists most nights. 'Fifth Hammertime Thursdays' is LICP's listing of the weekly jazz night with co-owner Chris Cuzme, which the venue itself lists as 'Live in The Brewside Lounge!' (a standing supersede added 2026-10-22 folds LICP's copy onto that). A food pop-up and the band can share a night. Expect dupe-scan to pair a Thursday pop-up with Hammertime again. Note: the older one-off supersede dated 2026-10-22 (keep 'Yoko Nips', defer 'Live in The Brewside Lounge') rested on the same wrong premise and was deleted 2026-10-22. Checked 2026-10-22.",
+    "deferred_on": "2026-10-22"
+  },
+  {
+    "date": "2026-10-25",
+    "members": [
+      {
+        "title": "The Wolf Man Screening",
+        "community": "Museum of the Moving Image (MoMI)",
+        "time": "13:00",
+        "url": "https://www.instagram.com/p/De2TzBbn3FW/",
+        "source_url": "https://www.instagram.com/p/De2TzBbn3FW/"
+      },
+      {
+        "title": "Video Tape Horror Brunch",
+        "community": "The Gaf Astoria",
+        "time": "13:00",
+        "url": "https://www.instagram.com/p/De2TzBbn3FW/",
+        "source_url": "https://www.instagram.com/p/De2TzBbn3FW/"
+      },
+      {
+        "title": "FoodStruck x Ramro x MamaLams Collab",
+        "community": "Astoria",
+        "time": null,
+        "url": "https://www.instagram.com/p/De2TzBbn3FW/",
+        "source_url": "https://www.instagram.com/p/De2TzBbn3FW/"
+      }
+    ],
+    "reason": "dupe-scan (LLM) grouped these three as one combined event, reasoning that sharing one Instagram permalink means they describe the same horror-brunch happening at The Gaf Astoria.",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. Verified 2026-10-28 from ig-parser's extraction of that post: instagram.com/p/De2TzBbn3FW is a curator's weekly roundup carousel that yields 17 separate events from 10/24 to 10/27 at about 15 different venues (LIC Greenmarket, Blocktober Fest at Culture Lab, MoMI's Exorcist and Wolf Man screenings, Daly's Pub, and so on). The three grouped here share only the permalink and the 13:00 slot: a MoMI screening, a brunch at The Gaf, and a food-truck collab. A shared roundup permalink is not evidence of a dup; dedupe_same_source is venue-scoped for exactly this reason.",
+    "deferred_on": "2026-10-25"
+  },
+  {
+    "date": "2026-11-02",
+    "members": [
+      {
+        "title": "Open Mic (Free w/ $5 Bar Purchase!)",
+        "community": "Q.E.D. Astoria",
+        "time": "18:00",
+        "url": "http://qedastoria.com/products/open-mic-free-monday-mic",
+        "source_url": "http://qedastoria.com/products/open-mic-free-monday-mic",
+        "date": "2026-11-02"
+      },
+      {
+        "title": "Open Mic (Free w/ $5 Bar Purchase!)",
+        "community": "Q.E.D. Astoria",
+        "time": "18:00",
+        "url": "http://qedastoria.com/products/open-mic-free-monday-mic",
+        "source_url": "http://qedastoria.com/products/open-mic-free-monday-mic",
+        "date": "2026-11-03"
+      }
+    ],
+    "reason": "dupe-scan (LLM) flagged identical title + product URL + time on two adjacent dates (Mon 11/2, Tue 11/3) as one Monday listing erroneously duplicated onto the next day.",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. Different dates (Mon 11/2, Tue 11/3). Same class as the 2026-09-11, 2026-09-29 and 2026-10-19 QED open-mic entries: QED runs this mic most nights, and fullcalendar.py drops the per-night '?event=<ISO datetime>' query param, so every night shares one product URL. Settled 2026-10-28.",
+    "deferred_on": "2026-10-25"
+  },
+  {
+    "date": "2026-11-08",
+    "members": [
+      {
+        "title": "New York City Dreams | New York Comedy Festival | Sun, Nov 8",
+        "community": "QED Astoria",
+        "time": "20:30",
+        "url": "https://events.qns.com/event/new-york-city-dreams-new-york-comedy-festival-sun-nov-8/",
+        "source_url": "https://events.qns.com/event/new-york-city-dreams-new-york-comedy-festival-sun-nov-8/"
+      },
+      {
+        "title": "Open Mic (Free w/ $5 Bar Purchase!)",
+        "community": "Q.E.D. Astoria",
+        "time": "20:30",
+        "url": "http://qedastoria.com/products/open-mic-free-monday-mic",
+        "source_url": "http://qedastoria.com/products/open-mic-free-monday-mic"
+      }
+    ],
+    "reason": "dupe-scan (LLM) suspects the QNS aggregator's accurately-named 'New York City Dreams | New York Comedy Festival' listing and QED's own feed showing its recycled generic 'Open Mic' product page are the SAME 20:30 booking on 2026-11-08.",
+    "why_deferred": "UNCERTAIN — deferred rather than superseded. Plausible but not confirmed: this may be the same known scraper limitation already logged in this queue (2026-09-11, 2026-09-29, 2026-10-19, 2026-11-02 entries) where fullcalendar.py strips the per-instance '?event=<ISO datetime>' query param, so a real festival booking at QED collapses onto the generic recycled 'Open Mic' product URL/title in our own scrape of QED's feed — in which case the aggregator's named listing is correct and the 'Open Mic' copy here is a mislabeled version of the SAME show, not a second one. But unlike those entries (QED running two genuinely different acts back-to-back some nights), there is no confirmation QED isn't simply also running its standing open mic at the same hour on a comedy-festival Sunday. Needs a fetch of QED's own calendar/page for 11/8 to confirm before merging or superseding either way. Found via dupe-scan 2026-11-01.",
+    "deferred_on": "2026-11-01"
+  },
+  {
+    "date": "2026-11-09",
+    "members": [
+      {
+        "title": "Open Mic (Free w/ $5 Bar Purchase!)",
+        "community": "Q.E.D. Astoria",
+        "time": "18:00",
+        "url": "http://qedastoria.com/products/open-mic-free-monday-mic",
+        "source_url": "http://qedastoria.com/products/open-mic-free-monday-mic",
+        "date": "2026-11-09"
+      },
+      {
+        "title": "Open Mic (Free w/ $5 Bar Purchase!)",
+        "community": "Q.E.D. Astoria",
+        "time": "18:00",
+        "url": "http://qedastoria.com/products/open-mic-free-monday-mic",
+        "source_url": "http://qedastoria.com/products/open-mic-free-monday-mic",
+        "date": "2026-11-10"
+      },
+      {
+        "title": "Open Mic (Free w/ $5 Bar Purchase!)",
+        "community": "Q.E.D. Astoria",
+        "time": "18:00",
+        "url": "http://qedastoria.com/products/open-mic-free-monday-mic",
+        "source_url": "http://qedastoria.com/products/open-mic-free-monday-mic",
+        "date": "2026-11-11"
+      },
+      {
+        "title": "Open Mic (Free w/ $5 Bar Purchase!)",
+        "community": "Q.E.D. Astoria",
+        "time": "18:00",
+        "url": "http://qedastoria.com/products/open-mic-free-monday-mic",
+        "source_url": "http://qedastoria.com/products/open-mic-free-monday-mic",
+        "date": "2026-11-12"
+      }
+    ],
+    "reason": "dupe-scan (LLM) flagged identical title + product URL + time repeated across four consecutive dates (Mon 11/9 – Thu 11/12) as one Monday listing erroneously duplicated onto the rest of the week.",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. Same already-settled class as the 2026-09-11, 2026-09-29, 2026-10-19 and 2026-11-02 QED open-mic entries in this queue: QED runs this mic most nights, and fullcalendar.py drops the per-night '?event=<ISO datetime>' query param, so every night's distinct booking shares one generic product URL/title. Root cause is in src/scrapers/fullcalendar.py — out of scope for this dedupe-only run (file changes here were limited to sources.json/normalize.py/tests/test_dedupe.py), and a normalize.py rule keying on identical url+title+community would merge genuinely different nightly bookings. Found via dupe-scan 2026-11-04.",
+    "deferred_on": "2026-11-04"
+  },
+  {
+    "date": "2026-12-11",
+    "members": [
+      {
+        "title": "Private event",
+        "community": "Q.E.D. Astoria",
+        "time": "19:45",
+        "url": "http://qedastoria.com/products/indivisible-western-queens-meeting",
+        "source_url": "http://qedastoria.com/products/indivisible-western-queens-meeting",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "Private event",
+        "community": "Q.E.D. Astoria",
+        "time": "10:00",
+        "url": "http://qedastoria.com/products/indivisible-western-queens-meeting",
+        "source_url": "http://qedastoria.com/products/indivisible-western-queens-meeting",
+        "date": "2026-12-12"
+      }
+    ],
+    "reason": "dupe-scan (LLM) flagged identical title + booking URL on two adjacent dates (Fri 12/11 7:45pm, Sat 12/12 10am) as the same listing captured twice.",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. Same known fullcalendar.py query-param-stripping bug as the open-mic entries in this queue (2026-09-11 onward): this 'indivisible-western-queens-meeting' product URL is also scattered across 2026-11-07, 2026-11-08, 2026-11-14 and 2026-11-21 in the current dev artifact with a different time on each date, confirming it's QED's recurring Indivisible Western Queens chapter meeting running on multiple real dates, not one event duplicated. Root cause is in src/scrapers/fullcalendar.py — out of scope for this dedupe-only run. Found via dupe-scan 2026-11-04.",
+    "deferred_on": "2026-11-04"
+  },
+  {
+    "date": "2026-11-13",
+    "members": [
+      {
+        "title": "Friday the 13th - A Free Screening (Scream Scene presents)",
+        "community": "Medusa Art Studios and Events",
+        "time": "19:00",
+        "url": "https://www.instagram.com/p/DfPmqf8SlIq/",
+        "source_url": "https://www.instagram.com/p/DfPmqf8SlIq/"
+      },
+      {
+        "title": "Crystal Lake After Dark: Friday the 13th",
+        "community": "Medusas",
+        "time": null,
+        "url": "https://www.instagram.com/p/DfK4ghTP53-/",
+        "source_url": "https://www.instagram.com/p/DfK4ghTP53-/"
+      }
+    ],
+    "reason": "dupe-scan (LLM) suspects both are promo posts for the same Medusa's Friday-the-13th night, posted under two differently-extracted venue labels ('Medusa Art Studios and Events' vs the informal 'Medusas', which isn't in sources.json's venue_aliases fold list) from two different Instagram permalinks.",
+    "why_deferred": "UNCERTAIN — deferred rather than merged. Titles differ substantively ('A Free Screening' vs 'Crystal Lake After Dark') rather than reading as caption variants of one name, and one side has no time at all, so there's no exact-minute match to anchor a same-venue/same-account merge the way dedupe_same_account or dedupe_curators require. Plausible this is one screening promoted two ways, but equally plausible it's a screening plus a separate late-night costume/theme party at the same bar that same evening (a pattern seen elsewhere on this calendar's Halloween weekend — distinct same-venue events sharing theme words). A normalize.py rule bridging 'Medusas' to 'Medusa Art Studios' would have to merge on title alone here, which risks collapsing two genuinely different same-night events at a popular venue. Needs a human check of both posts before merging either way. Found via dupe-scan 2026-11-04.",
+    "deferred_on": "2026-11-04"
+  },
+  {
+    "date": "2026-10-31",
+    "members": [
+      {
+        "title": "Halloween Pet Costume Contest",
+        "community": "DK PubLIC",
+        "time": "12:00",
+        "url": "https://www.longislandcityqueens.com/event/halloween-pet-costume-contest/",
+        "source_url": "https://www.longislandcityqueens.com/event/halloween-pet-costume-contest/"
+      },
+      {
+        "title": "Halloween Harvest Festival & Dog Costume Contest",
+        "community": "Socrates Sculpture Park",
+        "time": "12:00",
+        "url": "https://www.instagram.com/p/DfGOHZgEcDz/",
+        "source_url": "https://www.instagram.com/p/DfGOHZgEcDz/"
+      }
+    ],
+    "reason": "check-dupes flagged 60% title overlap (contest, costume, halloween) at the same 12:00 slot, different venue.",
+    "why_deferred": "UNCERTAIN, likely NOT a duplicate — deferred rather than merged. instagram.com/p/DfGOHZgEcDz is a large curator roundup post (confirmed: it yields 20+ separate events across 10/30-10/31 at venues from Court Square Theater to Willoughby to Sissy McGinty's — same shared-permalink pattern as the 2026-10-25 MoMI/Gaf/FoodStruck entry above). A shared roundup permalink is not evidence of a dup. Socrates Sculpture Park's own Halloween Harvest Festival (with a dog costume contest) is a well-known annual park program, distinct from DK PubLIC's own pet costume contest at a different LIC venue — same theme, same noon slot, different real events. Needs a human check of both venues' own promotion before merging. Found via check-dupes 2026-11-05.",
+    "deferred_on": "2026-11-05"
+  },
+  {
+    "date": "2026-10-31",
+    "members": [
+      {
+        "title": "Halloween on the Waterfront: Parade and Costume Contest",
+        "community": "Long Island City Partnership",
+        "time": "17:30",
+        "url": "https://www.longislandcityqueens.com/event/halloween-on-the-waterfront-parade-and-costume-contest/",
+        "source_url": "https://www.longislandcityqueens.com/event/halloween-on-the-waterfront-parade-and-costume-contest/"
+      },
+      {
+        "title": "Halloween Costume Contest",
+        "community": "Karaoke Shout",
+        "time": "19:00",
+        "url": "https://www.instagram.com/p/DfGOHZgEcDz/",
+        "source_url": "https://www.instagram.com/p/DfGOHZgEcDz/"
+      }
+    ],
+    "reason": "check-dupes flagged 60% title overlap (contest, costume, halloween), different venue.",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. Same shared-roundup-permalink class as the DK PubLIC/Socrates entry immediately above (instagram.com/p/DfGOHZgEcDz, a large multi-venue curator roundup). Different start times (17:30 vs 19:00) and different venues: LIC Partnership's own waterfront parade/contest vs a separate costume contest at Karaoke Shout, a bar. Two real events that only share Halloween-contest theme words. Found via check-dupes 2026-11-05.",
+    "deferred_on": "2026-11-05"
+  },
+  {
+    "date": "2026-10-31",
+    "members": [
+      {
+        "title": "The Rocky Horror Picture Show (ASL theatrical production)",
+        "community": "Court Square Theater, NY Deaf Theatre",
+        "time": "19:30",
+        "url": "https://www.instagram.com/p/DfGOHZgEcDz/",
+        "source_url": "https://www.instagram.com/p/DfGOHZgEcDz/"
+      },
+      {
+        "title": "Rocky Horror Picture Show (8pm)",
+        "community": "QED",
+        "time": "20:00",
+        "url": "https://www.instagram.com/p/DfGOHZgEcDz/",
+        "source_url": "https://www.instagram.com/p/DfGOHZgEcDz/"
+      }
+    ],
+    "reason": "check-dupes flagged 66% title overlap (horror, picture, rocky, show), different venue.",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. Same shared-roundup-permalink class as the two entries immediately above (instagram.com/p/DfGOHZgEcDz). Rocky Horror screenings are a Halloween-week staple at multiple Astoria/LIC venues the same night; these are a genuinely distinct ASL theatrical production at Court Square Theater (19:30) and QED's own separate screening (20:00) — different venues, different times, different productions (one explicitly a live ASL-interpreted production, not a film screening). Found via check-dupes 2026-11-05.",
+    "deferred_on": "2026-11-05"
+  },
+  {
+    "date": "2026-11-07",
+    "members": [
+      {
+        "title": "Private event",
+        "community": "Q.E.D. Astoria",
+        "time": "10:30",
+        "url": "http://qedastoria.com/products/indivisible-western-queens-meeting",
+        "source_url": "http://qedastoria.com/products/indivisible-western-queens-meeting"
+      },
+      {
+        "title": "Indivisible Western Queens",
+        "community": "31st Ave Open Street",
+        "time": "13:00",
+        "url": "https://www.31staveopenstreet.org/events",
+        "source_url": "https://www.31staveopenstreet.org/events"
+      }
+    ],
+    "reason": "dupe-scan matched QED's placeholder 'Private event' listing to 31st Ave Open Street's 'Indivisible Western Queens' via a shared URL slug ('indivisible-western-queens-meeting') on the same date.",
+    "why_deferred": "Ambiguous — the URL-slug match is suggestive, but the two sources disagree on the TIME (QED 10:30 vs 31st Ave Open Street 13:00, a 2.5h gap), which a real same-happening duplicate normally wouldn't. Neither source is clearly 'official' here (QED is a room-rental venue whose storefront hides the booker's title behind 'Private event'; 31st Ave Open Street runs its own events page but may simply be re-listing a group meeting held in its footprint). Not confident enough to supersede either way without checking which time is correct. Same pattern repeats 2026-11-08 (see next entry) — looks like a recurring weekly/biweekly meeting, so likely generalizable once the time discrepancy is resolved.",
+    "deferred_on": "2026-11-07"
+  },
+  {
+    "date": "2026-11-08",
+    "members": [
+      {
+        "title": "Private event",
+        "community": "Q.E.D. Astoria",
+        "time": "11:00",
+        "url": "http://qedastoria.com/products/indivisible-western-queens-meeting",
+        "source_url": "http://qedastoria.com/products/indivisible-western-queens-meeting"
+      },
+      {
+        "title": "Indivisible Western Queens",
+        "community": "31st Ave Open Street",
+        "time": "13:00",
+        "url": "https://www.31staveopenstreet.org/events",
+        "source_url": "https://www.31staveopenstreet.org/events"
+      }
+    ],
+    "reason": "Same pattern as the 2026-11-07 entry immediately above: QED's 'Private event' listing shares the 'indivisible-western-queens-meeting' URL slug with 31st Ave Open Street's 'Indivisible Western Queens' listing.",
+    "why_deferred": "Same ambiguity as 2026-11-07: QED lists 11:00, 31st Ave Open Street lists 13:00 — a mismatched time on what's otherwise a confident slug match. Resolve both dates together once the correct time is confirmed (likely needs a human to check which source is right, then either fix the scraped time or add a standing dupe_supersede).",
+    "deferred_on": "2026-11-07"
+  },
+  {
+    "date": "2026-11-08",
+    "members": [
+      {
+        "title": "The Dread Ball: Masquerade",
+        "community": "Medusa Art Studios",
+        "time": "18:00",
+        "url": "https://www.instagram.com/p/DfPq3NvHMAt/",
+        "source_url": "https://www.instagram.com/p/DfPq3NvHMAt/"
+      },
+      {
+        "title": "LARP: Dreadball",
+        "community": "Medusa Art Studios And Events Bar / Cafe",
+        "time": "19:00",
+        "url": "https://www.instagram.com/p/DfYEfsVOxdb/",
+        "source_url": "https://www.instagram.com/p/DfYEfsVOxdb/"
+      }
+    ],
+    "reason": "dupe-scan matched these as the same Dreadball-themed event at Medusa Art Studios, closely matching start times.",
+    "why_deferred": "Ambiguous — same venue and same date, but times are an hour apart (18:00 vs 19:00) and the titles describe different activities ('Masquerade' vs 'LARP'). Plausibly two phases of one weekend happening (a costume/masquerade social followed by the LARP session) rather than one mis-captioned event, which is the kind of distinction this calendar should preserve rather than collapse. Needs a human to check the two IG posts' full text before merging or superseding either way.",
+    "deferred_on": "2026-11-07"
+  },
+  {
+    "date": "2026-11-17",
+    "members": [
+      {
+        "title": "Queensgiving: A Walk & Potluck (Walk)",
+        "community": "Athens Square",
+        "time": "18:30",
+        "url": "https://www.instagram.com/p/DfZ3JF7sjsk/",
+        "source_url": "https://www.instagram.com/p/DfZ3JF7sjsk/"
+      },
+      {
+        "title": "Queensgiving: A Walk & Potluck (Potluck)",
+        "community": "Irish Rover",
+        "time": "19:30",
+        "url": "https://www.instagram.com/p/DfZ3JF7sjsk/",
+        "source_url": "https://www.instagram.com/p/DfZ3JF7sjsk/"
+      }
+    ],
+    "reason": "Both dupe-scan and check-dupes flagged these as the same event (one Instagram post, 100% title overlap) at two different venues.",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. One organized 'Queensgiving' community event with two sequential, separately-timed phases at two different venues: a walk starting at Athens Square (18:30) followed by a potluck an hour later at Irish Rover (19:30). Both legs are real, attendable listings with their own time/venue — merging would delete real information (where to show up for which part). Logged so a later pass doesn't re-litigate this same-permalink two-phase pattern.",
+    "deferred_on": "2026-11-07"
+  },
+  {
+    "date": "2026-12-11",
+    "members": [
+      {
+        "title": "Private event",
+        "community": "Q.E.D. Astoria",
+        "time": "19:45",
+        "url": "http://qedastoria.com/products/indivisible-western-queens-meeting",
+        "source_url": "http://qedastoria.com/products/indivisible-western-queens-meeting"
+      },
+      {
+        "title": "Private event",
+        "community": "Q.E.D. Astoria",
+        "date_2": "2026-12-12",
+        "time": "10:00",
+        "url": "http://qedastoria.com/products/indivisible-western-queens-meeting",
+        "source_url": "http://qedastoria.com/products/indivisible-western-queens-meeting"
+      }
+    ],
+    "reason": "dupe-scan flagged two QED 'Private event' rows sharing the identical source URL (indivisible-western-queens-meeting) but with different dates (12/11 19:45 vs 12/12 10:00).",
+    "why_deferred": "Likely a SCRAPER/ENRICHMENT bug, not a dedupe gap — not something this job should guess-fix. The same QED product URL has now surfaced four wildly different times across its occurrences this run (10:30, 11:00, 19:45, 10:00) for what the 31st Ave Open Street source separately lists as a consistent 13:00 weekly/biweekly meeting (see the 2026-11-07 and 2026-11-08 entries above). That spread suggests the time-enrichment pass may be reading unrelated text off QED's page rather than this event's real time, and/or the recurring booking is being expanded onto adjacent dates incorrectly. Needs a human to check qedastoria.com's actual page content and the enrichment logic before any fix — a dedupe rule would just hide a scraping bug.",
+    "deferred_on": "2026-11-07",
+    "ruled_on": "2026-11-28",
+    "ruling": "Leave both — different happenings. Fetched qedastoria.com/products/indivisible-western-queens-meeting: it is a DATELESS generic placeholder ('Closed for private event', no date or time text anywhere, no mention of Indivisible), so it cannot be the origin of either row's clock time; the two rows sit on different dates (12/11 19:45, 12/12 10:00) and a shared dateless product URL is not evidence of one happening. Superseding either would delete a real occurrence. The wildly varying times remain a fullcalendar.py/enrichment bug — left for a human, config can't fix it."
+  },
+  {
+    "date": "2026-11-17",
+    "members": [
+      {
+        "title": "Queensgiving Walk & Potluck",
+        "community": "Athens Square Park",
+        "time": "18:30",
+        "url": "https://www.instagram.com/p/DfintX0JQoC/",
+        "source_url": "https://www.instagram.com/p/DfintX0JQoC/"
+      },
+      {
+        "title": "Queensgiving Potluck",
+        "community": "Irish Rover",
+        "time": "19:30",
+        "url": "https://www.instagram.com/p/DfintX0JQoC/",
+        "source_url": "https://www.instagram.com/p/DfintX0JQoC/"
+      }
+    ],
+    "reason": "dupe-scan (LLM) flagged these as the same event (one Instagram post, identical source_url) at two different venues — the same two-phase pattern as the 2026-11-07 Queensgiving entry above, just surfaced from a DIFFERENT Instagram permalink (DfintX0JQoC vs DfZ3JF7sjsk) with slightly different title wording.",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. Same ruling as the 2026-11-07 entry above: one organized Queensgiving event with two sequential, separately-timed phases at two different venues (walk at Athens Square Park 18:30, potluck at Irish Rover 19:30). Both legs are real, attendable listings with their own time/venue; merging would delete real information. Initially mis-resolved this run as a dupe_supersedes rule before checking this queue — reverted. Logged again because it recurred under a second, different IG permalink; the existing ruling covers it regardless of which post it came from.",
+    "deferred_on": "2026-11-11"
+  },
+  {
+    "date": "2026-11-13",
+    "members": [
+      {
+        "title": "Bruja and Brew: Wild & Soft - Reclaiming Our Sacred Space",
+        "community": "Medusa Art Studio & Events",
+        "time": "18:30",
+        "url": "https://www.instagram.com/p/Dfi9dPHETZh/",
+        "source_url": "https://www.instagram.com/p/Dfi9dPHETZh/"
+      },
+      {
+        "title": "Bruja + Brew Ritual with Rain and Shine",
+        "community": "Medusa Art Studios and Events, Bar I Cafe (Garden)",
+        "time": "18:30",
+        "url": "https://www.instagram.com/p/DfdHYInPIkJ/",
+        "source_url": "https://www.instagram.com/p/DfdHYInPIkJ/"
+      }
+    ],
+    "reason": "dupe-scan (LLM) flagged these as the same 'Bruja + Brew' ritual at Medusa, same date + exact 18:30 start, from two different Instagram posts under two different OCR-garbled venue spellings (one of them, 'Bar I Cafe', is a new spelling not yet in sources.json's venue_aliases list).",
+    "why_deferred": "UNCERTAIN — deferred rather than superseded. The titles plausibly describe one ritual ('Bruja and Brew' vs 'Bruja + Brew'), but also plausibly two different hosted sessions ('Rain and Shine' reads like a named presenter/duo, distinct from a generic 'Wild & Soft' framing) — Medusa has repeatedly been confirmed to run genuinely distinct simultaneous/same-evening programs (see the 2026-11-08 Dread Ball/LARP entry above). This unattended run has no browser/fetch tool to read the two source posts and confirm, and this specific pair has no prior ruling in this queue to extend. Needs a human (or a future pass with fetch access) to check both posts before merging, aliasing, or superseding either way.",
+    "deferred_on": "2026-11-12"
+  },
+  {
+    "date": "2026-11-13",
+    "members": [
+      {
+        "title": "Friday the 13th – Free Screening (presented by Scream Scene NYC)",
+        "community": "Medusa Art Studios and Events, Bar I Cafe",
+        "time": "19:00",
+        "url": "https://www.instagram.com/p/DfdHYInPIkJ/",
+        "source_url": "https://www.instagram.com/p/DfdHYInPIkJ/"
+      },
+      {
+        "title": "Friday the 13th Screening - Crystal Lake After Dark",
+        "community": "Medusa Art Studio",
+        "time": "19:00",
+        "url": "https://www.instagram.com/p/DfkXYDkyzE9/",
+        "source_url": "https://www.instagram.com/p/DfkXYDkyzE9/"
+      },
+      {
+        "title": "Scream Scene Presents: Friday the 13th (1980) Movie",
+        "community": "Medusa Art Studios And Events Bar / Cafe",
+        "time": "19:00",
+        "url": "https://www.instagram.com/p/DfnJatIJP0I/",
+        "source_url": "https://www.instagram.com/p/DfnJatIJP0I/"
+      }
+    ],
+    "reason": "dupe-scan (LLM) flagged all three as the same Scream-Scene-presented 'Friday the 13th' screening at Medusa, same date + exact 19:00 start, from three different Instagram posts under three different venue spellings (two of which, 'Bar I Cafe' bare and 'Medusa Art Studio' singular, are new spellings not yet in sources.json's venue_aliases list).",
+    "why_deferred": "UNCERTAIN, likely but not confirmed a duplicate — deferred rather than superseded. Two of the three ('Free Screening' / 'Scream Scene Presents... Movie') explicitly name the same presenter and film and read as the same screening promoted twice; the third ('Crystal Lake After Dark') carries a distinct sub-brand name with no presenter credit, and this calendar has already seen Medusa run a differently-themed but same-night second program under a similar-sounding Friday-the-13th banner (see the existing 2026-11-13 'Medusa Art Studios and Events' vs 'Medusas' entry above, also left unresolved for the same reason). Rather than guess which of 1, 2 or 3 copies to keep, or add two more venue_aliases entries whose downstream dedupe_fuzzy token-overlap behavior wasn't verified here (no interpreter access in this run beyond the make targets), this is logged for a human pass to read the three posts and settle both this entry and the earlier uncertain Nov-13 Medusa entry together.",
+    "deferred_on": "2026-11-12"
+  },
+  {
+    "date": "2026-11-25",
+    "members": [
+      {
+        "title": "Movies and Minis: Double Feature (Over the Garden Wall + Thanksgiving)",
+        "community": "Medusa Art Studios",
+        "time": "18:30",
+        "url": "https://www.instagram.com/p/DffUjJuuNzU/",
+        "source_url": "https://www.instagram.com/p/DffUjJuuNzU/"
+      },
+      {
+        "title": "Over the Garden Wall (2014) / Thanksgiving (2023) Double Feature",
+        "community": "Medusa Art Studios And Events Bar / Cafe",
+        "time": "21:00",
+        "url": "https://www.instagram.com/p/DfiJA1ERZiu/",
+        "source_url": "https://www.instagram.com/p/DfiJA1ERZiu/"
+      }
+    ],
+    "reason": "dupe-scan (LLM) flagged these as the same double feature at Medusa (identical film pairing, same date), from two different Instagram posts.",
+    "why_deferred": "UNCERTAIN — deferred rather than superseded. The film pairing is identical, but the start times are 2.5 hours apart (18:30 vs 21:00) rather than an exact or close match, which elsewhere on this calendar has turned out to mean two distinct same-night showings or phases (the Queensgiving walk/potluck entries above are a 1-hour-apart two-phase event; a 2.5h gap could equally be an early-screening-vs-late-screening double booking, or one post simply posting a wrong/placeholder time). No fetch access in this run to read either post and confirm. Needs a human check before merging or superseding.",
+    "deferred_on": "2026-11-12"
+  },
+  {
+    "date": "2026-11-18",
+    "members": [
+      {
+        "title": "Trivia night at Heart of Gold",
+        "community": "Troublesome Trivia (Astoria)",
+        "time": "20:00",
+        "url": "https://troublesometrivia.com/locations/heart-of-gold",
+        "source_url": "https://troublesometrivia.com/events"
+      },
+      {
+        "title": "Trivia night at Madam Marie’s",
+        "community": "Troublesome Trivia (Astoria)",
+        "time": "20:00",
+        "url": "https://troublesometrivia.com/locations/madam-marie-s",
+        "source_url": "https://troublesometrivia.com/events"
+      }
+    ],
+    "reason": "check-dupes flagged same venue + exact 20:00 time with a run-together name match below the auto-merge floor; repeats every Wednesday (2026-11-25 too).",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. Troublesome Trivia is a trivia company that hosts nights at several bars, and its feed (wired 2026-11-14) puts every night under its own community, which is why check-dupes reads them as one venue. Heart of Gold (37-14 31st Ave) and Madam Marie's (35-15 Broadway) are two different bars that both run its trivia on Wednesdays at 8 PM; each has its own location page and address. Standing: expect this pair every Wednesday.",
+    "deferred_on": "2026-11-14"
+  },
+  {
+    "date": "2026-11-14",
+    "members": [
+      {
+        "title": "Mythology & Mikology: Mead Class",
+        "community": "Medusa Art Studios And Events Bar / Cafe",
+        "time": "13:00",
+        "url": "https://www.instagram.com/p/DfnJatIJP0I/",
+        "source_url": "https://www.instagram.com/p/DfnJatIJP0I/"
+      },
+      {
+        "title": "Mythology & Mixology Mead Class",
+        "community": "Medusa Art Studios And Events Bar / Cafe",
+        "time": "18:00",
+        "url": "https://www.instagram.com/p/DfiJA1ERZiu/",
+        "source_url": "https://www.instagram.com/p/DfiJA1ERZiu/"
+      }
+    ],
+    "reason": "dupe-scan: same mead class at Medusa on the same day, titles differ only by a typo ('Mikology').",
+    "why_deferred": "UNCERTAIN — deferred rather than superseded. Almost certainly one class, but the venue's own two posts disagree on the time: the monthly calendar flyer (DfiJA1ERZiu) reads 6 PM, the newer dedicated post (DfnJatIJP0I) reads 1 PM. Superseding would pick a time without evidence. Same pattern as the 2026-11-25 Over the Garden Wall pair. Needs someone to check Medusa's Instagram. Today-only, so it expires on its own.",
+    "deferred_on": "2026-11-14"
+  },
+  {
+    "date": "2026-11-15",
+    "members": [
+      {
+        "title": "Morning Paint-and-Sip",
+        "community": "Bier & Cheese Collective",
+        "time": "11:00",
+        "url": "https://www.instagram.com/p/DfsWm1bkkvd/",
+        "source_url": "https://www.instagram.com/p/DfsWm1bkkvd/"
+      },
+      {
+        "title": "Pumpkin Painting",
+        "community": "Coffeelato",
+        "time": "13:00",
+        "url": "https://www.instagram.com/p/DfsWm1bkkvd/",
+        "source_url": "https://www.instagram.com/p/DfsWm1bkkvd/"
+      },
+      {
+        "title": "Festival of Dark",
+        "community": "Heart of Gold",
+        "time": "15:00",
+        "url": "https://www.instagram.com/p/DfsWm1bkkvd/",
+        "source_url": "https://www.instagram.com/p/DfsWm1bkkvd/"
+      }
+    ],
+    "reason": "dupe-scan (LLM) flagged all three as the same real-world post (shared IG permalink DfsWm1bkkvd), suggesting they were one event extracted three times.",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. Three different venues, three different times, three different titles — this is a curator's weekend-roundup post covering three unrelated happenings (a paint-and-sip, a pumpkin-painting activity, and a 'Festival of Dark' event) at three different bars/cafes, not one event misattributed. Sharing a source permalink is expected for a roundup post and isn't itself duplication evidence; none of the established same-source/same-account dedupe passes require it alone (all also require matching venue + time). Logged so a later pass doesn't re-litigate the same shared-permalink collision.",
+    "deferred_on": "2026-11-15"
+  },
+  {
+    "date": "2026-12-06",
+    "members": [
+      {
+        "title": "Holiday Festival & Tree Lighting Celebration",
+        "community": "Central Astoria LDC",
+        "time": "15:00",
+        "url": "https://www.centralastoria.org/events-directory/holiday-festival-tree-lighting-celebration",
+        "source_url": "https://www.centralastoria.org/events-directory/holiday-festival-tree-lighting-celebration"
+      },
+      {
+        "title": "Astoria Park Annual Tree Lighting Ceremony",
+        "community": "Astoria Park Lawn",
+        "time": "15:00",
+        "url": "https://events.qns.com/event/astoria-park-annual-tree-lighting-ceremony/",
+        "source_url": "https://events.qns.com/event/astoria-park-annual-tree-lighting-ceremony/"
+      }
+    ],
+    "reason": "dupe-scan (LLM) flagged these as the same 12/6 3pm holiday tree lighting, one from the organizing LDC's own site and one from the qns.com aggregator naming the park venue; the finder itself marked this pair not generalizable.",
+    "why_deferred": "UNCERTAIN — deferred rather than superseded. Different organizer AND different venue label (Central Astoria LDC vs 'Astoria Park Lawn'), unlike the other same-run dupe-scan groups where one side was clearly an aggregator repost under the official community's own name. Could be one city/LDC-run tree lighting at Astoria Park double-listed, or two separate neighborhood tree-lighting events on the same traditional December Saturday at the same hour — this calendar has already confirmed same-theme/same-time coincidences elsewhere (Halloween weekend costume contests). No fetch access in this run to read either page and confirm which. Found via dupe-scan (LLM) 2026-11-20.",
+    "deferred_on": "2026-11-20",
+    "ruled_on": "2026-11-28",
+    "ruling": "SAME happening — the deferral's doubt is resolved. Fetched both pages: the events.qns.com copy's own description names 'the Central Astoria LDC Tree Lighting Ceremony' and its 'Event website' link points straight at the centralastoria.org listing, and both give Sunday 2026-12-06 at 3 PM (qns says 3-6 PM, the LDC page 3-5 PM — one organizer, one event, a sloppy end time). So it is the LDC's own event filed by the aggregator under the park venue, not a second neighborhood tree lighting. The existing dated dupe_supersedes rule (keep source_url centralastoria.org / defer events.qns.com, added 2026-11-22) is correct and already in force, and a location_override already pins the keeper to Astoria Park Great Lawn, so no coverage or map pin is lost. No new rule needed."
+  },
+  {
+    "date": "2026-12-09",
+    "members": [
+      {
+        "title": "The History of Pasta",
+        "community": "Q.E.D. Astoria",
+        "time": "18:30",
+        "url": "http://qedastoria.com/products/the-history-of-pasta",
+        "source_url": "http://qedastoria.com/products/the-history-of-pasta"
+      },
+      {
+        "title": "A Family Pasta Empire: The Story of Ronzoni Macaroni - The Wisdom Bar",
+        "community": "QED Astoria",
+        "time": "18:30",
+        "url": "https://events.qns.com/event/a-family-pasta-empire-the-story-of-ronzoni-macaroni-the-wisdom-bar/",
+        "source_url": "https://events.qns.com/event/a-family-pasta-empire-the-story-of-ronzoni-macaroni-the-wisdom-bar/"
+      }
+    ],
+    "reason": "dupe-scan (LLM) flagged these as the same 12/9 6:30pm pasta-history talk, listed directly by Q.E.D. Astoria and reposted with a fuller subtitle by the qns.com aggregator under the same venue.",
+    "why_deferred": "UNCERTAIN — deferred rather than superseded. The qns.com title's own subtitle names a different place, 'The Wisdom Bar', which QED's own listing never mentions — this could be the aggregator's fuller/true title for the same QED talk (a visiting speaker's touring lecture title), or evidence the aggregator mis-attributed a Wisdom Bar event to QED Astoria's community instead of a genuinely distinct venue. Superseding the wrong way would permanently drop a real event at a different bar. No fetch access in this run to confirm. Found via dupe-scan (LLM) 2026-11-20.",
+    "deferred_on": "2026-11-20",
+    "ruled_on": "2026-11-28",
+    "ruling": "SAME happening — the deferral's one doubt is resolved. Fetched the qns.com page: it gives venue 'QED Astoria, 27-16 23rd Ave. Astoria, New York 11105' and 'December 9, 6:30 pm', and its description opens 'The Wisdom Bar presents \"The History of Pasta: The Story of Ronzoni Macaroni\" with Al Ronzoni'. So The Wisdom Bar is the PRESENTER of the talk, not a second venue, and the aggregator has NOT mis-attributed another bar's event to QED — it is QED's own talk under the presenter's fuller title. (qedastoria.com returned 429 twice and was not retried further; the qns page settles it alone.) The existing dated dupe_supersedes rule (keep source_url qedastoria.com + 'History of Pasta' / defer events.qns.com + 'Pasta Empire', added 2026-11-22) is correct and already in force. No new rule needed."
+  },
+  {
+    "date": "2026-11-21",
+    "members": [
+      {
+        "title": "Quilt for Palestine | HOPEWORLD TEES Sale",
+        "community": "31st Ave Open Street",
+        "time": "12:30",
+        "url": "https://www.instagram.com/p/Df-QiPeGI19/",
+        "source_url": "https://www.instagram.com/p/Df-QiPeGI19/"
+      },
+      {
+        "title": "Holiday Market on 31st Ave",
+        "community": "31st Ave & 34th St",
+        "time": "12:30",
+        "url": "https://www.instagram.com/p/Df-QiPeGI19/",
+        "source_url": "https://www.instagram.com/p/Df-QiPeGI19/"
+      }
+    ],
+    "reason": "dupe-scan (LLM) flagged these as two activities extracted from the SAME single Instagram post (identical source_url), same date and time.",
+    "why_deferred": "UNCERTAIN — deferred rather than superseded. Could be one holiday market mislabeled twice by ig-parser (a general market name vs a specific vendor's sale caption pulled from the same post), or a genuinely separate vendor sale listed alongside the market it's part of (a sub-event, not a duplicate). The two sides also carry different community attribution ('31st Ave Open Street' vs '31st Ave & 34th St'), and this run has no way to read the post and confirm which reading is right. Found via dupe-scan (LLM) 2026-11-21.",
+    "deferred_on": "2026-11-21"
+  },
+  {
+    "date": "2026-11-27",
+    "members": [
+      {
+        "title": "Shop Small Astoria Retail Crawl (11th Annual)",
+        "community": "Astoria Instagram Events",
+        "time": null,
+        "url": "https://www.instagram.com/p/DfnRqOlm4gY/",
+        "source_url": "https://www.instagram.com/p/DfnRqOlm4gY/"
+      },
+      {
+        "title": "Astoria Retail Crawl",
+        "community": "Participating shops across Astoria",
+        "time": null,
+        "url": "https://www.instagram.com/p/Df9tIA8xUfQ/",
+        "source_url": "https://www.instagram.com/p/Df9tIA8xUfQ/"
+      }
+    ],
+    "reason": "dupe-scan (LLM) flagged these as the same annual Black Friday 'Shop Small' Astoria retail crawl, reposted by two different Instagram accounts/posts with slightly different wording.",
+    "why_deferred": "UNCERTAIN — deferred rather than superseded. Neither side is clearly the organizing body's own post: one is attributed to the generic 'Astoria Instagram Events' aggregator bucket (tagged as an aggregator community in sources.json), and the other to a non-organization location string ('Participating shops across Astoria') whose posting account isn't known in this run. Can't confidently tell which, if either, is the official source without fetching both posts. Found via dupe-scan (LLM) 2026-11-21.",
+    "deferred_on": "2026-11-21"
+  },
+  {
+    "date": "2026-11-25",
+    "members": [
+      {
+        "title": "Movies and Minis: Double Feature",
+        "community": "Medusa Art Studios",
+        "time": "18:30",
+        "url": "https://www.instagram.com/p/DgFuEmdnDwq/",
+        "source_url": "https://www.instagram.com/p/DgFuEmdnDwq/"
+      },
+      {
+        "title": "Over the Garden Wall (2014) / Thanksgiving (2023) Double Feature",
+        "community": "Medusa Art Studios And Events Bar / Cafe",
+        "time": "21:00",
+        "url": "https://www.instagram.com/p/DfiJA1ERZiu/",
+        "source_url": "https://www.instagram.com/p/DfiJA1ERZiu/"
+      }
+    ],
+    "reason": "dupe-scan (LLM) flagged these as the same Medusa 'Double Feature' movie night, one post naming it generically and the other naming the two films, same venue and date.",
+    "why_deferred": "UNCERTAIN — deferred rather than superseded. The two posts give DIFFERENT start times (18:30 vs 21:00), 2.5 hours apart — not the 'same minute' or 'within an hour' evidence every provenance-based pass (dedupe_same_account, dedupe_curators, prefer_primary_over_curator) requires, and not close enough to read as one listing's time being mis-scraped. Equally plausible this is an early family-friendly 'Movies and Minis' slot followed by a separate later-evening specific double feature, both real Medusa programming on the same night — a pattern this venue runs often (see the Krampus/Horror Book Club/Siren & Sangrias dedicated-promo-vs-digest entries in sources.json's dupe_supersedes). Needs a human check of both IG posts' full text before merging or superseding either way. Found via dupe-scan (LLM) 2026-11-25.",
+    "deferred_on": "2026-11-25"
+  },
+  {
+    "date": "2026-11-27",
+    "members": [
+      {
+        "title": "The Queens Social hosted by SIQ",
+        "community": "Soiree NYC",
+        "time": "21:00",
+        "url": "https://www.instagram.com/p/DgFuEmdnDwq/",
+        "source_url": "https://www.instagram.com/p/DgFuEmdnDwq/"
+      },
+      {
+        "title": "PJ Salsa Party",
+        "community": "Soiree",
+        "time": "21:00",
+        "url": "https://www.instagram.com/p/DgJCRO8kUGN/",
+        "source_url": "https://www.instagram.com/p/DgJCRO8kUGN/"
+      }
+    ],
+    "reason": "dupe-scan (LLM) flagged these as the same Soiree venue on 2026-11-27 at the identical 21:00 start time; the finder itself marked it 'generalizable: false' with hedged wording.",
+    "why_deferred": "Likely the same party (both descriptions tie it to the same organizer — 'The Queens Social hosted by SIQ' credits '@soiree.nyc' and 'PJ Salsa Party' explicitly names '@salsainqueens', i.e. SIQ/Salsa In Queens, both at Soiree/Soiree NYC, same exact 21:00 start), but NOT superseded: every scraped copy (@medusaartstudios, @astorialive, @weheartastoria) is a curator/roundup repost — none is Soiree's or Salsa In Queens' own account — so there is no 'obvious' authoritative keeper to supersede onto, the same ambiguity already logged for the 2026-11-27 Shop Small Retail Crawl entry above. Titles share no significant tokens ('social'/'hosted' vs 'salsa'/'party'), so no deterministic pass sees it either. Needs a primary SIQ/Soiree source (or a human check of both posts) before picking a keeper. Found via dupe-scan (LLM) 2026-11-25.",
+    "deferred_on": "2026-11-25"
+  },
+  {
+    "date": "2026-11-29",
+    "members": [
+      {
+        "title": "Sit. Stay. Sleigh! Astoria Pet Holiday Photoshoot",
+        "community": "Medusa Art Studios And Events Bar/Cafe",
+        "time": "12:00",
+        "url": "https://www.instagram.com/p/DgMAIQTBxse/",
+        "source_url": "https://www.instagram.com/p/DgMAIQTBxse/"
+      },
+      {
+        "title": "Paw-liday Pictures with Santa",
+        "community": "Medusa Art Studios And Events Bar / Cafe",
+        "time": null,
+        "url": "https://www.instagram.com/p/DfiJA1ERZiu/",
+        "source_url": "https://www.instagram.com/p/DfiJA1ERZiu/"
+      }
+    ],
+    "reason": "dupe-scan (LLM) flagged these as the same Medusa pet-themed holiday photo event, promoted under two different titles; the finder itself marked it 'generalizable: false'.",
+    "why_deferred": "UNCERTAIN — deferred rather than superseded. The two titles share ZERO significant tokens ('sleigh'/'photoshoot' vs 'pawliday'/'pictures'/'santa'), weaker evidence than any existing Medusa dedicated-promo-vs-digest supersede (Horror Book Club, Siren & Sangrias, Krampus all share >=1 token). Worse, source_url DfiJA1ERZiu is Medusa's combined monthly calendar-digest post — the SAME post already supplied a different, unrelated 2026-11-25 entry ('Over the Garden Wall / Thanksgiving Double Feature', see above) — confirming this one IG post lists several distinct days' programming, not one event restated. 'Paw-liday Pictures with Santa' (untimed, from the digest) and 'Sit. Stay. Sleigh!' (12:00, dedicated promo) could be the same 11/29 photo session named twice, or two separate pet-photo offerings that happen to coincide. Needs a human read of both posts' full text before merging or superseding either way. Found via dupe-scan (LLM) 2026-11-26.",
+    "deferred_on": "2026-11-26",
+    "ruled_on": "2026-11-28",
+    "ruling": "SAME happening — the missing token overlap is now evidenced. Fetched both posts: DgMAIQTBxse is a dedicated promo whose caption reads 'Sunday, November 29th | 12-4pm' at Medusa (18-14 Astoria Blvd, Astoria NY 11102), $50 per session, 'a festive photo session with Santa', 'bring all the pets', presented by @astoriafetch. That supplies exactly the pet+Santa+photo overlap this entry said the titles lacked, so the digest post's untimed 'Paw-liday Pictures with Santa' on the same date at the same venue is the same session named differently on a flyer — the established Medusa dedicated-promo-vs-digest pattern (Horror Book Club, Siren & Sangrias, Krampus). Note DfiJA1ERZiu's own caption text is only a generic November intro; the item lives in its carousel flyer image, which is why the titles diverge. The existing dated dupe_supersedes rule (keep 'Pet Holiday Photoshoot' / defer 'Paw-liday Pictures', added 2026-11-28) is correct and already in force. No new rule needed."
+  },
+  {
+    "date": "2026-12-02",
+    "members": [
+      {
+        "title": "Open Mic (Free w/ $5 Bar Purchase!)",
+        "community": "Q.E.D. Astoria",
+        "time": "18:00",
+        "url": "http://qedastoria.com/products/open-mic-free-monday-mic?event=2026-12-02T18:00:00",
+        "source_url": "http://qedastoria.com/products/open-mic-free-monday-mic?event=2026-12-02T18:00:00"
+      },
+      {
+        "title": "Open Mic (Free w/ $5 Bar Purchase!)",
+        "community": "Q.E.D. Astoria",
+        "time": "21:15",
+        "url": "http://qedastoria.com/products/open-mic-free-monday-mic?event=2026-12-02T21:15:00",
+        "source_url": "http://qedastoria.com/products/open-mic-free-monday-mic?event=2026-12-02T21:15:00"
+      }
+    ],
+    "reason": "standing: same title, venue and date at two different times",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. QED runs an early and a late open mic on some nights (6pm + 9:15pm Wednesdays, 6pm + 10:45pm Thursdays), each its own ?event= ticket on one product page, confirmed against QED's Evey ticketing API on 2026-11-28. Any same-page, same-night pair at different times (a matinee + evening, e.g. 3AM Theatre) is two showings; normalize.split_second_showings keeps them and check_dupes no longer flags them. Applies to every such date, not just this one.",
+    "deferred_on": "2026-11-28",
+    "ruled_on": "2026-11-28",
+    "ruling": "two showings, keep both"
+  },
+  {
+    "date": "2026-12-06",
+    "members": [
+      {
+        "title": "Shut Up & Write!® in Astoria, Queens!",
+        "community": "Shut Up & Write! NYC — Astoria",
+        "time": "19:00",
+        "url": "https://www.meetup.com/shutupandwritenyc/events/317638992/",
+        "source_url": "https://www.meetup.com/shutupandwritenyc/events/"
+      },
+      {
+        "title": "Shut Up & Write!",
+        "community": "Q.E.D. Astoria",
+        "time": "19:00",
+        "url": "http://qedastoria.com/products/shut-up-write",
+        "source_url": "http://qedastoria.com/products/shut-up-write"
+      }
+    ],
+    "reason": "Both list the same Shut Up & Write meetup happening at QED Astoria on 2026-12-06 at 19:00 — one posted by the organizing Meetup group's own event page, one by the host venue's own product/ticket page.",
+    "why_deferred": "Unmistakably the same session, but no aggregator/curator copy to drop — both sides are primary (the organizing group's own Meetup listing vs the host venue's own ticket page), and the group's usual venue is The French Workshop, not QED, so it's unclear this is even a weekly fixture at QED rather than a one-off relocation. No obvious authoritative pick between two equally-official sources; left for a human call. Found via dupe-scan (LLM) 2026-11-30.",
+    "deferred_on": "2026-11-30",
+    "ruled_on": "2026-12-01",
+    "ruling": "Same happening — fetched both pages: the Meetup event names venue 'QED Astoria / 27-16 23rd Ave' for Sun Dec 6 7:00 PM and says 'SUAW returns to QED!', and QED's product page carries the same 7pm-8:15 agenda at $0.00. Added a standing, date-paired dupe_supersedes keeping the organizer's Meetup listing (dated, addressed, live RSVP) over QED's undated, 'sold out' product copy."
+  },
+  {
+    "date": "2026-12-31",
+    "members": [
+      {
+        "title": "Code Astoria New Year's Eve Party 2027",
+        "community": "Code Astoria",
+        "time": "21:00",
+        "url": "https://events.qns.com/event/code-astoria-new-years-eve-party-2027/",
+        "source_url": "https://events.qns.com/event/code-astoria-new-years-eve-party-2027/"
+      },
+      {
+        "title": "AGENDA QUEENS NEW YEARS EVE PARTY 2027",
+        "community": "Agenda",
+        "time": "21:00",
+        "url": "https://events.qns.com/event/agenda-queens-new-years-eve-party-2027/",
+        "source_url": "https://events.qns.com/event/agenda-queens-new-years-eve-party-2027/"
+      }
+    ],
+    "reason": "check-dupes flagged '60% title overlap (2027, party, years), different venue' — two 2026-12-31 21:00 New Year's Eve parties, both scraped from the events.qns.com aggregator.",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede, and don't re-litigate this cluster. The whole title overlap is the generic tokens {2027, party, years}; the distinguishing words are the two venue names. Each event carries its own venue's own street address, and they are different buildings about a mile apart: 'Code Astoria, 20-30 Steinway Street, Astoria, NY 11105' (lat 40.775971, lng -73.902713) versus 'Agenda, 28-18 31st St, Astoria, NY 11102' (lat 40.768160, lng -73.920574). Two nightclubs each throwing their own 9 PM NYE party is the expected pattern, like the standing Troublesome Trivia Heart of Gold / Madam Marie's Wednesday pair. Also checked for the other failure mode and it is absent: CODE Astoria's own wixevents feed has NO 12/31 event (it publishes only the Showtime Fridays / All-Star Saturdays series, and 2026-12-31 is a Thursday), so the aggregator copy is not shadowing a venue-posted original and nothing needs superseding.",
+    "deferred_on": "2026-12-02",
+    "ruled_on": "2026-12-02",
+    "ruling": "Leave both — different happenings at two different venues with two different published addresses. No rule added."
+  },
+  {
+    "date": "2026-12-11",
+    "members": [
+      {
+        "title": "Community Cookie Swap",
+        "community": "Sacred Space Astoria",
+        "time": "18:00",
+        "url": "https://www.sacredspaceastoria.com/events",
+        "source_url": "https://www.sacredspaceastoria.com/events"
+      },
+      {
+        "title": "Monthly Crafting Social",
+        "community": "Sacred Space Astoria",
+        "time": "18:00",
+        "url": "https://www.sacredspaceastoria.com/events",
+        "source_url": "https://www.sacredspaceastoria.com/events"
+      }
+    ],
+    "reason": "dupe-scan (LLM) flagged these as two marketing names for the same gathering: same venue, same 2026-12-11 18:00 slot, and both land on the venue's generic events-index URL (not a per-event page), so there's no URL to disambiguate.",
+    "why_deferred": "UNCERTAIN — not confident enough to supersede either way. A same-time, same-generic-URL pair here reads just like the already-settled Hunters Point Parks 'Zumba on the Waterfront' / 'Watercolors on the Waterfront' case (2026-09-30 in this queue), which turned out to be two genuinely distinct programs sharing a venue-generic URL and a themed suffix — but 'Community Cookie Swap' and 'Monthly Crafting Social' could equally be this month's single themed session (a crafting social built around a holiday cookie swap) rather than two concurrent programs. Sacred Space Astoria's events page was not fetched in this run to check for two distinct listings vs one combined one. Needs a human (or a fetch of sacredspaceastoria.com/events) to confirm before merging or superseding. Found via dupe-scan (LLM) 2026-12-02.",
+    "deferred_on": "2026-12-02"
+  }
+]

@@ -1,0 +1,24 @@
+[Unit]
+# Dev-only LLM discovery. Writes new finds to the SOURCE file-DB (data/dev via
+# ASTORIA_BASE); generated scratch goes to the dist (ASTORIA_DATA). Then
+# `make deploy ENV=dev` builds + refreshes so they publish.
+# Needs the `claude` CLI authenticated for the user the unit runs as.
+Description=Astoria Calendar (dev) — discover new sources (LLM), then deploy
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=@USER@
+WorkingDirectory=@REPO_DIR@
+Environment=HOME=@HOME@
+Environment=ASTORIA_BASE=@REPO_DIR@/data/dev
+Environment=ASTORIA_DATA=@REPO_DIR@/dist/dev/data
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=@REPO_DIR@/.venv/bin/python src/discover.py
+ExecStartPost=/usr/bin/make -C @REPO_DIR@ deploy ENV=dev
+TimeoutStartSec=600
+Nice=10
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,11 @@
+[Unit]
+Description=Weekly source discovery for Astoria Calendar (dev)
+
+[Timer]
+# Weekly, early Sunday. The expensive LLM pass — kept infrequent, and dev-only.
+OnCalendar=Sun *-*-* 04:00:00
+Persistent=true
+RandomizedDelaySec=600
+
+[Install]
+WantedBy=timers.target

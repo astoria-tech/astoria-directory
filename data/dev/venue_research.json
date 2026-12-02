@@ -1,0 +1,668 @@
+{
+  "_comment": "Master research list of Astoria venues/sources that host public events, compiled 2026-06-27. `status` = how (if at all) we can pull events deterministically. Re-probe with: .venv/bin/python scripts/probe_venues.py data/venue_research.json. Wire winners into data/sources.json.",
+  "_status_legend": {
+    "wired": "already a source in sources.json and scraping",
+    "feed": "exposes a machine-readable feed we can wire (iCal/JSON-LD/Squarespace-events/Framer)",
+    "squarespace-content": "Squarespace site but events are page content / recurring, not an Events collection",
+    "wix-js": "Wix; events JS-rendered (would need a Wix-events parser or headless)",
+    "booking-platform": "events live in a class-booking platform (MindBody/Punchpass/Momence/ClubReady/GymDesk)",
+    "communico": "Queens Public Library Communico widget (JSON API, JS-rendered)",
+    "shopify-content": "Shopify; events as products/pages, no clean feed",
+    "recurring-rule": "best captured as a curated weekly recurring rule (trivia/bingo/class), not scraped",
+    "instagram-only": "no resolving site; activity on Instagram/Facebook",
+    "unreachable": "site blocked the bot or failed to load during probe"
+  },
+  "venues": [
+    {
+      "name": "Museum of the Moving Image",
+      "url": "https://movingimage.org/",
+      "events_url": "https://movingimage.org/events/?ical=1",
+      "platform": "wordpress+tribe",
+      "category": "arts",
+      "status": "wired",
+      "note": "tribe iCal, ~18 upcoming screenings/talks"
+    },
+    {
+      "name": "Our House Queens",
+      "url": "https://www.ourhousequeens.com/events-calendar",
+      "platform": "framer",
+      "category": "arts",
+      "status": "wired",
+      "note": "Framer HTML parser"
+    },
+    {
+      "name": "QNS Events — Astoria",
+      "url": "https://events.qns.com/communities/new-york-metro-area/nyc/queens/astoria/?ical=1",
+      "platform": "wordpress+tribe",
+      "category": "media",
+      "status": "wired",
+      "note": "AGGREGATOR — many venues at once"
+    },
+    {
+      "name": "NYC Parks — Astoria",
+      "url": "https://www.nycgovparks.org/xml/events_300_rss.xml",
+      "platform": "nyc-parks-rss",
+      "category": "parks",
+      "status": "wired",
+      "note": "AGGREGATOR — all Astoria parks"
+    },
+    {
+      "name": "Noguchi Museum",
+      "url": "https://www.noguchi.org/",
+      "events_url": "https://www.noguchi.org/programs/public-programs/",
+      "platform": "wordpress",
+      "category": "arts",
+      "status": "feed",
+      "note": "WP but not tribe-iCal; calendar JS-rendered — needs a parser/headless. HIGH VALUE"
+    },
+    {
+      "name": "Astoria Performing Arts Center",
+      "url": "https://www.apacny.org/",
+      "events_url": "https://www.ticketleap.events/events/apacnycorg",
+      "platform": "ticketleap",
+      "category": "arts",
+      "status": "booking-platform",
+      "note": "ticketing on TicketLeap"
+    },
+    {
+      "name": "Socrates Sculpture Park",
+      "url": "https://socratessculpturepark.org/programs/all/",
+      "platform": "wordpress",
+      "category": "arts",
+      "status": "wired",
+      "note": "custom programevent post type, JS list; per-event iCal only. HIGH VALUE; wired as socrates (status refreshed by curate 2026-10-06)"
+    },
+    {
+      "name": "Culture Lab LIC",
+      "url": "https://www.culturelablic.org/",
+      "platform": "wix",
+      "category": "arts",
+      "status": "wired",
+      "note": "wired 2026-08-01 via Humanitix JSON-LD (events.humanitix.com/live-in-the-lot) — the culturelablic.org Wix calendar exposes no feed"
+    },
+    {
+      "name": "Astoria Visual Arts",
+      "url": "https://astoriavisualarts.org/event-calendar",
+      "platform": "squarespace",
+      "category": "arts",
+      "status": "out-of-scope",
+      "note": "2026-11-30: this is the Astoria, OREGON arts nonprofit (959 Commercial St, Astoria, OR 97103); no Queens org of this name exists, so its card was deleted"
+    },
+    {
+      "name": "Greek Cultural Center",
+      "url": "https://www.greekculturalcenter.org/events-calendar",
+      "platform": "wix",
+      "category": "arts",
+      "status": "wix-js"
+    },
+    {
+      "name": "Greek American Folklore Society",
+      "url": "http://www.greekamericanfolkloresociety.org/events",
+      "platform": "wix",
+      "category": "arts",
+      "status": "wix-js"
+    },
+    {
+      "name": "Hellenic Cultural Center NYC",
+      "url": "https://www.hellenicculturalcenternyc.com/",
+      "platform": "wordpress",
+      "category": "arts",
+      "status": "recurring-rule",
+      "note": "Thespis Theater Greek programming"
+    },
+    {
+      "name": "Frank Sinatra School of the Arts",
+      "url": "https://franksinatraschoolofthearts.org/apps/events/",
+      "platform": "finalsite",
+      "category": "arts",
+      "status": "feed",
+      "note": "Finalsite school CMS; public concerts/recitals"
+    },
+    {
+      "name": "Kaufman Astoria Studios",
+      "url": "https://www.kaufmanastoria.com/",
+      "platform": "wordpress",
+      "category": "arts",
+      "status": "unreachable"
+    },
+    {
+      "name": "Q.E.D. Astoria",
+      "url": "https://qedastoria.com/apps/events/calendar",
+      "platform": "shopify",
+      "category": "arts",
+      "status": "wired",
+      "note": "100+/mo; also flows through QNS aggregator; wired as fullcalendar (status refreshed by curate 2026-10-06)"
+    },
+    {
+      "name": "Bohemian Hall & Beer Garden",
+      "url": "https://www.bohemianhall.com/event",
+      "platform": "wix",
+      "category": "arts",
+      "status": "wired",
+      "note": "also in QNS aggregator; wired as wixevents (status refreshed by curate 2026-10-06)"
+    },
+    {
+      "name": "The Bonnie",
+      "url": "https://www.thebonnie.com/events/",
+      "platform": "bentobox",
+      "category": "arts",
+      "status": "recurring-rule"
+    },
+    {
+      "name": "The Astor Room",
+      "url": "https://www.astorroom.com/",
+      "platform": "wordpress",
+      "category": "arts",
+      "status": "recurring-rule",
+      "note": "jazz nights"
+    },
+    {
+      "name": "Shillelagh Tavern",
+      "url": null,
+      "platform": "instagram-only",
+      "category": "arts",
+      "status": "instagram-only",
+      "note": "open mic/live music"
+    },
+    {
+      "name": "The Quays Pub",
+      "url": null,
+      "platform": "instagram-only",
+      "category": "arts",
+      "status": "instagram-only"
+    },
+    {
+      "name": "The Wolfhound",
+      "url": "https://www.wolfhoundnyc.com/events",
+      "platform": "squarespace",
+      "category": "arts",
+      "status": "squarespace-content",
+      "note": "Tue trivia, weekend music"
+    },
+    {
+      "name": "The Rabbit Hole",
+      "url": "https://www.therabbithole.nyc/events",
+      "platform": "wix",
+      "category": "arts",
+      "status": "wired",
+      "note": "Tue trivia, DJ nights; wired as wixevents (status refreshed by curate 2026-10-06)"
+    },
+    {
+      "name": "ICON Astoria",
+      "url": "https://www.iconastoria.com/weekly-events",
+      "platform": "wix",
+      "category": "arts",
+      "status": "wix-js",
+      "note": "drag/DJ nights"
+    },
+    {
+      "name": "Kween Astoria",
+      "url": "https://www.kweenastoria.com/",
+      "platform": "wix",
+      "category": "arts",
+      "status": "wix-js",
+      "note": "drag brunch, karaoke"
+    },
+    {
+      "name": "The Strand Smokehouse",
+      "url": "https://www.thestrandsmokehouse.com/",
+      "platform": "wordpress",
+      "category": "arts",
+      "status": "recurring-rule",
+      "note": "live bluegrass/weekend music"
+    },
+    {
+      "name": "Halsey's",
+      "url": "https://halseysastoria.com/upcoming-events",
+      "platform": "squarespace",
+      "category": "arts",
+      "status": "wired",
+      "note": "DEAD 2026-08-01 — halseysastoria.com now 301-redirects to a parked spam domain (bolago88apk.com); dropped from sources.json; wired as eventbrite (status refreshed by curate 2026-10-06)"
+    },
+    {
+      "name": "Astoria Bier & Cheese",
+      "url": "https://www.bierandcheese.com/events",
+      "platform": "square-online",
+      "category": "arts",
+      "status": "recurring-rule",
+      "note": "discovered 2026-08-01; Square Online site, no machine-readable feed; weekly trivia — confirm the weekday and wire a recurring rule"
+    },
+    {
+      "name": "Murphy's Bar",
+      "url": "https://www.murphysbarastoria.com/events",
+      "platform": "squarespace",
+      "category": "arts",
+      "status": "squarespace-content",
+      "note": "sports watch parties, darts"
+    },
+    {
+      "name": "Oliver's Astoria",
+      "url": "https://oliversastoria.com/astoria-events",
+      "platform": "squarespace",
+      "category": "arts",
+      "status": "squarespace-content",
+      "note": "Mon trivia, Thu bingo"
+    },
+    {
+      "name": "Lily's Astoria",
+      "url": "https://www.lilysastoria.com/events",
+      "platform": "squarespace",
+      "category": "arts",
+      "status": "squarespace-content",
+      "note": "trivia, bingo, DJs, open mics"
+    },
+    {
+      "name": "Judy & Punch",
+      "url": "http://www.judyandpunch.com/new-events-1",
+      "platform": "squarespace",
+      "category": "arts",
+      "status": "squarespace-content",
+      "note": "trivia, bingo"
+    },
+    {
+      "name": "Doyle's Corner",
+      "url": "https://doylescorner.com/events",
+      "platform": "spothopper",
+      "category": "arts",
+      "status": "unreachable",
+      "note": "SSL cert mismatch"
+    },
+    {
+      "name": "Veronica's Irish Bar",
+      "url": "https://veronicasbar.com/",
+      "platform": "wordpress",
+      "category": "arts",
+      "status": "recurring-rule"
+    },
+    {
+      "name": "Agenda Restaurant & Lounge",
+      "url": "https://www.agendaastoria.com/events",
+      "platform": "webflow",
+      "category": "arts",
+      "status": "recurring-rule"
+    },
+    {
+      "name": "Fresco's Grand Cantina",
+      "url": "https://welovefrescos.com/queens-astoria-fresco-s-grand-cantina-events",
+      "platform": "spothopper",
+      "category": "arts",
+      "status": "recurring-rule",
+      "note": "drag brunch/bingo"
+    },
+    {
+      "name": "SingleCut Beersmiths",
+      "url": "https://www.singlecut.com/tap-room-events",
+      "platform": "squarespace",
+      "category": "arts",
+      "status": "squarespace-content",
+      "note": "music bingo, vinyl nights"
+    },
+    {
+      "name": "Astoria Cafe & Market",
+      "url": "https://astoriacafemarket.com/events/",
+      "platform": "wordpress",
+      "category": "arts",
+      "status": "feed",
+      "note": "tasting workshops, wine dinners"
+    },
+    {
+      "name": "Astoria Market",
+      "url": "https://www.astoriamarket.com/",
+      "platform": "wordpress",
+      "category": "neighborhood",
+      "status": "recurring-rule",
+      "note": "artisan market at Bohemian Hall; Holiday Market dates added as manual_events from the blog (curate 2026-10-06)"
+    },
+    {
+      "name": "Bandsintown Astoria",
+      "url": "https://www.bandsintown.com/c/astoria-ny",
+      "platform": "bandsintown",
+      "category": "media",
+      "status": "unreachable",
+      "note": "AGGREGATOR but blocks bots"
+    },
+    {
+      "name": "NYC Trivia League",
+      "url": "https://nyctrivialeague.com/",
+      "platform": "webflow",
+      "category": "media",
+      "status": "recurring-rule",
+      "note": "AGGREGATOR of trivia across bars"
+    },
+    {
+      "name": "Wula Drum",
+      "url": "https://wuladrum.com/pages/classes",
+      "platform": "shopify",
+      "category": "meetups",
+      "status": "recurring-rule",
+      "note": "Sat 12-2pm West African drum classes"
+    },
+    {
+      "name": "Uke Hut",
+      "url": "https://ukehut-nyc.com/",
+      "platform": "unknown",
+      "category": "meetups",
+      "status": "recurring-rule",
+      "note": "36-01 36th Ave; lessons + in-store events Thu-Sun"
+    },
+    {
+      "name": "Astoria Music",
+      "url": "https://astoriamusicstore.com/",
+      "platform": "static",
+      "category": "meetups",
+      "status": "recurring-rule",
+      "note": "since 1922; lessons"
+    },
+    {
+      "name": "NYC Guitar School Queens",
+      "url": "https://nycguitarschool.com/queens/",
+      "platform": "wordpress+tribe",
+      "category": "meetups",
+      "status": "feed",
+      "note": "tribe present (0 events now); 50+ student shows/yr"
+    },
+    {
+      "name": "Gamestoria",
+      "url": "https://gamestoria.com/monthlycalendar",
+      "platform": "squarespace",
+      "category": "meetups",
+      "status": "squarespace-content",
+      "note": "weekly MTG/D&D"
+    },
+    {
+      "name": "The Geekery HQ",
+      "url": "https://thegeekeryhq.square.site/",
+      "platform": "square",
+      "category": "meetups",
+      "status": "recurring-rule",
+      "note": "MTG/D&D/board games"
+    },
+    {
+      "name": "AlterWork Studios",
+      "url": "https://www.alterworkstudios.com/purchase",
+      "platform": "squarespace",
+      "category": "meetups",
+      "status": "squarespace-content",
+      "note": "pottery/printmaking/woodworking classes"
+    },
+    {
+      "name": "BrickHouse Ceramic Art Center",
+      "url": "https://brickhouseny.com/",
+      "platform": "unknown",
+      "category": "meetups",
+      "status": "recurring-rule",
+      "note": "pottery classes"
+    },
+    {
+      "name": "Luludi Living Art",
+      "url": "https://www.luludi.net/",
+      "platform": "wordpress",
+      "category": "meetups",
+      "status": "recurring-rule",
+      "note": "terrarium workshops"
+    },
+    {
+      "name": "2nd Chance Candles",
+      "url": "https://2ndchancecandles.com/candle-workshops",
+      "platform": "custom",
+      "category": "meetups",
+      "status": "recurring-rule"
+    },
+    {
+      "name": "Astoria Woodworkers Collective",
+      "url": "https://www.astoriawoodworkers.org/",
+      "platform": "unknown",
+      "category": "meetups",
+      "status": "recurring-rule"
+    },
+    {
+      "name": "The Astoria Bookshop",
+      "url": "https://www.astoriabookshop.com/events",
+      "platform": "shopify",
+      "category": "meetups",
+      "status": "shopify-content",
+      "note": "readings, book clubs, storytime"
+    },
+    {
+      "name": "Premier Muay Thai",
+      "url": "https://www.premiermuaythai.com/",
+      "platform": "wix+mindbody",
+      "category": "sports",
+      "status": "booking-platform"
+    },
+    {
+      "name": "Sitan Gym",
+      "url": "https://sitangymny.com/",
+      "platform": "wordpress+mindbody",
+      "category": "sports",
+      "status": "booking-platform"
+    },
+    {
+      "name": "ITC New York (Astoria Muay Thai & Judo)",
+      "url": "https://astoriamuaythaijudo.com/schedule",
+      "platform": "squarespace+gymdesk",
+      "category": "sports",
+      "status": "booking-platform"
+    },
+    {
+      "name": "Hardknox Astoria",
+      "url": "https://www.hardknoxastoria.com/classes",
+      "platform": "wix",
+      "category": "sports",
+      "status": "wix-js"
+    },
+    {
+      "name": "The Cave Astoria Boxing",
+      "url": "https://www.thecaveboxing.com/schedule",
+      "platform": "squarespace+clubready",
+      "category": "sports",
+      "status": "booking-platform"
+    },
+    {
+      "name": "BUA Boxing",
+      "url": "https://www.buaboxing.com/schedule",
+      "platform": "squarespace",
+      "category": "sports",
+      "status": "booking-platform"
+    },
+    {
+      "name": "PureGym Astoria",
+      "url": "https://www.puregym.com/us/gyms/ny/astoria-32-27-steinway-street",
+      "platform": "custom",
+      "category": "sports",
+      "status": "booking-platform",
+      "note": "group fitness classes"
+    },
+    {
+      "name": "Unlimited Body NY",
+      "url": "https://www.unlimitedbodyny.com/schedule/class-schedule",
+      "platform": "squarespace",
+      "category": "sports",
+      "status": "booking-platform"
+    },
+    {
+      "name": "FORM50 Fitness Astoria",
+      "url": "https://form50fitness.com/astoria-ny/",
+      "platform": "wordpress",
+      "category": "sports",
+      "status": "recurring-rule"
+    },
+    {
+      "name": "The Yoga Room (Astoria)",
+      "url": "https://www.the-yoga-room.com/about/astoria/schedule/",
+      "platform": "wordpress+mindbody",
+      "category": "sports",
+      "status": "booking-platform",
+      "note": "65+ classes/wk"
+    },
+    {
+      "name": "Astoria Yoga",
+      "url": "https://astoria.yoga/",
+      "platform": "momence",
+      "category": "sports",
+      "status": "booking-platform"
+    },
+    {
+      "name": "Sacred Space Astoria",
+      "url": "https://www.sacredspaceastoria.com/classes",
+      "platform": "squarespace",
+      "category": "sports",
+      "status": "wired",
+      "note": "yoga, reiki, workshops; wired as rendered (status refreshed by curate 2026-10-06)"
+    },
+    {
+      "name": "Yoga Agora",
+      "url": "https://www.yogaagora.com/schedule",
+      "platform": "squarespace+recesstv",
+      "category": "sports",
+      "status": "booking-platform",
+      "note": "donation-based"
+    },
+    {
+      "name": "YUG Wellness",
+      "url": "https://yugwellness.com/classes",
+      "platform": "squarespace",
+      "category": "sports",
+      "status": "booking-platform"
+    },
+    {
+      "name": "Perfect Posture Pilates",
+      "url": "https://perfectposturepilates.com/class-schedule/",
+      "platform": "wordpress+mindbody",
+      "category": "sports",
+      "status": "booking-platform"
+    },
+    {
+      "name": "Club Pilates Astoria",
+      "url": "https://www.clubpilates.com/location/astoria",
+      "platform": "hubspot+clubready",
+      "category": "sports",
+      "status": "booking-platform"
+    },
+    {
+      "name": "Re:formed Pilates",
+      "url": "https://reformedpilatesnyc.com/schedule",
+      "platform": "custom",
+      "category": "sports",
+      "status": "booking-platform"
+    },
+    {
+      "name": "NY Martial Arts Academy",
+      "url": "https://nymaa.com/astoria-queens/",
+      "platform": "wordpress",
+      "category": "sports",
+      "status": "recurring-rule"
+    },
+    {
+      "name": "Tiger Schulmann's Astoria",
+      "url": "https://tsk.com/locations/ny/queens-astoria/",
+      "platform": "wordpress",
+      "category": "sports",
+      "status": "recurring-rule",
+      "note": "schedule is a PDF"
+    },
+    {
+      "name": "Queens Jiu Jitsu",
+      "url": "https://queensjiujitsu.com/schedule/",
+      "platform": "wordpress",
+      "category": "sports",
+      "status": "recurring-rule"
+    },
+    {
+      "name": "Cucala Dance Company",
+      "url": "https://app.punchpass.com/org/16201/classes",
+      "platform": "squarespace+punchpass",
+      "category": "sports",
+      "status": "booking-platform",
+      "note": "salsa/bachata/latin"
+    },
+    {
+      "name": "Salsa in Queens",
+      "url": null,
+      "platform": "instagram-only",
+      "category": "sports",
+      "status": "instagram-only"
+    },
+    {
+      "name": "Sol Dance Center",
+      "url": "https://soldancecenter.com/",
+      "platform": "unknown",
+      "category": "sports",
+      "status": "unreachable"
+    },
+    {
+      "name": "Movement LIC",
+      "url": "https://movementgyms.com/lic/calendar/",
+      "platform": "wordpress",
+      "category": "sports",
+      "status": "feed",
+      "note": "climbing gym; clinics, Queer Climb Night, acro yoga"
+    },
+    {
+      "name": "Queens Public Library — Astoria Branch",
+      "url": "https://queens.libnet.info/events",
+      "platform": "communico",
+      "category": "neighborhood",
+      "status": "communico",
+      "note": "storytimes, book clubs, classes. HIGH VALUE — needs Communico JSON API"
+    },
+    {
+      "name": "Queens Public Library — Broadway Branch",
+      "url": "https://queens.libnet.info/events",
+      "platform": "communico",
+      "category": "neighborhood",
+      "status": "communico"
+    },
+    {
+      "name": "Queens Public Library — Steinway Branch",
+      "url": "https://queens.libnet.info/events",
+      "platform": "communico",
+      "category": "neighborhood",
+      "status": "communico"
+    },
+    {
+      "name": "MAS Queens (Muslim American Society)",
+      "url": "https://www.masqueens.org/events-1",
+      "platform": "squarespace",
+      "category": "neighborhood",
+      "status": "squarespace-content"
+    },
+    {
+      "name": "Astoria Community Church",
+      "url": "https://www.astoriachurch.org/events",
+      "platform": "churchplantmedia",
+      "category": "neighborhood",
+      "status": "recurring-rule"
+    },
+    {
+      "name": "Astoria Senior Center",
+      "url": "https://www.astoriaseniorcenter.org/events-calendar",
+      "platform": "wix",
+      "category": "neighborhood",
+      "status": "wix-js"
+    },
+    {
+      "name": "Variety Boys & Girls Club of Queens",
+      "url": "https://bgcqueens.org/siteevents",
+      "platform": "squarespace",
+      "category": "neighborhood",
+      "status": "squarespace-content",
+      "note": "free dance classes, ESL, GED, health fairs"
+    },
+    {
+      "name": "HANAC",
+      "url": "https://hanac.org/",
+      "platform": "tilda",
+      "category": "neighborhood",
+      "status": "recurring-rule"
+    },
+    {
+      "name": "Two Coves Community Garden",
+      "url": "http://www.twocovescommunitygarden.org/",
+      "platform": "google-sites",
+      "category": "parks",
+      "status": "instagram-only",
+      "note": "members-gated; greenmarket info on IG/NYC Parks"
+    }
+  ]
+}

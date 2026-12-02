@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Astoria Community Calendar</title>
+  <meta name="description" content="A lovingly kept calendar of gatherings, groups, and goings-on around Astoria, Queens — refreshed automatically." />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <!-- Feed autodiscovery: RSS + iCal subscribe feeds of upcoming events -->
+  <link rel="alternate" type="application/rss+xml" title="Astoria Events (RSS)" href="/data/calendar.rss" />
+  <link rel="alternate" type="text/calendar" title="Astoria Events (iCal)" href="/data/calendar.ics" />
+  <!-- Social / link-preview cards (canonical prod URL so shared links unfurl consistently) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Astoria Community Calendar" />
+  <meta property="og:title" content="Astoria Community Calendar" />
+  <meta property="og:description" content="A lovingly kept calendar of gatherings, groups, and goings-on around Astoria, Queens." />
+  <meta property="og:url" content="https://calendar.astoria.app/" />
+  <!-- Canonical is the PROD URL on both envs, like og:url: dev serves this same
+       file, is Disallow'd, and is a copy of prod, so pointing it here is right. -->
+  <link rel="canonical" href="https://calendar.astoria.app/" />
+  <meta property="og:image" content="https://calendar.astoria.app/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Astoria Community Calendar: the Hell Gate Bridge over the East River at sunrise" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Astoria Community Calendar" />
+  <meta name="twitter:description" content="A lovingly kept calendar of gatherings, groups, and goings-on around Astoria, Queens." />
+  <meta name="twitter:image" content="https://calendar.astoria.app/og.png" />
+  <meta name="twitter:image:alt" content="Astoria Community Calendar: the Hell Gate Bridge over the East River at sunrise" />
+  <!-- Site name for search results. astoria.app's apex 302s to meetup.astoria.app,
+       so Google was labeling this subdomain "Astoria Tech Meetup" — inherited from
+       the domain's most confident name. WebSite structured data is the one signal
+       Google treats as authoritative for overriding that guess (og:site_name alone
+       wasn't enough). Homepage only; it names THIS subdomain, not the domain. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Astoria Community Calendar",
+    "url": "https://calendar.astoria.app/"
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css?v=1.9.4" />
+  <link rel="stylesheet" href="style.css?v=20261011a" />
+</head>
+<body>
+  <header class="masthead">
+    <!-- Local scene: a muted sunrise over the East River, the Hell Gate Bridge,
+         and Astoria Park's trees — a soft neighborhood illustration in the header. -->
+    <svg class="masthead-art" viewBox="0 0 560 170" fill="none" aria-hidden="true" preserveAspectRatio="xMaxYMax meet">
+      <circle class="art-sun" cx="305" cy="102" r="31"/>
+      <g class="art-trees" stroke-width="1.8">
+        <path d="M34 150 v-22"/><circle cx="34" cy="120" r="11"/>
+        <path d="M60 150 v-28"/><circle cx="60" cy="116" r="13"/>
+        <path d="M84 150 v-18"/><circle cx="84" cy="126" r="9"/>
+      </g>
+      <g class="art-bridge" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M150 128 v-74 h30 v74"/>
+        <path d="M430 128 v-74 h30 v74"/>
+        <path d="M150 54 v-8 h30 v8"/><path d="M430 54 v-8 h30 v8"/>
+        <path d="M165 128 C 230 46, 380 46, 445 128" stroke-width="2.6"/>
+        <path d="M150 116 H460" stroke-width="2"/>
+      </g>
+      <g class="art-hangers" stroke-width="1">
+        <path d="M200 79 V116"/><path d="M245 62 V116"/><path d="M305 56 V116"/><path d="M365 62 V116"/><path d="M410 79 V116"/>
+      </g>
+      <g class="art-river" stroke-width="1.6" stroke-linecap="round">
+        <path d="M120 150 q22 -7 44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0"/>
+        <path d="M150 161 q22 -6 44 0 t44 0 t44 0 t44 0 t44 0 t44 0"/>
+      </g>
+    </svg>
+    <div class="wrap">
+      <!-- The copy button lives INSIDE the h1 but is absolutely positioned, so it
+           floats just past the last word without taking part in layout — the title
+           itself cannot move. -->
+      <h1>Astoria Community Calendar<button type="button" class="copy-link" id="copy-link"
+            aria-label="Copy link to this page" title="Copy link to this page">
+          <svg class="copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+          </svg>
+          <svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 6 9 17l-5-5"/>
+          </svg>
+        </button></h1>
+      <p class="sr-only" id="copy-status" role="status" aria-live="polite"></p>
+      <p class="masthead-updated" id="cal-updated" title="Automatically refreshed every few hours"></p>
+      <p class="sub">A lovingly kept calendar of gatherings, groups, and goings-on that make up our corner of Queens.</p>
+      <p class="masthead-cta">
+        <button type="button" class="cta-btn" id="suggest-header">＋ Suggest a source</button>
+      </p>
+    </div>
+    <div class="rule" aria-hidden="true"></div>
+  </header>
+
+  <div class="toolbar">
+    <div class="wrap toolbar-inner">
+      <div class="tabs-group">
+        <div class="tabs" role="tablist" aria-label="View">
+          <button class="tab active" id="tab-list" role="tab" aria-selected="true">List</button>
+          <button class="tab" id="tab-calendar" role="tab" aria-selected="false">Calendar</button>
+          <button class="tab" id="tab-groups" role="tab" aria-selected="false">Groups</button>
+          <button class="tab" id="tab-map" role="tab" aria-selected="false">Map</button>
+        </div>
+        <!-- Sits NEXT TO the tablist, deliberately outside it: this opens a dialog
+             rather than switching a view, so it must not carry role="tab" (that
+             would promise a tabpanel that doesn't exist). -->
+        <button type="button" class="tab tab-about" id="about-open-nav"
+                data-about-open aria-haspopup="dialog">About</button>
+      </div>
+      <input type="search" id="search" placeholder="Search" autocomplete="off" />
+    </div>
+  </div>
+
+  <nav class="filters" aria-label="Filter by category">
+    <div class="wrap filters-inner">
+      <div class="chips" id="filters"></div>
+      <button class="chip filters-toggle" id="filters-toggle" aria-expanded="false" aria-controls="filters" hidden>+</button>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <!-- List view (default) — what most people come here for. The Calendar grid
+         below is a separate tab that hands off to this list on a day click. -->
+    <section id="list-view" aria-label="Upcoming events">
+      <div class="upcoming">
+        <div class="upcoming-head">
+          <h2 id="upcoming-title">Upcoming events</h2>
+          <button id="clear-day" class="ghost" hidden>Show all upcoming</button>
+        </div>
+        <div id="event-list"></div>
+      </div>
+    </section>
+
+    <!-- Calendar view -->
+    <section id="calendar-view" aria-label="Calendar" hidden>
+      <div class="cal-head">
+        <div class="cal-nav">
+          <button id="cal-prev" aria-label="Previous month">‹</button>
+          <h2 id="cal-title">—</h2>
+          <button id="cal-next" aria-label="Next month">›</button>
+        </div>
+        <div class="cal-actions">
+          <button id="cal-today" class="ghost">Today</button>
+        </div>
+      </div>
+      <div class="cal-grid" id="cal-grid"></div>
+    </section>
+
+    <!-- Map view -->
+    <section id="map-view" aria-label="Map of events" hidden>
+      <div class="map-controls">
+        <div class="daychips" id="day-chips" role="group" aria-label="Filter events by day">
+          <button class="chip active" data-day="all">All upcoming</button>
+          <button class="chip" data-day="today">Today</button>
+          <button class="chip" data-day="tomorrow">Tomorrow</button>
+          <button class="chip" data-day="week">This week</button>
+        </div>
+        <p class="map-count" id="map-count"></p>
+      </div>
+      <div id="map"></div>
+      <div class="map-aside">
+        <h2 id="online-title">Online &amp; elsewhere</h2>
+        <p class="map-aside-sub">Events without a fixed Astoria location for the selected day.</p>
+        <div id="online-list"></div>
+      </div>
+    </section>
+
+    <!-- Groups view -->
+    <section id="groups-view" aria-label="Groups" hidden>
+      <p class="meta" id="meta"></p>
+      <div id="directory"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>A neighbor-made calendar for Astoria, Queens · <span id="generated"></span></p>
+      <p class="footer-sub">Gathered from around the neighborhood and kept fresh automatically.</p>
+      <p class="footer-links">
+        <button type="button" class="linklike" id="about-open" data-about-open
+                aria-haspopup="dialog">About</button>
+        <span aria-hidden="true">·</span>
+        <button type="button" class="linklike" id="suggest-link">Suggest a source</button>
+        <span aria-hidden="true">·</span>
+        <a class="linklike" href="/browse">Browse venues</a>
+        <span aria-hidden="true">·</span>
+        <a class="linklike" href="/data/calendar.rss">RSS</a>
+        <span aria-hidden="true">·</span>
+        <a class="linklike" href="/data/calendar.ics">iCal</a>
+      </p>
+    </div>
+  </footer>
+
+  <dialog id="about-dialog" class="about-dialog">
+    <button type="button" class="about-close" id="about-close" aria-label="Close">×</button>
+    <h2>hi, it's Peter from the<br><a href="https://meetup.astoria.app" target="_blank" rel="noopener">Astoria Tech Meetup</a> 👋</h2>
+    <p>I put this together to catalog all the different events and calendars happening around
+      the neighborhood in one place.</p>
+    <p>It pulls from public sources (venue calendars, meetups, park schedules, community orgs)
+      and refreshes itself a few times a day.</p>
+    <p>And it's all running on a Raspberry Pi in my apartment.</p>
+    <p>Know an event, venue, or calendar I should be pulling from?
+      <button type="button" class="linklike" id="about-suggest">Suggest a source →</button></p>
+    <p>Spot something off? Email me at <a href="mailto:peter@common37.org">peter@common37.org</a> and I'll sort it out.</p>
+  </dialog>
+
+  <!-- Suggest-a-source: native form styled with the site's own elements,
+       POSTs to a Google Form backend (no iframe, no Google chrome). -->
+  <dialog id="suggest-dialog" class="about-dialog suggest-dialog">
+    <button type="button" class="about-close" id="suggest-close" aria-label="Close">×</button>
+
+    <div id="suggest-body">
+      <h2>suggest a source</h2>
+      <p>Know a venue, group, calendar, or newsletter I should be pulling from?
+        Send it my way!</p>
+
+      <form id="suggest-form" novalidate>
+        <label class="field">
+          <span class="field-label">Name of the venue, group, or calendar <em aria-hidden="true">*</em></span>
+          <input type="text" name="name" autocomplete="off" required />
+        </label>
+        <label class="field">
+          <span class="field-label">Link <span class="field-hint">(website, calendar, Instagram…)</span> <em aria-hidden="true">*</em></span>
+          <input type="text" inputmode="url" name="link" placeholder="https://…" autocomplete="off" required />
+        </label>
+        <label class="field">
+          <span class="field-label">What is it?</span>
+          <select name="kind">
+            <option value="">Pick one (optional)</option>
+            <option>Venue</option>
+            <option>Community group</option>
+            <option>Recurring event</option>
+            <option>Newsletter / aggregator</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <label class="field">
+          <span class="field-label">Anything else we should know?</span>
+          <textarea name="note" rows="3"></textarea>
+        </label>
+        <label class="field">
+          <span class="field-label">Your email <span class="field-hint">(optional, for a reply)</span></span>
+          <input type="email" name="email" autocomplete="off" />
+        </label>
+
+        <!-- Honeypot: hidden from people, catches bots that fill every field. -->
+        <div class="hp" aria-hidden="true">
+          <label>Leave this field empty<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></label>
+        </div>
+
+        <p class="suggest-error" id="suggest-error" role="alert" hidden></p>
+        <div class="suggest-actions">
+          <button type="button" class="ghost" id="suggest-cancel">Cancel</button>
+          <button type="submit" class="btn-primary" id="suggest-submit">Send it →</button>
+        </div>
+      </form>
+    </div>
+
+    <div id="suggest-thanks" hidden>
+      <h2>Got it, neighbor</h2>
+      <p>Thanks for the tip, it's in. I tend the calendar by hand, so I'll take a
+        look and fold it in if it fits.</p>
+      <div class="suggest-actions">
+        <button type="button" class="btn-primary" id="suggest-done">Done</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="vendor/leaflet/leaflet.js?v=1.9.4"></script>
+  <script src="app.js?v=20261011a"></script>
+</body>
+</html>

@@ -1,0 +1,319 @@
+[
+  {
+    "ran_at": "2026-06-27T13:50:31",
+    "returned": 0,
+    "added": [],
+    "skipped": []
+  },
+  {
+    "ran_at": "2026-06-27T13:54:22",
+    "returned": 5,
+    "added": [
+      "Astoria Tenants Union -> neighborhood",
+      "Astoria Art Center -> arts",
+      "Art House Astoria -> arts"
+    ],
+    "skipped": [
+      "Two Coves Community Garden (already tracked)",
+      "Astoria Books and Brews (already tracked)"
+    ]
+  },
+  {
+    "ran_at": "2026-06-27T13:55:45",
+    "returned": 5,
+    "added": [
+      "Two Coves Community Garden -> parks",
+      "Astoria Books and Brews -> meetups"
+    ],
+    "skipped": [
+      "Astoria Tenants Union (already tracked)",
+      "Astoria Art Center (already tracked)",
+      "Art House Astoria (already tracked)"
+    ]
+  },
+  {
+    "ran_at": "2026-06-27T15:36:16",
+    "returned": 5,
+    "added": [
+      "Museum of the Moving Image -> arts",
+      "Bohemian Hall & Beer Garden -> arts",
+      "Astoria Performing Arts Center (APAC) -> arts",
+      "Astoria Board Game Club -> meetups",
+      "Astoria Fridge -> mutualaid"
+    ],
+    "skipped": []
+  },
+  {
+    "ran_at": "2026-07-12T04:08:12",
+    "returned": 7,
+    "added": [
+      "Astoria Sports -> sports",
+      "The Astoria Meetup Group -> meetups",
+      "Astoria Zine Club -> media",
+      "Access Oasis Garden -> parks",
+      "Albatross Bar -> arts",
+      "Icon Astoria -> arts",
+      "Katch Astoria -> arts"
+    ],
+    "skipped": []
+  },
+  {
+    "ran_at": "2026-07-19T04:04:41",
+    "returned": 4,
+    "added": [
+      "Astoria Love Family Enrichment Center -> neighborhood",
+      "Projekt NYC -> neighborhood",
+      "Astoria Stitch Circle -> meetups",
+      "Ditmars Dashers -> sports"
+    ],
+    "skipped": []
+  },
+  {
+    "ran_at": "2026-07-26T04:03:19",
+    "returned": 4,
+    "added": [
+      "Halsey's Astoria -> arts",
+      "Culture Lab LIC -> arts",
+      "Stories from 1110x -> media",
+      "Astoria Parents -> chat"
+    ],
+    "skipped": []
+  },
+  {
+    "ran_at": "2026-08-02T04:03:42",
+    "returned": 4,
+    "added": [
+      "The Noguchi Museum -> arts",
+      "Astoria Downtown Historic District Association (ADHDA) -> neighborhood",
+      "Sissy McGinty's -> arts",
+      "Astoria Reading Party -> meetups"
+    ],
+    "skipped": []
+  },
+  {
+    "ran_at": "2026-08-09T04:07:21",
+    "returned": 3,
+    "added": [
+      "Lone Wolf Track Club -> sports",
+      "Halsey's -> arts",
+      "Buy Nothing Astoria (Northwest) -> mutualaid"
+    ],
+    "skipped": []
+  },
+  {
+    "ran_at": "2026-08-16T04:12:15",
+    "returned": 6,
+    "added": [
+      "The Bier & Cheese Collective -> arts",
+      "LIC Community Boathouse -> parks",
+      "Sporting Astoria Soccer Club -> sports",
+      "NYC Soccer — Astoria Park -> sports",
+      "Queens Public Library — Broadway (Astoria) -> neighborhood",
+      "Cannavita -> arts"
+    ],
+    "skipped": []
+  },
+  {
+    "ran_at": "2026-08-23T04:12:43",
+    "returned": 5,
+    "added": [
+      "The Ditty -> arts",
+      "Walking Queens (Astoria) -> sports",
+      "Astoria Food Joy Club -> meetups",
+      "Kaufman Arts District -> arts",
+      "Buy Nothing Astoria (Ditmars-Steinway) -> mutualaid"
+    ],
+    "skipped": []
+  },
+  {
+    "ran_at": "2026-08-30T04:08:33",
+    "returned": 5,
+    "added": [
+      "Bar Dalia -> arts",
+      "Chocolate Factory Theater -> arts",
+      "Wandering Jews of Astoria (WJOA) -> meetups",
+      "The Plaxall Gallery (LIC-Artists) -> arts",
+      "Astoria Center of Israel -> neighborhood"
+    ],
+    "skipped": []
+  },
+  {
+    "ran_at": "2026-09-06T04:05:28",
+    "returned": 6,
+    "added": [
+      "Hunters Point Parks Conservancy -> parks",
+      "The Secret Theatre -> arts",
+      "Center for the Integration and Advancement of New Americans (CIANA) -> neighborhood",
+      "Astoria Worker Project -> neighborhood",
+      "Alterwork Studios -> arts",
+      "Hellgate Farm -> parks"
+    ],
+    "skipped": []
+  },
+  {
+    "ran_at": "2026-09-14T18:17:39",
+    "returned": 8,
+    "added": [
+      "Greek Cultural Center -> arts",
+      "The Astoria Choir -> arts",
+      "Astoria Trash Club -> parks",
+      "Astoria Monday Club -> meetups",
+      "Queens Craft Brigade -> arts",
+      "Astoria Has Pride -> neighborhood",
+      "Greektown Week NYC -> arts",
+      "r/longislandcity -> forums"
+    ],
+    "skipped": []
+  },
+  {
+    "ran_at": "2026-09-23T13:27:51",
+    "returned": 4,
+    "added": [
+      "Mostly Good Studios -> arts",
+      "NYC Trivia League (Astoria) -> meetups",
+      "The Last Word -> arts",
+      "Astoria-Long Island City Patch -> media"
+    ],
+    "skipped": []
+  },
+  {
+    "ran_at": "2026-09-27T04:04:54",
+    "returned": 3,
+    "added": [
+      "LIC Journal -> media",
+      "Salsa In Queens -> meetups",
+      "Face Off Unlimited -> arts"
+    ],
+    "skipped": []
+  },
+  {
+    "ran_at": "2026-10-04T04:08:48",
+    "returned": 7,
+    "added": [
+      "Kitty Sullivan's -> arts",
+      "Astoria Darts League -> sports",
+      "Dave's Lesbian Bar -> meetups",
+      "Tango in Astoria -> meetups",
+      "Sweet Afton -> arts",
+      "Cronin & Phelan's -> arts",
+      "DoThis NYC — Astoria -> media"
+    ],
+    "skipped": []
+  },
+  {
+    "ran_at": "2026-10-06T13:26:54",
+    "returned": 7,
+    "added": [
+      "Medusa Art Studios and Events -> arts",
+      "Stuart Cinema & Cafe -> arts",
+      "Château le Woof -> arts",
+      "Sacred Space Astoria -> meetups",
+      "No Borders Collective -> arts",
+      "Astoria Mystic Circle -> meetups",
+      "Astoria Market -> arts"
+    ],
+    "skipped": []
+  },
+  {
+    "ran_at": "2026-10-18T04:13:09",
+    "returned": 3,
+    "added": [
+      "SpeakIt NYC -> meetups",
+      "Malikah -> mutualaid",
+      "Yoga Agora -> meetups"
+    ],
+    "skipped": []
+  },
+  {
+    "ran_at": "2026-10-25T04:03:04",
+    "returned": 4,
+    "added": [
+      "Hei Tiki & Sushi Bar -> arts",
+      "Rockaway Brewing Co. (LIC taproom) -> arts",
+      "The Astoria Tavern -> arts",
+      "Dance Astoria -> arts"
+    ],
+    "skipped": []
+  },
+  {
+    "ran_at": "2026-10-28T18:20:48",
+    "returned": 4,
+    "added": [
+      "ebb & bloom cafe -> meetups",
+      "Sanger Hall -> arts",
+      "Astoria History Book Club -> meetups"
+    ],
+    "skipped": [
+      "Astoria Cook Club (curate: no dated 2026 activity found; IG unreadable)"
+    ],
+    "note": "dry run reviewed by hand in the 2026-10-28 curate pass; finds added with fetchers wired"
+  },
+  {
+    "ran_at": "2026-11-01T04:10:48",
+    "returned": 3,
+    "added": [
+      "Movement LIC (formerly The Cliffs at LIC) -> sports",
+      "Mayahuel -> arts",
+      "BrickHouse Ceramic Art Center -> arts"
+    ],
+    "skipped": []
+  },
+  {
+    "ran_at": "2026-11-08T04:12:59",
+    "returned": 6,
+    "added": [
+      "Astoria Philosophy Book Club -> meetups",
+      "Troublesome Trivia (Astoria) -> meetups",
+      "Maggie Hall's -> arts",
+      "Mad Donkey Beer Bar & Grill -> arts",
+      "CODE Astoria -> arts",
+      "Astoria Lesbian Book Club -> meetups"
+    ],
+    "skipped": []
+  },
+  {
+    "ran_at": "2026-11-15T04:05:30",
+    "returned": 4,
+    "added": [
+      "MoMA PS1 -> arts",
+      "SculptureCenter -> arts",
+      "Paraíso Social NYC -> meetups",
+      "Astoria Filmmakers Club -> arts"
+    ],
+    "skipped": []
+  },
+  {
+    "ran_at": "2026-11-22T04:12:26",
+    "returned": 7,
+    "added": [
+      "The Gaf Astoria -> arts",
+      "Barkada Social Club -> arts",
+      "Astoria New Play Festival -> arts",
+      "Astoria Swing -> meetups",
+      "Pop The Astoria Bubble -> neighborhood",
+      "Hellgate CSA -> neighborhood",
+      "2nd Chance Candles -> arts"
+    ],
+    "skipped": []
+  },
+  {
+    "ran_at": "2026-12-01T01:39:40",
+    "returned": 3,
+    "added": [
+      "Smiling Hogshead Ranch -> parks",
+      "Chian Federation -> arts",
+      "Jacob A. Riis Neighborhood Settlement -> neighborhood"
+    ],
+    "skipped": []
+  },
+  {
+    "ran_at": "2026-12-02T01:39:46",
+    "returned": 3,
+    "added": [
+      "Astoria Woodworkers Collective -> meetups",
+      "Repair Café QNS -> mutualaid",
+      "UNLMTD Soccer Long Island City (formerly Socceroof LIC) -> sports"
+    ],
+    "skipped": []
+  }
+]

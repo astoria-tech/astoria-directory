@@ -1,0 +1,6489 @@
+{
+  "10-34 49th Ave, 10-34 49th Ave, Long Island City, NY 11101, USA": {
+    "lat": 40.761333,
+    "lng": -73.907402,
+    "source": "google",
+    "name": "10-34 49th Ave, 10-34 49th Ave, Long Island City, NY 11101, USA",
+    "verified": false
+  },
+  "10st Between 44th Ave and 44th Rd, 9-03 44th Rd, Long Island City, Long Island City, NY, 11101": {
+    "lat": 40.750119,
+    "lng": -73.951228,
+    "source": "google",
+    "name": "10st Between 44th Ave and 44th Rd, 9-03 44th Rd, Long Island City, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "12th St & 31st Ave, Queens, NY (in Astoria Park)": {
+    "lat": 40.768823,
+    "lng": -73.933453,
+    "source": "google",
+    "name": "12th St & 31st Ave, Queens, NY (in Astoria Park)",
+    "verified": false
+  },
+  "19-45 49th St, Astoria, NY 11105": {
+    "lat": 40.773136,
+    "lng": -73.894735,
+    "source": "google",
+    "name": "19-45 49th St, Astoria, NY 11105",
+    "verified": false
+  },
+  "21-07 41st Ave, Long Island City, NY 11101, USA": {
+    "lat": 40.753907,
+    "lng": -73.941926,
+    "source": "google",
+    "name": "21-07 41st Ave, Long Island City, NY 11101, USA",
+    "verified": false
+  },
+  "21st Street Marketplace, Astoria": {
+    "lat": 40.770771,
+    "lng": -73.927397,
+    "source": "google",
+    "name": "21st Street Marketplace, Astoria",
+    "verified": false
+  },
+  "23-35 Broadway, Astoria, NY 11106": {
+    "lat": 40.76405,
+    "lng": -73.929031,
+    "source": "google",
+    "name": "23-35 Broadway, Astoria, NY 11106",
+    "verified": false
+  },
+  "25-13 30th Ave, Astoria, NY 11102": {
+    "lat": 40.768561,
+    "lng": -73.924445,
+    "source": "google",
+    "name": "25-13 30th Ave, Astoria, NY 11102",
+    "verified": false
+  },
+  "25-30 Skillman Ave, Long Island City, NY 11101": {
+    "lat": 40.743006,
+    "lng": -73.943284,
+    "source": "google",
+    "name": "25-30 Skillman Ave, Long Island City, NY 11101",
+    "verified": false
+  },
+  "25-61 Steinway St, Queens, NY 11103": {
+    "lat": 40.766342,
+    "lng": -73.912687,
+    "source": "google",
+    "name": "25-61 Steinway St, Queens, NY 11103",
+    "verified": false
+  },
+  "25-82 Steinway St": {
+    "lat": 40.766098,
+    "lng": -73.913568,
+    "source": "google",
+    "name": "25-82 Steinway St",
+    "verified": false
+  },
+  "25-83 31st St, 25-83 31st St, Astoria, NY 11102, USA": {
+    "lat": 40.768381,
+    "lng": -73.919472,
+    "source": "google",
+    "name": "25-83 31st St, 25-83 31st St, Astoria, NY 11102, USA",
+    "verified": false
+  },
+  "27-35 Crescent Street": {
+    "lat": 40.769398,
+    "lng": -73.924111,
+    "source": "google",
+    "name": "27-35 Crescent Street",
+    "verified": false
+  },
+  "2702 Ditmars Blvd, Astoria, NY": {
+    "lat": 40.777546,
+    "lng": -73.913113,
+    "source": "google",
+    "name": "2702 Ditmars Blvd, Astoria, NY",
+    "verified": false
+  },
+  "29-12 Crescent St, Astoria, NY 11102": {
+    "lat": 40.769005,
+    "lng": -73.924983,
+    "source": "google",
+    "name": "29-12 Crescent St, Astoria, NY 11102",
+    "verified": false
+  },
+  "2nd Chance Candles, 36-01 10th St, Queens": {
+    "lat": 40.761166,
+    "lng": -73.940666,
+    "source": "google",
+    "name": "2nd Chance Candles, 36-01 10th St, Queens",
+    "verified": false
+  },
+  "2nd Chance Candles, Astoria": {
+    "lat": 40.761166,
+    "lng": -73.940666,
+    "source": "google",
+    "name": "2nd Chance Candles, Astoria",
+    "verified": false
+  },
+  "30th Ave (31st St to Steinway), 30th Ave, Astoria": {
+    "lat": null,
+    "tried": "2026-10-04"
+  },
+  "30th Ave, 30th Ave, Astoria": {
+    "lat": null,
+    "tried": "2026-10-04"
+  },
+  "31 Ave Open Street, 31st Ave, Astoria": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "31 Ave Open Street, 31st Ave, Astoria",
+    "verified": false
+  },
+  "31 Ave Open Street, 31st Avenue, Astoria": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "31 Ave Open Street, 31st Avenue, Astoria",
+    "verified": false
+  },
+  "31 Ave Open Streets, Astoria": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "31 Ave Open Streets, Astoria",
+    "verified": false
+  },
+  "31-19 37th St, Astoria, Queens": {
+    "lat": 40.761373,
+    "lng": -73.918968,
+    "source": "google",
+    "name": "31-19 37th St, Astoria, Queens",
+    "verified": false
+  },
+  "31-19 37th Street, Astoria": {
+    "lat": 40.761373,
+    "lng": -73.918968,
+    "source": "google",
+    "name": "31-19 37th Street, Astoria",
+    "verified": false
+  },
+  "31-47 Steinway St, Astoria, NY 11103": {
+    "lat": 40.760054,
+    "lng": -73.91785,
+    "source": "google",
+    "name": "31-47 Steinway St, Astoria, NY 11103",
+    "verified": false
+  },
+  "31st Ave & 34th St, 31st Ave & 34th St, Astoria": {
+    "lat": 40.763212,
+    "lng": -73.9211,
+    "source": "google",
+    "name": "31st Ave & 34th St, 31st Ave & 34th St, Astoria",
+    "verified": false
+  },
+  "31st Ave & 34th St, 31st Avenue & 34th Street, Astoria": {
+    "lat": 40.763212,
+    "lng": -73.9211,
+    "source": "google",
+    "name": "31st Ave & 34th St, 31st Avenue & 34th Street, Astoria",
+    "verified": false
+  },
+  "31st Ave & 34th St, Astoria, NY 11106": {
+    "lat": 40.763212,
+    "lng": -73.9211,
+    "source": "google",
+    "name": "31st Ave & 34th St, Astoria, NY 11106",
+    "verified": false
+  },
+  "31st Ave & 46th St, 31st Ave & 46th St, Astoria": {
+    "lat": 40.759073,
+    "lng": -73.912289,
+    "source": "google",
+    "name": "31st Ave & 46th St, 31st Ave & 46th St, Astoria",
+    "verified": false
+  },
+  "31st Ave Open Street Astoria": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "31st Ave Open Street Astoria",
+    "verified": false
+  },
+  "31st Ave Open Street, 31st Ave between 33rd & 35th St, Astoria": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "31st Ave Open Street, 31st Ave between 33rd & 35th St, Astoria",
+    "verified": false
+  },
+  "31st Ave Open Street, 31st Ave between 33rd & 35th Streets, Astoria": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "31st Ave Open Street, 31st Ave between 33rd & 35th Streets, Astoria",
+    "verified": false
+  },
+  "31st Ave Open Street, 31st Ave between 33rd-35th St, Astoria": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "31st Ave Open Street, 31st Ave between 33rd-35th St, Astoria",
+    "verified": false
+  },
+  "31st Ave Open Street, 31st Ave between 34th & 35th Streets, Astoria": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "31st Ave Open Street, 31st Ave between 34th & 35th Streets, Astoria",
+    "verified": false
+  },
+  "31st Ave Open Street, 31st Ave between 34th St and 35th St, Astoria": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "31st Ave Open Street, 31st Ave between 34th St and 35th St, Astoria",
+    "verified": false
+  },
+  "31st Ave Open Street, 31st Ave from 33rd to 35th Street, Astoria": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "31st Ave Open Street, 31st Ave from 33rd to 35th Street, Astoria",
+    "verified": false
+  },
+  "31st Ave Open Street, 31st Ave, Astoria": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "31st Ave Open Street, 31st Ave, Astoria",
+    "verified": false
+  },
+  "31st Ave Open Street, 31st Ave, Astoria, Queens": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "31st Ave Open Street, 31st Ave, Astoria, Queens",
+    "verified": false
+  },
+  "31st Ave Open Street, 31st Avenue & 34th Street, Astoria": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "31st Ave Open Street, 31st Avenue & 34th Street, Astoria",
+    "verified": false
+  },
+  "31st Ave Open Street, 31st Avenue & 34th Street, Astoria, Queens": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "31st Ave Open Street, 31st Avenue & 34th Street, Astoria, Queens",
+    "verified": false
+  },
+  "31st Ave Open Street, 31st Avenue between 33rd & 35th St, Astoria": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "31st Ave Open Street, 31st Avenue between 33rd & 35th St, Astoria",
+    "verified": false
+  },
+  "31st Ave Open Street, 31st Avenue, Astoria": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "31st Ave Open Street, 31st Avenue, Astoria",
+    "verified": false
+  },
+  "31st Ave Open Street, 31st Avenue, Astoria, Queens": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "31st Ave Open Street, 31st Avenue, Astoria, Queens",
+    "verified": false
+  },
+  "31st Ave Open Street, 34-02 31st Ave, Astoria, NY 11106": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "31st Ave Open Street, 34-02 31st Ave, Astoria, NY 11106",
+    "verified": false
+  },
+  "31st Ave Open Street, Astoria": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "31st Ave Open Street, Astoria",
+    "verified": false
+  },
+  "31st Ave Open Streets (Astoria Anime Fest), 31st Ave, Astoria": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "31st Ave Open Streets (Astoria Anime Fest), 31st Ave, Astoria",
+    "verified": false
+  },
+  "31st Ave Open Streets, 31st Ave, Astoria": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "31st Ave Open Streets, 31st Ave, Astoria",
+    "verified": false
+  },
+  "31st Ave Open Streets, 31st Ave, Astoria, Queens": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "31st Ave Open Streets, 31st Ave, Astoria, Queens",
+    "verified": false
+  },
+  "31st Ave Open Streets, 31st Avenue, Astoria": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "31st Ave Open Streets, 31st Avenue, Astoria",
+    "verified": false
+  },
+  "31st Ave Open Streets, Astoria": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "31st Ave Open Streets, Astoria",
+    "verified": false
+  },
+  "31st Ave and 33rd St, 31st Ave and 33rd St, Astoria": {
+    "lat": 40.763572,
+    "lng": -73.921884,
+    "source": "google",
+    "name": "31st Ave and 33rd St, 31st Ave and 33rd St, Astoria",
+    "verified": false
+  },
+  "31st Ave between 33rd - 35th St., Astoria": {
+    "lat": null,
+    "tried": "2026-10-08"
+  },
+  "31st Ave, Astoria": {
+    "lat": 40.763867,
+    "lng": -73.92252,
+    "source": "google",
+    "name": "31st Ave, Astoria",
+    "verified": false
+  },
+  "31st Ave. Open Street, between 33rd-34th Streets": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "31st Ave. Open Street, between 33rd-34th Streets",
+    "verified": false
+  },
+  "31st Avenue & 34th Street, 31st Ave & 34th St, Astoria": {
+    "lat": 40.763212,
+    "lng": -73.9211,
+    "source": "google",
+    "name": "31st Avenue & 34th Street, 31st Ave & 34th St, Astoria",
+    "verified": false
+  },
+  "31st Avenue Open Street, 21-25 31st Ave, Astoria": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "31st Avenue Open Street, 21-25 31st Ave, Astoria",
+    "verified": false
+  },
+  "31st Avenue Open Street, 31st Ave & 34th St, Astoria": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "31st Avenue Open Street, 31st Ave & 34th St, Astoria",
+    "verified": false
+  },
+  "31st Avenue Open Street, 31st Avenue between 34th and 35th Streets, Astoria NY 11106, Astoria, NY, 11106, United States": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "31st Avenue Open Street, 31st Avenue between 34th and 35th Streets, Astoria NY 11106, Astoria, NY, 11106, United States",
+    "verified": false
+  },
+  "31st Avenue Open Street, 31st Avenue, Astoria, Queens": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "31st Avenue Open Street, 31st Avenue, Astoria, Queens",
+    "verified": false
+  },
+  "31st Avenue Open Streets, 31st Ave & 34th St, Astoria": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "31st Avenue Open Streets, 31st Ave & 34th St, Astoria",
+    "verified": false
+  },
+  "31st Avenue Open Streets, 31st Avenue, Astoria": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "31st Avenue Open Streets, 31st Avenue, Astoria",
+    "verified": false
+  },
+  "31st St, Ditmars Blvd to 21st Ave": {
+    "lat": null,
+    "tried": "2026-10-04"
+  },
+  "31st Street (Ditmars to 21 Ave), 31st St from Ditmars to 21 Ave, Astoria": {
+    "lat": null,
+    "tried": "2026-10-04"
+  },
+  "31st Street between Ditmars Blvd and 21st Ave, 31st Street between Ditmars Blvd and 21st Ave, Astoria": {
+    "lat": null,
+    "tried": "2026-10-04"
+  },
+  "32-20 34th Ave Store 3, Astoria, NY 11106": {
+    "lat": 40.75898,
+    "lng": -73.926187,
+    "source": "google",
+    "name": "32-20 34th Ave Store 3, Astoria, NY 11106",
+    "verified": false
+  },
+  "32nd St & Newtown Ave, Astoria, NY 11102": {
+    "lat": 40.766889,
+    "lng": -73.920297,
+    "source": "google",
+    "name": "32nd St & Newtown Ave, Astoria, NY 11102",
+    "verified": false
+  },
+  "32nd Street (Btwn 30th-Newtown Ave), 32nd Street, Between 30th Ave and Newtown Ave, Astoria, Queens": {
+    "lat": null,
+    "tried": "2026-10-08"
+  },
+  "34 (Grove34), Astoria": {
+    "lat": 40.761065,
+    "lng": -73.922549,
+    "source": "google",
+    "name": "34 (Grove34), Astoria",
+    "verified": false
+  },
+  "34, Astoria": {
+    "lat": null,
+    "tried": "2026-10-06"
+  },
+  "34th Ave x 81-86 Street, Jackson Heights": {
+    "lat": null,
+    "tried": "2026-10-04"
+  },
+  "35-01 36th Ave, 35-01 36th Ave, Astoria, NY 11106, USA": {
+    "lat": 40.755081,
+    "lng": -73.926128,
+    "source": "google",
+    "name": "35-01 36th Ave, 35-01 36th Ave, Astoria, NY 11106, USA",
+    "verified": false
+  },
+  "35-11 35th Avenue, Astoria, NY 11106": {
+    "lat": 40.756598,
+    "lng": -73.92468,
+    "source": "google",
+    "name": "35-11 35th Avenue, Astoria, NY 11106",
+    "verified": false
+  },
+  "35-14 30th Ave., Astoria, NY 11103": {
+    "lat": 40.76501,
+    "lng": -73.917836,
+    "source": "google",
+    "name": "35-14 30th Ave., Astoria, NY 11103",
+    "verified": false
+  },
+  "3636 Studio, 3601 36th Avenue, Astoria, NY, 11106, United States": {
+    "lat": 40.754816,
+    "lng": -73.925375,
+    "source": "google",
+    "name": "3636 Studio, 3601 36th Avenue, Astoria, NY, 11106, United States",
+    "verified": false
+  },
+  "37 St btw 34 & 35 Aves, 37 St btw 34 & 35 Aves, Astoria": {
+    "lat": null,
+    "tried": "2026-10-04"
+  },
+  "37th Ave x 69th Street (up to 89th), Jackson Heights": {
+    "lat": null,
+    "tried": "2026-10-04"
+  },
+  "37th Avenue (69th-89th Streets), 37th Ave, 69th to 89th Streets, Jackson Heights": {
+    "lat": 40.749465,
+    "lng": -73.887093,
+    "source": "manual",
+    "name": "37th Avenue (69th-89th Streets), 37th Ave, 69th to 89th Streets, Jackson Heights",
+    "verified": true
+  },
+  "3AM Theatre, 9-20 35th Ave, Long Island City, NY 11106": {
+    "lat": 40.763148,
+    "lng": -73.940387,
+    "source": "google",
+    "name": "3AM Theatre, 9-20 35th Ave, Long Island City, NY 11106",
+    "verified": false
+  },
+  "3AM Theatre, 920 35th Ave., Astoria, NY, 11106, United States": {
+    "lat": 40.763148,
+    "lng": -73.940387,
+    "source": "google",
+    "name": "3AM Theatre, 920 35th Ave., Astoria, NY, 11106, United States",
+    "verified": false
+  },
+  "3AM Theatre, Astoria": {
+    "lat": 40.763155,
+    "lng": -73.940482,
+    "source": "google",
+    "name": "3AM Theatre, Astoria",
+    "verified": false
+  },
+  "41-04 31st Ave, Astoria, NY 11103": {
+    "lat": 40.760694,
+    "lng": -73.916236,
+    "source": "google",
+    "name": "41-04 31st Ave, Astoria, NY 11103",
+    "verified": false
+  },
+  "82nd St & 34th Ave, 82nd St & 34th Ave, Jackson Heights": {
+    "lat": 40.753692,
+    "lng": -73.885047,
+    "source": "google",
+    "name": "82nd St & 34th Ave, 82nd St & 34th Ave, Jackson Heights",
+    "verified": false
+  },
+  "@AstoriaAnimeFest, 31 Ave, Astoria": {
+    "lat": null,
+    "tried": "2026-10-30"
+  },
+  "@NYShowplace, Astoria": {
+    "lat": 40.754716,
+    "lng": -73.926534,
+    "source": "google",
+    "name": "@NYShowplace, Astoria",
+    "verified": false
+  },
+  "@SparkleMonsterNYC's porch, 32-22 33rd Street, Astoria": {
+    "lat": 40.760775,
+    "lng": -73.924517,
+    "source": "google",
+    "name": "@SparkleMonsterNYC's porch, 32-22 33rd Street, Astoria",
+    "verified": false
+  },
+  "@moversbodega, Long Island City": {
+    "lat": 40.750032,
+    "lng": -73.948824,
+    "source": "google",
+    "name": "@moversbodega, Long Island City",
+    "verified": false
+  },
+  "@ukehut, Astoria": {
+    "lat": 40.754755,
+    "lng": -73.925415,
+    "source": "google",
+    "name": "@ukehut, Astoria",
+    "verified": false
+  },
+  "A.R.R.O.W. Field House, 35-30 35th St, Astoria, NY 11106": {
+    "lat": 40.75576,
+    "lng": -73.926338,
+    "source": "google",
+    "name": "A.R.R.O.W. Field House, 35-30 35th St, Astoria, NY 11106",
+    "verified": false
+  },
+  "ACI Sanctuary": {
+    "lat": 40.769367,
+    "lng": -73.924087,
+    "source": "google",
+    "name": "ACI Sanctuary",
+    "verified": false
+  },
+  "Access Oasis Garden, 24-10 Hoyt Ave North, Astoria, NY, 11102, United States": {
+    "lat": 40.775967,
+    "lng": -73.923031,
+    "source": "google",
+    "name": "Access Oasis Garden, 24-10 Hoyt Ave North, Astoria, NY, 11102, United States",
+    "verified": false
+  },
+  "Access Oasis Garden, Astoria": {
+    "lat": 40.775967,
+    "lng": -73.923031,
+    "source": "google",
+    "name": "Access Oasis Garden, Astoria",
+    "verified": false
+  },
+  "Advance Masonic Lodge, 30th Ave, Astoria": {
+    "lat": null,
+    "tried": "2026-10-04"
+  },
+  "Advance Masonic Temple, 21-14 30th Ave, Astoria": {
+    "lat": 40.769432,
+    "lng": -73.927472,
+    "source": "google",
+    "name": "Advance Masonic Temple, 21-14 30th Ave, Astoria",
+    "verified": false
+  },
+  "Advance Masonic Temple, 21-14 30th Ave, Queens, NY, 11102, United States": {
+    "lat": 40.769432,
+    "lng": -73.927472,
+    "source": "google",
+    "name": "Advance Masonic Temple, 21-14 30th Ave, Queens, NY, 11102, United States",
+    "verified": false
+  },
+  "Agenda, 28-18 31st St, Astoria, NY 11102, 28-18 31st St, Astoria, NY, 11102, United States": {
+    "lat": 40.76816,
+    "lng": -73.920574,
+    "source": "google",
+    "name": "Agenda, 28-18 31st St, Astoria, NY 11102, 28-18 31st St, Astoria, NY, 11102, United States",
+    "verified": false
+  },
+  "Albatross, Astoria": {
+    "lat": 40.770192,
+    "lng": -73.91218,
+    "source": "google",
+    "name": "Albatross, Astoria",
+    "verified": false
+  },
+  "AlterWork Studios, Astoria": {
+    "lat": 40.754356,
+    "lng": -73.940816,
+    "source": "google",
+    "name": "AlterWork Studios, Astoria",
+    "verified": false
+  },
+  "Alterwork Studios, 40-20 22nd St, Long Island City, NY 11101": {
+    "lat": 40.754424,
+    "lng": -73.940843,
+    "source": "google",
+    "name": "Alterwork Studios, 40-20 22nd St, Long Island City, NY 11101",
+    "verified": false
+  },
+  "American Brass, 2-01 50th Avenue, Long Island City, New York, 11101": {
+    "lat": 40.74371,
+    "lng": -73.958509,
+    "source": "google",
+    "name": "American Brass, 2-01 50th Avenue, Long Island City, New York, 11101",
+    "verified": false
+  },
+  "Amfora, Astoria": {
+    "lat": 40.760929,
+    "lng": -73.915705,
+    "source": "google",
+    "name": "Amfora, Astoria",
+    "verified": false
+  },
+  "Ample Hills Astoria, 34-02 30th Ave., Astoria, NY, United States": {
+    "lat": 40.765564,
+    "lng": -73.919007,
+    "source": "google",
+    "name": "Ample Hills Astoria, 34-02 30th Ave., Astoria, NY, United States",
+    "verified": false
+  },
+  "Anable Basin Dock, 5th Street and North Basin Road, Long Island City, NY, 11101, United States": {
+    "lat": 40.747848,
+    "lng": -73.954909,
+    "source": "google",
+    "name": "Anable Basin Dock, 5th Street and North Basin Road, Long Island City, NY, 11101, United States",
+    "verified": false
+  },
+  "Andrew Bellucci's Pizzeria, Astoria": {
+    "lat": 40.764356,
+    "lng": -73.916437,
+    "source": "google",
+    "name": "Andrew Bellucci's Pizzeria, Astoria",
+    "verified": false
+  },
+  "Arcadia Bar & Kitchen, 12-21 Astoria Blvd": {
+    "lat": 40.772323,
+    "lng": -73.929249,
+    "source": "google",
+    "name": "Arcadia Bar & Kitchen, 12-21 Astoria Blvd",
+    "verified": false
+  },
+  "Arcadia Bar, Astoria": {
+    "lat": 40.77218,
+    "lng": -73.929828,
+    "source": "google",
+    "name": "Arcadia Bar, Astoria",
+    "verified": false
+  },
+  "Art House Astoria, Astoria": {
+    "lat": 40.764023,
+    "lng": -73.929207,
+    "source": "google",
+    "name": "Art House Astoria, Astoria",
+    "verified": false
+  },
+  "Art Strong, 10-34 49th Ave, Long Island City": {
+    "lat": 40.743088,
+    "lng": -73.952912,
+    "source": "google",
+    "name": "Art Strong, 10-34 49th Ave, Long Island City",
+    "verified": false
+  },
+  "Artist Studio, 34-01 38th Ave, Astoria": {
+    "lat": 40.752672,
+    "lng": -73.928772,
+    "source": "google",
+    "name": "Artist Studio, 34-01 38th Ave, Astoria",
+    "verified": false
+  },
+  "Ashreynu, 31-21 31st Street, Astoria, New York, 11106": {
+    "lat": 40.763717,
+    "lng": -73.923559,
+    "source": "google",
+    "name": "Ashreynu, 31-21 31st Street, Astoria, New York, 11106",
+    "verified": false
+  },
+  "Astoria": {
+    "lat": null,
+    "tried": "2026-11-28"
+  },
+  "Astoria Anime Fest - 31st Ave Open Streets, 31st Ave, Astoria": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "Astoria Anime Fest - 31st Ave Open Streets, 31st Ave, Astoria",
+    "verified": false
+  },
+  "Astoria Bookshop Book Clubs": {
+    "lat": 40.756358,
+    "lng": -73.930743,
+    "source": "google",
+    "name": "Astoria Bookshop Book Clubs",
+    "verified": false
+  },
+  "Astoria Bookshop, Astoria": {
+    "lat": 40.756358,
+    "lng": -73.930743,
+    "source": "google",
+    "name": "Astoria Bookshop, Astoria",
+    "verified": false
+  },
+  "Astoria Center of Israel, 27-35 Crescent St, Astoria, NY 11102": {
+    "lat": 40.769398,
+    "lng": -73.924111,
+    "source": "google",
+    "name": "Astoria Center of Israel, 27-35 Crescent St, Astoria, NY 11102",
+    "verified": false
+  },
+  "Astoria Community Church": {
+    "lat": 40.769367,
+    "lng": -73.924087,
+    "source": "google",
+    "name": "Astoria Community Church",
+    "verified": false
+  },
+  "Astoria Farmers Market (31st Ave Open Street), Astoria, Queens": {
+    "lat": 40.76321,
+    "lng": -73.921088,
+    "source": "google",
+    "name": "Astoria Farmers Market (31st Ave Open Street), Astoria, Queens",
+    "verified": false
+  },
+  "Astoria Farmers Market, 31st Ave Open Street, 31st Avenue, Astoria": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "Astoria Farmers Market, 31st Ave Open Street, 31st Avenue, Astoria",
+    "verified": false
+  },
+  "Astoria Food Pantry / Freestore Astoria, Astoria": {
+    "lat": 40.766075,
+    "lng": -73.913512,
+    "source": "google",
+    "name": "Astoria Food Pantry / Freestore Astoria, Astoria",
+    "verified": false
+  },
+  "Astoria Food Pantry, 25-82 Steinway St, Astoria, NY 11103": {
+    "lat": 40.766098,
+    "lng": -73.913568,
+    "source": "google",
+    "name": "Astoria Food Pantry, 25-82 Steinway St, Astoria, NY 11103",
+    "verified": false
+  },
+  "Astoria Food Pantry, Astoria": {
+    "lat": 40.766075,
+    "lng": -73.913512,
+    "source": "google",
+    "name": "Astoria Food Pantry, Astoria",
+    "verified": false
+  },
+  "Astoria Heights Playground": {
+    "lat": 40.760519,
+    "lng": -73.911549,
+    "source": "google",
+    "name": "Astoria Heights Playground",
+    "verified": false
+  },
+  "Astoria Love Family Enrichment Center": {
+    "lat": 40.76393,
+    "lng": -73.924175,
+    "source": "google",
+    "name": "Astoria Love Family Enrichment Center",
+    "verified": false
+  },
+  "Astoria Love Family Enrichment Center, 31-18 31st St, Astoria, NY 11106": {
+    "lat": 40.763937,
+    "lng": -73.924153,
+    "source": "google",
+    "name": "Astoria Love Family Enrichment Center, 31-18 31st St, Astoria, NY 11106",
+    "verified": false
+  },
+  "Astoria Music Collective": {
+    "lat": 40.767238,
+    "lng": -73.917068,
+    "source": "google",
+    "name": "Astoria Music Collective",
+    "verified": false
+  },
+  "Astoria Park": {
+    "lat": 40.778536,
+    "lng": -73.922834,
+    "source": "google",
+    "name": "Astoria Park",
+    "verified": false
+  },
+  "Astoria Park (meet at 23rd Terrace & 19th Street), 23rd Terrace and 19th Street, Astoria": {
+    "lat": 40.778536,
+    "lng": -73.922834,
+    "source": "google",
+    "name": "Astoria Park (meet at 23rd Terrace & 19th Street), 23rd Terrace and 19th Street, Astoria",
+    "verified": false
+  },
+  "Astoria Park (meet by track house near tennis courts), Astoria": {
+    "lat": 40.778536,
+    "lng": -73.922834,
+    "source": "google",
+    "name": "Astoria Park (meet by track house near tennis courts), Astoria",
+    "verified": false
+  },
+  "Astoria Park (track entrance by the bathrooms), Astoria": {
+    "lat": 40.778536,
+    "lng": -73.922834,
+    "source": "google",
+    "name": "Astoria Park (track entrance by the bathrooms), Astoria",
+    "verified": false
+  },
+  "Astoria Park (turf field inside the running track, south end)": {
+    "lat": 40.778536,
+    "lng": -73.922834,
+    "source": "google",
+    "name": "Astoria Park (turf field inside the running track, south end)",
+    "verified": false
+  },
+  "Astoria Park Alliance": {
+    "lat": 40.778536,
+    "lng": -73.922834,
+    "source": "google",
+    "name": "Astoria Park Alliance",
+    "verified": false
+  },
+  "Astoria Park Great Lawn, 19th street & 23rd avenue, Astoria, United States": {
+    "lat": 40.778536,
+    "lng": -73.922834,
+    "source": "google",
+    "name": "Astoria Park Great Lawn, 19th street & 23rd avenue, Astoria, United States",
+    "verified": false
+  },
+  "Astoria Park Great Lawn, Astoria": {
+    "lat": 40.778536,
+    "lng": -73.922834,
+    "source": "google",
+    "name": "Astoria Park Great Lawn, Astoria",
+    "verified": false
+  },
+  "Astoria Park Lawn (in Astoria Park)": {
+    "lat": 40.778536,
+    "lng": -73.922834,
+    "source": "google",
+    "name": "Astoria Park Lawn (in Astoria Park)",
+    "verified": false
+  },
+  "Astoria Park Lawn, 19 19th St., Astoria, NY, 11105, United States": {
+    "lat": 40.777204,
+    "lng": -73.924133,
+    "source": "google",
+    "name": "Astoria Park Lawn, 19 19th St., Astoria, NY, 11105, United States",
+    "verified": false
+  },
+  "Astoria Park North Lawn": {
+    "lat": 40.781188,
+    "lng": -73.919438,
+    "source": "google",
+    "name": "Astoria Park North Lawn",
+    "verified": false
+  },
+  "Astoria Park North Lawn, Hoyt Ave N & 19th St, Astoria, NY 11105": {
+    "lat": 40.781188,
+    "lng": -73.919438,
+    "source": "google",
+    "name": "Astoria Park North Lawn, Hoyt Ave N & 19th St, Astoria, NY 11105",
+    "verified": false
+  },
+  "Astoria Park Pool Deck, Astoria": {
+    "lat": 40.778536,
+    "lng": -73.922834,
+    "source": "google",
+    "name": "Astoria Park Pool Deck, Astoria",
+    "verified": false
+  },
+  "Astoria Park Pool, Astoria": {
+    "lat": 40.778536,
+    "lng": -73.922834,
+    "source": "google",
+    "name": "Astoria Park Pool, Astoria",
+    "verified": false
+  },
+  "Astoria Park Tennis Courts, Astoria": {
+    "lat": 40.775629,
+    "lng": -73.924397,
+    "source": "google",
+    "name": "Astoria Park Tennis Courts, Astoria",
+    "verified": false
+  },
+  "Astoria Park Track": {
+    "lat": 40.778536,
+    "lng": -73.922834,
+    "source": "google",
+    "name": "Astoria Park Track",
+    "verified": false
+  },
+  "Astoria Park Track, 19 19th St, Astoria": {
+    "lat": 40.777204,
+    "lng": -73.924133,
+    "source": "google",
+    "name": "Astoria Park Track, 19 19th St, Astoria",
+    "verified": false
+  },
+  "Astoria Park Track, Astoria": {
+    "lat": 40.778536,
+    "lng": -73.922834,
+    "source": "google",
+    "name": "Astoria Park Track, Astoria",
+    "verified": false
+  },
+  "Astoria Park Track, Astoria, NY 11102": {
+    "lat": 40.778536,
+    "lng": -73.922834,
+    "source": "google",
+    "name": "Astoria Park Track, Astoria, NY 11102",
+    "verified": false
+  },
+  "Astoria Park, 14th St & Astoria Park South, Astoria": {
+    "lat": 40.778536,
+    "lng": -73.922834,
+    "source": "google",
+    "name": "Astoria Park, 14th St & Astoria Park South, Astoria",
+    "verified": false
+  },
+  "Astoria Park, 23rd Terrace & 19th Street, Astoria": {
+    "lat": 40.778536,
+    "lng": -73.922834,
+    "source": "google",
+    "name": "Astoria Park, 23rd Terrace & 19th Street, Astoria",
+    "verified": false
+  },
+  "Astoria Park, 23rd Terrace and 19th St, Astoria": {
+    "lat": 40.777961,
+    "lng": -73.922004,
+    "source": "google",
+    "name": "Astoria Park, 23rd Terrace and 19th St, Astoria",
+    "verified": false
+  },
+  "Astoria Park, 23rd Terrace and 19th Street, Astoria": {
+    "lat": 40.777961,
+    "lng": -73.922004,
+    "source": "google",
+    "name": "Astoria Park, 23rd Terrace and 19th Street, Astoria",
+    "verified": false
+  },
+  "Astoria Park, Astoria": {
+    "lat": 40.778536,
+    "lng": -73.922834,
+    "source": "google",
+    "name": "Astoria Park, Astoria",
+    "verified": false
+  },
+  "Astoria Park, Astoria, NY 11102": {
+    "lat": 40.778536,
+    "lng": -73.922834,
+    "source": "google",
+    "name": "Astoria Park, Astoria, NY 11102",
+    "verified": false
+  },
+  "Astoria Park, Corner of Hoyt Ave N and 19th St. (Under the RFK Bridge), Astoria, NY, 11102, United States": {
+    "lat": 40.778536,
+    "lng": -73.922834,
+    "source": "google",
+    "name": "Astoria Park, Corner of Hoyt Ave N and 19th St. (Under the RFK Bridge), Astoria, NY, 11102, United States",
+    "verified": false
+  },
+  "Astoria Park, Ditmars Blvd & 19th St, Astoria, NY 11105": {
+    "lat": 40.778536,
+    "lng": -73.922834,
+    "source": "google",
+    "name": "Astoria Park, Ditmars Blvd & 19th St, Astoria, NY 11105",
+    "verified": false
+  },
+  "Astoria Park, Hoyt Ave N x 19th Street, Astoria": {
+    "lat": 40.778536,
+    "lng": -73.922834,
+    "source": "google",
+    "name": "Astoria Park, Hoyt Ave N x 19th Street, Astoria",
+    "verified": false
+  },
+  "Astoria Park, Queens": {
+    "lat": 40.778536,
+    "lng": -73.922834,
+    "source": "google",
+    "name": "Astoria Park, Queens",
+    "verified": false
+  },
+  "Astoria Park, Shore Boulevard, Astoria, NY 11102": {
+    "lat": 40.778536,
+    "lng": -73.922834,
+    "source": "google",
+    "name": "Astoria Park, Shore Boulevard, Astoria, NY 11102",
+    "verified": false
+  },
+  "Astoria Pool (in Astoria Park)": {
+    "lat": 40.778876,
+    "lng": -73.92265,
+    "source": "google",
+    "name": "Astoria Pool (in Astoria Park)",
+    "verified": false
+  },
+  "Astoria Pool Deck (in Astoria Park)": {
+    "lat": 40.778876,
+    "lng": -73.92265,
+    "source": "google",
+    "name": "Astoria Pool Deck (in Astoria Park)",
+    "verified": false
+  },
+  "Astoria School of Plant Wisdom, Astoria": {
+    "lat": null,
+    "tried": "2026-11-14"
+  },
+  "Astoria World Manor / The Marquee Astoria, Astoria": {
+    "lat": 40.7709,
+    "lng": -73.9223,
+    "source": "google",
+    "name": "Astoria World Manor / The Marquee Astoria, Astoria",
+    "verified": false
+  },
+  "Astoria's School of Plant Wisdom, 21-07 41st Ave, Long Island City": {
+    "lat": 40.753907,
+    "lng": -73.941926,
+    "source": "google",
+    "name": "Astoria's School of Plant Wisdom, 21-07 41st Ave, Long Island City",
+    "verified": false
+  },
+  "Astoria, Queens": {
+    "lat": null,
+    "tried": "2026-11-24"
+  },
+  "Astoria, Queens (venue TBA), Astoria": {
+    "lat": null,
+    "tried": "2026-09-11"
+  },
+  "Astoria, Queens, Astoria": {
+    "lat": null,
+    "tried": "2026-10-11"
+  },
+  "Astoria, Queens, New York": {
+    "lat": null,
+    "tried": "2026-11-07"
+  },
+  "Athens Square Astoria, 30th St. & 30th Ave., Astoria, NY, 11102, United States": {
+    "lat": 40.767786,
+    "lng": -73.922332,
+    "source": "google",
+    "name": "Athens Square Astoria, 30th St. & 30th Ave., Astoria, NY, 11102, United States",
+    "verified": false
+  },
+  "Athens Square Park": {
+    "lat": 40.767786,
+    "lng": -73.922332,
+    "source": "google",
+    "name": "Athens Square Park",
+    "verified": false
+  },
+  "Athens Square Park (walk start); Bar Dalia (hang), 33-17 31st Avenue, Astoria": {
+    "lat": 40.767786,
+    "lng": -73.922332,
+    "source": "google",
+    "name": "Athens Square Park (walk start); Bar Dalia (hang), 33-17 31st Avenue, Astoria",
+    "verified": false
+  },
+  "Athens Square Park, 30th Ave & 30th St, Astoria": {
+    "lat": 40.767786,
+    "lng": -73.922332,
+    "source": "google",
+    "name": "Athens Square Park, 30th Ave & 30th St, Astoria",
+    "verified": false
+  },
+  "Athens Square Park, Astoria": {
+    "lat": 40.767786,
+    "lng": -73.922332,
+    "source": "google",
+    "name": "Athens Square Park, Astoria",
+    "verified": false
+  },
+  "Athens Square, 30th St & 30th Ave., Astoria, NY, 11102, United States": {
+    "lat": 40.767786,
+    "lng": -73.922332,
+    "source": "google",
+    "name": "Athens Square, 30th St & 30th Ave., Astoria, NY, 11102, United States",
+    "verified": false
+  },
+  "Athens Square, Astoria": {
+    "lat": 40.767786,
+    "lng": -73.922332,
+    "source": "google",
+    "name": "Athens Square, Astoria",
+    "verified": false
+  },
+  "Athletic Field (in Bill Rainey Park)": {
+    "lat": 40.776758,
+    "lng": -73.925878,
+    "source": "google",
+    "name": "Athletic Field (in Bill Rainey Park)",
+    "verified": false
+  },
+  "BB's Boutique, 2528 Broadway, Lower Level, Buzz Suite 1, Astoria": {
+    "lat": 40.762762,
+    "lng": -73.927654,
+    "source": "google",
+    "name": "BB's Boutique, 2528 Broadway, Lower Level, Buzz Suite 1, Astoria",
+    "verified": false
+  },
+  "Bar Dalia, 33-17 31st Ave, Astoria, NY 11106": {
+    "lat": 40.763426,
+    "lng": -73.921281,
+    "source": "google",
+    "name": "Bar Dalia, 33-17 31st Ave, Astoria, NY 11106",
+    "verified": false
+  },
+  "Bar Dalia, Astoria": {
+    "lat": 40.763458,
+    "lng": -73.921225,
+    "source": "google",
+    "name": "Bar Dalia, Astoria",
+    "verified": false
+  },
+  "Bareburger, 31st Ave, Astoria": {
+    "lat": 40.763439,
+    "lng": -73.92107,
+    "source": "google",
+    "name": "Bareburger, 31st Ave, Astoria",
+    "verified": false
+  },
+  "Barkada Social Club, 33-05 Broadway, Queens, NY, 11106, United States": {
+    "lat": 40.761259,
+    "lng": -73.923412,
+    "source": "google",
+    "name": "Barkada Social Club, 33-05 Broadway, Queens, NY, 11106, United States",
+    "verified": false
+  },
+  "Barkada, Astoria": {
+    "lat": 40.761259,
+    "lng": -73.923412,
+    "source": "google",
+    "name": "Barkada, Astoria",
+    "verified": false
+  },
+  "Baseball Field (in Whitey Ford Field)": {
+    "lat": 40.779088,
+    "lng": -73.903275,
+    "source": "google",
+    "name": "Baseball Field (in Whitey Ford Field)",
+    "verified": false
+  },
+  "Beer Garden, Astoria": {
+    "lat": 40.764403,
+    "lng": -73.916552,
+    "source": "google",
+    "name": "Beer Garden, Astoria",
+    "verified": false
+  },
+  "Beija Flor, Astoria": {
+    "lat": 40.75459,
+    "lng": -73.93389,
+    "source": "google",
+    "name": "Beija Flor, Astoria",
+    "verified": false
+  },
+  "Bench Flour Bakers, Astoria": {
+    "lat": 40.766393,
+    "lng": -73.908684,
+    "source": "google",
+    "name": "Bench Flour Bakers, Astoria",
+    "verified": false
+  },
+  "Bier & Cheese Collective, Astoria": {
+    "lat": 40.774723,
+    "lng": -73.908377,
+    "source": "google",
+    "name": "Bier & Cheese Collective, Astoria",
+    "verified": false
+  },
+  "Bier & Cheese, Astoria": {
+    "lat": null,
+    "tried": "2026-10-30"
+  },
+  "Bier and Cheese Collective, Astoria": {
+    "lat": 40.774723,
+    "lng": -73.908377,
+    "source": "google",
+    "name": "Bier and Cheese Collective, Astoria",
+    "verified": false
+  },
+  "Blackbird's, 41-19 30th Ave., Astoria, NY 11103, USA": {
+    "lat": 40.763406,
+    "lng": -73.913371,
+    "source": "google",
+    "name": "Blackbird's, 41-19 30th Ave., Astoria, NY 11103, USA",
+    "verified": false
+  },
+  "Blackbird's, Astoria": {
+    "lat": 40.763404,
+    "lng": -73.913373,
+    "source": "google",
+    "name": "Blackbird's, Astoria",
+    "verified": false
+  },
+  "Blend Astoria, Astoria": {
+    "lat": 40.764463,
+    "lng": -73.915781,
+    "source": "google",
+    "name": "Blend Astoria, Astoria",
+    "verified": false
+  },
+  "Bliss Vintage & Handmade, 41-03 46th St, Sunnyside": {
+    "lat": 40.74628,
+    "lng": -73.917903,
+    "source": "google",
+    "name": "Bliss Vintage & Handmade, 41-03 46th St, Sunnyside",
+    "verified": false
+  },
+  "Bohemian Beer Garden, 29-19 24th Ave, Astoria": {
+    "lat": 40.772883,
+    "lng": -73.915586,
+    "source": "google",
+    "name": "Bohemian Beer Garden, 29-19 24th Ave, Astoria",
+    "verified": false
+  },
+  "Bohemian Beer Garden, Astoria": {
+    "lat": 40.772745,
+    "lng": -73.915736,
+    "source": "google",
+    "name": "Bohemian Beer Garden, Astoria",
+    "verified": false
+  },
+  "Bohemian Hall & Beer Garden, 29-19 24th Ave, Astoria": {
+    "lat": 40.772883,
+    "lng": -73.915586,
+    "source": "google",
+    "name": "Bohemian Hall & Beer Garden, 29-19 24th Ave, Astoria",
+    "verified": false
+  },
+  "Bohemian Hall & Beer Garden, 29-19 24th Ave, Astoria, NY 11102": {
+    "lat": 40.772883,
+    "lng": -73.915586,
+    "source": "google",
+    "name": "Bohemian Hall & Beer Garden, 29-19 24th Ave, Astoria, NY 11102",
+    "verified": false
+  },
+  "Bohemian Hall & Beer Garden, 29-19 24th Ave, Astoria, NY 11105, USA": {
+    "lat": 40.772883,
+    "lng": -73.915586,
+    "source": "google",
+    "name": "Bohemian Hall & Beer Garden, 29-19 24th Ave, Astoria, NY 11105, USA",
+    "verified": false
+  },
+  "Bohemian Hall & Beer Garden, 29-19 24th Ave, Queens, NY, 11105, United States": {
+    "lat": 40.772883,
+    "lng": -73.915586,
+    "source": "google",
+    "name": "Bohemian Hall & Beer Garden, 29-19 24th Ave, Queens, NY, 11105, United States",
+    "verified": false
+  },
+  "Bohemian Hall & Beer Garden, 29-19 24th Avenue, Queens, NY 11105, Queens": {
+    "lat": 40.772883,
+    "lng": -73.915586,
+    "source": "google",
+    "name": "Bohemian Hall & Beer Garden, 29-19 24th Avenue, Queens, NY 11105, Queens",
+    "verified": false
+  },
+  "Bohemian Hall & Beer Garden, Astoria": {
+    "lat": 40.772745,
+    "lng": -73.915736,
+    "source": "google",
+    "name": "Bohemian Hall & Beer Garden, Astoria",
+    "verified": false
+  },
+  "Bohemian Hall Beer Garden, Astoria": {
+    "lat": 40.772745,
+    "lng": -73.915736,
+    "source": "google",
+    "name": "Bohemian Hall Beer Garden, Astoria",
+    "verified": false
+  },
+  "Bohemian Hall and Biergarten, Astoria": {
+    "lat": 40.772745,
+    "lng": -73.915736,
+    "source": "google",
+    "name": "Bohemian Hall and Biergarten, Astoria",
+    "verified": false
+  },
+  "Bonnie & Sweet Afton, Astoria": {
+    "lat": 40.765441,
+    "lng": -73.919121,
+    "source": "google",
+    "name": "Bonnie & Sweet Afton, Astoria",
+    "verified": false
+  },
+  "Bonnie, Astoria": {
+    "lat": 40.77469,
+    "lng": -73.913631,
+    "source": "google",
+    "name": "Bonnie, Astoria",
+    "verified": false
+  },
+  "Boske, 28-43 Steinway St, Astoria, NY, 11103, United States": {
+    "lat": 40.764321,
+    "lng": -73.914316,
+    "source": "google",
+    "name": "Boske, 28-43 Steinway St, Astoria, NY, 11103, United States",
+    "verified": false
+  },
+  "Brandon Sines Art Studio, Astoria": {
+    "lat": 40.751949,
+    "lng": -73.938399,
+    "source": "google",
+    "name": "Brandon Sines Art Studio, Astoria",
+    "verified": false
+  },
+  "Brasa Peruvian Kitchen, 31st St & 30th Ave, Astoria": {
+    "lat": 40.766993,
+    "lng": -73.921081,
+    "source": "google",
+    "name": "Brasa Peruvian Kitchen, 31st St & 30th Ave, Astoria",
+    "verified": false
+  },
+  "Brasa Peruvian Kitchen, Astoria": {
+    "lat": 40.766993,
+    "lng": -73.921081,
+    "source": "google",
+    "name": "Brasa Peruvian Kitchen, Astoria",
+    "verified": false
+  },
+  "Break Bar And Billiards, 32-04 Broadway, Astoria, NY 11106, USA": {
+    "lat": 40.761295,
+    "lng": -73.924525,
+    "source": "google",
+    "name": "Break Bar And Billiards, 32-04 Broadway, Astoria, NY 11106, USA",
+    "verified": false
+  },
+  "Break Bar, Astoria": {
+    "lat": 40.761295,
+    "lng": -73.924525,
+    "source": "google",
+    "name": "Break Bar, Astoria",
+    "verified": false
+  },
+  "BrickHouse Ceramic Art Center, 10-34 44th Dr, Long Island City, NY 11101": {
+    "lat": 40.748436,
+    "lng": -73.950499,
+    "source": "google",
+    "name": "BrickHouse Ceramic Art Center, 10-34 44th Dr, Long Island City, NY 11101",
+    "verified": false
+  },
+  "Broadway & 29th St, Astoria, NY 11106": {
+    "lat": 40.762736,
+    "lng": -73.926981,
+    "source": "google",
+    "name": "Broadway & 29th St, Astoria, NY 11106",
+    "verified": false
+  },
+  "Brooklyn Boulders Queensbridge, 23-10 41st Ave, Queens": {
+    "lat": 40.752757,
+    "lng": -73.940299,
+    "source": "google",
+    "name": "Brooklyn Boulders Queensbridge, 23-10 41st Ave, Queens",
+    "verified": false
+  },
+  "Brooklyn Studios LIC, 8-16 43rd Avenue, Long Island City, NY, 11101": {
+    "lat": 40.752528,
+    "lng": -73.949989,
+    "source": "google",
+    "name": "Brooklyn Studios LIC, 8-16 43rd Avenue, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "Broom Tree Theatre at Art House Astoria, 23-35 Broadway, Astoria, NY 11106, Astoria, NY, 11106": {
+    "lat": 40.764023,
+    "lng": -73.929207,
+    "source": "google",
+    "name": "Broom Tree Theatre at Art House Astoria, 23-35 Broadway, Astoria, NY 11106, Astoria, NY, 11106",
+    "verified": false
+  },
+  "CMA LIC, 49-15 Vernon Blvd., LIC, NY, 11101": {
+    "lat": 40.742896,
+    "lng": -73.953819,
+    "source": "google",
+    "name": "CMA LIC, 49-15 Vernon Blvd., LIC, NY, 11101",
+    "verified": false
+  },
+  "CODE Astoria, 20-30 Steinway St, Astoria, NY 11105": {
+    "lat": 40.775971,
+    "lng": -73.902713,
+    "source": "google",
+    "name": "CODE Astoria, 20-30 Steinway St, Astoria, NY 11105",
+    "verified": false
+  },
+  "CODE Astoria, 20-30 Steinway St, Astoria, NY 11105, USA": {
+    "lat": 40.775971,
+    "lng": -73.902713,
+    "source": "google",
+    "name": "CODE Astoria, 20-30 Steinway St, Astoria, NY 11105, USA",
+    "verified": false
+  },
+  "CODE Astoria, CODE Astoria - 20-30 Steinway St, Astoria": {
+    "lat": 40.775971,
+    "lng": -73.902713,
+    "source": "google",
+    "name": "CODE Astoria, CODE Astoria - 20-30 Steinway St, Astoria",
+    "verified": false
+  },
+  "Cafe Coco, 21-52 44th DR, Long Island City, Long Island City": {
+    "lat": 40.747571,
+    "lng": -73.945542,
+    "source": "google",
+    "name": "Cafe Coco, 21-52 44th DR, Long Island City, Long Island City",
+    "verified": false
+  },
+  "Cafe Triskell, Astoria": {
+    "lat": 40.755594,
+    "lng": -73.92805,
+    "source": "google",
+    "name": "Cafe Triskell, Astoria",
+    "verified": false
+  },
+  "Café Dahlia, Astoria": {
+    "lat": 40.75898,
+    "lng": -73.926187,
+    "source": "google",
+    "name": "Café Dahlia, Astoria",
+    "verified": false
+  },
+  "Cannavita Dispensary, 30-30 Steinway St, Queens, NY, 11103, United States": {
+    "lat": 40.763241,
+    "lng": -73.915895,
+    "source": "google",
+    "name": "Cannavita Dispensary, 30-30 Steinway St, Queens, NY, 11103, United States",
+    "verified": false
+  },
+  "Cannavita Dispensary, Astoria": {
+    "lat": 40.763238,
+    "lng": -73.915858,
+    "source": "google",
+    "name": "Cannavita Dispensary, Astoria",
+    "verified": false
+  },
+  "Cannavita, Astoria": {
+    "lat": 40.763238,
+    "lng": -73.915858,
+    "source": "google",
+    "name": "Cannavita, Astoria",
+    "verified": false
+  },
+  "Cathedral of Saint Markella, 22-68 26th Street, Astoria": {
+    "lat": 40.77694,
+    "lng": -73.915601,
+    "source": "google",
+    "name": "Cathedral of Saint Markella, 22-68 26th Street, Astoria",
+    "verified": false
+  },
+  "Cathedral of Saint Markella, Astoria": {
+    "lat": 40.776933,
+    "lng": -73.915586,
+    "source": "google",
+    "name": "Cathedral of Saint Markella, Astoria",
+    "verified": false
+  },
+  "Centro Español de Queens , 41-01 Broadway": {
+    "lat": 40.758754,
+    "lng": -73.917841,
+    "source": "google",
+    "name": "Centro Español de Queens , 41-01 Broadway",
+    "verified": false
+  },
+  "Centro Español de Queens, 41-01 Broadway": {
+    "lat": 40.758754,
+    "lng": -73.917841,
+    "source": "google",
+    "name": "Centro Español de Queens, 41-01 Broadway",
+    "verified": false
+  },
+  "Chano's Cantina, Astoria": {
+    "lat": 40.756725,
+    "lng": -73.929535,
+    "source": "google",
+    "name": "Chano's Cantina, Astoria",
+    "verified": false
+  },
+  "Charlie's Bar, 29-14 23rd Avenue, Astoria": {
+    "lat": 40.774625,
+    "lng": -73.913574,
+    "source": "google",
+    "name": "Charlie's Bar, 29-14 23rd Avenue, Astoria",
+    "verified": false
+  },
+  "Charlie's Bar, Astoria": {
+    "lat": 40.774625,
+    "lng": -73.913574,
+    "source": "google",
+    "name": "Charlie's Bar, Astoria",
+    "verified": false
+  },
+  "Charybdis Playground War Memorial, Astoria": {
+    "lat": 40.779863,
+    "lng": -73.922441,
+    "source": "google",
+    "name": "Charybdis Playground War Memorial, Astoria",
+    "verified": false
+  },
+  "Charybdis Playground, Shore Blvd, Astoria, NY 11102, USA": {
+    "lat": 40.779863,
+    "lng": -73.922441,
+    "source": "google",
+    "name": "Charybdis Playground, Shore Blvd, Astoria, NY 11102, USA",
+    "verified": false
+  },
+  "Chateau Le Woof, Astoria": {
+    "lat": 40.769032,
+    "lng": -73.935646,
+    "source": "google",
+    "name": "Chateau Le Woof, Astoria",
+    "verified": false
+  },
+  "Chateau le Woof, 31-01 Vernon Blvd, Astoria": {
+    "lat": 40.76912,
+    "lng": -73.935204,
+    "source": "google",
+    "name": "Chateau le Woof, 31-01 Vernon Blvd, Astoria",
+    "verified": false
+  },
+  "Chateau le Woof, Astoria": {
+    "lat": 40.769032,
+    "lng": -73.935646,
+    "source": "google",
+    "name": "Chateau le Woof, Astoria",
+    "verified": false
+  },
+  "Children's Museum Of Manhattan, 212 W 83rd St, New York, NY 10024, USA": {
+    "lat": null,
+    "tried": "2026-09-01"
+  },
+  "Chocolate Factory Theater, Long Island City": {
+    "lat": 40.755172,
+    "lng": -73.937245,
+    "source": "google",
+    "name": "Chocolate Factory Theater, Long Island City",
+    "verified": false
+  },
+  "Chocolate House, Astoria": {
+    "lat": 40.765946,
+    "lng": -73.913657,
+    "source": "google",
+    "name": "Chocolate House, Astoria",
+    "verified": false
+  },
+  "Church of the Redeemer, 30-14 Crescent St, Long Island City, NY 11102, USA": {
+    "lat": 40.768329,
+    "lng": -73.925708,
+    "source": "google",
+    "name": "Church of the Redeemer, 30-14 Crescent St, Long Island City, NY 11102, USA",
+    "verified": false
+  },
+  "Church of the Redeemer, 30-14 Crescent St., Astoria, NY, 11102, United States": {
+    "lat": 40.768329,
+    "lng": -73.925708,
+    "source": "google",
+    "name": "Church of the Redeemer, 30-14 Crescent St., Astoria, NY, 11102, United States",
+    "verified": false
+  },
+  "Church of the Redeemer, Astoria": {
+    "lat": 40.768072,
+    "lng": -73.92573,
+    "source": "google",
+    "name": "Church of the Redeemer, Astoria",
+    "verified": false
+  },
+  "Château le Woof, 3101 Vernon Blvd, Astoria, NY, 11106, United States": {
+    "lat": 40.76912,
+    "lng": -73.935204,
+    "source": "google",
+    "name": "Château le Woof, 3101 Vernon Blvd, Astoria, NY, 11106, United States",
+    "verified": false
+  },
+  "Château le Woof, Astoria": {
+    "lat": 40.769032,
+    "lng": -73.935646,
+    "source": "google",
+    "name": "Château le Woof, Astoria",
+    "verified": false
+  },
+  "Citrico, Astoria": {
+    "lat": 40.757897,
+    "lng": -73.923359,
+    "source": "google",
+    "name": "Citrico, Astoria",
+    "verified": false
+  },
+  "CityPickle Long Island City, 9-03 44th Road, Long Island City": {
+    "lat": 40.750119,
+    "lng": -73.951228,
+    "source": "google",
+    "name": "CityPickle Long Island City, 9-03 44th Road, Long Island City",
+    "verified": false
+  },
+  "Code Astoria, 20-30 Steinway St, Astoria, NY 11105, USA": {
+    "lat": 40.775971,
+    "lng": -73.902713,
+    "source": "google",
+    "name": "Code Astoria, 20-30 Steinway St, Astoria, NY 11105, USA",
+    "verified": false
+  },
+  "Code Astoria, 20-30 Steinway St,, Astoria, NY, 11105, United States": {
+    "lat": 40.775971,
+    "lng": -73.902713,
+    "source": "google",
+    "name": "Code Astoria, 20-30 Steinway St,, Astoria, NY, 11105, United States",
+    "verified": false
+  },
+  "Code Astoria, 20-30 Steinway Street, Astoria, NY 11105, 20-30 Steinway Street, Astoria, NY, 11105, United States": {
+    "lat": 40.775971,
+    "lng": -73.902713,
+    "source": "google",
+    "name": "Code Astoria, 20-30 Steinway Street, Astoria, NY 11105, 20-30 Steinway Street, Astoria, NY, 11105, United States",
+    "verified": false
+  },
+  "Coffee Lab, 31st Ave Open Street, Astoria": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "Coffee Lab, 31st Ave Open Street, Astoria",
+    "verified": false
+  },
+  "Coffeelato NYC, 38th St & 23rd Ave, Astoria": {
+    "lat": 40.770644,
+    "lng": -73.909119,
+    "source": "google",
+    "name": "Coffeelato NYC, 38th St & 23rd Ave, Astoria",
+    "verified": false
+  },
+  "Coffeelato, 23-24 Steinway St (btwn 23rd Ave and 23rd Rd), Astoria": {
+    "lat": 40.770644,
+    "lng": -73.909119,
+    "source": "google",
+    "name": "Coffeelato, 23-24 Steinway St (btwn 23rd Ave and 23rd Rd), Astoria",
+    "verified": false
+  },
+  "Coffeelato, Astoria": {
+    "lat": 40.770644,
+    "lng": -73.909119,
+    "source": "google",
+    "name": "Coffeelato, Astoria",
+    "verified": false
+  },
+  "Coffeelato, Steinway Street, Astoria": {
+    "lat": 40.770644,
+    "lng": -73.909119,
+    "source": "google",
+    "name": "Coffeelato, Steinway Street, Astoria",
+    "verified": false
+  },
+  "Connected Chef Community Fresh Market, Astoria": {
+    "lat": 40.749224,
+    "lng": -73.904463,
+    "source": "google",
+    "name": "Connected Chef Community Fresh Market, Astoria",
+    "verified": false
+  },
+  "Connected Chef, Astoria": {
+    "lat": 40.749224,
+    "lng": -73.904463,
+    "source": "google",
+    "name": "Connected Chef, Astoria",
+    "verified": false
+  },
+  "Corner House, Astoria": {
+    "lat": 40.773739,
+    "lng": -73.919644,
+    "source": "google",
+    "name": "Corner House, Astoria",
+    "verified": false
+  },
+  "Court 16 LIC, 13-06 QUEENS PLAZA SOUTH, LONG ISLAND CITY, Long Island City, NY, 11101": {
+    "lat": 40.752209,
+    "lng": -73.944869,
+    "source": "google",
+    "name": "Court 16 LIC, 13-06 QUEENS PLAZA SOUTH, LONG ISLAND CITY, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "Court Square Theater, 44-02 23rd Street, Long Island City, New York, 11101": {
+    "lat": 40.749095,
+    "lng": -73.944709,
+    "source": "google",
+    "name": "Court Square Theater, 44-02 23rd Street, Long Island City, New York, 11101",
+    "verified": false
+  },
+  "Court Square Theater, Long Island City": {
+    "lat": 40.74877,
+    "lng": -73.944818,
+    "source": "google",
+    "name": "Court Square Theater, Long Island City",
+    "verified": false
+  },
+  "Court Square Theater, NY Deaf Theatre, 44-02 23rd St, Queens": {
+    "lat": 40.749095,
+    "lng": -73.944709,
+    "source": "google",
+    "name": "Court Square Theater, NY Deaf Theatre, 44-02 23rd St, Queens",
+    "verified": false
+  },
+  "Cucala Dance Company, 47-10 32nd Place, 2nd Floor, Long Island City, NY, 11101": {
+    "lat": 40.742597,
+    "lng": -73.933287,
+    "source": "google",
+    "name": "Cucala Dance Company, 47-10 32nd Place, 2nd Floor, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "Culture Lab LIC (L Stage), Long Island City": {
+    "lat": 40.747493,
+    "lng": -73.95447,
+    "source": "google",
+    "name": "Culture Lab LIC (L Stage), Long Island City",
+    "verified": false
+  },
+  "Culture Lab LIC - The Lot, Long Island City": {
+    "lat": 40.747493,
+    "lng": -73.95447,
+    "source": "google",
+    "name": "Culture Lab LIC - The Lot, Long Island City",
+    "verified": false
+  },
+  "Culture Lab LIC, 5-25 46th Ave, Long Island City": {
+    "lat": 40.747456,
+    "lng": -73.954172,
+    "source": "google",
+    "name": "Culture Lab LIC, 5-25 46th Ave, Long Island City",
+    "verified": false
+  },
+  "Culture Lab LIC, 5-25 46th Ave, Long Island City, NY 11101, USA": {
+    "lat": 40.747456,
+    "lng": -73.954172,
+    "source": "google",
+    "name": "Culture Lab LIC, 5-25 46th Ave, Long Island City, NY 11101, USA",
+    "verified": false
+  },
+  "Culture Lab LIC, 5-25 46th Avenue, Long Island City": {
+    "lat": 40.747005,
+    "lng": -73.954385,
+    "source": "google",
+    "name": "Culture Lab LIC, 5-25 46th Avenue, Long Island City",
+    "verified": false
+  },
+  "Culture Lab LIC, 5-25 46th Avenue, Long Island City, New York": {
+    "lat": 40.747005,
+    "lng": -73.954385,
+    "source": "google",
+    "name": "Culture Lab LIC, 5-25 46th Avenue, Long Island City, New York",
+    "verified": false
+  },
+  "Culture Lab LIC, Long Island City": {
+    "lat": 40.747493,
+    "lng": -73.95447,
+    "source": "google",
+    "name": "Culture Lab LIC, Long Island City",
+    "verified": false
+  },
+  "Culture Lab, 5-25 46th Ave, Long Island City": {
+    "lat": 40.747456,
+    "lng": -73.954172,
+    "source": "google",
+    "name": "Culture Lab, 5-25 46th Ave, Long Island City",
+    "verified": false
+  },
+  "Culture Lab, Long Island City": {
+    "lat": 40.747493,
+    "lng": -73.95447,
+    "source": "google",
+    "name": "Culture Lab, Long Island City",
+    "verified": false
+  },
+  "DIWINE BAR, 41-15 31st Avenue": {
+    "lat": 40.760816,
+    "lng": -73.915638,
+    "source": "google",
+    "name": "DIWINE BAR, 41-15 31st Avenue",
+    "verified": false
+  },
+  "DK PubLIC, 38-40 29th Street, Long Island City, New York, 11101": {
+    "lat": 40.753714,
+    "lng": -73.934544,
+    "source": "google",
+    "name": "DK PubLIC, 38-40 29th Street, Long Island City, New York, 11101",
+    "verified": false
+  },
+  "DK PubLIC, 3840 29th Street, Long Island City": {
+    "lat": 40.753714,
+    "lng": -73.934544,
+    "source": "google",
+    "name": "DK PubLIC, 3840 29th Street, Long Island City",
+    "verified": false
+  },
+  "DK PubLIC, 3840 29th Street, Long Island City, NY 11101, Long Island City": {
+    "lat": 40.753714,
+    "lng": -73.934544,
+    "source": "google",
+    "name": "DK PubLIC, 3840 29th Street, Long Island City, NY 11101, Long Island City",
+    "verified": false
+  },
+  "DK PubLIC, Long Island City": {
+    "lat": 40.753679,
+    "lng": -73.934492,
+    "source": "google",
+    "name": "DK PubLIC, Long Island City",
+    "verified": false
+  },
+  "DK Public Restaurant & Bar, 3840 29th St, Long Island City": {
+    "lat": 40.753714,
+    "lng": -73.934544,
+    "source": "google",
+    "name": "DK Public Restaurant & Bar, 3840 29th St, Long Island City",
+    "verified": false
+  },
+  "DK Public Restaurant & Bar, 3840 29th Street, Long Island City": {
+    "lat": 40.753714,
+    "lng": -73.934544,
+    "source": "google",
+    "name": "DK Public Restaurant & Bar, 3840 29th Street, Long Island City",
+    "verified": false
+  },
+  "DK Public Restaurant Bar, 3840 29th Street, Long Island City": {
+    "lat": 40.753714,
+    "lng": -73.934544,
+    "source": "google",
+    "name": "DK Public Restaurant Bar, 3840 29th Street, Long Island City",
+    "verified": false
+  },
+  "DK Public, 38-40 29th Street, Long Island City NY 11101, Long Island City": {
+    "lat": 40.753714,
+    "lng": -73.934544,
+    "source": "google",
+    "name": "DK Public, 38-40 29th Street, Long Island City NY 11101, Long Island City",
+    "verified": false
+  },
+  "DK Public, 3840 29th Street, Long Island City": {
+    "lat": 40.753714,
+    "lng": -73.934544,
+    "source": "google",
+    "name": "DK Public, 3840 29th Street, Long Island City",
+    "verified": false
+  },
+  "DKPubLIC, 38-40 29th St, Astoria": {
+    "lat": 40.753714,
+    "lng": -73.934544,
+    "source": "google",
+    "name": "DKPubLIC, 38-40 29th St, Astoria",
+    "verified": false
+  },
+  "DKPubLIC, 38-40 29th Street, Long Island City": {
+    "lat": 40.753714,
+    "lng": -73.934544,
+    "source": "google",
+    "name": "DKPubLIC, 38-40 29th Street, Long Island City",
+    "verified": false
+  },
+  "DOMINIES, 34-07 30th Avenue": {
+    "lat": 40.765793,
+    "lng": -73.91855,
+    "source": "google",
+    "name": "DOMINIES, 34-07 30th Avenue",
+    "verified": false
+  },
+  "Daly's Pub, 31-86 31st St, Astoria": {
+    "lat": 40.762408,
+    "lng": -73.925437,
+    "source": "google",
+    "name": "Daly's Pub, 31-86 31st St, Astoria",
+    "verified": false
+  },
+  "Daly's Pub, 31-86 31st St, Astoria, NY 11106, Astoria": {
+    "lat": 40.762408,
+    "lng": -73.925437,
+    "source": "google",
+    "name": "Daly's Pub, 31-86 31st St, Astoria, NY 11106, Astoria",
+    "verified": false
+  },
+  "Daly's Pub, 31-86 31st St, Astoria, NY, Astoria": {
+    "lat": 40.762408,
+    "lng": -73.925437,
+    "source": "google",
+    "name": "Daly's Pub, 31-86 31st St, Astoria, NY, Astoria",
+    "verified": false
+  },
+  "Daly's Pub, Astoria": {
+    "lat": 40.762362,
+    "lng": -73.925338,
+    "source": "google",
+    "name": "Daly's Pub, Astoria",
+    "verified": false
+  },
+  "DiWine sister wine shop, Astoria": {
+    "lat": 40.760816,
+    "lng": -73.915638,
+    "source": "google",
+    "name": "DiWine sister wine shop, Astoria",
+    "verified": false
+  },
+  "DiWine, 41-15 31st Ave": {
+    "lat": 40.760816,
+    "lng": -73.915638,
+    "source": "google",
+    "name": "DiWine, 41-15 31st Ave",
+    "verified": false
+  },
+  "Diamond Dogs, 34-04 31st Avenue, Astoria, NY 11106, USA": {
+    "lat": 40.762965,
+    "lng": -73.921045,
+    "source": "google",
+    "name": "Diamond Dogs, 34-04 31st Avenue, Astoria, NY 11106, USA",
+    "verified": false
+  },
+  "Diamond Dogs, Astoria": {
+    "lat": 40.762997,
+    "lng": -73.921017,
+    "source": "google",
+    "name": "Diamond Dogs, Astoria",
+    "verified": false
+  },
+  "Ditmars Area, Ditmars Blvd / Astoria Park area, Astoria": {
+    "lat": 40.778536,
+    "lng": -73.922834,
+    "source": "google",
+    "name": "Ditmars Area, Ditmars Blvd / Astoria Park area, Astoria",
+    "verified": false
+  },
+  "Ditmars Blvd & 33rd St, Astoria": {
+    "lat": 40.775376,
+    "lng": -73.909622,
+    "source": "google",
+    "name": "Ditmars Blvd & 33rd St, Astoria",
+    "verified": false
+  },
+  "Ditmars Blvd & 33rd St, Astoria, NY 11105": {
+    "lat": 40.775376,
+    "lng": -73.909622,
+    "source": "google",
+    "name": "Ditmars Blvd & 33rd St, Astoria, NY 11105",
+    "verified": false
+  },
+  "Ditmars Blvd & 36th St, Astoria, NY 11105": {
+    "lat": 40.774372,
+    "lng": -73.908202,
+    "source": "google",
+    "name": "Ditmars Blvd & 36th St, Astoria, NY 11105",
+    "verified": false
+  },
+  "Ditmars Blvd (b/w 33rd St & 35th St), Astoria": {
+    "lat": null,
+    "tried": "2026-10-24"
+  },
+  "Ditmars Blvd (b/w 35th St & 36th St), Astoria": {
+    "lat": null,
+    "tried": "2026-10-24"
+  },
+  "Ditmars Blvd (b/w 36th St & 37th St), Astoria": {
+    "lat": null,
+    "tried": "2026-10-24"
+  },
+  "Ditmars Blvd (between 31st & 37th St), Ditmars Blvd, Astoria, Queens": {
+    "lat": null,
+    "tried": "2026-10-20"
+  },
+  "Ditmars Blvd (between 31st & 37th), Ditmars Blvd, Astoria": {
+    "lat": null,
+    "tried": "2026-10-11"
+  },
+  "Ditmars Blvd (between 31st - 37th St), Astoria": {
+    "lat": null,
+    "tried": "2026-10-23"
+  },
+  "Ditmars Blvd (between 31st - 37th), Ditmars Blvd, Astoria": {
+    "lat": null,
+    "tried": "2026-10-16"
+  },
+  "Ditmars Blvd (between 31st-37th), Ditmars Blvd, Astoria": {
+    "lat": null,
+    "tried": "2026-10-13"
+  },
+  "Ditmars Blvd (between 35th & 37th St), Ditmars Blvd, Astoria": {
+    "lat": null,
+    "tried": "2026-10-21"
+  },
+  "Ditmars Blvd (between 35th & 37th St), Ditmars Blvd, Astoria, Queens": {
+    "lat": null,
+    "tried": "2026-10-22"
+  },
+  "Ditmars Blvd Block Party, Ditmars Blvd (between 31st & 37th St), Astoria, Queens": {
+    "lat": null,
+    "tried": "2026-10-13"
+  },
+  "Ditmars Blvd between 33rd & 35th St, Ditmars Blvd between 33rd St & 35th St, Astoria": {
+    "lat": 40.774924,
+    "lng": -73.908621,
+    "source": "google",
+    "name": "Ditmars Blvd between 33rd & 35th St, Ditmars Blvd between 33rd St & 35th St, Astoria",
+    "verified": false
+  },
+  "Ditmars Blvd, Astoria": {
+    "lat": null,
+    "tried": "2026-10-20"
+  },
+  "Ditmars Blvd, Ditmars Blvd (between 31st - 37th), Astoria": {
+    "lat": null,
+    "tried": "2026-10-23"
+  },
+  "Ditmars Blvd, Ditmars Blvd, Astoria": {
+    "lat": null,
+    "tried": "2026-11-30"
+  },
+  "Ditmars Blvd. (31st to 37th St), starting at Ditmars-Steinway Park, Ditmars Blvd between 31st & 37th St, Astoria, Queens": {
+    "lat": null,
+    "tried": "2026-10-24"
+  },
+  "Ditmars Boulevard, Ditmars Blvd, Astoria": {
+    "lat": null,
+    "tried": "2026-10-24"
+  },
+  "Ditmars Playground, Ditmars Blvd & Steinway St, Astoria, NY 11105": {
+    "lat": 40.771588,
+    "lng": -73.907094,
+    "source": "google",
+    "name": "Ditmars Playground, Ditmars Blvd & Steinway St, Astoria, NY 11105",
+    "verified": false
+  },
+  "Ditmars area (start location given to ticket holders the week of event), Astoria": {
+    "lat": null,
+    "tried": "2026-10-04"
+  },
+  "Ditmars, Astoria": {
+    "lat": 40.775012,
+    "lng": -73.91211,
+    "source": "google",
+    "name": "Ditmars, Astoria",
+    "verified": false
+  },
+  "Ditmars-Steinway Park Basketball Courts to Rivercrest, North on Steinway, West on Ditmars, to Rivercrest Block, Astoria": {
+    "lat": 40.775181,
+    "lng": -73.909,
+    "source": "google",
+    "name": "Ditmars-Steinway Park Basketball Courts to Rivercrest, North on Steinway, West on Ditmars, to Rivercrest Block, Astoria",
+    "verified": false
+  },
+  "Ditmars-Steinway Park Basketball Courts, Astoria": {
+    "lat": null,
+    "tried": "2026-10-21"
+  },
+  "Ditmars-Steinway Park basketball courts (parade start) to Rivercrest, Ditmars Blvd between 31st & 37th, Astoria": {
+    "lat": null,
+    "tried": "2026-10-23"
+  },
+  "Ditmars-Steinway Park, Astoria": {
+    "lat": null,
+    "tried": "2026-10-24"
+  },
+  "Ditty, Astoria": {
+    "lat": 40.774833,
+    "lng": -73.908628,
+    "source": "google",
+    "name": "Ditty, Astoria",
+    "verified": false
+  },
+  "Dkpublic, 38-40 29th Street,New York, NY, Long Island City": {
+    "lat": 40.753714,
+    "lng": -73.934544,
+    "source": "google",
+    "name": "Dkpublic, 38-40 29th Street,New York, NY, Long Island City",
+    "verified": false
+  },
+  "Dkpublic, 38-40 29th Street,New York, New York, Long Island City": {
+    "lat": 40.753714,
+    "lng": -73.934544,
+    "source": "google",
+    "name": "Dkpublic, 38-40 29th Street,New York, New York, Long Island City",
+    "verified": false
+  },
+  "Dkpublic, 38-40 29th Street,New York,NY,United States, Long Island City": {
+    "lat": 40.753714,
+    "lng": -73.934544,
+    "source": "google",
+    "name": "Dkpublic, 38-40 29th Street,New York,NY,United States, Long Island City",
+    "verified": false
+  },
+  "Dominie's, 34-07 30th Ave": {
+    "lat": 40.765793,
+    "lng": -73.91855,
+    "source": "google",
+    "name": "Dominie's, 34-07 30th Ave",
+    "verified": false
+  },
+  "Doyle's Corner": {
+    "lat": 40.758001,
+    "lng": -73.917356,
+    "source": "google",
+    "name": "Doyle's Corner",
+    "verified": false
+  },
+  "Dutch Kills Playground": {
+    "lat": 40.75757,
+    "lng": -73.933076,
+    "source": "google",
+    "name": "Dutch Kills Playground",
+    "verified": false
+  },
+  "Dutch Kills Playground, 36th Ave. & Crescent St., Astoria, 11106": {
+    "lat": 40.75757,
+    "lng": -73.933076,
+    "source": "google",
+    "name": "Dutch Kills Playground, 36th Ave. & Crescent St., Astoria, 11106",
+    "verified": false
+  },
+  "East End Studios, 48-37 48th Street, Woodside, NY, 11377": {
+    "lat": 40.738368,
+    "lng": -73.91748,
+    "source": "google",
+    "name": "East End Studios, 48-37 48th Street, Woodside, NY, 11377",
+    "verified": false
+  },
+  "Ebb & Bloom Cafe, 35-01 36th Ave, Astoria": {
+    "lat": 40.755081,
+    "lng": -73.926128,
+    "source": "google",
+    "name": "Ebb & Bloom Cafe, 35-01 36th Ave, Astoria",
+    "verified": false
+  },
+  "Ebb & Bloom Café, 35-01 36th Avenue, Astoria": {
+    "lat": 40.755081,
+    "lng": -73.926128,
+    "source": "google",
+    "name": "Ebb & Bloom Café, 35-01 36th Avenue, Astoria",
+    "verified": false
+  },
+  "El Búho Mezcal (and participating locations: Mayahuel, de Mole, Ay Guey), Astoria": {
+    "lat": 40.762692,
+    "lng": -73.912846,
+    "source": "google",
+    "name": "El Búho Mezcal (and participating locations: Mayahuel, de Mole, Ay Guey), Astoria",
+    "verified": false
+  },
+  "Entrance - Center Boulevard and Borden Avenue (in Hunter's Point South Park)": {
+    "lat": 40.742294,
+    "lng": -73.960683,
+    "source": "google",
+    "name": "Entrance - Center Boulevard and Borden Avenue (in Hunter's Point South Park)",
+    "verified": false
+  },
+  "Entrance - Vernon Boulevard and 41st Avenue (in Queensbridge Park)": {
+    "lat": 40.756667,
+    "lng": -73.948611,
+    "source": "google",
+    "name": "Entrance - Vernon Boulevard and 41st Avenue (in Queensbridge Park)",
+    "verified": false
+  },
+  "Entrance - Vernon Boulevard and Broadway (in Socrates Sculpture Park)": {
+    "lat": 40.768809,
+    "lng": -73.93651,
+    "source": "google",
+    "name": "Entrance - Vernon Boulevard and Broadway (in Socrates Sculpture Park)",
+    "verified": false
+  },
+  "Fat Cat Fab Lab, 224 W 4th St, New York": {
+    "lat": null,
+    "tried": "2026-10-03"
+  },
+  "Fifth Hammer Brewing Co., Long Island City": {
+    "lat": 40.746501,
+    "lng": -73.95154,
+    "source": "google",
+    "name": "Fifth Hammer Brewing Co., Long Island City",
+    "verified": false
+  },
+  "Fifth Hammer Brewing Company, 10-28 46th Ave, Long Island City, NY 11101": {
+    "lat": 40.746501,
+    "lng": -73.95154,
+    "source": "google",
+    "name": "Fifth Hammer Brewing Company, 10-28 46th Ave, Long Island City, NY 11101",
+    "verified": false
+  },
+  "Fifth Hammer Brewing co., 10-28 46th Ave., Long Island City, New York, 11101": {
+    "lat": 40.746501,
+    "lng": -73.95154,
+    "source": "google",
+    "name": "Fifth Hammer Brewing co., 10-28 46th Ave., Long Island City, New York, 11101",
+    "verified": false
+  },
+  "Fifth Hammer Brewing, 10-28 46th Ave": {
+    "lat": 40.746435,
+    "lng": -73.951562,
+    "source": "google",
+    "name": "Fifth Hammer Brewing, 10-28 46th Ave",
+    "verified": false
+  },
+  "Fifth Hammer Brewing, 10-28 46th Avenue": {
+    "lat": 40.746435,
+    "lng": -73.951562,
+    "source": "google",
+    "name": "Fifth Hammer Brewing, 10-28 46th Avenue",
+    "verified": false
+  },
+  "Fit Club NY, Astoria": {
+    "lat": 40.767401,
+    "lng": -73.92946,
+    "source": "google",
+    "name": "Fit Club NY, Astoria",
+    "verified": false
+  },
+  "Flux IV, 56-21 2nd St, Long Island City": {
+    "lat": 40.738709,
+    "lng": -73.960528,
+    "source": "google",
+    "name": "Flux IV, 56-21 2nd St, Long Island City",
+    "verified": false
+  },
+  "Flux IV, 56-21 2nd St, Long Island City, NY 11101": {
+    "lat": 40.738709,
+    "lng": -73.960528,
+    "source": "google",
+    "name": "Flux IV, 56-21 2nd St, Long Island City, NY 11101",
+    "verified": false
+  },
+  "Flying Fox Tavern, Ridgewood": {
+    "lat": null,
+    "tried": "2026-10-11"
+  },
+  "Focal Point Beer Co": {
+    "lat": 40.750238,
+    "lng": -73.948444,
+    "source": "google",
+    "name": "Focal Point Beer Co",
+    "verified": false
+  },
+  "Focal Point Beer Co, 43-50 12th Street": {
+    "lat": 40.750153,
+    "lng": -73.948353,
+    "source": "google",
+    "name": "Focal Point Beer Co, 43-50 12th Street",
+    "verified": false
+  },
+  "Focal Point Beer Co, Astoria": {
+    "lat": 40.750238,
+    "lng": -73.948444,
+    "source": "google",
+    "name": "Focal Point Beer Co, Astoria",
+    "verified": false
+  },
+  "Focal Point Brewery, Astoria": {
+    "lat": 40.750238,
+    "lng": -73.948444,
+    "source": "google",
+    "name": "Focal Point Brewery, Astoria",
+    "verified": false
+  },
+  "Focal Point, Astoria": {
+    "lat": 40.750238,
+    "lng": -73.948444,
+    "source": "google",
+    "name": "Focal Point, Astoria",
+    "verified": false
+  },
+  "Focal Point, Long Island City": {
+    "lat": 40.750238,
+    "lng": -73.948444,
+    "source": "google",
+    "name": "Focal Point, Long Island City",
+    "verified": false
+  },
+  "Foodcellar Market Court Square, 43-18 Crescent Street, Long Island City, New York, 11101": {
+    "lat": 40.753642,
+    "lng": -73.937612,
+    "source": "google",
+    "name": "Foodcellar Market Court Square, 43-18 Crescent Street, Long Island City, New York, 11101",
+    "verified": false
+  },
+  "Fresco's Cantina, Astoria": {
+    "lat": 40.768424,
+    "lng": -73.932959,
+    "source": "google",
+    "name": "Fresco's Cantina, Astoria",
+    "verified": false
+  },
+  "Fresco's Grand Cantina, 12-14 31st Ave, Astoria, NY 11102": {
+    "lat": 40.768389,
+    "lng": -73.933028,
+    "source": "google",
+    "name": "Fresco's Grand Cantina, 12-14 31st Ave, Astoria, NY 11102",
+    "verified": false
+  },
+  "GAF Astoria, Astoria": {
+    "lat": 40.760798,
+    "lng": -73.908876,
+    "source": "google",
+    "name": "GAF Astoria, Astoria",
+    "verified": false
+  },
+  "GROVE34, Astoria": {
+    "lat": 40.761065,
+    "lng": -73.922549,
+    "source": "google",
+    "name": "GROVE34, Astoria",
+    "verified": false
+  },
+  "Gaia Masala & Burger, 33-11 Broadway, Astoria": {
+    "lat": 40.761183,
+    "lng": -73.923235,
+    "source": "google",
+    "name": "Gaia Masala & Burger, 33-11 Broadway, Astoria",
+    "verified": false
+  },
+  "Gamestoria": {
+    "lat": 40.758213,
+    "lng": -73.916831,
+    "source": "google",
+    "name": "Gamestoria",
+    "verified": false
+  },
+  "Gaming City USA, Astoria": {
+    "lat": 40.756281,
+    "lng": -73.930266,
+    "source": "google",
+    "name": "Gaming City USA, Astoria",
+    "verified": false
+  },
+  "Gantry Kids & Teens, 10-19 46th Rd, Long Island City, NY, 11101": {
+    "lat": 40.746165,
+    "lng": -73.952065,
+    "source": "google",
+    "name": "Gantry Kids & Teens, 10-19 46th Rd, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "Gantry Kids & Teens, 10-19 47th Road, Long Island City, NY, 11101": {
+    "lat": 40.744806,
+    "lng": -73.952585,
+    "source": "google",
+    "name": "Gantry Kids & Teens, 10-19 47th Road, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "Gantry Kids, 10-19 46th Road, Long Island City": {
+    "lat": 40.746165,
+    "lng": -73.952065,
+    "source": "google",
+    "name": "Gantry Kids, 10-19 46th Road, Long Island City",
+    "verified": false
+  },
+  "Gantry Park, Long Island City, Borden Ave. & Center Blvd., Gantry Plaza State Park, Long Island City, New York, 11101": {
+    "lat": 40.762333,
+    "lng": -73.927104,
+    "source": "google",
+    "name": "Gantry Park, Long Island City, Borden Ave. & Center Blvd., Gantry Plaza State Park, Long Island City, New York, 11101",
+    "verified": false
+  },
+  "Gantry Plaza State Park, 4-44 47th Rd, Queens, NY 11101, Queens": {
+    "lat": 40.74648,
+    "lng": -73.958208,
+    "source": "google",
+    "name": "Gantry Plaza State Park, 4-44 47th Rd, Queens, NY 11101, Queens",
+    "verified": false
+  },
+  "Gantry Plaza State Park, 4-44 47th Road, Queens, NY 11101, Queens": {
+    "lat": 40.74648,
+    "lng": -73.958208,
+    "source": "google",
+    "name": "Gantry Plaza State Park, 4-44 47th Road, Queens, NY 11101, Queens",
+    "verified": false
+  },
+  "Gotham Pickleball, 5-25 46th Ave, New York, New York 11101, 11101": {
+    "lat": 40.747456,
+    "lng": -73.954172,
+    "source": "google",
+    "name": "Gotham Pickleball, 5-25 46th Ave, New York, New York 11101, 11101",
+    "verified": false
+  },
+  "Great Lawn (in Astoria Park)": {
+    "lat": 40.778536,
+    "lng": -73.922834,
+    "source": "google",
+    "name": "Great Lawn (in Astoria Park)",
+    "verified": false
+  },
+  "Greats of Craft LIC Warehouse, 10-15 43rd Ave, Long Island City, NY, 11101": {
+    "lat": 40.752139,
+    "lng": -73.948072,
+    "source": "google",
+    "name": "Greats of Craft LIC Warehouse, 10-15 43rd Ave, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "Greats of Craft LIC, 10-15 43rd Ave, Long iSland City, NY, 11101": {
+    "lat": 40.752139,
+    "lng": -73.948072,
+    "source": "google",
+    "name": "Greats of Craft LIC, 10-15 43rd Ave, Long iSland City, NY, 11101",
+    "verified": false
+  },
+  "Greats of Craft – LIC Warehouse, 10-15 43rd Ave, Long Island City": {
+    "lat": 40.752139,
+    "lng": -73.948072,
+    "source": "google",
+    "name": "Greats of Craft – LIC Warehouse, 10-15 43rd Ave, Long Island City",
+    "verified": false
+  },
+  "Greats of Craft – Warehouse Location, Astoria": {
+    "lat": 40.752139,
+    "lng": -73.948072,
+    "source": "google",
+    "name": "Greats of Craft – Warehouse Location, Astoria",
+    "verified": false
+  },
+  "Greats of Craft, 47-20 Center Blvd, Long Island City, New York, 11109": {
+    "lat": 40.745835,
+    "lng": -73.957179,
+    "source": "google",
+    "name": "Greats of Craft, 47-20 Center Blvd, Long Island City, New York, 11109",
+    "verified": false
+  },
+  "Greats of Craft, Long Island City": {
+    "lat": 40.752139,
+    "lng": -73.948072,
+    "source": "google",
+    "name": "Greats of Craft, Long Island City",
+    "verified": false
+  },
+  "Greats of Craft: LIC Warehouse, 10-15 43rd Avenue, Long Island City, NY, 11101": {
+    "lat": 40.752139,
+    "lng": -73.948072,
+    "source": "google",
+    "name": "Greats of Craft: LIC Warehouse, 10-15 43rd Avenue, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "Greats of Crafts, Long Island City": {
+    "lat": 40.752139,
+    "lng": -73.948072,
+    "source": "google",
+    "name": "Greats of Crafts, Long Island City",
+    "verified": false
+  },
+  "Greek Cultural Center, 26-80 30th Street, Near corner of 30th St & Newtown Ave, Astoria, NY 11102, Astoria": {
+    "lat": 40.768804,
+    "lng": -73.921126,
+    "source": "google",
+    "name": "Greek Cultural Center, 26-80 30th Street, Near corner of 30th St & Newtown Ave, Astoria, NY 11102, Astoria",
+    "verified": false
+  },
+  "Greeley Plaza, Broadway between 32nd and 34th Streets, New York": {
+    "lat": 40.750956,
+    "lng": -73.939949,
+    "source": "google",
+    "name": "Greeley Plaza, Broadway between 32nd and 34th Streets, New York",
+    "verified": false
+  },
+  "Greeley Square Plaza, Broadway between 32nd and 34th Streets, New York": {
+    "lat": null,
+    "tried": "2026-09-16"
+  },
+  "Greeley Square, Broadway & 6th Ave between W 32nd and W 33rd Streets, New York": {
+    "lat": null,
+    "tried": "2026-09-11"
+  },
+  "Green Apple Delight, Astoria": {
+    "lat": 40.769005,
+    "lng": -73.924983,
+    "source": "google",
+    "name": "Green Apple Delight, Astoria",
+    "verified": false
+  },
+  "Green Space, 37-24 24th St, Long Island City": {
+    "lat": 40.756627,
+    "lng": -73.936487,
+    "source": "google",
+    "name": "Green Space, 37-24 24th St, Long Island City",
+    "verified": false
+  },
+  "Green Space, 37-24 24th St, Long Island City, New York, 11101": {
+    "lat": 40.756627,
+    "lng": -73.936487,
+    "source": "google",
+    "name": "Green Space, 37-24 24th St, Long Island City, New York, 11101",
+    "verified": false
+  },
+  "Greenspace Studio, 37-24 24th St, Suite 211, Long Island City, NY, 11101": {
+    "lat": 40.756627,
+    "lng": -73.936487,
+    "source": "google",
+    "name": "Greenspace Studio, 37-24 24th St, Suite 211, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "Greenspace Studio, 37-24 24th Street, Suite 211, Long Island City, New York, 11101": {
+    "lat": 40.756627,
+    "lng": -73.936487,
+    "source": "google",
+    "name": "Greenspace Studio, 37-24 24th Street, Suite 211, Long Island City, New York, 11101",
+    "verified": false
+  },
+  "Grove 34 Comedy Club, 31-83 34th St, Astoria": {
+    "lat": 40.76107,
+    "lng": -73.922566,
+    "source": "google",
+    "name": "Grove 34 Comedy Club, 31-83 34th St, Astoria",
+    "verified": false
+  },
+  "Grove 34 Comedy Club, Astoria": {
+    "lat": 40.761065,
+    "lng": -73.922549,
+    "source": "google",
+    "name": "Grove 34 Comedy Club, Astoria",
+    "verified": false
+  },
+  "Grove 34, 31-83 34th St, Astoria": {
+    "lat": 40.76107,
+    "lng": -73.922566,
+    "source": "google",
+    "name": "Grove 34, 31-83 34th St, Astoria",
+    "verified": false
+  },
+  "Grove 34, 31-83 34th St, Queens, NY, 11106, United States": {
+    "lat": 40.76107,
+    "lng": -73.922566,
+    "source": "google",
+    "name": "Grove 34, 31-83 34th St, Queens, NY, 11106, United States",
+    "verified": false
+  },
+  "Grove 34, Astoria": {
+    "lat": 40.761065,
+    "lng": -73.922549,
+    "source": "google",
+    "name": "Grove 34, Astoria",
+    "verified": false
+  },
+  "Grove, Astoria": {
+    "lat": 40.768981,
+    "lng": -73.928904,
+    "source": "google",
+    "name": "Grove, Astoria",
+    "verified": false
+  },
+  "Grove34, 31-83 34th St, Astoria": {
+    "lat": 40.76107,
+    "lng": -73.922566,
+    "source": "google",
+    "name": "Grove34, 31-83 34th St, Astoria",
+    "verified": false
+  },
+  "Grove34, Astoria": {
+    "lat": 40.761065,
+    "lng": -73.922549,
+    "source": "google",
+    "name": "Grove34, Astoria",
+    "verified": false
+  },
+  "HANAC Harmony JVL Older Adult Center, 27-40 Hoyt Ave S, Astoria, NY, 11102, United States": {
+    "lat": 40.771148,
+    "lng": -73.919226,
+    "source": "google",
+    "name": "HANAC Harmony JVL Older Adult Center, 27-40 Hoyt Ave S, Astoria, NY, 11102, United States",
+    "verified": false
+  },
+  "Hallet's Cove, Astoria": {
+    "lat": 40.775619,
+    "lng": -73.935477,
+    "source": "google",
+    "name": "Hallet's Cove, Astoria",
+    "verified": false
+  },
+  "Hallets Cove Beach, 3110 Vernon Blvd, Astoria, NY, 11106, United States": {
+    "lat": 40.769421,
+    "lng": -73.93562,
+    "source": "google",
+    "name": "Hallets Cove Beach, 3110 Vernon Blvd, Astoria, NY, 11106, United States",
+    "verified": false
+  },
+  "Hallets Cove Beach, Astoria": {
+    "lat": 40.769421,
+    "lng": -73.93562,
+    "source": "google",
+    "name": "Hallets Cove Beach, Astoria",
+    "verified": false
+  },
+  "Hallets Cove Playground, 30-02 Vernon Blvd, Astoria, NY 11102": {
+    "lat": 40.771814,
+    "lng": -73.934279,
+    "source": "google",
+    "name": "Hallets Cove Playground, 30-02 Vernon Blvd, Astoria, NY 11102",
+    "verified": false
+  },
+  "Hashtag Cafe, Astoria": {
+    "lat": 40.763049,
+    "lng": -73.928554,
+    "source": "google",
+    "name": "Hashtag Cafe, Astoria",
+    "verified": false
+  },
+  "Hashtag Cafe, Maggie Hall's, Astoria Tavern, The Wolfhound, Astoria": {
+    "lat": 40.763049,
+    "lng": -73.928554,
+    "source": "google",
+    "name": "Hashtag Cafe, Maggie Hall's, Astoria Tavern, The Wolfhound, Astoria",
+    "verified": false
+  },
+  "Healspace, 521 47th Road, Long Island City, NY, 11101": {
+    "lat": 40.745274,
+    "lng": -73.954817,
+    "source": "google",
+    "name": "Healspace, 521 47th Road, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "Heart of Gold, 37-14 31st Ave, Astoria": {
+    "lat": 40.761614,
+    "lng": -73.918324,
+    "source": "google",
+    "name": "Heart of Gold, 37-14 31st Ave, Astoria",
+    "verified": false
+  },
+  "Heart of Gold, 37-14 31st Ave, Astoria, NY 11103": {
+    "lat": 40.761614,
+    "lng": -73.918324,
+    "source": "google",
+    "name": "Heart of Gold, 37-14 31st Ave, Astoria, NY 11103",
+    "verified": false
+  },
+  "Heart of Gold, 37-14 31st Ave, Astoria, NY 11103, Astoria": {
+    "lat": 40.761614,
+    "lng": -73.918324,
+    "source": "google",
+    "name": "Heart of Gold, 37-14 31st Ave, Astoria, NY 11103, Astoria",
+    "verified": false
+  },
+  "Heart of Gold, 37-14 31st Ave, Queens": {
+    "lat": 40.761614,
+    "lng": -73.918324,
+    "source": "google",
+    "name": "Heart of Gold, 37-14 31st Ave, Queens",
+    "verified": false
+  },
+  "Heart of Gold, Astoria": {
+    "lat": 40.761662,
+    "lng": -73.918202,
+    "source": "google",
+    "name": "Heart of Gold, Astoria",
+    "verified": false
+  },
+  "Home Ec NYC, Astoria": {
+    "lat": 40.74877,
+    "lng": -73.944818,
+    "source": "google",
+    "name": "Home Ec NYC, Astoria",
+    "verified": false
+  },
+  "Honey Fitz, Astoria": {
+    "lat": 40.762335,
+    "lng": -73.925706,
+    "source": "google",
+    "name": "Honey Fitz, Astoria",
+    "verified": false
+  },
+  "Hope Astoria": {
+    "lat": 40.754688,
+    "lng": -73.92721,
+    "source": "google",
+    "name": "Hope Astoria",
+    "verified": false
+  },
+  "Hope Astoria Vineyard Church, 36-14 35th St, Astoria, NY 11106": {
+    "lat": 40.754731,
+    "lng": -73.927196,
+    "source": "google",
+    "name": "Hope Astoria Vineyard Church, 36-14 35th St, Astoria, NY 11106",
+    "verified": false
+  },
+  "Hoyt Avenue North and 19th Street (in Astoria Park)": {
+    "lat": 40.776534,
+    "lng": -73.923755,
+    "source": "google",
+    "name": "Hoyt Avenue North and 19th Street (in Astoria Park)",
+    "verified": false
+  },
+  "Hunter's Point South Park": {
+    "lat": null,
+    "tried": "2026-09-10"
+  },
+  "Hunter's Point South Park, Center Blvd, Long Island City, NY 11101": {
+    "lat": 40.742294,
+    "lng": -73.960683,
+    "source": "google",
+    "name": "Hunter's Point South Park, Center Blvd, Long Island City, NY 11101",
+    "verified": false
+  },
+  "Hunters Point Library & Environmental Education Center, 47-40 Center Blvd, Long Island City, NY, 11109": {
+    "lat": 40.745294,
+    "lng": -73.958041,
+    "source": "google",
+    "name": "Hunters Point Library & Environmental Education Center, 47-40 Center Blvd, Long Island City, NY, 11109",
+    "verified": false
+  },
+  "Hunters Point South Park (The Oval), Long Island City": {
+    "lat": 40.742294,
+    "lng": -73.960683,
+    "source": "google",
+    "name": "Hunters Point South Park (The Oval), Long Island City",
+    "verified": false
+  },
+  "Hunter’s Point South Park, 50th Avenue and Center Blvd, Long Island City, New York, 11101": {
+    "lat": 40.743745,
+    "lng": -73.959346,
+    "source": "google",
+    "name": "Hunter’s Point South Park, 50th Avenue and Center Blvd, Long Island City, New York, 11101",
+    "verified": false
+  },
+  "Hutch Astoria, 35-07 31st Ave, Astoria": {
+    "lat": 40.762851,
+    "lng": -73.91985,
+    "source": "google",
+    "name": "Hutch Astoria, 35-07 31st Ave, Astoria",
+    "verified": false
+  },
+  "Hutch Astoria, 35-07 31st Ave, Astoria, NY 11106, Astoria": {
+    "lat": 40.762851,
+    "lng": -73.91985,
+    "source": "google",
+    "name": "Hutch Astoria, 35-07 31st Ave, Astoria, NY 11106, Astoria",
+    "verified": false
+  },
+  "Hutch Astoria, 35-07 31st Avenue, Astoria": {
+    "lat": 40.762851,
+    "lng": -73.91985,
+    "source": "google",
+    "name": "Hutch Astoria, 35-07 31st Avenue, Astoria",
+    "verified": false
+  },
+  "Hutch Astoria, 35-07 31st Avenue, Astoria, NY 11106, Astoria": {
+    "lat": 40.762851,
+    "lng": -73.91985,
+    "source": "google",
+    "name": "Hutch Astoria, 35-07 31st Avenue, Astoria, NY 11106, Astoria",
+    "verified": false
+  },
+  "Hutch Astoria, Astoria": {
+    "lat": 40.762848,
+    "lng": -73.919843,
+    "source": "google",
+    "name": "Hutch Astoria, Astoria",
+    "verified": false
+  },
+  "Hutch, 35-07 31st Avenue, Astoria": {
+    "lat": 40.762851,
+    "lng": -73.91985,
+    "source": "google",
+    "name": "Hutch, 35-07 31st Avenue, Astoria",
+    "verified": false
+  },
+  "Hutch, Astoria": {
+    "lat": 40.762848,
+    "lng": -73.919843,
+    "source": "google",
+    "name": "Hutch, Astoria",
+    "verified": false
+  },
+  "Icon, Astoria": {
+    "lat": 40.761622,
+    "lng": -73.923729,
+    "source": "google",
+    "name": "Icon, Astoria",
+    "verified": false
+  },
+  "Il Falco Restaurant, Astoria": {
+    "lat": 40.747599,
+    "lng": -73.945536,
+    "source": "google",
+    "name": "Il Falco Restaurant, Astoria",
+    "verified": false
+  },
+  "In front of Rivercrest, 33-15 Ditmars Blvd, Astoria": {
+    "lat": 40.775181,
+    "lng": -73.909,
+    "source": "google",
+    "name": "In front of Rivercrest, 33-15 Ditmars Blvd, Astoria",
+    "verified": false
+  },
+  "Incasa Decor, Astoria": {
+    "lat": 40.759996,
+    "lng": -73.920529,
+    "source": "google",
+    "name": "Incasa Decor, Astoria",
+    "verified": false
+  },
+  "Irish Rover, Astoria": {
+    "lat": 40.765715,
+    "lng": -73.914771,
+    "source": "google",
+    "name": "Irish Rover, Astoria",
+    "verified": false
+  },
+  "JCC- CHABAD LIC, 12-01 Jackson Avenue, Long Island City, New York, 11101": {
+    "lat": 40.743755,
+    "lng": -73.950914,
+    "source": "google",
+    "name": "JCC- CHABAD LIC, 12-01 Jackson Avenue, Long Island City, New York, 11101",
+    "verified": false
+  },
+  "Jazkaya, 37-11 30th Ave, Astoria, NY 11103": {
+    "lat": 40.764626,
+    "lng": -73.915993,
+    "source": "google",
+    "name": "Jazkaya, 37-11 30th Ave, Astoria, NY 11103",
+    "verified": false
+  },
+  "Joseph Grant, 8-16 43rd Avenue, Long Island City, NY, 11101": {
+    "lat": 40.752528,
+    "lng": -73.949989,
+    "source": "google",
+    "name": "Joseph Grant, 8-16 43rd Avenue, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "Judy & Punch": {
+    "lat": 40.76552,
+    "lng": -73.918791,
+    "source": "google",
+    "name": "Judy & Punch",
+    "verified": false
+  },
+  "Judy & Punch, 34-08 30th Ave, Astoria, NY 11103": {
+    "lat": 40.765499,
+    "lng": -73.918813,
+    "source": "google",
+    "name": "Judy & Punch, 34-08 30th Ave, Astoria, NY 11103",
+    "verified": false
+  },
+  "Judy & Punch, Astoria": {
+    "lat": 40.76552,
+    "lng": -73.918791,
+    "source": "google",
+    "name": "Judy & Punch, Astoria",
+    "verified": false
+  },
+  "Judy and Punch, Astoria": {
+    "lat": 40.76552,
+    "lng": -73.918791,
+    "source": "google",
+    "name": "Judy and Punch, Astoria",
+    "verified": false
+  },
+  "Karaoke Shout, Astoria": {
+    "lat": 40.757902,
+    "lng": -73.920161,
+    "source": "google",
+    "name": "Karaoke Shout, Astoria",
+    "verified": false
+  },
+  "Kaufman Zukor Theater, 35th Street & 35th Avenue, Queens, NY 11106, Queens": {
+    "lat": 40.756927,
+    "lng": -73.924933,
+    "source": "google",
+    "name": "Kaufman Zukor Theater, 35th Street & 35th Avenue, Queens, NY 11106, Queens",
+    "verified": false
+  },
+  "Kawaii Kreature Fest, Astoria": {
+    "lat": 40.776561,
+    "lng": -73.910939,
+    "source": "google",
+    "name": "Kawaii Kreature Fest, Astoria",
+    "verified": false
+  },
+  "KidStrong LIC, 2-33 50th Ave, Long Island City, NY, 11101": {
+    "lat": 40.743493,
+    "lng": -73.956739,
+    "source": "google",
+    "name": "KidStrong LIC, 2-33 50th Ave, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "Kids Entertainment Stage, Ditmars Blvd (b/w 31st St & 33rd St), Astoria": {
+    "lat": null,
+    "tried": "2026-10-24"
+  },
+  "Kismat, 603 Fort Washington Ave, New York": {
+    "lat": null,
+    "tried": "2026-10-03"
+  },
+  "Kitty Sullivan's": {
+    "lat": 40.776071,
+    "lng": -73.914971,
+    "source": "google",
+    "name": "Kitty Sullivan's",
+    "verified": false
+  },
+  "Kitty Sullivan's, 27-01 23rd Ave, Astoria": {
+    "lat": 40.776071,
+    "lng": -73.914971,
+    "source": "google",
+    "name": "Kitty Sullivan's, 27-01 23rd Ave, Astoria",
+    "verified": false
+  },
+  "Kitty Sullivan's, 27-01 23rd Ave., Astoria": {
+    "lat": 40.776071,
+    "lng": -73.914971,
+    "source": "google",
+    "name": "Kitty Sullivan's, 27-01 23rd Ave., Astoria",
+    "verified": false
+  },
+  "Kitty Sullivan's, Astoria": {
+    "lat": 40.776071,
+    "lng": -73.914971,
+    "source": "google",
+    "name": "Kitty Sullivan's, Astoria",
+    "verified": false
+  },
+  "Kitty Sullivan's, Queens": {
+    "lat": 40.776071,
+    "lng": -73.914971,
+    "source": "google",
+    "name": "Kitty Sullivan's, Queens",
+    "verified": false
+  },
+  "Kitty Sullivan's, Sunnyside": {
+    "lat": 40.776071,
+    "lng": -73.914971,
+    "source": "google",
+    "name": "Kitty Sullivan's, Sunnyside",
+    "verified": false
+  },
+  "Koukla Espresso Bar, 30-09 35th Ave, Astoria": {
+    "lat": 40.758478,
+    "lng": -73.928836,
+    "source": "google",
+    "name": "Koukla Espresso Bar, 30-09 35th Ave, Astoria",
+    "verified": false
+  },
+  "Koukla Espresso Bar, 30-09 35th Ave., Astoria": {
+    "lat": 40.758478,
+    "lng": -73.928836,
+    "source": "google",
+    "name": "Koukla Espresso Bar, 30-09 35th Ave., Astoria",
+    "verified": false
+  },
+  "Koukla Espresso Bar, Astoria": {
+    "lat": 40.758478,
+    "lng": -73.928836,
+    "source": "google",
+    "name": "Koukla Espresso Bar, Astoria",
+    "verified": false
+  },
+  "Kween, 34-10 30th Ave, Astoria, NY 11103": {
+    "lat": 40.765454,
+    "lng": -73.918767,
+    "source": "google",
+    "name": "Kween, 34-10 30th Ave, Astoria, NY 11103",
+    "verified": false
+  },
+  "Kween, Astoria": {
+    "lat": 40.765472,
+    "lng": -73.918759,
+    "source": "google",
+    "name": "Kween, Astoria",
+    "verified": false
+  },
+  "LGBT Network Queens LGBT Center, 35-11 35th Ave": {
+    "lat": 40.756598,
+    "lng": -73.92468,
+    "source": "google",
+    "name": "LGBT Network Queens LGBT Center, 35-11 35th Ave",
+    "verified": false
+  },
+  "LM Cafe, Astoria": {
+    "lat": 40.754239,
+    "lng": -73.932543,
+    "source": "google",
+    "name": "LM Cafe, Astoria",
+    "verified": false
+  },
+  "LaGuardia Community College, 45-50 Van Dam Street, Long Island City, Ny, 11101": {
+    "lat": 40.743467,
+    "lng": -73.933955,
+    "source": "google",
+    "name": "LaGuardia Community College, 45-50 Van Dam Street, Long Island City, Ny, 11101",
+    "verified": false
+  },
+  "LaGuardia Performing Arts Center, 31-10 Thomson Ave, Long Island City": {
+    "lat": 40.745129,
+    "lng": -73.937711,
+    "source": "google",
+    "name": "LaGuardia Performing Arts Center, 31-10 Thomson Ave, Long Island City",
+    "verified": false
+  },
+  "LaGuardia Performing Arts Center, 31-10 Thomson Ave, Long Island City, NY, 11101": {
+    "lat": 40.745129,
+    "lng": -73.937711,
+    "source": "google",
+    "name": "LaGuardia Performing Arts Center, 31-10 Thomson Ave, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "Langston Hughes Community Library & Cultural Center, 100-01 Northern Blvd, Corona": {
+    "lat": null,
+    "tried": "2026-10-14"
+  },
+  "Lately Cafe LIC, Long Island City": {
+    "lat": 40.747323,
+    "lng": -73.94473,
+    "source": "google",
+    "name": "Lately Cafe LIC, Long Island City",
+    "verified": false
+  },
+  "Lately Cafe, Astoria": {
+    "lat": null,
+    "tried": "2026-11-26"
+  },
+  "Lately Cafe, Long Island City": {
+    "lat": 40.747323,
+    "lng": -73.94473,
+    "source": "google",
+    "name": "Lately Cafe, Long Island City",
+    "verified": false
+  },
+  "Lately cafe bar, 23-08 44th Dr, Long Island City, NY, 11101": {
+    "lat": 40.747323,
+    "lng": -73.94473,
+    "source": "google",
+    "name": "Lately cafe bar, 23-08 44th Dr, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "Laughing Floor, 44-01 Northern Blvd Unit B, Long Island City, NY 11101, USA": {
+    "lat": 40.754099,
+    "lng": -73.918209,
+    "source": "google",
+    "name": "Laughing Floor, 44-01 Northern Blvd Unit B, Long Island City, NY 11101, USA",
+    "verified": false
+  },
+  "Lawn Area (in Rainey Park)": {
+    "lat": 40.766113,
+    "lng": -73.940703,
+    "source": "google",
+    "name": "Lawn Area (in Rainey Park)",
+    "verified": false
+  },
+  "Let Love Inn, Astoria": {
+    "lat": 40.775519,
+    "lng": -73.914745,
+    "source": "google",
+    "name": "Let Love Inn, Astoria",
+    "verified": false
+  },
+  "Level Astoria Nightclub, 23-66 Steinway Street, Queens, NY, 11105": {
+    "lat": 40.769788,
+    "lng": -73.910241,
+    "source": "google",
+    "name": "Level Astoria Nightclub, 23-66 Steinway Street, Queens, NY, 11105",
+    "verified": false
+  },
+  "Lic Bar, 45-58 Vernon Boulevard Long Island City, NY 11101, Long Island City, 11101": {
+    "lat": 40.747058,
+    "lng": -73.952636,
+    "source": "google",
+    "name": "Lic Bar, 45-58 Vernon Boulevard Long Island City, NY 11101, Long Island City, 11101",
+    "verified": false
+  },
+  "Lily's Astoria": {
+    "lat": 40.763714,
+    "lng": -73.921562,
+    "source": "google",
+    "name": "Lily's Astoria",
+    "verified": false
+  },
+  "Lily's, 30-95 33rd Street, Queens, NY 11102, Queens": {
+    "lat": 40.763714,
+    "lng": -73.921562,
+    "source": "google",
+    "name": "Lily's, 30-95 33rd Street, Queens, NY 11102, Queens",
+    "verified": false
+  },
+  "Lily's, Astoria": {
+    "lat": 40.763714,
+    "lng": -73.921562,
+    "source": "google",
+    "name": "Lily's, Astoria",
+    "verified": false
+  },
+  "Little Flower Cafe, Astoria": {
+    "lat": 40.757899,
+    "lng": -73.9322,
+    "source": "google",
+    "name": "Little Flower Cafe, Astoria",
+    "verified": false
+  },
+  "Location is TBD": {
+    "lat": null,
+    "tried": "2026-11-25"
+  },
+  "Lockwood, Astoria": {
+    "lat": 40.763271,
+    "lng": -73.927734,
+    "source": "google",
+    "name": "Lockwood, Astoria",
+    "verified": false
+  },
+  "Long Island City Library, 37-44 21st Street, Long Island City, NY, 11101": {
+    "lat": 40.757827,
+    "lng": -73.939316,
+    "source": "google",
+    "name": "Long Island City Library, 37-44 21st Street, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "Long Island City, Long Island City": {
+    "lat": null,
+    "tried": "2026-10-27"
+  },
+  "Lost in Paradise Rooftop, 11-01 43rd Ave, Long Island City, NY, 11101": {
+    "lat": 40.752077,
+    "lng": -73.947321,
+    "source": "google",
+    "name": "Lost in Paradise Rooftop, 11-01 43rd Ave, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "Lost in Paradise Rooftop, Long Island City": {
+    "lat": 40.752077,
+    "lng": -73.947321,
+    "source": "google",
+    "name": "Lost in Paradise Rooftop, Long Island City",
+    "verified": false
+  },
+  "Love Storia Cafe, 23rd Ave, Astoria": {
+    "lat": 40.761001,
+    "lng": -73.924312,
+    "source": "google",
+    "name": "Love Storia Cafe, 23rd Ave, Astoria",
+    "verified": false
+  },
+  "Lowery Plaza, 40th St, Sunnyside": {
+    "lat": 40.750956,
+    "lng": -73.939949,
+    "source": "google",
+    "name": "Lowery Plaza, 40th St, Sunnyside",
+    "verified": false
+  },
+  "MTS Productions, Skyport Marina NYC 2430 FDR Drive, New York, NY, 10010": {
+    "lat": 40.753013,
+    "lng": -73.932925,
+    "source": "google",
+    "name": "MTS Productions, Skyport Marina NYC 2430 FDR Drive, New York, NY, 10010",
+    "verified": false
+  },
+  "Mad Donkey Beer Bar & Grill, 32-07 36th Ave, Astoria": {
+    "lat": 40.756226,
+    "lng": -73.928531,
+    "source": "google",
+    "name": "Mad Donkey Beer Bar & Grill, 32-07 36th Ave, Astoria",
+    "verified": false
+  },
+  "Mad Donkey Beer Bar & Grill, 32-07 36th Ave, Astoria, NY 11106, Astoria": {
+    "lat": 40.756226,
+    "lng": -73.928531,
+    "source": "google",
+    "name": "Mad Donkey Beer Bar & Grill, 32-07 36th Ave, Astoria, NY 11106, Astoria",
+    "verified": false
+  },
+  "Mad Donkey, 32-07 36th Ave, Astoria": {
+    "lat": 40.756226,
+    "lng": -73.928531,
+    "source": "google",
+    "name": "Mad Donkey, 32-07 36th Ave, Astoria",
+    "verified": false
+  },
+  "Mad Donkey, 32-07 36th Ave, Astoria, NY 11106, Astoria": {
+    "lat": 40.756226,
+    "lng": -73.928531,
+    "source": "google",
+    "name": "Mad Donkey, 32-07 36th Ave, Astoria, NY 11106, Astoria",
+    "verified": false
+  },
+  "Mad Donkey, 32-07 36th Avenue, Astoria": {
+    "lat": 40.756226,
+    "lng": -73.928531,
+    "source": "google",
+    "name": "Mad Donkey, 32-07 36th Avenue, Astoria",
+    "verified": false
+  },
+  "Mad Donkey, Astoria": {
+    "lat": 40.756169,
+    "lng": -73.928536,
+    "source": "google",
+    "name": "Mad Donkey, Astoria",
+    "verified": false
+  },
+  "Madam Marie’s, 35-15 Broadway, Astoria, NY 11106": {
+    "lat": 40.760417,
+    "lng": -73.921501,
+    "source": "google",
+    "name": "Madam Marie’s, 35-15 Broadway, Astoria, NY 11106",
+    "verified": false
+  },
+  "Maggie Hall's, 34-06 30th Ave, Astoria": {
+    "lat": 40.76551,
+    "lng": -73.918884,
+    "source": "google",
+    "name": "Maggie Hall's, 34-06 30th Ave, Astoria",
+    "verified": false
+  },
+  "Maggie Hall's, Astoria": {
+    "lat": 40.76551,
+    "lng": -73.918884,
+    "source": "google",
+    "name": "Maggie Hall's, Astoria",
+    "verified": false
+  },
+  "Malikah, 25-61 Steinway St, Astoria, NY 11103": {
+    "lat": 40.766342,
+    "lng": -73.912687,
+    "source": "google",
+    "name": "Malikah, 25-61 Steinway St, Astoria, NY 11103",
+    "verified": false
+  },
+  "Malt Drive Park, 55-01 2nd St (ENTER ON 56TH AVE AND 2ND ST), Long Island City, NY, 11101": {
+    "lat": 40.739705,
+    "lng": -73.96001,
+    "source": "google",
+    "name": "Malt Drive Park, 55-01 2nd St (ENTER ON 56TH AVE AND 2ND ST), Long Island City, NY, 11101",
+    "verified": false
+  },
+  "Mars, Astoria": {
+    "lat": 40.758361,
+    "lng": -73.9241,
+    "source": "google",
+    "name": "Mars, Astoria",
+    "verified": false
+  },
+  "Mayahuel, 32-07 34th Ave, Astoria, NY 11106": {
+    "lat": 40.759375,
+    "lng": -73.926019,
+    "source": "google",
+    "name": "Mayahuel, 32-07 34th Ave, Astoria, NY 11106",
+    "verified": false
+  },
+  "Mayahuel, 3207 34th Ave, Queens": {
+    "lat": 40.759375,
+    "lng": -73.926019,
+    "source": "google",
+    "name": "Mayahuel, 3207 34th Ave, Queens",
+    "verified": false
+  },
+  "Mayahuel, Astoria": {
+    "lat": 40.759341,
+    "lng": -73.926007,
+    "source": "google",
+    "name": "Mayahuel, Astoria",
+    "verified": false
+  },
+  "McLoughlin's Bar, 31-06 Broadway, Long Island City, NY 11106": {
+    "lat": 40.761692,
+    "lng": -73.92524,
+    "source": "google",
+    "name": "McLoughlin's Bar, 31-06 Broadway, Long Island City, NY 11106",
+    "verified": false
+  },
+  "Medusa Art Studio & Event Bar, 1814 Astoria Blvd, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.92679,
+    "source": "google",
+    "name": "Medusa Art Studio & Event Bar, 1814 Astoria Blvd, Astoria",
+    "verified": false
+  },
+  "Medusa Art Studio & Event Bar, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.926759,
+    "source": "google",
+    "name": "Medusa Art Studio & Event Bar, Astoria",
+    "verified": false
+  },
+  "Medusa Art Studio & Event Bar/Cafe, 18-14 Astoria Blvd, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.92679,
+    "source": "google",
+    "name": "Medusa Art Studio & Event Bar/Cafe, 18-14 Astoria Blvd, Astoria",
+    "verified": false
+  },
+  "Medusa Art Studio & Events, 18-14 Astoria Blvd, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.92679,
+    "source": "google",
+    "name": "Medusa Art Studio & Events, 18-14 Astoria Blvd, Astoria",
+    "verified": false
+  },
+  "Medusa Art Studio & Events, 1814 Astoria Blvd, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.92679,
+    "source": "google",
+    "name": "Medusa Art Studio & Events, 1814 Astoria Blvd, Astoria",
+    "verified": false
+  },
+  "Medusa Art Studio & Events, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.926759,
+    "source": "google",
+    "name": "Medusa Art Studio & Events, Astoria",
+    "verified": false
+  },
+  "Medusa Art Studio, 18-14 Astoria Blvd, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.92679,
+    "source": "google",
+    "name": "Medusa Art Studio, 18-14 Astoria Blvd, Astoria",
+    "verified": false
+  },
+  "Medusa Art Studio, 1814 Astoria Blvd, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.92679,
+    "source": "google",
+    "name": "Medusa Art Studio, 1814 Astoria Blvd, Astoria",
+    "verified": false
+  },
+  "Medusa Art Studio, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.926759,
+    "source": "google",
+    "name": "Medusa Art Studio, Astoria",
+    "verified": false
+  },
+  "Medusa Art Studios": {
+    "lat": 40.772122,
+    "lng": -73.926759,
+    "source": "google",
+    "name": "Medusa Art Studios",
+    "verified": false
+  },
+  "Medusa Art Studios & Cafe, 18-14 Astoria Blvd, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.92679,
+    "source": "google",
+    "name": "Medusa Art Studios & Cafe, 18-14 Astoria Blvd, Astoria",
+    "verified": false
+  },
+  "Medusa Art Studios & Cafe, 1814 Astoria Blvd, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.92679,
+    "source": "google",
+    "name": "Medusa Art Studios & Cafe, 1814 Astoria Blvd, Astoria",
+    "verified": false
+  },
+  "Medusa Art Studios & Events Bar/Cafe, 18-14 Astoria Blvd, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.92679,
+    "source": "google",
+    "name": "Medusa Art Studios & Events Bar/Cafe, 18-14 Astoria Blvd, Astoria",
+    "verified": false
+  },
+  "Medusa Art Studios & Events Bar/Cafe, 1814 Astoria Blvd, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.92679,
+    "source": "google",
+    "name": "Medusa Art Studios & Events Bar/Cafe, 1814 Astoria Blvd, Astoria",
+    "verified": false
+  },
+  "Medusa Art Studios & Events, 18-14 Astoria Blvd, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.92679,
+    "source": "google",
+    "name": "Medusa Art Studios & Events, 18-14 Astoria Blvd, Astoria",
+    "verified": false
+  },
+  "Medusa Art Studios & Events, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.926759,
+    "source": "google",
+    "name": "Medusa Art Studios & Events, Astoria",
+    "verified": false
+  },
+  "Medusa Art Studios And Events Bar / Cafe, 18-14 Astoria Blvd, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.92679,
+    "source": "google",
+    "name": "Medusa Art Studios And Events Bar / Cafe, 18-14 Astoria Blvd, Astoria",
+    "verified": false
+  },
+  "Medusa Art Studios And Events Bar / Cafe, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.926759,
+    "source": "google",
+    "name": "Medusa Art Studios And Events Bar / Cafe, Astoria",
+    "verified": false
+  },
+  "Medusa Art Studios And Events Bar/Cafe, 18-14 Astoria Blvd, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.92679,
+    "source": "google",
+    "name": "Medusa Art Studios And Events Bar/Cafe, 18-14 Astoria Blvd, Astoria",
+    "verified": false
+  },
+  "Medusa Art Studios And Events Bar/Cafe, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.926759,
+    "source": "google",
+    "name": "Medusa Art Studios And Events Bar/Cafe, Astoria",
+    "verified": false
+  },
+  "Medusa Art Studios and Event Space, 18-14 Astoria Blvd, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.92679,
+    "source": "google",
+    "name": "Medusa Art Studios and Event Space, 18-14 Astoria Blvd, Astoria",
+    "verified": false
+  },
+  "Medusa Art Studios and Events (Bar | Cafe), 1814 Astoria Blvd, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.926759,
+    "source": "google",
+    "name": "Medusa Art Studios and Events (Bar | Cafe), 1814 Astoria Blvd, Astoria",
+    "verified": false
+  },
+  "Medusa Art Studios and Events Bar | Cafe, 1814 Astoria Blvd, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.92679,
+    "source": "google",
+    "name": "Medusa Art Studios and Events Bar | Cafe, 1814 Astoria Blvd, Astoria",
+    "verified": false
+  },
+  "Medusa Art Studios and Events Bar/Cafe, 18-14 Astoria Blvd, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.92679,
+    "source": "google",
+    "name": "Medusa Art Studios and Events Bar/Cafe, 18-14 Astoria Blvd, Astoria",
+    "verified": false
+  },
+  "Medusa Art Studios and Events Bar/Cafe, 1814 Astoria Blvd, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.92679,
+    "source": "google",
+    "name": "Medusa Art Studios and Events Bar/Cafe, 1814 Astoria Blvd, Astoria",
+    "verified": false
+  },
+  "Medusa Art Studios and Events Bar/Cafe, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.926759,
+    "source": "google",
+    "name": "Medusa Art Studios and Events Bar/Cafe, Astoria",
+    "verified": false
+  },
+  "Medusa Art Studios and Events, 18-14 Astoria Blvd, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.92679,
+    "source": "google",
+    "name": "Medusa Art Studios and Events, 18-14 Astoria Blvd, Astoria",
+    "verified": false
+  },
+  "Medusa Art Studios and Events, 18-14 Astoria Boulevard, Astoria, NY, 11102, United States": {
+    "lat": 40.772122,
+    "lng": -73.92679,
+    "source": "google",
+    "name": "Medusa Art Studios and Events, 18-14 Astoria Boulevard, Astoria, NY, 11102, United States",
+    "verified": false
+  },
+  "Medusa Art Studios and Events, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.926759,
+    "source": "google",
+    "name": "Medusa Art Studios and Events, Astoria",
+    "verified": false
+  },
+  "Medusa Art Studios and Events, Bar I Cafe (Garden), 1814 Astoria Blvd, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.926759,
+    "source": "google",
+    "name": "Medusa Art Studios and Events, Bar I Cafe (Garden), 1814 Astoria Blvd, Astoria",
+    "verified": false
+  },
+  "Medusa Art Studios and Events, Bar I Cafe, 1814 Astoria Blvd, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.92679,
+    "source": "google",
+    "name": "Medusa Art Studios and Events, Bar I Cafe, 1814 Astoria Blvd, Astoria",
+    "verified": false
+  },
+  "Medusa Art Studios, 18-14 Astoria Blvd, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.92679,
+    "source": "google",
+    "name": "Medusa Art Studios, 18-14 Astoria Blvd, Astoria",
+    "verified": false
+  },
+  "Medusa Art Studios, 1814 Astoria Blvd, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.92679,
+    "source": "google",
+    "name": "Medusa Art Studios, 1814 Astoria Blvd, Astoria",
+    "verified": false
+  },
+  "Medusa Art Studios, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.926759,
+    "source": "google",
+    "name": "Medusa Art Studios, Astoria",
+    "verified": false
+  },
+  "Medusa Studios and Cafe": {
+    "lat": 40.772122,
+    "lng": -73.926759,
+    "source": "google",
+    "name": "Medusa Studios and Cafe",
+    "verified": false
+  },
+  "Medusa, 1814 Astoria Blvd, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.92679,
+    "source": "google",
+    "name": "Medusa, 1814 Astoria Blvd, Astoria",
+    "verified": false
+  },
+  "Medusa, Astoria": {
+    "lat": 40.763715,
+    "lng": -73.904288,
+    "source": "google",
+    "name": "Medusa, Astoria",
+    "verified": false
+  },
+  "Medusas, Astoria": {
+    "lat": null,
+    "tried": "2026-11-01"
+  },
+  "Melrose Ballroom, 36-08 33rd Street": {
+    "lat": 40.755593,
+    "lng": -73.928602,
+    "source": "google",
+    "name": "Melrose Ballroom, 36-08 33rd Street",
+    "verified": false
+  },
+  "Melrose Ballroom, 36-08 33rd Street, Astoria, NY, 11106, United States": {
+    "lat": 40.755593,
+    "lng": -73.928602,
+    "source": "google",
+    "name": "Melrose Ballroom, 36-08 33rd Street, Astoria, NY, 11106, United States",
+    "verified": false
+  },
+  "Mettra (formerly Jacx&Co), Long Island City": {
+    "lat": 40.748856,
+    "lng": -73.938451,
+    "source": "google",
+    "name": "Mettra (formerly Jacx&Co), Long Island City",
+    "verified": false
+  },
+  "Mettra, 28-17 Jackson Ave, Long Island City, NY, 11101": {
+    "lat": 40.748959,
+    "lng": -73.938738,
+    "source": "google",
+    "name": "Mettra, 28-17 Jackson Ave, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "Millie's Coffee Co, 25-83 31st St, 1st Floor, Astoria, NY 11102": {
+    "lat": 40.768381,
+    "lng": -73.919472,
+    "source": "google",
+    "name": "Millie's Coffee Co, 25-83 31st St, 1st Floor, Astoria, NY 11102",
+    "verified": false
+  },
+  "Millie's Coffee Co, 25-83 31st St, Astoria": {
+    "lat": 40.768381,
+    "lng": -73.919472,
+    "source": "google",
+    "name": "Millie's Coffee Co, 25-83 31st St, Astoria",
+    "verified": false
+  },
+  "Millie's Coffee Co, 25-83 31st St, Astoria, NY 11102": {
+    "lat": 40.768381,
+    "lng": -73.919472,
+    "source": "google",
+    "name": "Millie's Coffee Co, 25-83 31st St, Astoria, NY 11102",
+    "verified": false
+  },
+  "Millie's Coffee Co, 25-83 31st, Astoria": {
+    "lat": 40.768381,
+    "lng": -73.919472,
+    "source": "google",
+    "name": "Millie's Coffee Co, 25-83 31st, Astoria",
+    "verified": false
+  },
+  "Millie's Coffee Co, Astoria": {
+    "lat": 40.768381,
+    "lng": -73.919472,
+    "source": "google",
+    "name": "Millie's Coffee Co, Astoria",
+    "verified": false
+  },
+  "Millie's Coffee Co., Astoria": {
+    "lat": 40.768381,
+    "lng": -73.919472,
+    "source": "google",
+    "name": "Millie's Coffee Co., Astoria",
+    "verified": false
+  },
+  "Millie's Coffee, Astoria": {
+    "lat": null,
+    "tried": "2026-10-17"
+  },
+  "Millie's, Astoria": {
+    "lat": null,
+    "tried": "2026-09-26"
+  },
+  "Millies, Astoria": {
+    "lat": null,
+    "tried": "2026-10-24"
+  },
+  "Mimloo, 21-46 44th Dr, Long Island City, New York, 11101": {
+    "lat": 40.747498,
+    "lng": -73.945648,
+    "source": "google",
+    "name": "Mimloo, 21-46 44th Dr, Long Island City, New York, 11101",
+    "verified": false
+  },
+  "Miss Jay, 10-15 43rd Ave, Long Island City, NY, 11101": {
+    "lat": 40.752139,
+    "lng": -73.948072,
+    "source": "google",
+    "name": "Miss Jay, 10-15 43rd Ave, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "MoMA PS1 Plaza (Greenmarket), Jackson Avenue and 46th Avenue, Long Island City": {
+    "lat": 40.745601,
+    "lng": -73.947097,
+    "source": "google",
+    "name": "MoMA PS1 Plaza (Greenmarket), Jackson Avenue and 46th Avenue, Long Island City",
+    "verified": false
+  },
+  "MoMA PS1 Plaza, Long Island City": {
+    "lat": 40.745601,
+    "lng": -73.947097,
+    "source": "google",
+    "name": "MoMA PS1 Plaza, Long Island City",
+    "verified": false
+  },
+  "MoMA PS1, 22-25 Jackson Ave, Queens": {
+    "lat": 40.745601,
+    "lng": -73.947097,
+    "source": "google",
+    "name": "MoMA PS1, 22-25 Jackson Ave, Queens",
+    "verified": false
+  },
+  "MoMA PS1, 22-25 Jackson Avenue, Long Island City, New York, 11101": {
+    "lat": 40.745601,
+    "lng": -73.947097,
+    "source": "google",
+    "name": "MoMA PS1, 22-25 Jackson Avenue, Long Island City, New York, 11101",
+    "verified": false
+  },
+  "MoMA PS1, Long Island City": {
+    "lat": 40.745601,
+    "lng": -73.947097,
+    "source": "google",
+    "name": "MoMA PS1, Long Island City",
+    "verified": false
+  },
+  "Mokafe Astoria, 25-73 Steinway St, Astoria, NY 11103": {
+    "lat": 40.766139,
+    "lng": -73.912944,
+    "source": "google",
+    "name": "Mokafe Astoria, 25-73 Steinway St, Astoria, NY 11103",
+    "verified": false
+  },
+  "Mom's Astoria, Astoria": {
+    "lat": 40.763611,
+    "lng": -73.921667,
+    "source": "google",
+    "name": "Mom's Astoria, Astoria",
+    "verified": false
+  },
+  "Mom's, Astoria": {
+    "lat": 40.763611,
+    "lng": -73.921667,
+    "source": "google",
+    "name": "Mom's, Astoria",
+    "verified": false
+  },
+  "More Today Skincare & Wellness Studio, Astoria": {
+    "lat": 40.771757,
+    "lng": -73.90842,
+    "source": "google",
+    "name": "More Today Skincare & Wellness Studio, Astoria",
+    "verified": false
+  },
+  "Mosaic of Ideas, Astoria": {
+    "lat": 40.76353,
+    "lng": -73.928165,
+    "source": "google",
+    "name": "Mosaic of Ideas, Astoria",
+    "verified": false
+  },
+  "Mosaic, Astoria": {
+    "lat": 40.774629,
+    "lng": -73.918449,
+    "source": "google",
+    "name": "Mosaic, Astoria",
+    "verified": false
+  },
+  "Mosaic, New York": {
+    "lat": 40.774629,
+    "lng": -73.918449,
+    "source": "google",
+    "name": "Mosaic, New York",
+    "verified": false
+  },
+  "Mostly Good Studios, 9-20 35th Ave, Astoria, NY 11106": {
+    "lat": 40.763148,
+    "lng": -73.940387,
+    "source": "google",
+    "name": "Mostly Good Studios, 9-20 35th Ave, Astoria, NY 11106",
+    "verified": false
+  },
+  "Mostly Good Studios, Astoria": {
+    "lat": 40.763148,
+    "lng": -73.940387,
+    "source": "google",
+    "name": "Mostly Good Studios, Astoria",
+    "verified": false
+  },
+  "Movement LIC, 11-11 44th Dr, Long Island City, NY 11101": {
+    "lat": 40.749378,
+    "lng": -73.948733,
+    "source": "google",
+    "name": "Movement LIC, 11-11 44th Dr, Long Island City, NY 11101",
+    "verified": false
+  },
+  "Murphy's Bar Astoria, 45-01 23rd Ave, Astoria": {
+    "lat": 40.769155,
+    "lng": -73.905016,
+    "source": "google",
+    "name": "Murphy's Bar Astoria, 45-01 23rd Ave, Astoria",
+    "verified": false
+  },
+  "Murphy's Bar, 45-01 23rd Ave, Astoria, NY 11105": {
+    "lat": 40.769155,
+    "lng": -73.905016,
+    "source": "google",
+    "name": "Murphy's Bar, 45-01 23rd Ave, Astoria, NY 11105",
+    "verified": false
+  },
+  "Murphy's Bar, 45-01 23rd Ave, Astoria, Queens": {
+    "lat": 40.769155,
+    "lng": -73.905016,
+    "source": "google",
+    "name": "Murphy's Bar, 45-01 23rd Ave, Astoria, Queens",
+    "verified": false
+  },
+  "Murphy's Bar, Astoria": {
+    "lat": 40.769136,
+    "lng": -73.905048,
+    "source": "google",
+    "name": "Murphy's Bar, Astoria",
+    "verified": false
+  },
+  "Murphy's Bar, Astoria, Queens": {
+    "lat": 40.769136,
+    "lng": -73.905048,
+    "source": "google",
+    "name": "Murphy's Bar, Astoria, Queens",
+    "verified": false
+  },
+  "Murphy's, Astoria": {
+    "lat": 40.769136,
+    "lng": -73.905048,
+    "source": "google",
+    "name": "Murphy's, Astoria",
+    "verified": false
+  },
+  "Museum of the Moving Image (MoMI), Astoria": {
+    "lat": 40.756345,
+    "lng": -73.92395,
+    "source": "google",
+    "name": "Museum of the Moving Image (MoMI), Astoria",
+    "verified": false
+  },
+  "Museum of the Moving Image, 36-01 35 Ave, Astoria": {
+    "lat": 40.756345,
+    "lng": -73.92395,
+    "source": "google",
+    "name": "Museum of the Moving Image, 36-01 35 Ave, Astoria",
+    "verified": false
+  },
+  "Museum of the Moving Image, 36-01 35 Avenue, Astoria": {
+    "lat": 40.756345,
+    "lng": -73.92395,
+    "source": "google",
+    "name": "Museum of the Moving Image, 36-01 35 Avenue, Astoria",
+    "verified": false
+  },
+  "Museum of the Moving Image, 36-01 35th Ave, Astoria": {
+    "lat": 40.756345,
+    "lng": -73.92395,
+    "source": "google",
+    "name": "Museum of the Moving Image, 36-01 35th Ave, Astoria",
+    "verified": false
+  },
+  "Museum of the Moving Image, 36-01 35th Ave, Astoria, NY 11106": {
+    "lat": 40.756345,
+    "lng": -73.92395,
+    "source": "google",
+    "name": "Museum of the Moving Image, 36-01 35th Ave, Astoria, NY 11106",
+    "verified": false
+  },
+  "Museum of the Moving Image, 36-01 35th Avenue, Astoria, NY, 11106": {
+    "lat": 40.756345,
+    "lng": -73.92395,
+    "source": "google",
+    "name": "Museum of the Moving Image, 36-01 35th Avenue, Astoria, NY, 11106",
+    "verified": false
+  },
+  "Museum of the Moving Image, Astoria": {
+    "lat": 40.756345,
+    "lng": -73.92395,
+    "source": "google",
+    "name": "Museum of the Moving Image, Astoria",
+    "verified": false
+  },
+  "N Train @ 5th Avenue & East 59th Street, 5th Ave & E 59th St, New York, NY 10019, USA": {
+    "lat": null,
+    "tried": "2026-11-06"
+  },
+  "NY LGBT Network Queens LGBT Center, 35-11 35th Avenue, Astoria, NY, 11106, United States": {
+    "lat": 40.756598,
+    "lng": -73.92468,
+    "source": "google",
+    "name": "NY LGBT Network Queens LGBT Center, 35-11 35th Avenue, Astoria, NY, 11106, United States",
+    "verified": false
+  },
+  "NY Show Place, 36-01 35th St, Astoria": {
+    "lat": 40.754653,
+    "lng": -73.926154,
+    "source": "google",
+    "name": "NY Show Place, 36-01 35th St, Astoria",
+    "verified": false
+  },
+  "NY Show Place, 36-01 35th Street, Astoria": {
+    "lat": 40.754653,
+    "lng": -73.926154,
+    "source": "google",
+    "name": "NY Show Place, 36-01 35th Street, Astoria",
+    "verified": false
+  },
+  "NY Showplace, 35th St, Astoria": {
+    "lat": 40.754716,
+    "lng": -73.926534,
+    "source": "google",
+    "name": "NY Showplace, 35th St, Astoria",
+    "verified": false
+  },
+  "NY Showplace, 36-01 35th St, Astoria": {
+    "lat": 40.754653,
+    "lng": -73.926154,
+    "source": "google",
+    "name": "NY Showplace, 36-01 35th St, Astoria",
+    "verified": false
+  },
+  "NY Showplace, 36-01 35th Street, Astoria": {
+    "lat": 40.754716,
+    "lng": -73.926534,
+    "source": "google",
+    "name": "NY Showplace, 36-01 35th Street, Astoria",
+    "verified": false
+  },
+  "NYC Bagel & Coffee House, 29-10 Broadway": {
+    "lat": 40.762409,
+    "lng": -73.926579,
+    "source": "google",
+    "name": "NYC Bagel & Coffee House, 29-10 Broadway",
+    "verified": false
+  },
+  "NYC Bagel & Coffee House, 29-10 Broadway, Astoria, NY 11106": {
+    "lat": 40.762409,
+    "lng": -73.926579,
+    "source": "google",
+    "name": "NYC Bagel & Coffee House, 29-10 Broadway, Astoria, NY 11106",
+    "verified": false
+  },
+  "NYRR Bronx 10 Mile, Bronx": {
+    "lat": null,
+    "tried": "2026-10-04"
+  },
+  "New York Irish Center, 10-40 Jackson Ave, Long Island City, NY 11101": {
+    "lat": 40.742155,
+    "lng": -73.952945,
+    "source": "google",
+    "name": "New York Irish Center, 10-40 Jackson Ave, Long Island City, NY 11101",
+    "verified": false
+  },
+  "New York, New York": {
+    "lat": null,
+    "tried": "2026-11-12"
+  },
+  "Newtown Ave and 30th St (in Athens Square)": {
+    "lat": 40.768389,
+    "lng": -73.921244,
+    "source": "google",
+    "name": "Newtown Ave and 30th St (in Athens Square)",
+    "verified": false
+  },
+  "Off The Top Astoria, Astoria": {
+    "lat": 40.776437,
+    "lng": -73.915354,
+    "source": "google",
+    "name": "Off The Top Astoria, Astoria",
+    "verified": false
+  },
+  "Off-City, Long Island City": {
+    "lat": 40.761541,
+    "lng": -73.924043,
+    "source": "google",
+    "name": "Off-City, Long Island City",
+    "verified": false
+  },
+  "OffCity, 32-11 Broadway, Astoria, NY 11106": {
+    "lat": 40.761541,
+    "lng": -73.924043,
+    "source": "google",
+    "name": "OffCity, 32-11 Broadway, Astoria, NY 11106",
+    "verified": false
+  },
+  "OffCity, Astoria": {
+    "lat": 40.761541,
+    "lng": -73.924043,
+    "source": "google",
+    "name": "OffCity, Astoria",
+    "verified": false
+  },
+  "Old Astoria Neighborhood Association (OANA)": {
+    "lat": null,
+    "tried": "2026-11-19"
+  },
+  "Oldie Goodie Bar, Taipei": {
+    "lat": 40.763869,
+    "lng": -73.91541,
+    "source": "google",
+    "name": "Oldie Goodie Bar, Taipei",
+    "verified": false
+  },
+  "Olia (Astoria), 30th Ave & 37th St, Astoria": {
+    "lat": 40.764444,
+    "lng": -73.915833,
+    "source": "google",
+    "name": "Olia (Astoria), 30th Ave & 37th St, Astoria",
+    "verified": false
+  },
+  "Olia, Astoria": {
+    "lat": 40.764444,
+    "lng": -73.915833,
+    "source": "google",
+    "name": "Olia, Astoria",
+    "verified": false
+  },
+  "Oliver's Astoria": {
+    "lat": 40.759588,
+    "lng": -73.919761,
+    "source": "google",
+    "name": "Oliver's Astoria",
+    "verified": false
+  },
+  "Oliver's Astoria, Astoria": {
+    "lat": 40.759588,
+    "lng": -73.919761,
+    "source": "google",
+    "name": "Oliver's Astoria, Astoria",
+    "verified": false
+  },
+  "Oliver's, Astoria": {
+    "lat": 40.759588,
+    "lng": -73.919761,
+    "source": "google",
+    "name": "Oliver's, Astoria",
+    "verified": false
+  },
+  "Om Wok, 34th St & 36th Ave, Astoria": {
+    "lat": 40.755764,
+    "lng": -73.927711,
+    "source": "google",
+    "name": "Om Wok, 34th St & 36th Ave, Astoria",
+    "verified": false
+  },
+  "Om Wok, Astoria": {
+    "lat": 40.755764,
+    "lng": -73.927711,
+    "source": "google",
+    "name": "Om Wok, Astoria",
+    "verified": false
+  },
+  "On The Easel, Long Island City": {
+    "lat": 40.74975,
+    "lng": -73.944917,
+    "source": "google",
+    "name": "On The Easel, Long Island City",
+    "verified": false
+  },
+  "On the Easel, Astoria": {
+    "lat": 40.74975,
+    "lng": -73.944917,
+    "source": "google",
+    "name": "On the Easel, Astoria",
+    "verified": false
+  },
+  "Online": {
+    "lat": null,
+    "tried": "2026-10-11"
+  },
+  "Open Area (in Athens Square)": {
+    "lat": 40.767786,
+    "lng": -73.922332,
+    "source": "google",
+    "name": "Open Area (in Athens Square)",
+    "verified": false
+  },
+  "Open Streets, Astoria": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "Open Streets, Astoria",
+    "verified": false
+  },
+  "Origin Cafe and Wine Bar, 23-11 44th Drive, Long Island City, New York, 11101": {
+    "lat": 40.748399,
+    "lng": -73.94426,
+    "source": "google",
+    "name": "Origin Cafe and Wine Bar, 23-11 44th Drive, Long Island City, New York, 11101",
+    "verified": false
+  },
+  "Ottomanelli’s by the Water, Hunter’s Point South Park, Borden Ave at Center Blvd, Long Island City": {
+    "lat": 40.742294,
+    "lng": -73.960683,
+    "source": "google",
+    "name": "Ottomanelli’s by the Water, Hunter’s Point South Park, Borden Ave at Center Blvd, Long Island City",
+    "verified": false
+  },
+  "Our House Queens": {
+    "lat": 40.772785,
+    "lng": -73.914535,
+    "source": "google",
+    "name": "Our House Queens",
+    "verified": false
+  },
+  "Our House Queens, Astoria": {
+    "lat": 40.772785,
+    "lng": -73.914535,
+    "source": "google",
+    "name": "Our House Queens, Astoria",
+    "verified": false
+  },
+  "Our House, 23-71 31st St, Astoria, NY 11106": {
+    "lat": 40.772756,
+    "lng": -73.914446,
+    "source": "google",
+    "name": "Our House, 23-71 31st St, Astoria, NY 11106",
+    "verified": false
+  },
+  "Ovelia Psistaria, Astoria": {
+    "lat": 40.765913,
+    "lng": -73.918682,
+    "source": "google",
+    "name": "Ovelia Psistaria, Astoria",
+    "verified": false
+  },
+  "Pancakes Records, 20-77 Steinway St, Astoria, NY 11105": {
+    "lat": 40.774724,
+    "lng": -73.903466,
+    "source": "google",
+    "name": "Pancakes Records, 20-77 Steinway St, Astoria, NY 11105",
+    "verified": false
+  },
+  "Pancakes Records, 2077 Steinway St, Astoria": {
+    "lat": 40.774724,
+    "lng": -73.903466,
+    "source": "google",
+    "name": "Pancakes Records, 2077 Steinway St, Astoria",
+    "verified": false
+  },
+  "Pancakes Records, Astoria": {
+    "lat": 40.77477,
+    "lng": -73.903511,
+    "source": "google",
+    "name": "Pancakes Records, Astoria",
+    "verified": false
+  },
+  "Parklet in front of 43-25 Hunter Street, 43-81 Hunter Street, Long Island City, NY, 11101": {
+    "lat": 40.747791,
+    "lng": -73.942513,
+    "source": "google",
+    "name": "Parklet in front of 43-25 Hunter Street, 43-81 Hunter Street, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "Parkside Panini & Aida's Parkside, Astoria": {
+    "lat": 40.781553,
+    "lng": -73.918154,
+    "source": "google",
+    "name": "Parkside Panini & Aida's Parkside, Astoria",
+    "verified": false
+  },
+  "Parkside Panini, Astoria": {
+    "lat": 40.781553,
+    "lng": -73.918154,
+    "source": "google",
+    "name": "Parkside Panini, Astoria",
+    "verified": false
+  },
+  "Parkside Panini, Ditmars Blvd, Astoria": {
+    "lat": 40.781553,
+    "lng": -73.918154,
+    "source": "google",
+    "name": "Parkside Panini, Ditmars Blvd, Astoria",
+    "verified": false
+  },
+  "Partake Nyc, 10-29 44th Rd, Long Island city, Ny, 11101": {
+    "lat": 40.749512,
+    "lng": -73.949916,
+    "source": "google",
+    "name": "Partake Nyc, 10-29 44th Rd, Long Island city, Ny, 11101",
+    "verified": false
+  },
+  "Participating local shops, Astoria": {
+    "lat": 40.765716,
+    "lng": -73.904981,
+    "source": "google",
+    "name": "Participating local shops, Astoria",
+    "verified": false
+  },
+  "Participating shops across Astoria, Astoria": {
+    "lat": null,
+    "tried": "2026-11-20"
+  },
+  "Pig Beach Astoria, Astoria": {
+    "lat": 40.755083,
+    "lng": -73.925181,
+    "source": "google",
+    "name": "Pig Beach Astoria, Astoria",
+    "verified": false
+  },
+  "Pig Beach BBQ Queens, 35-37 36th St Ground Floor, Queens, NY 11106, Queens": {
+    "lat": 40.754731,
+    "lng": -73.925213,
+    "source": "google",
+    "name": "Pig Beach BBQ Queens, 35-37 36th St Ground Floor, Queens, NY 11106, Queens",
+    "verified": false
+  },
+  "Pig Beach BBQ Queens, 35-37 36th Street, Astoria": {
+    "lat": 40.754731,
+    "lng": -73.925213,
+    "source": "google",
+    "name": "Pig Beach BBQ Queens, 35-37 36th Street, Astoria",
+    "verified": false
+  },
+  "Pig Beach BBQ Queens, 35-37 36th Street, Astoria, NY 11106, Astoria": {
+    "lat": 40.754731,
+    "lng": -73.925213,
+    "source": "google",
+    "name": "Pig Beach BBQ Queens, 35-37 36th Street, Astoria, NY 11106, Astoria",
+    "verified": false
+  },
+  "Pig Beach BBQ, Astoria": {
+    "lat": 40.755083,
+    "lng": -73.925181,
+    "source": "google",
+    "name": "Pig Beach BBQ, Astoria",
+    "verified": false
+  },
+  "Pig Beach Queens, Astoria": {
+    "lat": 40.755083,
+    "lng": -73.925181,
+    "source": "google",
+    "name": "Pig Beach Queens, Astoria",
+    "verified": false
+  },
+  "Pig Beach Queens, Astoria/Queens": {
+    "lat": 40.755083,
+    "lng": -73.925181,
+    "source": "google",
+    "name": "Pig Beach Queens, Astoria/Queens",
+    "verified": false
+  },
+  "Pig Beach Queens, Queens": {
+    "lat": 40.755083,
+    "lng": -73.925181,
+    "source": "google",
+    "name": "Pig Beach Queens, Queens",
+    "verified": false
+  },
+  "Pig Beach, 35-37 36th Street, Astoria, Queens": {
+    "lat": 40.754731,
+    "lng": -73.925213,
+    "source": "google",
+    "name": "Pig Beach, 35-37 36th Street, Astoria, Queens",
+    "verified": false
+  },
+  "Pig Beach, Astoria": {
+    "lat": 40.755083,
+    "lng": -73.925181,
+    "source": "google",
+    "name": "Pig Beach, Astoria",
+    "verified": false
+  },
+  "Pig Beach, Long Island City": {
+    "lat": 40.755083,
+    "lng": -73.925181,
+    "source": "google",
+    "name": "Pig Beach, Long Island City",
+    "verified": false
+  },
+  "Pistilli Grand Manor, 45-02 Ditmars Blvd, Astoria, NY 11105": {
+    "lat": 40.770077,
+    "lng": -73.903373,
+    "source": "google",
+    "name": "Pistilli Grand Manor, 45-02 Ditmars Blvd, Astoria, NY 11105",
+    "verified": false
+  },
+  "Pita Hot, Astoria": {
+    "lat": 40.768571,
+    "lng": -73.924437,
+    "source": "google",
+    "name": "Pita Hot, Astoria",
+    "verified": false
+  },
+  "Playground Thirty-Five, Steinway St & 35th Ave, Astoria": {
+    "lat": 40.754882,
+    "lng": -73.922052,
+    "source": "google",
+    "name": "Playground Thirty-Five, Steinway St & 35th Ave, Astoria",
+    "verified": false
+  },
+  "Pokeworks, 31st St & 30th Ave, Astoria": {
+    "lat": 40.766432,
+    "lng": -73.92098,
+    "source": "google",
+    "name": "Pokeworks, 31st St & 30th Ave, Astoria",
+    "verified": false
+  },
+  "Pokeworks, Astoria": {
+    "lat": 40.766432,
+    "lng": -73.92098,
+    "source": "google",
+    "name": "Pokeworks, Astoria",
+    "verified": false
+  },
+  "Porta 23, Astoria": {
+    "lat": 40.774803,
+    "lng": -73.913264,
+    "source": "google",
+    "name": "Porta 23, Astoria",
+    "verified": false
+  },
+  "Private back room, Astoria": {
+    "lat": null,
+    "tried": "2026-11-04"
+  },
+  "Pyo Chai, Astoria": {
+    "lat": 40.764695,
+    "lng": -73.913914,
+    "source": "google",
+    "name": "Pyo Chai, Astoria",
+    "verified": false
+  },
+  "Q.E.D. Astoria": {
+    "lat": 40.775604,
+    "lng": -73.914897,
+    "source": "google",
+    "name": "Q.E.D. Astoria",
+    "verified": false
+  },
+  "Q.E.D. Astoria, 27-16 23rd Ave": {
+    "lat": 40.775552,
+    "lng": -73.914913,
+    "source": "google",
+    "name": "Q.E.D. Astoria, 27-16 23rd Ave",
+    "verified": false
+  },
+  "Q.E.D. Astoria, 27-16 23rd Ave, Astoria": {
+    "lat": 40.775552,
+    "lng": -73.914913,
+    "source": "google",
+    "name": "Q.E.D. Astoria, 27-16 23rd Ave, Astoria",
+    "verified": false
+  },
+  "Q.E.D. Astoria, Astoria": {
+    "lat": 40.775604,
+    "lng": -73.914897,
+    "source": "google",
+    "name": "Q.E.D. Astoria, Astoria",
+    "verified": false
+  },
+  "Q.E.D., 27-16 23rd Avenue, Astoria, NY 11105": {
+    "lat": 40.775552,
+    "lng": -73.914913,
+    "source": "google",
+    "name": "Q.E.D., 27-16 23rd Avenue, Astoria, NY 11105",
+    "verified": false
+  },
+  "Q.E.D., 27-16 23rd Avenue, Astoria, NY, 11378, United States": {
+    "lat": 40.775552,
+    "lng": -73.914913,
+    "source": "google",
+    "name": "Q.E.D., 27-16 23rd Avenue, Astoria, NY, 11378, United States",
+    "verified": false
+  },
+  "QCAN, 31-01 Vernon Blvd, Astoria, NY 11106": {
+    "lat": 40.76912,
+    "lng": -73.935204,
+    "source": "google",
+    "name": "QCAN, 31-01 Vernon Blvd, Astoria, NY 11106",
+    "verified": false
+  },
+  "QED Astoria, 27-16 23rd Ave, Astoria": {
+    "lat": 40.775552,
+    "lng": -73.914913,
+    "source": "google",
+    "name": "QED Astoria, 27-16 23rd Ave, Astoria",
+    "verified": false
+  },
+  "QED Astoria, 27-16 23rd Ave, Queens": {
+    "lat": 40.775552,
+    "lng": -73.914913,
+    "source": "google",
+    "name": "QED Astoria, 27-16 23rd Ave, Queens",
+    "verified": false
+  },
+  "QED Astoria, 27-16 23rd Ave, Queens, New York, 11105": {
+    "lat": 40.775552,
+    "lng": -73.914913,
+    "source": "google",
+    "name": "QED Astoria, 27-16 23rd Ave, Queens, New York, 11105",
+    "verified": false
+  },
+  "QED Astoria, 27-16 23rd Ave., Astoria, NY, 11105, United States": {
+    "lat": 40.775552,
+    "lng": -73.914913,
+    "source": "google",
+    "name": "QED Astoria, 27-16 23rd Ave., Astoria, NY, 11105, United States",
+    "verified": false
+  },
+  "QED Astoria, Astoria": {
+    "lat": 40.775604,
+    "lng": -73.914897,
+    "source": "google",
+    "name": "QED Astoria, Astoria",
+    "verified": false
+  },
+  "QED, 27-16 23rd Avenue, ASTORIA, NY, 11105, United States": {
+    "lat": 40.775552,
+    "lng": -73.914913,
+    "source": "google",
+    "name": "QED, 27-16 23rd Avenue, ASTORIA, NY, 11105, United States",
+    "verified": false
+  },
+  "QED, Astoria": {
+    "lat": 40.775604,
+    "lng": -73.914897,
+    "source": "google",
+    "name": "QED, Astoria",
+    "verified": false
+  },
+  "QNS Collaborative, Astoria": {
+    "lat": 40.753893,
+    "lng": -73.926073,
+    "source": "google",
+    "name": "QNS Collaborative, Astoria",
+    "verified": false
+  },
+  "QNS Collaboratory, Astoria": {
+    "lat": 40.753907,
+    "lng": -73.941926,
+    "source": "google",
+    "name": "QNS Collaboratory, Astoria",
+    "verified": false
+  },
+  "QPL (Queens Public Library), Astoria": {
+    "lat": 40.755016,
+    "lng": -73.944166,
+    "source": "google",
+    "name": "QPL (Queens Public Library), Astoria",
+    "verified": false
+  },
+  "Qahwah House, Astoria": {
+    "lat": 40.775236,
+    "lng": -73.911552,
+    "source": "google",
+    "name": "Qahwah House, Astoria",
+    "verified": false
+  },
+  "Queens Collaborative, 21-07 41st Avenue, Long Island City": {
+    "lat": 40.753907,
+    "lng": -73.941926,
+    "source": "google",
+    "name": "Queens Collaborative, 21-07 41st Avenue, Long Island City",
+    "verified": false
+  },
+  "Queens Columbus Day Parade, Steinway Street, Astoria, NY, United States": {
+    "lat": null,
+    "tried": "2026-10-08"
+  },
+  "Queens County Farm Museum, 73-50 Little Neck Parkway, Floral Park, NY, United States": {
+    "lat": null,
+    "tried": "2026-10-21"
+  },
+  "Queens Farm, Queens": {
+    "lat": null,
+    "tried": "2026-11-14"
+  },
+  "Queens LGBT Center (Q-Center)": {
+    "lat": 40.756714,
+    "lng": -73.92467,
+    "source": "google",
+    "name": "Queens LGBT Center (Q-Center)",
+    "verified": false
+  },
+  "Queens LGBT Center, 35-11 35th Ave, Queens, NY, 11106, United States": {
+    "lat": 40.756598,
+    "lng": -73.92468,
+    "source": "google",
+    "name": "Queens LGBT Center, 35-11 35th Ave, Queens, NY, 11106, United States",
+    "verified": false
+  },
+  "Queens Landing Boathouse & Environmental Center, 57-28 2nd St & Borden Ave, long island city, New York, 11101": {
+    "lat": 40.738774,
+    "lng": -73.960572,
+    "source": "google",
+    "name": "Queens Landing Boathouse & Environmental Center, 57-28 2nd St & Borden Ave, long island city, New York, 11101",
+    "verified": false
+  },
+  "Queens Night Market, Queens": {
+    "lat": null,
+    "tried": "2026-09-19"
+  },
+  "Queens Public Library Broadway Branch, 40-20 Broadway, Astoria, NY 11103": {
+    "lat": 40.758542,
+    "lng": -73.918539,
+    "source": "google",
+    "name": "Queens Public Library Broadway Branch, 40-20 Broadway, Astoria, NY 11103",
+    "verified": false
+  },
+  "Queens Public Library Broadway, 40-20 Broadway, Long Island City, NY 11103": {
+    "lat": 40.758542,
+    "lng": -73.918539,
+    "source": "google",
+    "name": "Queens Public Library Broadway, 40-20 Broadway, Long Island City, NY 11103",
+    "verified": false
+  },
+  "Queens Public Library Steinway, 21-45 31st St, Astoria, NY 11105": {
+    "lat": 40.776872,
+    "lng": -73.9095,
+    "source": "google",
+    "name": "Queens Public Library Steinway, 21-45 31st St, Astoria, NY 11105",
+    "verified": false
+  },
+  "Queens Public Library at Steinway, Astoria": {
+    "lat": 40.776872,
+    "lng": -73.9095,
+    "source": "google",
+    "name": "Queens Public Library at Steinway, Astoria",
+    "verified": false
+  },
+  "Queens Public Library, 40-20 Broadway, Astoria": {
+    "lat": 40.758536,
+    "lng": -73.918621,
+    "source": "google",
+    "name": "Queens Public Library, 40-20 Broadway, Astoria",
+    "verified": false
+  },
+  "Queens Room, Astoria": {
+    "lat": 40.774146,
+    "lng": -73.90826,
+    "source": "google",
+    "name": "Queens Room, Astoria",
+    "verified": false
+  },
+  "Queens, 45-58 Vernon Blvd, Long Island City, NY 11101, USA": {
+    "lat": 40.747058,
+    "lng": -73.952636,
+    "source": "google",
+    "name": "Queens, 45-58 Vernon Blvd, Long Island City, NY 11101, USA",
+    "verified": false
+  },
+  "Queensbridge Park House (in Queensbridge Park)": {
+    "lat": 40.756667,
+    "lng": -73.948611,
+    "source": "google",
+    "name": "Queensbridge Park House (in Queensbridge Park)",
+    "verified": false
+  },
+  "Queensbridge Park, Long Island City": {
+    "lat": 40.756667,
+    "lng": -73.948611,
+    "source": "google",
+    "name": "Queensbridge Park, Long Island City",
+    "verified": false
+  },
+  "Queensbridge Park, Vernon Blvd by 41st Ave, Long Island City": {
+    "lat": 40.756667,
+    "lng": -73.948611,
+    "source": "google",
+    "name": "Queensbridge Park, Vernon Blvd by 41st Ave, Long Island City",
+    "verified": false
+  },
+  "Ralph Demarco Park": {
+    "lat": 40.784085,
+    "lng": -73.917482,
+    "source": "google",
+    "name": "Ralph Demarco Park",
+    "verified": false
+  },
+  "Randall's Island, New York": {
+    "lat": 40.793227,
+    "lng": -73.921286,
+    "source": "google",
+    "name": "Randall's Island, New York",
+    "verified": false
+  },
+  "Ravel Hotel, Trademark Collection by Wyndham, 8-08 Queens Plaza S, Long Island City, NY, 11101": {
+    "lat": 40.753792,
+    "lng": -73.949458,
+    "source": "google",
+    "name": "Ravel Hotel, Trademark Collection by Wyndham, 8-08 Queens Plaza S, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "Ray of Bliss Yoga + Wellness, 42-01 Crescent St, Long Island City, NY, 11101": {
+    "lat": 40.756095,
+    "lng": -73.935867,
+    "source": "google",
+    "name": "Ray of Bliss Yoga + Wellness, 42-01 Crescent St, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "Ray of Bliss, 42-01 Crescent St., Long Island City": {
+    "lat": 40.756095,
+    "lng": -73.935867,
+    "source": "google",
+    "name": "Ray of Bliss, 42-01 Crescent St., Long Island City",
+    "verified": false
+  },
+  "Ray of Bliss, 42-01 Crescent St., Long Island City, New York, 11101": {
+    "lat": 40.756095,
+    "lng": -73.935867,
+    "source": "google",
+    "name": "Ray of Bliss, 42-01 Crescent St., Long Island City, New York, 11101",
+    "verified": false
+  },
+  "Re:Formed Pilates, Astoria": {
+    "lat": 40.776429,
+    "lng": -73.901276,
+    "source": "google",
+    "name": "Re:Formed Pilates, Astoria",
+    "verified": false
+  },
+  "Recirculation, 876 Riverside Dr, New York": {
+    "lat": null,
+    "tried": "2026-10-03"
+  },
+  "Regal Astoria, Astoria": {
+    "lat": 40.754546,
+    "lng": -73.923846,
+    "source": "google",
+    "name": "Regal Astoria, Astoria",
+    "verified": false
+  },
+  "Remix Market, 33-56 11th St, Astoria, NY 11106": {
+    "lat": 40.765568,
+    "lng": -73.937526,
+    "source": "google",
+    "name": "Remix Market, 33-56 11th St, Astoria, NY 11106",
+    "verified": false
+  },
+  "Remix Market, 3356 11TH ST, Astoria, New York, 11106": {
+    "lat": null,
+    "tried": "2026-10-11"
+  },
+  "Remix Market, 5-17 46th Road, Long Island City": {
+    "lat": 40.746629,
+    "lng": -73.9546,
+    "source": "google",
+    "name": "Remix Market, 5-17 46th Road, Long Island City",
+    "verified": false
+  },
+  "Renew Queens, 10-15 46th Rd, Long Island City, NY, 11101": {
+    "lat": 40.746157,
+    "lng": -73.952192,
+    "source": "google",
+    "name": "Renew Queens, 10-15 46th Rd, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "Rivercrest NYC, Astoria": {
+    "lat": 40.775181,
+    "lng": -73.909,
+    "source": "google",
+    "name": "Rivercrest NYC, Astoria",
+    "verified": false
+  },
+  "Rivercrest, 33-15 Ditmars Blvd": {
+    "lat": 40.775181,
+    "lng": -73.909,
+    "source": "google",
+    "name": "Rivercrest, 33-15 Ditmars Blvd",
+    "verified": false
+  },
+  "Rivercrest, 33-15 Ditmars Blvd, Astoria": {
+    "lat": 40.775181,
+    "lng": -73.909,
+    "source": "google",
+    "name": "Rivercrest, 33-15 Ditmars Blvd, Astoria",
+    "verified": false
+  },
+  "Rivercrest, 33-15 Ditmars Blvd, Astoria, NY 11105": {
+    "lat": 40.775181,
+    "lng": -73.909,
+    "source": "google",
+    "name": "Rivercrest, 33-15 Ditmars Blvd, Astoria, NY 11105",
+    "verified": false
+  },
+  "Rivercrest, 33-15 Ditmars Blvd, Astoria, NY 11105, USA": {
+    "lat": 40.775181,
+    "lng": -73.909,
+    "source": "google",
+    "name": "Rivercrest, 33-15 Ditmars Blvd, Astoria, NY 11105, USA",
+    "verified": false
+  },
+  "Rivercrest, 33-15 Ditmars Boulevard, Astoria": {
+    "lat": 40.775181,
+    "lng": -73.909,
+    "source": "google",
+    "name": "Rivercrest, 33-15 Ditmars Boulevard, Astoria",
+    "verified": false
+  },
+  "Rivercrest, Astoria": {
+    "lat": 40.775181,
+    "lng": -73.909,
+    "source": "google",
+    "name": "Rivercrest, Astoria",
+    "verified": false
+  },
+  "Rivercrest, Ditmars Blvd & 35th St, Astoria": {
+    "lat": 40.775181,
+    "lng": -73.909,
+    "source": "google",
+    "name": "Rivercrest, Ditmars Blvd & 35th St, Astoria",
+    "verified": false
+  },
+  "Rockaway Brewing, Long Island City": {
+    "lat": 40.747179,
+    "lng": -73.954928,
+    "source": "google",
+    "name": "Rockaway Brewing, Long Island City",
+    "verified": false
+  },
+  "Rosalie's Bar, 33-07 Broadway, Astoria, NY 11106, USA": {
+    "lat": 40.761226,
+    "lng": -73.923341,
+    "source": "google",
+    "name": "Rosalie's Bar, 33-07 Broadway, Astoria, NY 11106, USA",
+    "verified": false
+  },
+  "SOMA Physical and Occupational Therapy, Astoria": {
+    "lat": 40.771757,
+    "lng": -73.915179,
+    "source": "google",
+    "name": "SOMA Physical and Occupational Therapy, Astoria",
+    "verified": false
+  },
+  "Sac's Place, 35-11 35th Avenue, Queens, NY 11106, Queens": {
+    "lat": 40.756598,
+    "lng": -73.92468,
+    "source": "google",
+    "name": "Sac's Place, 35-11 35th Avenue, Queens, NY 11106, Queens",
+    "verified": false
+  },
+  "Sac's Place, Astoria": {
+    "lat": 40.756714,
+    "lng": -73.92467,
+    "source": "google",
+    "name": "Sac's Place, Astoria",
+    "verified": false
+  },
+  "Sacred Space Astoria, 29-05 21st Ave, Astoria, NY 11105": {
+    "lat": 40.778662,
+    "lng": -73.909088,
+    "source": "google",
+    "name": "Sacred Space Astoria, 29-05 21st Ave, Astoria, NY 11105",
+    "verified": false
+  },
+  "Sacred Space Astoria, Astoria": {
+    "lat": 40.778668,
+    "lng": -73.909017,
+    "source": "google",
+    "name": "Sacred Space Astoria, Astoria",
+    "verified": false
+  },
+  "Sac’s Place, 35-11 35th Avenue, Astoria, New York, 11106": {
+    "lat": 40.756598,
+    "lng": -73.92468,
+    "source": "google",
+    "name": "Sac’s Place, 35-11 35th Avenue, Astoria, New York, 11106",
+    "verified": false
+  },
+  "Saint Irene Chrysovalantou, 23rd Ave & 36th St, Astoria": {
+    "lat": 40.772553,
+    "lng": -73.909848,
+    "source": "google",
+    "name": "Saint Irene Chrysovalantou, 23rd Ave & 36th St, Astoria",
+    "verified": false
+  },
+  "Sala Astoria, 34-39 31st St": {
+    "lat": 40.758387,
+    "lng": -73.927984,
+    "source": "google",
+    "name": "Sala Astoria, 34-39 31st St",
+    "verified": false
+  },
+  "Salsa in Queens, 40-06 Astoria Blvd, Astoria": {
+    "lat": 40.768564,
+    "lng": -73.910726,
+    "source": "google",
+    "name": "Salsa in Queens, 40-06 Astoria Blvd, Astoria",
+    "verified": false
+  },
+  "Sanger Hall, 48-20 Skillman Avenue": {
+    "lat": 40.74615,
+    "lng": -73.915413,
+    "source": "google",
+    "name": "Sanger Hall, 48-20 Skillman Avenue",
+    "verified": false
+  },
+  "Sanger Hall, Astoria": {
+    "lat": 40.74615,
+    "lng": -73.915413,
+    "source": "google",
+    "name": "Sanger Hall, Astoria",
+    "verified": false
+  },
+  "Sapps Lic, 27-26 jackson Ave, Long Island City, New York, 11101": {
+    "lat": 40.747669,
+    "lng": -73.940096,
+    "source": "google",
+    "name": "Sapps Lic, 27-26 jackson Ave, Long Island City, New York, 11101",
+    "verified": false
+  },
+  "Saucey Pizza Bar, 36-21 Review Ave, Long Island City, New York, 11101": {
+    "lat": null,
+    "tried": "2026-10-28"
+  },
+  "SculptureCenter, 44-19 Purves Street, Long Island City": {
+    "lat": 40.74693,
+    "lng": -73.940828,
+    "source": "google",
+    "name": "SculptureCenter, 44-19 Purves Street, Long Island City",
+    "verified": false
+  },
+  "Secret Theatre, 1010 44th Avenue, Long Island City, NY, 11101": {
+    "lat": 40.750039,
+    "lng": -73.950358,
+    "source": "google",
+    "name": "Secret Theatre, 1010 44th Avenue, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "Serano Bakery, Astoria": {
+    "lat": 40.765012,
+    "lng": -73.91783,
+    "source": "google",
+    "name": "Serano Bakery, Astoria",
+    "verified": false
+  },
+  "Shall We Dance of New York, 24-47 44th St, Astoria, NY 11103": {
+    "lat": 40.7668,
+    "lng": -73.907861,
+    "source": "google",
+    "name": "Shall We Dance of New York, 24-47 44th St, Astoria, NY 11103",
+    "verified": false
+  },
+  "Shillelagh Tavern": {
+    "lat": 40.760798,
+    "lng": -73.908876,
+    "source": "google",
+    "name": "Shillelagh Tavern",
+    "verified": false
+  },
+  "Shillelagh Tavern, 47-22 30th Ave, Astoria": {
+    "lat": 40.760798,
+    "lng": -73.908876,
+    "source": "google",
+    "name": "Shillelagh Tavern, 47-22 30th Ave, Astoria",
+    "verified": false
+  },
+  "Shillelagh Tavern, Astoria": {
+    "lat": 40.760798,
+    "lng": -73.908876,
+    "source": "google",
+    "name": "Shillelagh Tavern, Astoria",
+    "verified": false
+  },
+  "Showplace, Astoria": {
+    "lat": 40.754716,
+    "lng": -73.926534,
+    "source": "google",
+    "name": "Showplace, Astoria",
+    "verified": false
+  },
+  "Side-B Astoria, Astoria": {
+    "lat": 40.757452,
+    "lng": -73.922916,
+    "source": "google",
+    "name": "Side-B Astoria, Astoria",
+    "verified": false
+  },
+  "Single Cut Beersmiths Qns, Astoria": {
+    "lat": 40.778297,
+    "lng": -73.90168,
+    "source": "google",
+    "name": "Single Cut Beersmiths Qns, Astoria",
+    "verified": false
+  },
+  "SingleCut Beersmiths (@singlecutqns), Astoria": {
+    "lat": 40.779609,
+    "lng": -73.901651,
+    "source": "google",
+    "name": "SingleCut Beersmiths (@singlecutqns), Astoria",
+    "verified": false
+  },
+  "SingleCut Beersmiths QNS": {
+    "lat": 40.778297,
+    "lng": -73.90168,
+    "source": "google",
+    "name": "SingleCut Beersmiths QNS",
+    "verified": false
+  },
+  "SingleCut Beersmiths QNS, Astoria": {
+    "lat": 40.778297,
+    "lng": -73.90168,
+    "source": "google",
+    "name": "SingleCut Beersmiths QNS, Astoria",
+    "verified": false
+  },
+  "SingleCut Beersmiths Queens Taproom, 19-33 37th St, Astoria": {
+    "lat": 40.778301,
+    "lng": -73.901536,
+    "source": "google",
+    "name": "SingleCut Beersmiths Queens Taproom, 19-33 37th St, Astoria",
+    "verified": false
+  },
+  "SingleCut Beersmiths Queens Taproom, 19-33 37th Street, Astoria": {
+    "lat": 40.778301,
+    "lng": -73.901536,
+    "source": "google",
+    "name": "SingleCut Beersmiths Queens Taproom, 19-33 37th Street, Astoria",
+    "verified": false
+  },
+  "SingleCut Beersmiths, 19-33 37th St, Astoria": {
+    "lat": 40.778301,
+    "lng": -73.901536,
+    "source": "google",
+    "name": "SingleCut Beersmiths, 19-33 37th St, Astoria",
+    "verified": false
+  },
+  "SingleCut Beersmiths, 19-33 37th St, Astoria, NY 11105": {
+    "lat": 40.778301,
+    "lng": -73.901536,
+    "source": "google",
+    "name": "SingleCut Beersmiths, 19-33 37th St, Astoria, NY 11105",
+    "verified": false
+  },
+  "SingleCut Beersmiths, 19-33 37th Street, Astoria": {
+    "lat": 40.778301,
+    "lng": -73.901536,
+    "source": "google",
+    "name": "SingleCut Beersmiths, 19-33 37th Street, Astoria",
+    "verified": false
+  },
+  "SingleCut Beersmiths, Astoria": {
+    "lat": 40.779609,
+    "lng": -73.901651,
+    "source": "google",
+    "name": "SingleCut Beersmiths, Astoria",
+    "verified": false
+  },
+  "SingleCut Tap Room QNS, 19-33 37th St, Astoria": {
+    "lat": 40.778301,
+    "lng": -73.901536,
+    "source": "google",
+    "name": "SingleCut Tap Room QNS, 19-33 37th St, Astoria",
+    "verified": false
+  },
+  "SingleCut Tap Room QNS, 19-33 37th Street, Astoria": {
+    "lat": 40.778301,
+    "lng": -73.901536,
+    "source": "google",
+    "name": "SingleCut Tap Room QNS, 19-33 37th Street, Astoria",
+    "verified": false
+  },
+  "SingleCut Tap Room QNS, Astoria": {
+    "lat": 40.778297,
+    "lng": -73.90168,
+    "source": "google",
+    "name": "SingleCut Tap Room QNS, Astoria",
+    "verified": false
+  },
+  "SingleCut Tap Room Queens, Astoria": {
+    "lat": 40.778297,
+    "lng": -73.90168,
+    "source": "google",
+    "name": "SingleCut Tap Room Queens, Astoria",
+    "verified": false
+  },
+  "SingleCut Tap Room, Astoria": {
+    "lat": 40.778297,
+    "lng": -73.90168,
+    "source": "google",
+    "name": "SingleCut Tap Room, Astoria",
+    "verified": false
+  },
+  "SingleCut, Astoria": {
+    "lat": 40.778297,
+    "lng": -73.90168,
+    "source": "google",
+    "name": "SingleCut, Astoria",
+    "verified": false
+  },
+  "Singlecut Queens (Bonsai Bar), Astoria": {
+    "lat": 40.778297,
+    "lng": -73.90168,
+    "source": "google",
+    "name": "Singlecut Queens (Bonsai Bar), Astoria",
+    "verified": false
+  },
+  "Singlecut Tap Room Queens, Astoria": {
+    "lat": null,
+    "tried": "2026-10-24"
+  },
+  "Singlecut, 19-33 37th St, Astoria": {
+    "lat": 40.778301,
+    "lng": -73.901536,
+    "source": "google",
+    "name": "Singlecut, 19-33 37th St, Astoria",
+    "verified": false
+  },
+  "Sissy McGinty's, 2567 Steinway Street, Queens, NY 11103, Queens": {
+    "lat": 40.76618,
+    "lng": -73.912814,
+    "source": "google",
+    "name": "Sissy McGinty's, 2567 Steinway Street, Queens, NY 11103, Queens",
+    "verified": false
+  },
+  "Sissy McGinty's, Astoria": {
+    "lat": 40.76618,
+    "lng": -73.912814,
+    "source": "google",
+    "name": "Sissy McGinty's, Astoria",
+    "verified": false
+  },
+  "Sky Farm LIC by Variety Boys and Girls Club of Queens, Long Island City": {
+    "lat": 40.75195,
+    "lng": -73.925414,
+    "source": "google",
+    "name": "Sky Farm LIC by Variety Boys and Girls Club of Queens, Long Island City",
+    "verified": false
+  },
+  "Sky Farm LIC, Long Island City": {
+    "lat": 40.75195,
+    "lng": -73.925414,
+    "source": "google",
+    "name": "Sky Farm LIC, Long Island City",
+    "verified": false
+  },
+  "Skyline Tower 3rd Floor Lounge, 3 Court Square, Long Island City, NY, 11101": {
+    "lat": 40.747928,
+    "lng": -73.944417,
+    "source": "google",
+    "name": "Skyline Tower 3rd Floor Lounge, 3 Court Square, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "Snowdonia, 34-55 32nd St": {
+    "lat": 40.757814,
+    "lng": -73.927507,
+    "source": "nominatim",
+    "name": "Snowdonia, 34-55 32nd St",
+    "verified": false
+  },
+  "Social Hall": {
+    "lat": 40.75917,
+    "lng": -73.930104,
+    "source": "google",
+    "name": "Social Hall",
+    "verified": false
+  },
+  "Social Hall at ACI": {
+    "lat": 40.75917,
+    "lng": -73.930104,
+    "source": "google",
+    "name": "Social Hall at ACI",
+    "verified": false
+  },
+  "Socrates Sculpture Park, 32-01 Vernon Blvd": {
+    "lat": 40.768809,
+    "lng": -73.93651,
+    "source": "google",
+    "name": "Socrates Sculpture Park, 32-01 Vernon Blvd",
+    "verified": false
+  },
+  "Socrates Sculpture Park, 32-01 Vernon Blvd, Astoria, NY 11106, USA": {
+    "lat": 40.768809,
+    "lng": -73.93651,
+    "source": "google",
+    "name": "Socrates Sculpture Park, 32-01 Vernon Blvd, Astoria, NY 11106, USA",
+    "verified": false
+  },
+  "Socrates Sculpture Park, 32-01 Vernon Blvd, Long Island City": {
+    "lat": 40.768809,
+    "lng": -73.93651,
+    "source": "google",
+    "name": "Socrates Sculpture Park, 32-01 Vernon Blvd, Long Island City",
+    "verified": false
+  },
+  "Socrates Sculpture Park, Astoria": {
+    "lat": 40.768809,
+    "lng": -73.93651,
+    "source": "google",
+    "name": "Socrates Sculpture Park, Astoria",
+    "verified": false
+  },
+  "Socrates Sculpture Park, Long Island City": {
+    "lat": 40.768809,
+    "lng": -73.93651,
+    "source": "google",
+    "name": "Socrates Sculpture Park, Long Island City",
+    "verified": false
+  },
+  "Soiree NYC, 40-06 Astoria Blvd, Astoria": {
+    "lat": 40.768564,
+    "lng": -73.910726,
+    "source": "google",
+    "name": "Soiree NYC, 40-06 Astoria Blvd, Astoria",
+    "verified": false
+  },
+  "Soiree NYC, Astoria": {
+    "lat": 40.768691,
+    "lng": -73.910647,
+    "source": "google",
+    "name": "Soiree NYC, Astoria",
+    "verified": false
+  },
+  "Soiree, Astoria Blvd, Astoria": {
+    "lat": 40.759588,
+    "lng": -73.919761,
+    "source": "google",
+    "name": "Soiree, Astoria Blvd, Astoria",
+    "verified": false
+  },
+  "Somedays Bakery, Astoria": {
+    "lat": 40.768796,
+    "lng": -73.925129,
+    "source": "google",
+    "name": "Somedays Bakery, Astoria",
+    "verified": false
+  },
+  "Sotto la Luna, 34-39 31st St": {
+    "lat": 40.758387,
+    "lng": -73.927984,
+    "source": "google",
+    "name": "Sotto la Luna, 34-39 31st St",
+    "verified": false
+  },
+  "Spare Arts, Astoria": {
+    "lat": 40.751949,
+    "lng": -73.938399,
+    "source": "google",
+    "name": "Spare Arts, Astoria",
+    "verified": false
+  },
+  "St. Joseph Church, Astoria": {
+    "lat": 40.762691,
+    "lng": -73.912045,
+    "source": "google",
+    "name": "St. Joseph Church, Astoria",
+    "verified": false
+  },
+  "St. Joseph Roman Catholic Church, 28-46 44th St., Astoria, NY, 11103, United States": {
+    "lat": 40.762993,
+    "lng": -73.911589,
+    "source": "google",
+    "name": "St. Joseph Roman Catholic Church, 28-46 44th St., Astoria, NY, 11103, United States",
+    "verified": false
+  },
+  "Stathakion Cultural Center, Astoria": {
+    "lat": 40.775656,
+    "lng": -73.912889,
+    "source": "google",
+    "name": "Stathakion Cultural Center, Astoria",
+    "verified": false
+  },
+  "Steinway Street (28th Ave to 34th Ave), Astoria": {
+    "lat": null,
+    "tried": "2026-10-04"
+  },
+  "Steinway Street, Astoria": {
+    "lat": null,
+    "tried": "2026-10-04"
+  },
+  "Stuart Cinema & Cafe": {
+    "lat": 40.751924,
+    "lng": -73.925419,
+    "source": "google",
+    "name": "Stuart Cinema & Cafe",
+    "verified": false
+  },
+  "Stuart Cinema & Cafe, 37-18 Northern Blvd, Long Island City, NY, 11101": {
+    "lat": 40.751924,
+    "lng": -73.925419,
+    "source": "google",
+    "name": "Stuart Cinema & Cafe, 37-18 Northern Blvd, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "Stuart Cinema & Cafe, Astoria": {
+    "lat": 40.751924,
+    "lng": -73.925419,
+    "source": "google",
+    "name": "Stuart Cinema & Cafe, Astoria",
+    "verified": false
+  },
+  "Stuart Cinema & Cafe, Northern Blvd, Astoria": {
+    "lat": 40.751924,
+    "lng": -73.925419,
+    "source": "google",
+    "name": "Stuart Cinema & Cafe, Northern Blvd, Astoria",
+    "verified": false
+  },
+  "Stuart Cinema, Astoria": {
+    "lat": 40.751924,
+    "lng": -73.925419,
+    "source": "google",
+    "name": "Stuart Cinema, Astoria",
+    "verified": false
+  },
+  "Stuart Cinema, Long Island City": {
+    "lat": 40.751924,
+    "lng": -73.925419,
+    "source": "google",
+    "name": "Stuart Cinema, Long Island City",
+    "verified": false
+  },
+  "Sunnyside Arch, Sunnyside": {
+    "lat": 40.742868,
+    "lng": -73.918766,
+    "source": "google",
+    "name": "Sunnyside Arch, Sunnyside",
+    "verified": false
+  },
+  "Sunnyside Art Supplies, Sunnyside": {
+    "lat": 40.746373,
+    "lng": -73.918242,
+    "source": "google",
+    "name": "Sunnyside Art Supplies, Sunnyside",
+    "verified": false
+  },
+  "Sunnyside Arts NYC, 4518 Skillman Ave, Sunnyside": {
+    "lat": 40.746472,
+    "lng": -73.918276,
+    "source": "google",
+    "name": "Sunnyside Arts NYC, 4518 Skillman Ave, Sunnyside",
+    "verified": false
+  },
+  "Sunnyside Arts NYC, Sunnyside": {
+    "lat": 40.746373,
+    "lng": -73.918242,
+    "source": "google",
+    "name": "Sunnyside Arts NYC, Sunnyside",
+    "verified": false
+  },
+  "Sunnyside Arts, 45-18 Skillman Ave, Sunnyside": {
+    "lat": 40.746472,
+    "lng": -73.918276,
+    "source": "google",
+    "name": "Sunnyside Arts, 45-18 Skillman Ave, Sunnyside",
+    "verified": false
+  },
+  "Sunnyside Arts, 45-18 Skillman Ave., Sunnyside": {
+    "lat": 40.746472,
+    "lng": -73.918276,
+    "source": "google",
+    "name": "Sunnyside Arts, 45-18 Skillman Ave., Sunnyside",
+    "verified": false
+  },
+  "Sunnyside Arts, 4518 Skillman Ave, Sunnyside": {
+    "lat": 40.746472,
+    "lng": -73.918276,
+    "source": "google",
+    "name": "Sunnyside Arts, 4518 Skillman Ave, Sunnyside",
+    "verified": false
+  },
+  "Sunnyside Arts, Queens": {
+    "lat": 40.746373,
+    "lng": -73.918242,
+    "source": "google",
+    "name": "Sunnyside Arts, Queens",
+    "verified": false
+  },
+  "Sunnyside Community Services, 43-31 39th Street, Queens, New York, 11104": {
+    "lat": 40.745104,
+    "lng": -73.925618,
+    "source": "google",
+    "name": "Sunnyside Community Services, 43-31 39th Street, Queens, New York, 11104",
+    "verified": false
+  },
+  "Sunnyside Gardens Park, 48-21 39th Avenue, Sunnyside": {
+    "lat": 40.749826,
+    "lng": -73.914488,
+    "source": "google",
+    "name": "Sunnyside Gardens Park, 48-21 39th Avenue, Sunnyside",
+    "verified": false
+  },
+  "Sunnyside Gardens Park, 4821 39th Ave, Sunnyside": {
+    "lat": 40.749826,
+    "lng": -73.914488,
+    "source": "google",
+    "name": "Sunnyside Gardens Park, 4821 39th Ave, Sunnyside",
+    "verified": false
+  },
+  "Sunnyside Gardens, 48-21 39th Ave, Sunnyside": {
+    "lat": 40.749826,
+    "lng": -73.914488,
+    "source": "google",
+    "name": "Sunnyside Gardens, 48-21 39th Ave, Sunnyside",
+    "verified": false
+  },
+  "Sunnyside Scrapt, Sunnyside": {
+    "lat": 40.745478,
+    "lng": -73.928877,
+    "source": "google",
+    "name": "Sunnyside Scrapt, Sunnyside",
+    "verified": false
+  },
+  "Sunshine Cafe Astoria, Astoria": {
+    "lat": 40.780755,
+    "lng": -73.916784,
+    "source": "google",
+    "name": "Sunshine Cafe Astoria, Astoria",
+    "verified": false
+  },
+  "Sunshine Cafe, Astoria": {
+    "lat": 40.780755,
+    "lng": -73.916784,
+    "source": "google",
+    "name": "Sunshine Cafe, Astoria",
+    "verified": false
+  },
+  "Sunswick, Astoria": {
+    "lat": 40.756569,
+    "lng": -73.925539,
+    "source": "google",
+    "name": "Sunswick, Astoria",
+    "verified": false
+  },
+  "Sweet Afton / The Bonnie, Astoria": {
+    "lat": 40.765441,
+    "lng": -73.919121,
+    "source": "google",
+    "name": "Sweet Afton / The Bonnie, Astoria",
+    "verified": false
+  },
+  "Sweet Afton, 30-09 34th St, Astoria": {
+    "lat": 40.765357,
+    "lng": -73.918999,
+    "source": "google",
+    "name": "Sweet Afton, 30-09 34th St, Astoria",
+    "verified": false
+  },
+  "Sweet Afton, Astoria": {
+    "lat": 40.765441,
+    "lng": -73.919121,
+    "source": "google",
+    "name": "Sweet Afton, Astoria",
+    "verified": false
+  },
+  "Sweet Avenue Bottle Shop, 40-05 Queens Blvd, Sunnyside": {
+    "lat": 40.744124,
+    "lng": -73.923926,
+    "source": "google",
+    "name": "Sweet Avenue Bottle Shop, 40-05 Queens Blvd, Sunnyside",
+    "verified": false
+  },
+  "Sweet Avenue NYC, 40-05 Queens Blvd, Sunnyside": {
+    "lat": 40.744124,
+    "lng": -73.923926,
+    "source": "google",
+    "name": "Sweet Avenue NYC, 40-05 Queens Blvd, Sunnyside",
+    "verified": false
+  },
+  "Sweet Avenue NYC, 40-05 Queens Blvd, Sunnyside, NY 11104, Sunnyside": {
+    "lat": 40.744124,
+    "lng": -73.923926,
+    "source": "google",
+    "name": "Sweet Avenue NYC, 40-05 Queens Blvd, Sunnyside, NY 11104, Sunnyside",
+    "verified": false
+  },
+  "Sweet Avenue, 40-05 Queens Blvd, Sunnyside": {
+    "lat": 40.744124,
+    "lng": -73.923926,
+    "source": "google",
+    "name": "Sweet Avenue, 40-05 Queens Blvd, Sunnyside",
+    "verified": false
+  },
+  "Sweet Avenue, Sunnyside": {
+    "lat": 40.765249,
+    "lng": -73.917424,
+    "source": "google",
+    "name": "Sweet Avenue, Sunnyside",
+    "verified": false
+  },
+  "T2 @ Trends LIC, 27-25 44th Drive, Long Island City, NY, 11101": {
+    "lat": 40.746469,
+    "lng": -73.941717,
+    "source": "google",
+    "name": "T2 @ Trends LIC, 27-25 44th Drive, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "TAP, Astoria": {
+    "lat": 40.775245,
+    "lng": -73.909211,
+    "source": "google",
+    "name": "TAP, Astoria",
+    "verified": false
+  },
+  "TBA, Astoria": {
+    "lat": null,
+    "tried": "2026-09-10"
+  },
+  "TBD (Astoria, Queens), Astoria": {
+    "lat": null,
+    "tried": "2026-10-13"
+  },
+  "TIGER J TAEKWONDO, 4-20 49th AVE, Long Island City, NY, 11101": {
+    "lat": 40.743923,
+    "lng": -73.957811,
+    "source": "google",
+    "name": "TIGER J TAEKWONDO, 4-20 49th AVE, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "The Astoria Bookshop, 36-19 30th St, Astoria, NY 11106": {
+    "lat": 40.756361,
+    "lng": -73.930775,
+    "source": "google",
+    "name": "The Astoria Bookshop, 36-19 30th St, Astoria, NY 11106",
+    "verified": false
+  },
+  "The Astoria Bookshop, Astoria": {
+    "lat": 40.756358,
+    "lng": -73.930743,
+    "source": "google",
+    "name": "The Astoria Bookshop, Astoria",
+    "verified": false
+  },
+  "The Astoria World Manor / The Marquee Astoria, Astoria": {
+    "lat": 40.7709,
+    "lng": -73.9223,
+    "source": "google",
+    "name": "The Astoria World Manor / The Marquee Astoria, Astoria",
+    "verified": false
+  },
+  "The Bier & Cheese Collective, Astoria": {
+    "lat": 40.774723,
+    "lng": -73.908377,
+    "source": "google",
+    "name": "The Bier & Cheese Collective, Astoria",
+    "verified": false
+  },
+  "The Bier and Cheese Collective, 35-11 Ditmars Blvd, Astoria, NY 11105": {
+    "lat": 40.77474,
+    "lng": -73.908357,
+    "source": "google",
+    "name": "The Bier and Cheese Collective, 35-11 Ditmars Blvd, Astoria, NY 11105",
+    "verified": false
+  },
+  "The Bonnie Bar, 29-12 23rd Ave, Astoria": {
+    "lat": 40.774631,
+    "lng": -73.913695,
+    "source": "google",
+    "name": "The Bonnie Bar, 29-12 23rd Ave, Astoria",
+    "verified": false
+  },
+  "The Bonnie Bar, 29-12 23rd Avenue, Astoria": {
+    "lat": 40.774631,
+    "lng": -73.913695,
+    "source": "google",
+    "name": "The Bonnie Bar, 29-12 23rd Avenue, Astoria",
+    "verified": false
+  },
+  "The Bonnie Bar, Astoria": {
+    "lat": 40.77469,
+    "lng": -73.913631,
+    "source": "google",
+    "name": "The Bonnie Bar, Astoria",
+    "verified": false
+  },
+  "The Bonnie and Sweet Afton, Astoria": {
+    "lat": 40.765441,
+    "lng": -73.919121,
+    "source": "google",
+    "name": "The Bonnie and Sweet Afton, Astoria",
+    "verified": false
+  },
+  "The Bonnie, 29-12 23rd Ave, Astoria": {
+    "lat": 40.774631,
+    "lng": -73.913695,
+    "source": "google",
+    "name": "The Bonnie, 29-12 23rd Ave, Astoria",
+    "verified": false
+  },
+  "The Bonnie, 29-12 23rd Ave, Astoria, NY 11105": {
+    "lat": 40.774631,
+    "lng": -73.913695,
+    "source": "google",
+    "name": "The Bonnie, 29-12 23rd Ave, Astoria, NY 11105",
+    "verified": false
+  },
+  "The Bonnie, 29-12 Ditmars Blvd, Astoria": {
+    "lat": 40.77644,
+    "lng": -73.91154,
+    "source": "google",
+    "name": "The Bonnie, 29-12 Ditmars Blvd, Astoria",
+    "verified": false
+  },
+  "The Bonnie, Astoria": {
+    "lat": 40.77469,
+    "lng": -73.913631,
+    "source": "google",
+    "name": "The Bonnie, Astoria",
+    "verified": false
+  },
+  "The Bonnie, Queens": {
+    "lat": 40.77469,
+    "lng": -73.913631,
+    "source": "google",
+    "name": "The Bonnie, Queens",
+    "verified": false
+  },
+  "The Bordone, 43-10 9th Street, 4th Floor, Long Island City, NY, 11101": {
+    "lat": 40.752401,
+    "lng": -73.950126,
+    "source": "google",
+    "name": "The Bordone, 43-10 9th Street, 4th Floor, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "The Calling Bell, Huntington": {
+    "lat": null,
+    "tried": "2026-10-11"
+  },
+  "The Chapel at ACI": {
+    "lat": 40.769367,
+    "lng": -73.924087,
+    "source": "google",
+    "name": "The Chapel at ACI",
+    "verified": false
+  },
+  "The Chocolate Factory Theater, 38-33 24th St, Long Island City, NY 11101": {
+    "lat": 40.755172,
+    "lng": -73.937245,
+    "source": "google",
+    "name": "The Chocolate Factory Theater, 38-33 24th St, Long Island City, NY 11101",
+    "verified": false
+  },
+  "The Church of the Redeemer, 30-14 Crescent St, Astoria": {
+    "lat": 40.768329,
+    "lng": -73.925708,
+    "source": "google",
+    "name": "The Church of the Redeemer, 30-14 Crescent St, Astoria",
+    "verified": false
+  },
+  "The Coffee Lab, Astoria": {
+    "lat": 40.762706,
+    "lng": -73.920528,
+    "source": "google",
+    "name": "The Coffee Lab, Astoria",
+    "verified": false
+  },
+  "The Collaboratory (@qncollaborative), 21-07 41st Ave, Long Island City": {
+    "lat": 40.753907,
+    "lng": -73.941926,
+    "source": "google",
+    "name": "The Collaboratory (@qncollaborative), 21-07 41st Ave, Long Island City",
+    "verified": false
+  },
+  "The Collaboratory (Queens Collaborative), 21-07 41st Avenue, Long Island City": {
+    "lat": 40.753907,
+    "lng": -73.941926,
+    "source": "google",
+    "name": "The Collaboratory (Queens Collaborative), 21-07 41st Avenue, Long Island City",
+    "verified": false
+  },
+  "The Collaboratory, 21-07 41st Ave, Long Island City": {
+    "lat": 40.753907,
+    "lng": -73.941926,
+    "source": "google",
+    "name": "The Collaboratory, 21-07 41st Ave, Long Island City",
+    "verified": false
+  },
+  "The Ditty": {
+    "lat": 40.774833,
+    "lng": -73.908628,
+    "source": "google",
+    "name": "The Ditty",
+    "verified": false
+  },
+  "The Ditty Bar (backyard), Astoria": {
+    "lat": 40.774833,
+    "lng": -73.908628,
+    "source": "google",
+    "name": "The Ditty Bar (backyard), Astoria",
+    "verified": false
+  },
+  "The Ditty Bar, Astoria": {
+    "lat": 40.774833,
+    "lng": -73.908628,
+    "source": "google",
+    "name": "The Ditty Bar, Astoria",
+    "verified": false
+  },
+  "The Ditty in Astoria": {
+    "lat": 40.774833,
+    "lng": -73.908628,
+    "source": "google",
+    "name": "The Ditty in Astoria",
+    "verified": false
+  },
+  "The Ditty, 35-03 Ditmars Blvd, Astoria": {
+    "lat": 40.77485,
+    "lng": -73.908506,
+    "source": "google",
+    "name": "The Ditty, 35-03 Ditmars Blvd, Astoria",
+    "verified": false
+  },
+  "The Ditty, 35-03 Ditmars Blvd, Astoria, NY 11105": {
+    "lat": 40.77485,
+    "lng": -73.908506,
+    "source": "google",
+    "name": "The Ditty, 35-03 Ditmars Blvd, Astoria, NY 11105",
+    "verified": false
+  },
+  "The Ditty, 35-03 Ditmars Blvd, Astoria, NY 11105, USA": {
+    "lat": 40.77485,
+    "lng": -73.908506,
+    "source": "google",
+    "name": "The Ditty, 35-03 Ditmars Blvd, Astoria, NY 11105, USA",
+    "verified": false
+  },
+  "The Ditty, 35-03 Ditmars Blvd, Astoria, NY, 11105, United States": {
+    "lat": 40.77485,
+    "lng": -73.908506,
+    "source": "google",
+    "name": "The Ditty, 35-03 Ditmars Blvd, Astoria, NY, 11105, United States",
+    "verified": false
+  },
+  "The Ditty, 3503 Ditmars Blvd, Astoria": {
+    "lat": 40.77485,
+    "lng": -73.908506,
+    "source": "google",
+    "name": "The Ditty, 3503 Ditmars Blvd, Astoria",
+    "verified": false
+  },
+  "The Ditty, Astoria": {
+    "lat": 40.774833,
+    "lng": -73.908628,
+    "source": "google",
+    "name": "The Ditty, Astoria",
+    "verified": false
+  },
+  "The French Workshop, 25-33 Broadway, Astoria, NY 11106": {
+    "lat": 40.762978,
+    "lng": -73.927181,
+    "source": "google",
+    "name": "The French Workshop, 25-33 Broadway, Astoria, NY 11106",
+    "verified": false
+  },
+  "The French Workshop, 25-33 Broadway, Astoria, NY 11106, USA": {
+    "lat": 40.762978,
+    "lng": -73.927181,
+    "source": "google",
+    "name": "The French Workshop, 25-33 Broadway, Astoria, NY 11106, USA",
+    "verified": false
+  },
+  "The GAF Astoria (FKA The Shillelagh Tavern), 47-22 30th Ave, Astoria": {
+    "lat": 40.760798,
+    "lng": -73.908876,
+    "source": "google",
+    "name": "The GAF Astoria (FKA The Shillelagh Tavern), 47-22 30th Ave, Astoria",
+    "verified": false
+  },
+  "The GAF Astoria (formerly Shillelagh Tavern), 47-22 30th Ave, Astoria": {
+    "lat": 40.760798,
+    "lng": -73.908876,
+    "source": "google",
+    "name": "The GAF Astoria (formerly Shillelagh Tavern), 47-22 30th Ave, Astoria",
+    "verified": false
+  },
+  "The GAF Astoria (formerly Shillelagh Tavern), 47-22 30th Ave., Astoria": {
+    "lat": 40.760798,
+    "lng": -73.908876,
+    "source": "google",
+    "name": "The GAF Astoria (formerly Shillelagh Tavern), 47-22 30th Ave., Astoria",
+    "verified": false
+  },
+  "The GAF Astoria (formerly The Shillelagh Tavern), 47-22 30th Ave, Astoria": {
+    "lat": 40.760798,
+    "lng": -73.908876,
+    "source": "google",
+    "name": "The GAF Astoria (formerly The Shillelagh Tavern), 47-22 30th Ave, Astoria",
+    "verified": false
+  },
+  "The GAF Astoria, 47-22 30th Ave, Astoria": {
+    "lat": 40.760798,
+    "lng": -73.908876,
+    "source": "google",
+    "name": "The GAF Astoria, 47-22 30th Ave, Astoria",
+    "verified": false
+  },
+  "The GAF Astoria, 47-22 30th Ave, Astoria NY 11103, Astoria": {
+    "lat": 40.760798,
+    "lng": -73.908876,
+    "source": "google",
+    "name": "The GAF Astoria, 47-22 30th Ave, Astoria NY 11103, Astoria",
+    "verified": false
+  },
+  "The GAF Astoria, 47-22 30th Ave, Astoria, NY 11103, Astoria": {
+    "lat": 40.760798,
+    "lng": -73.908876,
+    "source": "google",
+    "name": "The GAF Astoria, 47-22 30th Ave, Astoria, NY 11103, Astoria",
+    "verified": false
+  },
+  "The GAF Astoria, 47-22 30th Avenue, Astoria": {
+    "lat": 40.760798,
+    "lng": -73.908876,
+    "source": "google",
+    "name": "The GAF Astoria, 47-22 30th Avenue, Astoria",
+    "verified": false
+  },
+  "The GAF Astoria, Astoria": {
+    "lat": 40.760798,
+    "lng": -73.908876,
+    "source": "google",
+    "name": "The GAF Astoria, Astoria",
+    "verified": false
+  },
+  "The GAF Astoria, Astoria, Queens": {
+    "lat": 40.760798,
+    "lng": -73.908876,
+    "source": "google",
+    "name": "The GAF Astoria, Astoria, Queens",
+    "verified": false
+  },
+  "The GAF, 47-22 30th Ave, Astoria": {
+    "lat": 40.760798,
+    "lng": -73.908876,
+    "source": "google",
+    "name": "The GAF, 47-22 30th Ave, Astoria",
+    "verified": false
+  },
+  "The GAF, 47-22 30th Ave, Astoria, NY 11103, Astoria": {
+    "lat": 40.760798,
+    "lng": -73.908876,
+    "source": "google",
+    "name": "The GAF, 47-22 30th Ave, Astoria, NY 11103, Astoria",
+    "verified": false
+  },
+  "The Gaf Astoria (formerly The Shillelagh), 47-22 30th Ave, Astoria": {
+    "lat": 40.760798,
+    "lng": -73.908876,
+    "source": "google",
+    "name": "The Gaf Astoria (formerly The Shillelagh), 47-22 30th Ave, Astoria",
+    "verified": false
+  },
+  "The Gaf Astoria, 47-22 30th Ave, Astoria": {
+    "lat": 40.760798,
+    "lng": -73.908876,
+    "source": "google",
+    "name": "The Gaf Astoria, 47-22 30th Ave, Astoria",
+    "verified": false
+  },
+  "The Gaf Astoria, 47-22 30th Ave, Astoria, NY 11103, Astoria": {
+    "lat": 40.760798,
+    "lng": -73.908876,
+    "source": "google",
+    "name": "The Gaf Astoria, 47-22 30th Ave, Astoria, NY 11103, Astoria",
+    "verified": false
+  },
+  "The Gaf Astoria, 47-22 30th Avenue, Astoria": {
+    "lat": 40.760798,
+    "lng": -73.908876,
+    "source": "google",
+    "name": "The Gaf Astoria, 47-22 30th Avenue, Astoria",
+    "verified": false
+  },
+  "The Gaf Astoria, Astoria": {
+    "lat": 40.760798,
+    "lng": -73.908876,
+    "source": "google",
+    "name": "The Gaf Astoria, Astoria",
+    "verified": false
+  },
+  "The Gaf, 47-22 30th Ave, Astoria": {
+    "lat": 40.760798,
+    "lng": -73.908876,
+    "source": "google",
+    "name": "The Gaf, 47-22 30th Ave, Astoria",
+    "verified": false
+  },
+  "The Gaf, 47-22 30th Ave, Astoria, NY 11103, Astoria": {
+    "lat": 40.760798,
+    "lng": -73.908876,
+    "source": "google",
+    "name": "The Gaf, 47-22 30th Ave, Astoria, NY 11103, Astoria",
+    "verified": false
+  },
+  "The Gaf, 47-22 30th Ave, Queens": {
+    "lat": 40.760798,
+    "lng": -73.908876,
+    "source": "google",
+    "name": "The Gaf, 47-22 30th Ave, Queens",
+    "verified": false
+  },
+  "The Greats Of Craft LIC Warehouse, Long Island City": {
+    "lat": 40.752139,
+    "lng": -73.948072,
+    "source": "google",
+    "name": "The Greats Of Craft LIC Warehouse, Long Island City",
+    "verified": false
+  },
+  "The Greats of Craft - LIC Warehouse, 10-15 43rd Ave, Long Island City, NY 11101, USA": {
+    "lat": 40.752139,
+    "lng": -73.948072,
+    "source": "google",
+    "name": "The Greats of Craft - LIC Warehouse, 10-15 43rd Ave, Long Island City, NY 11101, USA",
+    "verified": false
+  },
+  "The Greats of Craft – LIC Warehouse, 10-15 43rd Ave, Long Island City, NY, 11101": {
+    "lat": 40.752139,
+    "lng": -73.948072,
+    "source": "google",
+    "name": "The Greats of Craft – LIC Warehouse, 10-15 43rd Ave, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "The Greats of Craft – LIC, Long Island City": {
+    "lat": 40.752139,
+    "lng": -73.948072,
+    "source": "google",
+    "name": "The Greats of Craft – LIC, Long Island City",
+    "verified": false
+  },
+  "The Greats of Craft, 10-15 43rd Ave, Long Island City, NY 11101": {
+    "lat": 40.752139,
+    "lng": -73.948072,
+    "source": "google",
+    "name": "The Greats of Craft, 10-15 43rd Ave, Long Island City, NY 11101",
+    "verified": false
+  },
+  "The Honey House at Astor Apiaries, Astoria": {
+    "lat": 40.773085,
+    "lng": -73.911287,
+    "source": "google",
+    "name": "The Honey House at Astor Apiaries, Astoria",
+    "verified": false
+  },
+  "The Irish Rover, Astoria": {
+    "lat": 40.765715,
+    "lng": -73.914771,
+    "source": "google",
+    "name": "The Irish Rover, Astoria",
+    "verified": false
+  },
+  "The Irish Whiskey Bar, 22-48 31st Street, Astoria, NY, 11102, United States": {
+    "lat": 40.775315,
+    "lng": -73.912238,
+    "source": "google",
+    "name": "The Irish Whiskey Bar, 22-48 31st Street, Astoria, NY, 11102, United States",
+    "verified": false
+  },
+  "The Last Word, Astoria": {
+    "lat": 40.775414,
+    "lng": -73.909924,
+    "source": "google",
+    "name": "The Last Word, Astoria",
+    "verified": false
+  },
+  "The LetLove Inn, 27-20 23rd Avenue, Queens, NY 11105, Queens": {
+    "lat": 40.775497,
+    "lng": -73.914773,
+    "source": "google",
+    "name": "The LetLove Inn, 27-20 23rd Avenue, Queens, NY 11105, Queens",
+    "verified": false
+  },
+  "The Local Astoria, 41-04 31st Ave, Astoria": {
+    "lat": 40.760694,
+    "lng": -73.916236,
+    "source": "google",
+    "name": "The Local Astoria, 41-04 31st Ave, Astoria",
+    "verified": false
+  },
+  "The Local Astoria, Astoria": {
+    "lat": null,
+    "tried": "2026-11-28"
+  },
+  "The Local Bar Astoria, 41-04 31st Ave, Astoria": {
+    "lat": 40.760694,
+    "lng": -73.916236,
+    "source": "google",
+    "name": "The Local Bar Astoria, 41-04 31st Ave, Astoria",
+    "verified": false
+  },
+  "The Local Bar Astoria, 41-04 31st Ave, Astoria NY 11103, Astoria": {
+    "lat": 40.760694,
+    "lng": -73.916236,
+    "source": "google",
+    "name": "The Local Bar Astoria, 41-04 31st Ave, Astoria NY 11103, Astoria",
+    "verified": false
+  },
+  "The Local Bar Astoria, 41-04 31st Ave, Astoria, NY 11103, Astoria": {
+    "lat": 40.760694,
+    "lng": -73.916236,
+    "source": "google",
+    "name": "The Local Bar Astoria, 41-04 31st Ave, Astoria, NY 11103, Astoria",
+    "verified": false
+  },
+  "The Local Bar and Cafe, 13-02 44th Avenue, Long Island City, Queens, New York City, New York, 11101": {
+    "lat": 40.749497,
+    "lng": -73.947754,
+    "source": "google",
+    "name": "The Local Bar and Cafe, 13-02 44th Avenue, Long Island City, Queens, New York City, New York, 11101",
+    "verified": false
+  },
+  "The Local Bar, 41-04 31st Ave, Astoria": {
+    "lat": 40.760694,
+    "lng": -73.916236,
+    "source": "google",
+    "name": "The Local Bar, 41-04 31st Ave, Astoria",
+    "verified": false
+  },
+  "The Local Bar, 41-04 31st Ave, Astoria, Queens": {
+    "lat": 40.760694,
+    "lng": -73.916236,
+    "source": "google",
+    "name": "The Local Bar, 41-04 31st Ave, Astoria, Queens",
+    "verified": false
+  },
+  "The Local Bar, Astoria": {
+    "lat": 40.760733,
+    "lng": -73.916167,
+    "source": "google",
+    "name": "The Local Bar, Astoria",
+    "verified": false
+  },
+  "The Local, 41-04 31st Ave, Astoria": {
+    "lat": 40.760694,
+    "lng": -73.916236,
+    "source": "google",
+    "name": "The Local, 41-04 31st Ave, Astoria",
+    "verified": false
+  },
+  "The Marquee at Astoria, 25-22 Astoria Blvd": {
+    "lat": 40.770941,
+    "lng": -73.922409,
+    "source": "google",
+    "name": "The Marquee at Astoria, 25-22 Astoria Blvd",
+    "verified": false
+  },
+  "The Museum of Nostalgia, Astoria": {
+    "lat": 40.763582,
+    "lng": -73.923721,
+    "source": "google",
+    "name": "The Museum of Nostalgia, Astoria",
+    "verified": false
+  },
+  "The Noguchi Museum": {
+    "lat": 40.766813,
+    "lng": -73.938054,
+    "source": "google",
+    "name": "The Noguchi Museum",
+    "verified": false
+  },
+  "The Noguchi Museum (Virtual), Long Island City": {
+    "lat": 40.766813,
+    "lng": -73.938054,
+    "source": "google",
+    "name": "The Noguchi Museum (Virtual), Long Island City",
+    "verified": false
+  },
+  "The Noguchi Museum, Long Island City": {
+    "lat": 40.766813,
+    "lng": -73.938054,
+    "source": "google",
+    "name": "The Noguchi Museum, Long Island City",
+    "verified": false
+  },
+  "The Noguchi Museum, Queens, NY 11106": {
+    "lat": 40.766813,
+    "lng": -73.938054,
+    "source": "google",
+    "name": "The Noguchi Museum, Queens, NY 11106",
+    "verified": false
+  },
+  "The Pho House (meeting point), Astoria": {
+    "lat": 40.756256,
+    "lng": -73.928589,
+    "source": "google",
+    "name": "The Pho House (meeting point), Astoria",
+    "verified": false
+  },
+  "The Pho House, 36th Ave & 32nd St, Astoria": {
+    "lat": 40.756256,
+    "lng": -73.928589,
+    "source": "google",
+    "name": "The Pho House, 36th Ave & 32nd St, Astoria",
+    "verified": false
+  },
+  "The Pho House, Astoria": {
+    "lat": 40.756256,
+    "lng": -73.928589,
+    "source": "google",
+    "name": "The Pho House, Astoria",
+    "verified": false
+  },
+  "The Quays Pub, 45-02 30th Ave": {
+    "lat": 40.761783,
+    "lng": -73.911009,
+    "source": "google",
+    "name": "The Quays Pub, 45-02 30th Ave",
+    "verified": false
+  },
+  "The Rabbit HOle Astoria, 38-04 Broadway, Astoria, NY 11103, USA": {
+    "lat": 40.759173,
+    "lng": -73.919652,
+    "source": "google",
+    "name": "The Rabbit HOle Astoria, 38-04 Broadway, Astoria, NY 11103, USA",
+    "verified": false
+  },
+  "The Rabbit Hole": {
+    "lat": 40.759173,
+    "lng": -73.919652,
+    "source": "google",
+    "name": "The Rabbit Hole",
+    "verified": false
+  },
+  "The Rabbit Hole , 38-04 Broadway, Astoria, NY 11103, USA": {
+    "lat": 40.759173,
+    "lng": -73.919652,
+    "source": "google",
+    "name": "The Rabbit Hole , 38-04 Broadway, Astoria, NY 11103, USA",
+    "verified": false
+  },
+  "The Rabbit Hole Astoria, 38-04 Broadway, Astoria, NY 11103, USA": {
+    "lat": 40.759173,
+    "lng": -73.919652,
+    "source": "google",
+    "name": "The Rabbit Hole Astoria, 38-04 Broadway, Astoria, NY 11103, USA",
+    "verified": false
+  },
+  "The Rabbit Hole, 38-04 Broadway, Astoria, NY 11103, Broadway, New York, USA": {
+    "lat": 40.759173,
+    "lng": -73.919652,
+    "source": "google",
+    "name": "The Rabbit Hole, 38-04 Broadway, Astoria, NY 11103, Broadway, New York, USA",
+    "verified": false
+  },
+  "The Rabbit Hole, 38-04 Broadway, Astoria, NY 11103, USA": {
+    "lat": 40.759173,
+    "lng": -73.919652,
+    "source": "google",
+    "name": "The Rabbit Hole, 38-04 Broadway, Astoria, NY 11103, USA",
+    "verified": false
+  },
+  "The Rabbit Hole, Broadway, New York, USA": {
+    "lat": 40.759173,
+    "lng": -73.919652,
+    "source": "google",
+    "name": "The Rabbit Hole, Broadway, New York, USA",
+    "verified": false
+  },
+  "The Regal Beagle NY, Astoria": {
+    "lat": 40.774658,
+    "lng": -73.913745,
+    "source": "google",
+    "name": "The Regal Beagle NY, Astoria",
+    "verified": false
+  },
+  "The Regal Beagle, Astoria": {
+    "lat": 40.774658,
+    "lng": -73.913745,
+    "source": "google",
+    "name": "The Regal Beagle, Astoria",
+    "verified": false
+  },
+  "The Secret Theatre, 10-10 44th Ave, Long Island City": {
+    "lat": 40.750279,
+    "lng": -73.949849,
+    "source": "google",
+    "name": "The Secret Theatre, 10-10 44th Ave, Long Island City",
+    "verified": false
+  },
+  "The Secret Theatre, 10-10 44th Ave, Long Island City, NY 11101": {
+    "lat": 40.750039,
+    "lng": -73.950358,
+    "source": "google",
+    "name": "The Secret Theatre, 10-10 44th Ave, Long Island City, NY 11101",
+    "verified": false
+  },
+  "The Secret Theatre, 10-10 44th Ave., Long Island City, NY, 11101": {
+    "lat": 40.750039,
+    "lng": -73.950358,
+    "source": "google",
+    "name": "The Secret Theatre, 10-10 44th Ave., Long Island City, NY, 11101",
+    "verified": false
+  },
+  "The Secret Theatre, 10-10 44th Avenue": {
+    "lat": 40.750039,
+    "lng": -73.950358,
+    "source": "google",
+    "name": "The Secret Theatre, 10-10 44th Avenue",
+    "verified": false
+  },
+  "The Secret Theatre, 10-10 44th Avenue, Long Island City": {
+    "lat": 40.750039,
+    "lng": -73.950358,
+    "source": "google",
+    "name": "The Secret Theatre, 10-10 44th Avenue, Long Island City",
+    "verified": false
+  },
+  "The Shillelagh Tavern, 47-22 30th Ave, Astoria": {
+    "lat": 40.760798,
+    "lng": -73.908876,
+    "source": "google",
+    "name": "The Shillelagh Tavern, 47-22 30th Ave, Astoria",
+    "verified": false
+  },
+  "The Shillelagh Tavern, 47-22 30th Ave, Astoria NY 11103, Astoria": {
+    "lat": 40.760798,
+    "lng": -73.908876,
+    "source": "google",
+    "name": "The Shillelagh Tavern, 47-22 30th Ave, Astoria NY 11103, Astoria",
+    "verified": false
+  },
+  "The Shillelagh Tavern, 47-22 30th Ave, Astoria, NY 11103, Astoria": {
+    "lat": 40.760798,
+    "lng": -73.908876,
+    "source": "google",
+    "name": "The Shillelagh Tavern, 47-22 30th Ave, Astoria, NY 11103, Astoria",
+    "verified": false
+  },
+  "The Shillelagh Tavern, 47-22 30th Ave, Astoria, NY 11103, Astoria, NY, 11110, United States": {
+    "lat": 40.760798,
+    "lng": -73.908876,
+    "source": "google",
+    "name": "The Shillelagh Tavern, 47-22 30th Ave, Astoria, NY 11103, Astoria, NY, 11110, United States",
+    "verified": false
+  },
+  "The Shillelagh, Astoria": {
+    "lat": 40.760798,
+    "lng": -73.908876,
+    "source": "google",
+    "name": "The Shillelagh, Astoria",
+    "verified": false
+  },
+  "The Summer Club (LIC rooftop), Long Island City": {
+    "lat": 40.753987,
+    "lng": -73.948964,
+    "source": "google",
+    "name": "The Summer Club (LIC rooftop), Long Island City",
+    "verified": false
+  },
+  "The Uke Hut, Astoria": {
+    "lat": 40.754755,
+    "lng": -73.925415,
+    "source": "google",
+    "name": "The Uke Hut, Astoria",
+    "verified": false
+  },
+  "The Vault, Long Island City": {
+    "lat": null,
+    "tried": "2026-10-30"
+  },
+  "The Wild Goose NYC, 54-20 Roosevelt Ave, Woodside": {
+    "lat": 40.744772,
+    "lng": -73.909786,
+    "source": "google",
+    "name": "The Wild Goose NYC, 54-20 Roosevelt Ave, Woodside",
+    "verified": false
+  },
+  "The Wild Goose NYC, 54-20 Roosevelt Ave, Woodside, NY 11377, Woodside": {
+    "lat": 40.744772,
+    "lng": -73.909786,
+    "source": "google",
+    "name": "The Wild Goose NYC, 54-20 Roosevelt Ave, Woodside, NY 11377, Woodside",
+    "verified": false
+  },
+  "The Wild Goose, 54-20 Roosevelt Ave, Woodside": {
+    "lat": 40.744772,
+    "lng": -73.909786,
+    "source": "google",
+    "name": "The Wild Goose, 54-20 Roosevelt Ave, Woodside",
+    "verified": false
+  },
+  "The Wolfhound": {
+    "lat": 40.76396,
+    "lng": -73.915428,
+    "source": "google",
+    "name": "The Wolfhound",
+    "verified": false
+  },
+  "The Wolfhound, 38-14 30th Ave, Astoria": {
+    "lat": 40.763916,
+    "lng": -73.915441,
+    "source": "google",
+    "name": "The Wolfhound, 38-14 30th Ave, Astoria",
+    "verified": false
+  },
+  "The Wolfhound, 38-14 30th Ave, Astoria, NY 11103": {
+    "lat": 40.763916,
+    "lng": -73.915441,
+    "source": "google",
+    "name": "The Wolfhound, 38-14 30th Ave, Astoria, NY 11103",
+    "verified": false
+  },
+  "The Wolfhound, 38-14 30th Ave., Astoria": {
+    "lat": 40.763916,
+    "lng": -73.915441,
+    "source": "google",
+    "name": "The Wolfhound, 38-14 30th Ave., Astoria",
+    "verified": false
+  },
+  "The Wolfhound, 38-14 30th Ave., Astoria, NY 11103, Astoria": {
+    "lat": 40.763916,
+    "lng": -73.915441,
+    "source": "google",
+    "name": "The Wolfhound, 38-14 30th Ave., Astoria, NY 11103, Astoria",
+    "verified": false
+  },
+  "The Wolfhound, Astoria": {
+    "lat": 40.76396,
+    "lng": -73.915428,
+    "source": "google",
+    "name": "The Wolfhound, Astoria",
+    "verified": false
+  },
+  "Time's Up! Bike Co-op, 626 E 14th St, New York": {
+    "lat": null,
+    "tried": "2026-10-03"
+  },
+  "Tipsy Scoop Astoria, Astoria": {
+    "lat": 40.771333,
+    "lng": -73.908353,
+    "source": "google",
+    "name": "Tipsy Scoop Astoria, Astoria",
+    "verified": false
+  },
+  "Tipsy Scoop Queens, 38-15 23rd Ave, Astoria, NY, 11105, United States": {
+    "lat": 40.771333,
+    "lng": -73.908353,
+    "source": "google",
+    "name": "Tipsy Scoop Queens, 38-15 23rd Ave, Astoria, NY, 11105, United States",
+    "verified": false
+  },
+  "Tipsy Scoop Queens, 38-15 23rd Avenue, Astoria": {
+    "lat": 40.771333,
+    "lng": -73.908353,
+    "source": "google",
+    "name": "Tipsy Scoop Queens, 38-15 23rd Avenue, Astoria",
+    "verified": false
+  },
+  "Top Dogs Club, 2-22 51st Avenue, Long Island City, NY, 11101": {
+    "lat": 40.742511,
+    "lng": -73.95789,
+    "source": "google",
+    "name": "Top Dogs Club, 2-22 51st Avenue, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "Trinity Lutheran Church, 31-18 37th Street, Queens, NY 11103, Queens": {
+    "lat": 40.761665,
+    "lng": -73.919262,
+    "source": "google",
+    "name": "Trinity Lutheran Church, 31-18 37th Street, Queens, NY 11103, Queens",
+    "verified": false
+  },
+  "Trust and Estate Planning": {
+    "lat": null,
+    "tried": "2026-11-17"
+  },
+  "Tutu School LIC, 43-44 12th street, Long Island city, NY, 11101": {
+    "lat": 40.750351,
+    "lng": -73.948333,
+    "source": "google",
+    "name": "Tutu School LIC, 43-44 12th street, Long Island city, NY, 11101",
+    "verified": false
+  },
+  "UA Kaufman Astoria, Astoria": {
+    "lat": 40.754546,
+    "lng": -73.923846,
+    "source": "google",
+    "name": "UA Kaufman Astoria, Astoria",
+    "verified": false
+  },
+  "Ugly Chicken, 34-23 Steinway St, Astoria": {
+    "lat": 40.755885,
+    "lng": -73.921125,
+    "source": "google",
+    "name": "Ugly Chicken, 34-23 Steinway St, Astoria",
+    "verified": false
+  },
+  "Uke Hut, Astoria": {
+    "lat": 40.754755,
+    "lng": -73.925415,
+    "source": "google",
+    "name": "Uke Hut, Astoria",
+    "verified": false
+  },
+  "UkeHut, Astoria": {
+    "lat": 40.754755,
+    "lng": -73.925415,
+    "source": "google",
+    "name": "UkeHut, Astoria",
+    "verified": false
+  },
+  "Uncle Louie G's Italian Ices & Ice Cream, 29-22 Ditmars Blvd, Astoria": {
+    "lat": 40.776279,
+    "lng": -73.911235,
+    "source": "google",
+    "name": "Uncle Louie G's Italian Ices & Ice Cream, 29-22 Ditmars Blvd, Astoria",
+    "verified": false
+  },
+  "Uncle Louie G, 31st St & Ditmars Blvd, Astoria": {
+    "lat": 40.776279,
+    "lng": -73.911235,
+    "source": "google",
+    "name": "Uncle Louie G, 31st St & Ditmars Blvd, Astoria",
+    "verified": false
+  },
+  "Unmei NYC, Astoria, Queens": {
+    "lat": 40.762597,
+    "lng": -73.920632,
+    "source": "google",
+    "name": "Unmei NYC, Astoria, Queens",
+    "verified": false
+  },
+  "VIVA ASTORIA &amp; JM Chicken Inasal , 31-02 30th Avenue": {
+    "lat": 40.766645,
+    "lng": -73.921346,
+    "source": "google",
+    "name": "VIVA ASTORIA &amp; JM Chicken Inasal , 31-02 30th Avenue",
+    "verified": false
+  },
+  "VIVA, Astoria": {
+    "lat": 40.760054,
+    "lng": -73.91785,
+    "source": "google",
+    "name": "VIVA, Astoria",
+    "verified": false
+  },
+  "Various venues in Astoria, Astoria": {
+    "lat": null,
+    "tried": "2026-09-16"
+  },
+  "Venues TBA, Astoria": {
+    "lat": null,
+    "tried": "2026-09-11"
+  },
+  "Vernon Blvd & 30th Drive (Gather on Vernon), Vernon Blvd and 30th Drive, Astoria": {
+    "lat": 40.770415,
+    "lng": -73.934462,
+    "source": "google",
+    "name": "Vernon Blvd & 30th Drive (Gather on Vernon), Vernon Blvd and 30th Drive, Astoria",
+    "verified": false
+  },
+  "Vernon Blvd & 30th Drive, Vernon Blvd and 30th Drive, Astoria": {
+    "lat": 40.770415,
+    "lng": -73.934462,
+    "source": "google",
+    "name": "Vernon Blvd & 30th Drive, Vernon Blvd and 30th Drive, Astoria",
+    "verified": false
+  },
+  "Vernon Blvd (btw 44 Dr and 30 Rd), Vernon Blvd, Long Island City": {
+    "lat": null,
+    "tried": "2026-10-04"
+  },
+  "Vernon Blvd. between 46th and 50th Ave., Vernon Blvd. between 46th and 50th Ave., Long Island City, New York, 11101": {
+    "lat": 40.737474,
+    "lng": -73.919842,
+    "source": "google",
+    "name": "Vernon Blvd. between 46th and 50th Ave., Vernon Blvd. between 46th and 50th Ave., Long Island City, New York, 11101",
+    "verified": false
+  },
+  "Veronica's Irish Bar": {
+    "lat": 40.755274,
+    "lng": -73.927238,
+    "source": "google",
+    "name": "Veronica's Irish Bar",
+    "verified": false
+  },
+  "Victory Garden Cafe, 21-69 Steinway Street, Astoria, NY, New York": {
+    "lat": 40.773087,
+    "lng": -73.905454,
+    "source": "google",
+    "name": "Victory Garden Cafe, 21-69 Steinway Street, Astoria, NY, New York",
+    "verified": false
+  },
+  "Victory Garden Cafe, 21-69 Steinway street, Astoria, NY, New York": {
+    "lat": 40.773086,
+    "lng": -73.905434,
+    "source": "google",
+    "name": "Victory Garden Cafe, 21-69 Steinway street, Astoria, NY, New York",
+    "verified": false
+  },
+  "Victory Garden Cafe, Astoria": {
+    "lat": 40.773086,
+    "lng": -73.905434,
+    "source": "google",
+    "name": "Victory Garden Cafe, Astoria",
+    "verified": false
+  },
+  "Virtual, Zoom, Long Island City, New York, 11101": {
+    "lat": null,
+    "tried": "2026-11-20"
+  },
+  "WEN in NY, 13-11 Jackson avenue, Long Island city, Ny, 11101": {
+    "lat": 40.744441,
+    "lng": -73.949576,
+    "source": "google",
+    "name": "WEN in NY, 13-11 Jackson avenue, Long Island city, Ny, 11101",
+    "verified": false
+  },
+  "Whitey Ford Field, 26th Ave & 2nd St, Astoria, NY 11102": {
+    "lat": 40.777423,
+    "lng": -73.934642,
+    "source": "google",
+    "name": "Whitey Ford Field, 26th Ave & 2nd St, Astoria, NY 11102",
+    "verified": false
+  },
+  "Willoughby Astoria, Astoria": {
+    "lat": 40.766547,
+    "lng": -73.909141,
+    "source": "google",
+    "name": "Willoughby Astoria, Astoria",
+    "verified": false
+  },
+  "Willoughby, Astoria": {
+    "lat": 40.766547,
+    "lng": -73.909141,
+    "source": "google",
+    "name": "Willoughby, Astoria",
+    "verified": false
+  },
+  "Wolfhound, Astoria": {
+    "lat": 40.76396,
+    "lng": -73.915428,
+    "source": "google",
+    "name": "Wolfhound, Astoria",
+    "verified": false
+  },
+  "Wula Drum": {
+    "lat": 40.755408,
+    "lng": -73.924427,
+    "source": "google",
+    "name": "Wula Drum",
+    "verified": false
+  },
+  "Wylie's, Astoria": {
+    "lat": 40.772757,
+    "lng": -73.916495,
+    "source": "google",
+    "name": "Wylie's, Astoria",
+    "verified": false
+  },
+  "Xanh, 11-43 47th Ave, Long Island City, New York, 11101": {
+    "lat": 40.74487,
+    "lng": -73.949322,
+    "source": "google",
+    "name": "Xanh, 11-43 47th Ave, Long Island City, New York, 11101",
+    "verified": false
+  },
+  "Yoga Agora, Astoria": {
+    "lat": 40.76101,
+    "lng": -73.923779,
+    "source": "google",
+    "name": "Yoga Agora, Astoria",
+    "verified": false
+  },
+  "Zoom, Virtual, Long Island City": {
+    "lat": null,
+    "tried": "2026-09-28"
+  },
+  "[to be announced]": {
+    "lat": null,
+    "tried": "2026-11-22"
+  },
+  "ebb & bloom cafe, 35-01 36th Ave, Astoria, NY 11106, USA": {
+    "lat": 40.755081,
+    "lng": -73.926128,
+    "source": "google",
+    "name": "ebb & bloom cafe, 35-01 36th Ave, Astoria, NY 11106, USA",
+    "verified": false
+  },
+  "ebb & bloom cafe, 36th Ave & 35th St, Astoria": {
+    "lat": 40.755081,
+    "lng": -73.926128,
+    "source": "google",
+    "name": "ebb & bloom cafe, 36th Ave & 35th St, Astoria",
+    "verified": false
+  },
+  "ebb & bloom café, 35-01 36th Avenue, Astoria": {
+    "lat": 40.755081,
+    "lng": -73.926128,
+    "source": "google",
+    "name": "ebb & bloom café, 35-01 36th Avenue, Astoria",
+    "verified": false
+  },
+  "heart of gold, 37-14 31st Ave, Astoria, NY 11103, USA": {
+    "lat": 40.761614,
+    "lng": -73.918324,
+    "source": "google",
+    "name": "heart of gold, 37-14 31st Ave, Astoria, NY 11103, USA",
+    "verified": false
+  },
+  "heart of gold, Astoria": {
+    "lat": 40.761662,
+    "lng": -73.918202,
+    "source": "google",
+    "name": "heart of gold, Astoria",
+    "verified": false
+  },
+  "https://luma.com/event/evt-CSZHpRLGCwqWoaq": {
+    "lat": 40.757294,
+    "lng": -73.920597,
+    "source": "google",
+    "name": "https://luma.com/event/evt-CSZHpRLGCwqWoaq",
+    "verified": false
+  },
+  "https://luma.com/event/evt-DIiVNXE5HYi0owj": {
+    "lat": 40.757294,
+    "lng": -73.920597,
+    "source": "google",
+    "name": "https://luma.com/event/evt-DIiVNXE5HYi0owj",
+    "verified": false
+  },
+  "imentor, 199 WATER ST FL 8, NEW YORK": {
+    "lat": null,
+    "tried": "2026-10-01"
+  },
+  "lately cafe/bar, 23-08 44th Dr, Long Island City, NY, 11101": {
+    "lat": 40.747323,
+    "lng": -73.94473,
+    "source": "google",
+    "name": "lately cafe/bar, 23-08 44th Dr, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "shop.side.b, Astoria": {
+    "lat": 40.757452,
+    "lng": -73.922916,
+    "source": "google",
+    "name": "shop.side.b, Astoria",
+    "verified": false
+  },
+  "sundays studio Long Island City, 54-02 2nd St, Long Island City, New York, 11101": {
+    "lat": 40.74059,
+    "lng": -73.959096,
+    "source": "google",
+    "name": "sundays studio Long Island City, 54-02 2nd St, Long Island City, New York, 11101",
+    "verified": false
+  }
+}

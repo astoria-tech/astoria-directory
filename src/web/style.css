@@ -1,0 +1,672 @@
+/* Astoria Community — Civic Institutional design system.
+   White + whitespace, deep evergreen primary, serif headers + Inter body,
+   fully fluid from phone to ultrawide, with restrained depth + color. */
+:root {
+  --paper: #ffffff;
+  --paper-2: #f7f6f1;
+  --border: #e6e4dd;
+  --border-strong: #d4d1c6;
+  --ink: #1b1d1a;
+  --muted: #585c54;
+  --faint: #8a8d83;
+  --green: #15543b;
+  --green-deep: #0f3d2b;
+  --green-tint: #e7f0ea;
+  --green-tint-2: #d7e7dd;
+  --today: #b5882b;
+  --today-tint: #fbf2da;
+  /* The masthead sun's fill, lifted into a token. The list's category pill wears it
+     so it stops echoing the green chrome (see .cat-tag). */
+  --sun: #e3a24c;
+  --radius: 12px;
+  --maxw: 1320px;
+
+  --shadow-sm: 0 1px 2px rgba(22,40,30,.06), 0 1px 3px rgba(22,40,30,.05);
+  --shadow: 0 3px 10px rgba(22,40,30,.07), 0 10px 28px rgba(22,40,30,.06);
+
+  /* NOTE: the category palette deliberately does NOT live here. A parallel
+     `--c-<category>` block used to, but nothing ever read it and it had drifted
+     from the real values. The single source is `CATEGORY_COLORS` in app.js, which writes
+     `--cat` inline onto every colored element. */
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(1200px 500px at 50% -200px, var(--green-tint) 0%, transparent 70%),
+    var(--paper-2);
+  background-attachment: fixed;
+  font-size: clamp(15px, 0.6vw + 13.6px, 16.5px);
+  line-height: 1.5;
+}
+.wrap { width: 100%; max-width: var(--maxw); margin: 0 auto; padding: 0 clamp(16px, 3vw, 34px); }
+h1, h2, h3 { font-family: "Source Serif 4", Georgia, serif; font-weight: 600; }
+a { color: var(--green); }
+
+/* ---------- Masthead ---------- */
+.masthead {
+  position: relative; overflow: hidden;
+  background: linear-gradient(168deg, var(--green-tint) 0%, #eaf3f4 34%, #f6faf6 66%, var(--paper) 100%);
+  border-top: 4px solid var(--green); border-bottom: 1px solid var(--border);
+}
+.masthead .wrap { position: relative; z-index: 1; padding-top: clamp(20px, 3.4vw, 34px); padding-bottom: clamp(16px, 2.4vw, 24px); }
+.masthead-art {
+  position: absolute; right: max(12px, 3vw); bottom: 0; z-index: 0;
+  height: 84%; width: auto; max-width: 64%; pointer-events: none;
+}
+.masthead-art .art-sun { fill: var(--sun); opacity: 0.5; }
+.masthead-art .art-trees { stroke: #2e7d5b; opacity: 0.55; }
+.masthead-art .art-bridge { stroke: var(--green); opacity: 0.62; }
+.masthead-art .art-hangers { stroke: var(--green); opacity: 0.38; }
+.masthead-art .art-river { stroke: #5b93b8; opacity: 0.55; }
+@media (max-width: 720px) {
+  /* Phone: center the masthead so the CTA sits under the title, and let the
+     skyline recede to a faint full-width backdrop instead of crowding the button. */
+  .masthead .wrap { text-align: center; }
+  .masthead .sub { margin-left: auto; margin-right: auto; }
+  .masthead-cta { display: flex; justify-content: center; }
+  .masthead-art { left: 50%; right: auto; transform: translateX(-50%); opacity: 0.22; max-width: 94%; height: 58%; }
+}
+/* inline-block so the h1's box hugs its text and the absolutely-positioned copy
+   button can sit just past the last word. Renders identically to the previous
+   block in both states — left-aligned on desktop, centred by the parent's
+   text-align on phones — and the title's position is asserted pixel-identical. */
+.masthead h1 {
+  margin: 0; font-size: clamp(1.9rem, 4.4vw, 3.1rem); line-height: 1.04;
+  letter-spacing: -0.015em; color: var(--ink);
+  display: inline-block; position: relative;
+}
+
+/* A quiet "copy link to this view" mark. Nearly invisible at rest so it never
+   competes with the title or the Suggest CTA below it; lifts to green on hover. */
+.copy-link {
+  /* font-size is the ONE em that resolves against the parent, so setting it here
+     is what actually ties this to the fluid title — every other em below then
+     resolves against THIS. A button does not inherit font-size, so without this
+     line they'd all resolve against the ~13px UA default and the icon renders
+     about a third of its intended size. Clamped because the title ranges 30px
+     (phone) to 50px (desktop), and a strictly proportional mark would be an
+     untappable 10px at the small end. */
+  font-size: clamp(15px, 0.34em, 21px);
+  /* Centred on the title's height, not hung off its top or dropped underneath. */
+  position: absolute; top: 50%; transform: translateY(-50%); right: -1.75em;
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 1.55em; height: 1.55em; padding: 0; border: 0; background: none;
+  color: var(--ink); opacity: 0.28; cursor: pointer;
+  transition: opacity .15s, color .15s;
+}
+.copy-link:hover { opacity: 0.85; color: var(--green); }
+.copy-link:focus-visible { opacity: 0.85; color: var(--green); outline: 2px solid var(--green); outline-offset: 2px; border-radius: 6px; }
+.copy-link svg { width: 1em; height: 1em; }
+.copy-link .copy-done { display: none; }
+.copy-link.copied { opacity: 0.9; color: var(--green); }
+.copy-link.copied .copy-icon { display: none; }
+.copy-link.copied .copy-done { display: block; }
+/* Three candidate spots, tried in order by placeCopyLink() — which one works is a
+   measurement, not a breakpoint, because the h1 is an inline-block and its box
+   behaves in two different ways:
+     - title on ONE line (roughly ≥430px): the box shrinks to hug the text and is
+       centred, so there's room OUTSIDE it → the default `right: -1.75em`.
+     - title WRAPPED to two lines (small phones): a longest line wider than the
+       available width makes the box fill the whole column, with the centred text
+       leaving slack INSIDE it → `.inside`.
+   Get those backwards and the mark either lands on the words or hangs off-screen.
+   `.below` is the last resort for the band around 414px, where the title occupies
+   a single column-filling line (measured slack against the 23px icon: 17px at
+   414, 25px at 430) and there is genuinely no room beside it — the mark drops
+   right-aligned below the title instead, clearing the short "Last refreshed" line.
+   This block must live AFTER the base `.copy-link` rule — same specificity, so
+   source order decides. */
+.copy-link.inside { right: 4px; }
+/* -2em rather than flush to the h1's bottom: line-height 1.04 is tighter than the
+   font's natural extent, so the text overflows its own box by ~4px and a flush
+   anchor clipped the descenders. */
+.copy-link.below { top: auto; bottom: -2em; transform: none; right: 4px; }
+
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+.masthead-updated { margin: 6px 0 0; color: var(--faint); font-size: 0.78rem; font-weight: 500; }
+.masthead-updated:empty { display: none; }
+.masthead .sub { margin: 10px 0 0; max-width: 58ch; color: var(--muted); font-size: clamp(0.95rem, 1.3vw, 1.08rem); }
+.masthead .rule {
+  height: 6px;
+  background:
+    repeating-linear-gradient(90deg, var(--green) 0 24px, transparent 24px 30px) bottom/100% 2px no-repeat,
+    linear-gradient(90deg, var(--green-tint), var(--green-tint-2));
+}
+
+/* ---------- Toolbar ---------- */
+/* No bottom border — the filter bar's line below is the single divider. The soft
+   shadow stays so the sticky toolbar still separates from content scrolled under it. */
+.toolbar { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,0.9); backdrop-filter: blur(10px); box-shadow: var(--shadow-sm); }
+/* padding-block only — keep the .wrap horizontal inset (a `padding` shorthand here
+   would zero it, letting the tabs/search run to the window edge, out of line with
+   the masthead, filters, and calendar). */
+.toolbar-inner { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding-block: 9px; flex-wrap: nowrap; }
+/* Groups the view tablist with the About button so .toolbar-inner still has just
+   two flex children (group | search) and space-between keeps behaving. Dissolved
+   with `display: contents` below 390px, where About moves to the search row — see
+   the media query near the bottom of this file. */
+.tabs-group { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+.tabs { display: flex; gap: 6px; flex-shrink: 0; }
+.tab {
+  font: inherit; font-weight: 600; background: transparent; border: 1px solid transparent;
+  cursor: pointer; color: var(--muted); padding: 8px 14px; border-radius: 999px;
+  transition: background .15s, color .15s;
+}
+.tab:hover { color: var(--ink); background: var(--paper-2); }
+.tab.active { color: #fff; background: var(--green); }
+/* About is NOT a view — it opens a dialog — so it must not read as a fifth pill in
+   the tablist. But the demotion is carried by LAYOUT, not by typography:
+     1. a hairline separator marking it as off the tablist,
+     2. no pill at rest — the tabs own the pill shape,
+     3. hover is an underline, not the tabs' filled pill,
+     4. one small color step.
+   **The type is deliberately identical to the tabs** — same family, 1rem, 600,
+   1.5 line-height, so the 42px box (8px block padding + 24px line + 2px border)
+   lands on the tabs' baseline and clears a 40px touch target. A first pass also
+   dropped it to 0.92rem/500; four same-looking tabs with a fifth item in smaller,
+   lighter type read as inconsistent typography rather than as hierarchy, and it
+   got reverted. Don't reintroduce a font-size/font-weight step here.
+   Only the color moves, and only a little: #6a6e65 is 5.21:1 on white (the tabs'
+   --muted is 6.83:1). --faint would have been the obvious "faded" pick and is
+   3.38:1 — under the 4.5:1 AA floor this project holds itself to for the category
+   chips, and 16px/600 is under the 18.66px-bold large-text exemption. At full
+   weight that color step is very quiet on its own (measured: with the separator
+   removed, About is essentially indistinguishable from a fifth tab) — the
+   SEPARATOR is what actually carries the demotion. Keep it. */
+.tab-about {
+  color: #6a6e65;
+  padding: 8px 10px; margin-left: 4px; position: relative;
+  transition: color .15s;
+}
+/* Absolutely positioned so the rule costs no layout width — only the 4px margin
+   above does, and the 10px inline padding (vs the tabs' 14px, which exists to give
+   the pill shape breathing room About doesn't have) more than pays it back: 68.8px
+   vs the 76.8px it measured wearing a plain `.tab`. Staying under that number is
+   the point — the width ladder below only re-breaks on growth past it. */
+.tab-about::before {
+  content: ""; position: absolute; left: -5px; top: 50%; transform: translateY(-50%);
+  width: 1px; height: 18px; background: var(--border-strong);
+}
+/* Hover is an underline rather than the tabs' filled pill: still obvious, still
+   deliberately a different affordance from "switch the view". */
+.tab-about:hover { color: var(--ink); background: transparent; text-decoration: underline; text-underline-offset: 3px; }
+.tab-about:focus-visible { outline: 2px solid var(--green); outline-offset: 1px; border-radius: 8px; color: var(--ink); }
+#search {
+  flex: 1; min-width: 0; max-width: 380px; font: inherit;
+  padding: 10px 14px 10px 38px; border: 1px solid var(--border-strong); border-radius: 9px;
+  color: var(--ink); box-shadow: var(--shadow-sm);
+  background: var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%238a8d83' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cline x1='21' y1='21' x2='16.65' y2='16.65'/%3E%3C/svg%3E") no-repeat left 12px center;
+}
+#search:focus { outline: 2px solid var(--green); outline-offset: -1px; border-color: var(--green); }
+
+/* ---------- Filters ---------- */
+.filters { background: transparent; border-bottom: 1px solid var(--border); }
+.filters-inner { display: flex; align-items: flex-start; gap: 7px; padding-top: 12px; padding-bottom: 12px; }
+/* Chips stay on ONE row (clamped) until expanded via the + toggle. The clamp is
+   derived from the chip's own box rather than guessed: 0.82rem at line-height 1.5
+   (inherited from body) + 12px padding + 2px border = 33.7px. A flat `33px` here
+   was a hair SHORT, so overflow:hidden shaved the bottom border off every pill.
+   The 4px of bottom padding (cancelled by the negative margin, so the bar's height
+   is unchanged) keeps that same clip from eating --shadow-sm, which paints below
+   the border box. */
+.chips {
+  display: flex; flex-wrap: wrap; gap: 7px; flex: 1 1 auto; min-width: 0;
+  max-height: calc(0.82rem * 1.5 + 14px + 4px);
+  padding-bottom: 4px; margin-bottom: -4px;
+  overflow: hidden;
+}
+.chips.expanded { max-height: none; }
+.filters-toggle { flex: 0 0 auto; font-weight: 700; padding: 6px 12px; line-height: 1; }
+/* Every chip wears its OWN category color, at rest as a pale tint and filled solid
+   when selected — so the filter row doubles as the color legend for the calendar
+   chips and the row badges, which use the same `--cat`. `app.js` writes `--cat`
+   inline from CATEGORY_COLORS; chips with no category ("All", and the map's day filters) fall
+   back to --sun, which is why the fallback is in every color-mix below.
+   This is also what keeps the row from twinning the green view tabs above it: the
+   tabs are one solid green, the chips are nine different hues. */
+.chip {
+  font: inherit; font-size: 0.82rem; font-weight: 600;
+  /* 60%, not 68%: the nine category colors clear 4.5:1 either way (they sit at
+     7.5-9:1), but the --sun fallback on the "All" chip lands at 4.27:1 at 68%. */
+  color: color-mix(in srgb, var(--cat, var(--sun)) 60%, #000);
+  background: color-mix(in srgb, var(--cat, var(--sun)) 8%, #fff);
+  border: 1px solid color-mix(in srgb, var(--cat, var(--sun)) 30%, #fff);
+  border-radius: 999px;
+  padding: 6px 13px; cursor: pointer; white-space: nowrap; transition: all .15s; box-shadow: var(--shadow-sm);
+}
+.chip:hover {
+  background: color-mix(in srgb, var(--cat, var(--sun)) 16%, #fff);
+  border-color: color-mix(in srgb, var(--cat, var(--sun)) 55%, #fff);
+}
+/* The tally on each chip. currentColor at reduced opacity rather than a fixed
+   gray, so it stays legible in BOTH states — a resting chip's muted category text
+   and an active chip's white-on-solid-fill — without needing a second rule. */
+.chip-count {
+  margin-left: 6px; font-size: 0.86em; font-weight: 700;
+  font-variant-numeric: tabular-nums; opacity: 0.6;
+}
+/* Selected = the color at full strength. Text defaults to --ink because the
+   fallback --sun is far too light for white (2.2:1). Real category colors are all
+   dark enough for white (>=4.5:1 — enforced in CATEGORY_COLORS's comment), so
+   they opt in. */
+.chip.active { background: var(--cat, var(--sun)); border-color: var(--cat, var(--sun)); color: var(--ink); }
+.chip[data-cat]:not([data-cat="all"]).active { color: #fff; }
+
+/* main.wrap (not bare `main`) so this beats `.wrap { padding: 0 … }` on specificity
+   — otherwise the wrap's shorthand zeroes the vertical padding and the calendar
+   head sits right under the filter line. Top padding matches the filter bar's 12px
+   bottom padding for symmetric spacing around the divider. */
+main.wrap { padding-top: clamp(12px, 2vw, 16px); padding-bottom: 72px; }
+
+/* ---------- Calendar ---------- */
+.cal-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; gap: 12px; flex-wrap: wrap; }
+.cal-nav { display: flex; align-items: center; gap: 12px; }
+.cal-actions { display: flex; align-items: center; gap: 12px; }
+.cal-nav h2 { margin: 0; font-size: clamp(1.25rem, 2vw, 1.6rem); min-width: 8.5ch; text-align: center; }
+.cal-nav button, .ghost {
+  font: inherit; font-weight: 600; background: var(--paper); color: var(--ink);
+  border: 1px solid var(--border-strong); border-radius: 9px;
+  min-width: 40px; height: 40px; cursor: pointer; line-height: 1; box-shadow: var(--shadow-sm); transition: all .15s;
+}
+.ghost { width: auto; padding: 9px 15px; color: var(--green); font-size: 0.86rem; }
+.cal-nav button:hover, .ghost:hover { border-color: var(--green); background: var(--green-tint); color: var(--green-deep); }
+
+/* The month grid never grows taller than the screen — a full-height grid pushed
+   the page to ~1700px and you had to scroll to see the last week, which defeats
+   the point of a month view. `--cal-h` is measured in app.js (sizeCalendarGrid)
+   from the real sticky chrome rather than hardcoded, and the six week-rows split
+   whatever is left via minmax(0, 1fr) so they stay equal. syncCalendarDensity then
+   picks how many event chips fit in a row at that height.
+   It must be `height`, not `max-height`: fr tracks only divide a DEFINITE height, so
+   under max-height the rows stayed content-sized and simply overflowed the capped
+   box — shearing the last week off. Falls back to auto before app.js measures. */
+.cal-grid {
+  display: grid; grid-template-columns: repeat(7, minmax(0, 1fr));
+  grid-template-rows: auto repeat(6, minmax(0, 1fr));
+  height: var(--cal-h, auto);
+  border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden;
+  background: var(--border); gap: 1px; box-shadow: var(--shadow);
+}
+.cal-dow { background: var(--green-tint); color: var(--green-deep); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; text-align: center; padding: 9px 0; }
+/* A low floor only — for the moment before app.js measures, or a viewport too short
+   to cap against. It must stay BELOW any realistic capped row height (the JS floors
+   the grid at 400px, so rows never go under ~63px) or the cells would outgrow their
+   1fr track and the grid's overflow:hidden would shear off the last week. */
+.cal-cell { background: var(--paper); min-height: 48px; padding: 6px 6px 8px; display: flex; flex-direction: column; gap: 4px; position: relative; min-width: 0; overflow: hidden; transition: background .12s; }
+.cal-cell.other { background: var(--paper-2); }
+.cal-cell.has { cursor: pointer; }
+.cal-cell.has:hover { background: var(--green-tint); }
+.cal-cell.today { background: var(--today-tint); }
+/* Days behind us: muted, since the calendar is really for what's ahead. `today` and
+   `selected` win (they re-tint / outline below), so the current day never dims. */
+.cal-cell.past:not(.today) { background: var(--paper-2); }
+.cal-cell.past:not(.today) .cal-date { color: var(--faint); }
+.cal-cell.past:not(.today) .ev { opacity: 0.5; }
+.cal-cell.selected { outline: 2px solid var(--green); outline-offset: -2px; z-index: 1; }
+.cal-date { font-size: 0.82rem; font-weight: 600; color: var(--muted); align-self: flex-start; }
+.cal-cell.today .cal-date { background: var(--today); color: #fff; border-radius: 50%; width: 23px; height: 23px; display: grid; place-items: center; }
+.cal-cell.other .cal-date { color: var(--faint); }
+.ev {
+  font-size: 0.72rem; line-height: 1.25; padding: 2px 6px; border-radius: 5px;
+  background: color-mix(in srgb, var(--cat, var(--green)) 12%, #fff);
+  color: color-mix(in srgb, var(--cat, var(--green)) 72%, #000);
+  border-left: 3px solid var(--cat, var(--green));
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0;
+}
+.ev .ev-t { opacity: .7; font-variant-numeric: tabular-nums; }
+.cal-more { font-size: 0.68rem; color: var(--green); font-weight: 700; padding-left: 2px; }
+
+/* Compact cells — applied by syncCalendarDensity when a cell is measured to be too
+   narrow for legible chip text (a phone column is ~50px = ~5 characters). Each event
+   still renders, as a thin category-colored bar: the chip with its words taken away.
+   Filter a day down to two events and you see exactly two bars. Deliberately NO
+   count numeral — a second number in the cell is indistinguishable from the date,
+   which is the bug this replaced. text-indent (not font-size:0) hides the words so
+   the element keeps a real font-size for the fit measurement to read back. */
+.cal-grid.compact .cal-cell { gap: 3px; }
+.cal-grid.compact .ev {
+  height: 5px; padding: 0; border: 0; border-radius: 3px;
+  background: var(--cat, var(--green)); text-indent: -999px; overflow: hidden;
+}
+.cal-grid.compact .cal-more { display: none; }
+
+/* ---------- Upcoming list ---------- */
+.upcoming-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 6px; }
+.upcoming-head h2 { margin: 0; font-size: clamp(1.2rem, 1.8vw, 1.45rem); }
+.day-group { padding: 18px 0 4px; }
+.day-group:first-child { padding-top: 4px; }
+/* The day band, the row content and the "Upcoming events" heading all sit on ONE
+   left line (the wrap's content edge). These used to bleed 10px further left than
+   the heading via a negative margin — invisible when the calendar grid sat above
+   them, but plainly crooked once the list became its own view.
+   The band keeps its own symmetric inner padding: its EDGE holds the line, while
+   the date sits inside the fill instead of touching it. */
+.day-label {
+  font-size: 0.78rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;
+  color: var(--green-deep); margin: 0 0 10px; padding: 6px 10px;
+  background: #b7d4c3; border-radius: 7px;
+}
+.day-label .dow { color: var(--green-deep); opacity: 0.66; font-weight: 600; }
+/* "N earlier today" — the fold for events that already finished. Deliberately quiet:
+   it sits between the day band and the next event, so it must read as a footnote,
+   not as a row you might mistake for an event. */
+.show-earlier {
+  display: block; width: 100%; text-align: left; font: inherit;
+  font-size: 0.76rem; font-weight: 600; letter-spacing: 0.01em;
+  color: var(--faint); background: none; border: 0;
+  padding: 9px 0 7px; cursor: pointer; transition: color .12s;
+}
+.show-earlier::before { content: "▸ "; font-size: 0.7em; }
+.show-earlier[aria-expanded="true"]::before { content: "▾ "; }
+.show-earlier:hover { color: var(--green); }
+.show-earlier:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; border-radius: 5px; }
+
+.event-row {
+  display: flex; align-items: stretch; margin: 0; border-radius: 9px;
+  border-top: 1px dashed var(--border); transition: background .12s;
+}
+/* The row's clickable body (links to the event's own page). A flex sibling — the
+   optional .map-jump button — sits after it, so the grid lives here, not on the row. */
+.event-open {
+  flex: 1; min-width: 0; display: grid; grid-template-columns: 72px 1fr auto; gap: 14px;
+  align-items: baseline; padding: 11px 10px 11px 0; border-radius: 9px;
+  text-decoration: none; color: inherit;
+}
+.day-group .event-row:first-of-type { border-top: 0; }
+.event-row:hover { background: var(--green-tint); }
+/* An event whose start time has already passed (today's earlier events): dimmed but
+   still legible + clickable; lifts a little on hover so it never reads as disabled. */
+.event-row.past { opacity: 0.5; }
+.event-row.past:hover { opacity: 0.78; }
+/* An event in progress right now: never dimmed, a faint tint lifts it off the list,
+   a green "Happening now" pill rides its title, and the .when slot reads "ends …".
+   Green is the app's navigation/live color — no new hue enters the category palette. */
+.event-row.now { background: color-mix(in srgb, var(--green-tint) 45%, transparent); }
+.now-badge {
+  display: inline-block; vertical-align: 1px; margin-right: 2px;
+  font-size: 0.6rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em;
+  color: #fff; background: var(--green); padding: 2px 7px; border-radius: 999px; white-space: nowrap;
+}
+/* Ongoing rows keep the START time as the column anchor (line 1, same look as any
+   other row) and stack a small "ends 5 PM" line under it — the list sorts by start,
+   so hiding it scrambled the visible order. Same two-line .when treatment the
+   map/online rows use. */
+.event-row.now .when { display: flex; flex-direction: column; gap: 1px; align-items: flex-start; }
+.event-row .when .ends { font-size: 0.66rem; line-height: 1.1; white-space: nowrap; }
+.event-row .when .ends-lbl { font-weight: 600; color: var(--faint); }
+.event-row .when .ends-tm { font-weight: 600; color: var(--green-deep); }
+.event-row .when { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.86rem; font-weight: 600; white-space: nowrap; }
+.event-row .body .t { font-weight: 600; }
+.event-row .body .sub { color: var(--muted); font-size: 0.88rem; margin-top: 2px; }
+.event-row .body .loc { color: var(--faint); }
+/* The row badge wears its category's own color, same `--cat` the filter chip and
+   the calendar chip use — one color per category, everywhere it appears. */
+.cat-tag {
+  align-self: center; font-size: 0.66rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em;
+  color: color-mix(in srgb, var(--cat, var(--green)) 78%, #000);
+  background: color-mix(in srgb, var(--cat, var(--green)) 15%, #fff);
+  border: 1px solid color-mix(in srgb, var(--cat, var(--green)) 30%, #fff);
+  padding: 3px 9px; border-radius: 999px; white-space: nowrap;
+}
+.recur-badge { font-size: 0.66rem; color: var(--faint); font-weight: 600; margin-left: 6px; }
+/* "See on map" jump button (upcoming list only, pinned events only) */
+.map-jump {
+  flex: 0 0 auto; align-self: stretch; display: inline-flex; align-items: center; justify-content: center;
+  width: 38px; padding: 0; border: 0; background: transparent; cursor: pointer;
+  color: var(--faint); border-radius: 9px; transition: background .12s, color .12s;
+}
+.map-jump:hover, .map-jump:focus-visible { background: var(--green-tint); color: var(--green); outline: none; }
+.map-jump svg { width: 18px; height: 18px; display: block; }
+.event-row.past .map-jump { opacity: 0.85; }
+.empty { color: var(--muted); padding: 44px 0; text-align: center; }
+
+/* ---------- Groups view ---------- */
+.meta { color: var(--muted); font-size: 0.92rem; margin: 0 0 18px; }
+.category { margin: 0 0 32px; }
+.category-head { display: flex; align-items: baseline; gap: 10px; margin: 0 0 4px; }
+.category-head h2 { margin: 0; font-size: clamp(1.2rem, 1.8vw, 1.4rem); }
+.category-head .count { font-size: 0.78rem; font-weight: 700; color: var(--green); background: var(--green-tint); padding: 2px 9px; border-radius: 999px; }
+.category-blurb { color: var(--muted); margin: 0 0 14px; font-size: 0.92rem; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 15px; }
+.card { display: flex; flex-direction: column; background: var(--paper); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px 17px; box-shadow: var(--shadow-sm); transition: transform .15s, box-shadow .15s, border-color .15s; }
+.card:hover { border-color: var(--green); box-shadow: var(--shadow); transform: translateY(-2px); }
+.card-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
+.badge { font-size: 0.7rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+.card h3 { margin: 2px 0 6px; font-size: 1.1rem; }
+.card h3 a { color: var(--ink); text-decoration: none; }
+.card h3 a:hover { color: var(--green); }
+.card h3 .arrow { color: var(--green); }
+.card p { margin: 0 0 10px; color: var(--muted); font-size: 0.9rem; }
+.activity { display: flex; gap: 8px; font-size: 0.8rem; color: var(--muted); background: var(--paper-2); border: 1px solid var(--border); border-radius: 9px; padding: 8px 10px; margin-bottom: 10px; }
+.activity .dot { width: 8px; height: 8px; border-radius: 50%; flex: none; margin-top: 5px; background: var(--green); }
+.activity .dot.fresh-quiet { background: var(--today); }
+.activity .dot.fresh-dormant, .activity .dot.fresh-unknown { background: var(--faint); }
+.activity .src { color: var(--green); text-decoration: none; font-weight: 600; white-space: nowrap; }
+.activity .src:hover { text-decoration: underline; }
+.meta-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.pill { font-size: 0.72rem; font-weight: 600; color: var(--muted); background: var(--paper-2); border: 1px solid var(--border-strong); padding: 2px 9px; border-radius: 999px; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.tag { font-size: 0.7rem; font-weight: 600; color: var(--green-deep); background: var(--green-tint); padding: 2px 9px; border-radius: 6px; }
+.found { margin-top: 10px; font-size: 0.7rem; color: var(--faint); }
+.card-events-toggle { margin-top: 12px; align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; background: var(--green-tint); color: var(--green-deep); border: 1px solid var(--border); border-radius: 999px; padding: 4px 12px; font: inherit; font-size: 0.74rem; font-weight: 700; cursor: pointer; }
+.card-events-toggle:hover { border-color: var(--green); }
+.card-events-toggle .caret { display: inline-block; transition: transform .15s; }
+.card-events-toggle.open .caret { transform: rotate(180deg); }
+.card-events { margin-top: 10px; border-top: 1px solid var(--border); }
+.card-event { display: flex; flex-direction: column; gap: 1px; padding: 7px 2px; border-bottom: 1px solid var(--border); text-decoration: none; }
+.card-event:last-child { border-bottom: 0; }
+.card-event .ce-when { font-size: 0.72rem; font-weight: 700; color: var(--muted); font-variant-numeric: tabular-nums; }
+.card-event .ce-title { font-size: 0.88rem; font-weight: 600; color: var(--ink); }
+.card-event:hover .ce-title { color: var(--green); }
+
+/* ---------- Footer ---------- */
+.footer { border-top: 1px solid var(--border); background: var(--paper); }
+.footer .wrap { padding: 24px clamp(16px,3vw,34px); color: var(--muted); font-size: 0.88rem; }
+.footer p { margin: 3px 0; }
+.footer-sub { color: var(--faint); }
+
+/* ---------- Wide screens: a bigger, full-width calendar ---------- */
+@media (min-width: 1000px) {
+  /* No min-height here any more: the grid's measured `--cal-h` sizes the rows to
+     fill the screen, which is strictly better than a vh-clamped floor. Leaving the
+     old `clamp(118px, 16vh, 176px)` in place made cells outgrow their 1fr track
+     (128px of content in a 91px row) and the grid's overflow:hidden sheared the
+     last week clean off. */
+  .ev { font-size: 0.76rem; padding: 3px 7px; }
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 700px) {
+  /* No chip-hiding rule here any more. Whether a cell shows text chips or compact
+     bars is now MEASURED per cell width (.cal-grid.compact), not switched at a
+     guessed breakpoint — this one hid chips at 700px, where a cell is 93px wide and
+     comfortably fits ~12 characters. */
+  .event-open { grid-template-columns: 60px 1fr; }
+  .event-row .cat-tag { display: none; }
+  .cal-dow { font-size: 0.6rem; }
+}
+/* Below 640px the search can't fit a readable placeholder beside the view tabs, so
+   let it wrap to its own full-width row (which also gives the icon room).
+   This threshold used to be 440px, which was right for four tabs and WRONG once
+   About joined them: `.toolbar-inner` is nowrap above it and `#search` bottoms out
+   at 54px (`min-width: 0` zeroes the CONTENT box, but its 38+14px padding and
+   border stay), so the minimum one-row width is group 416 + gap 14 + 54 = 484 —
+   more than a 444px viewport has. 441–496px overflowed the viewport HORIZONTALLY
+   by up to 55px, a band no common phone sits in, which is why it survived the
+   first pass. 640px is where the shared row stops being worth it: the search would
+   be 172px there and 58px at 520px, i.e. the icon and nothing else. */
+@media (max-width: 640px) {
+  .toolbar-inner { gap: 8px; flex-wrap: wrap; }
+  #search { flex-basis: 100%; max-width: none; }
+}
+/* Five pills at the default 14px padding measure ~416px and don't clear a 500px
+   viewport's content box, so tighten the pills and the gaps here. Measured slack
+   (group vs. the wrap's content width) at 9px: 390 +8, 414 +30, 440 +54.
+   At the 10px this shipped with, 390 was -2 — it only looked fine because those
+   2px spilled into the wrap's padding, so a font fallback a hair wider would have
+   clipped About again. Don't put them back. */
+@media (max-width: 500px) {
+  .tabs-group, .tabs { gap: 4px; }
+  .tab { padding: 8px 9px; }
+  /* Restated because the `.tab` rule above has equal specificity and comes later,
+     so it would otherwise hand About the tabs' 9px inline padding. About carries
+     the tabs' type now, which made it ~5px wider than the small-type version it
+     replaced, and this band is where the group is tightest (measured slack at
+     390: +7px with these numbers, vs +8px the last time About wore a full-size
+     font). Keep it a hair tighter than the pills; the block padding matches. */
+  .tab-about { padding: 8px 8px; margin-left: 3px; }
+}
+@media (max-width: 440px) {
+  .cal-cell { min-height: 58px; padding: 4px; }
+}
+/* Below ~390px, About cannot share the tab row at all: at 320 the FOUR tabs alone
+   measure 282px of the 288px available, so there is no tightening that fits five
+   pills (measured slack at 320 is -66px at 10px padding and still -35px with 9px
+   padding, a 0.9rem font AND 3px gaps). It has to leave the row.
+   It moves to the END OF THE SEARCH ROW rather than wrapping to a line of its own:
+   the tabs already wrap the search onto a second row here, and that row has ~70px
+   of dead space at its right end. Using it keeps the sticky toolbar at TWO rows
+   (measured 113px, unchanged) instead of three (161px) — 48px of sticky chrome that
+   would otherwise come straight out of the calendar grid on the smallest screens —
+   and it leaves the search input's left edge on the wrap's content line, which a
+   left-aligned About would have pushed off.
+   `display: contents` dissolves .tabs-group so .tabs / About / #search are all
+   flex children of .toolbar-inner and can wrap independently; `order` then puts
+   About after the search box. That leaves focus order (tabs -> About -> search)
+   one swap out of step with visual order on that row, which is acceptable for a
+   trailing pill and is the correct order at every width above this one. */
+@media (max-width: 389.98px) {
+  .tabs-group { display: contents; }
+  /* Not flex-basis:100% like the wider phone rule — a 200px basis is too wide to
+     sit beside the tabs (so it still takes its own row) but lets About share it. */
+  #search { flex: 1 1 200px; max-width: none; }
+  #about-open-nav { order: 1; flex-shrink: 0; }
+  /* The separator marks About as "off the tablist". Down here it isn't beside the
+     tablist at all — it trails the search input — so the rule would be pointing at
+     nothing. Drop it (and the margin that made room for it). */
+  .tab-about { margin-left: 0; }
+  .tab-about::before { display: none; }
+}
+
+/* ---------- Map ---------- */
+.map-controls { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
+.daychips { display: flex; gap: 8px; flex-wrap: wrap; }
+.map-count { color: var(--muted); font-size: 0.85rem; margin: 0; }
+#map { height: min(66vh, 640px); border: 1px solid var(--border-strong); border-radius: var(--radius); box-shadow: var(--shadow-sm); z-index: 0; }
+@media (max-width: 640px) { #map { height: 60vh; } }
+
+/* count pin (Leaflet divIcon) */
+.venue-pin { background: transparent; border: 0; }
+.venue-pin span {
+  display: flex; align-items: center; justify-content: center;
+  width: 28px; height: 28px; border-radius: 999px;
+  background: var(--green); color: #fff; font: 600 0.8rem/1 Inter, system-ui, sans-serif;
+  border: 2px solid #fff; box-shadow: var(--shadow-sm);
+}
+
+/* popup — reuses .event-row markup */
+.map-popup h3 { font-size: 1rem; margin: 0 0 4px; color: var(--green-deep); }
+/* Tighter popup: drop the cat-tag column and let the time size to its content so
+   "12:30 PM" always fits. */
+.map-popup .event-row { border-bottom: 1px solid var(--border); }
+.map-popup .event-open { grid-template-columns: auto 1fr; column-gap: 12px; padding: 6px 0; }
+.map-popup .event-row:last-child { border-bottom: 0; }
+.map-popup .event-row .cat-tag { display: none; }   /* redundant in a per-venue bubble */
+/* Flat lists (bubbles + online) stack day-over-time in the when column and let it
+   size to content — a day+date ("Sat, Jul 19") never fits the list's fixed track. */
+#online-list .event-open { grid-template-columns: auto 1fr auto; }
+.map-popup .event-row .when, #online-list .event-row .when { display: flex; flex-direction: column; gap: 1px; }
+.event-row .when .wd { font-size: 0.72rem; font-weight: 600; color: var(--faint); }
+.popup-more { margin: 6px 0 0; font-size: 0.8rem; color: var(--muted); }
+.leaflet-popup-content { margin: 12px 14px; max-height: 300px; overflow-y: auto; }
+.leaflet-popup-content-wrapper { border-radius: var(--radius); }
+
+/* aside — online / elsewhere list */
+.map-aside { margin-top: 22px; }
+.map-aside h2 { font-size: 1.15rem; margin: 0 0 2px; }
+.map-aside-sub { color: var(--faint); font-size: 0.82rem; margin: 0 0 10px; }
+
+
+/* ---------- About dialog + footer links ---------- */
+.footer-links { margin-top: 10px; font-size: 0.85rem; color: var(--faint); display: flex; gap: 8px; align-items: center; }
+.linklike { font: inherit; background: none; border: 0; padding: 0; cursor: pointer; color: var(--green-deep); text-decoration: underline; text-underline-offset: 2px; }
+.linklike:hover { color: var(--green); }
+.about-dialog { max-width: 470px; width: calc(100% - 32px); border: 1px solid var(--border-strong); border-radius: 16px; padding: 28px 26px 22px; box-shadow: var(--shadow); color: var(--ink); position: relative; }
+.about-dialog::backdrop { background: rgba(22, 40, 30, 0.34); backdrop-filter: blur(1.5px); }
+.about-dialog h2 { font-size: 1.5rem; margin: 0 0 12px; color: var(--green-deep); }
+.about-dialog p { margin: 0 0 12px; line-height: 1.5; color: var(--muted); }
+.about-dialog a { color: var(--green-deep); }
+.about-close { position: absolute; top: 10px; right: 14px; font-size: 1.5rem; line-height: 1; background: none; border: 0; color: var(--faint); cursor: pointer; }
+.about-close:hover { color: var(--ink); }
+
+/* Prominent "suggest a source" call-to-action in the masthead */
+.masthead-cta { margin: 18px 0 0; }
+.cta-btn {
+  font: inherit; font-weight: 600; font-size: 0.9rem; cursor: pointer;
+  display: inline-flex; align-items: center; gap: 6px;
+  background: var(--green); color: #fff; border: 1px solid var(--green);
+  border-radius: 999px; padding: 9px 18px; box-shadow: var(--shadow-sm); transition: all .15s;
+}
+.cta-btn:hover { background: var(--green-deep); border-color: var(--green-deep); transform: translateY(-1px); box-shadow: var(--shadow); }
+
+/* Suggest-a-source form (native, styled with the site's own elements) */
+.suggest-dialog { max-width: 500px; }
+#suggest-form { margin-top: 4px; }
+.field { display: block; margin: 0 0 13px; }
+.field-label { display: block; font-size: 0.82rem; font-weight: 600; color: var(--ink); margin: 0 0 5px; }
+.field-label em { color: var(--green); font-style: normal; }
+.field-hint { font-weight: 400; color: var(--muted); }
+.field input, .field select, .field textarea {
+  font: inherit; width: 100%;
+  padding: 9px 12px; border: 1px solid var(--border-strong); border-radius: 9px;
+  background: var(--paper); color: var(--ink); box-shadow: var(--shadow-sm);
+}
+.field textarea { resize: vertical; min-height: 68px; line-height: 1.45; }
+.field input:focus, .field select:focus, .field textarea:focus {
+  outline: 2px solid var(--green); outline-offset: -1px; border-color: var(--green);
+}
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.suggest-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 18px; }
+.btn-primary {
+  font: inherit; font-weight: 600; cursor: pointer;
+  background: var(--green); color: #fff; border: 1px solid var(--green);
+  border-radius: 9px; padding: 9px 17px; box-shadow: var(--shadow-sm); transition: all .15s;
+}
+.btn-primary:hover { background: var(--green-deep); border-color: var(--green-deep); }
+.btn-primary:disabled { opacity: 0.6; cursor: default; }
+.suggest-error { color: #a3341f; font-size: 0.86rem; font-weight: 600; margin: 4px 0 0; }
+#suggest-thanks h2 { margin-top: 6px; }
+
+/* ---------- Landing pages (pagegen: /e/<slug>, /venue/<slug>, /browse, …) ----------
+   These pages don't wrap their header in `.wrap` (a static-HTML constraint), so
+   `.page-head` replicates `.wrap`'s box model directly to keep the home link
+   flush with the main content below it. Everything here is additive/scoped to
+   `.page-*` — it must never touch `.wrap`, `.footer`, or other shared rules. */
+.page-head { width: 100%; max-width: var(--maxw); margin: 0 auto; padding: 16px clamp(16px, 3vw, 34px) 0; }
+.page-home a { color: var(--green); font-weight: 600; text-decoration: none; font-size: 0.9rem; }
+.page-home a:hover { text-decoration: underline; }
+.page-event h1, .page-venue h1, .page-list h1 { margin: 18px 0 10px; }
+.page-when { font-weight: 600; color: var(--muted); margin: 0 0 4px; }
+.page-where { color: var(--faint); margin: 0 0 16px; }
+.page-more { margin-top: 30px; padding-top: 18px; border-top: 1px solid var(--border); }
+.page-more h2 { margin: 0 0 12px; font-size: 1.15rem; }
+.page-more ul { list-style: none; margin: 0; padding: 0; }
+.page-more li { padding: 9px 0; border-top: 1px dashed var(--border); }
+.page-more li:first-child { border-top: 0; }
+.page-more li a { font-weight: 600; text-decoration: none; }
+.page-more li a:hover { text-decoration: underline; }
+.page-more .when { display: inline-block; margin-left: 8px; color: var(--muted); font-size: 0.86rem; font-variant-numeric: tabular-nums; }
+.page-more .where { display: inline-block; margin-left: 6px; color: var(--faint); font-size: 0.86rem; }
+/* The secondary outbound link must not read as part of the title next to it —
+   without this it inherits the bold title styling and rows fuse into
+   "Old News LIVE details ↗". */
+.page-more li a.ext-link { margin-left: 8px; font-weight: 400; font-size: 0.82rem; color: var(--muted); }
+.page-more li a.ext-link:hover { color: var(--green-deep); }

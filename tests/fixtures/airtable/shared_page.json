@@ -1,0 +1,1930 @@
+{
+ "msg": "SUCCESS",
+ "data": {
+  "tableSchemas": [
+   {
+    "id": "tblfzp3rnsq9u11Us",
+    "name": "Events",
+    "primaryColumnId": "fldC8Qy9Ii0LeXuOG",
+    "columns": [
+     {
+      "id": "fldTlfm8aOxxYGM7c",
+      "name": "Description",
+      "type": "richText"
+     },
+     {
+      "id": "fldNgJH3xCpoONunX",
+      "name": "Field",
+      "type": "select",
+      "typeOptions": {
+       "choiceOrder": [
+        "selBB9iRNeB7JkO5g"
+       ],
+       "choices": {
+        "selBB9iRNeB7JkO5g": {
+         "id": "selBB9iRNeB7JkO5g",
+         "name": "Redacted Choice - selBB9iRNeB7JkO5g"
+        }
+       }
+      }
+     },
+     {
+      "id": "fldC8Qy9Ii0LeXuOG",
+      "name": "Title",
+      "type": "text"
+     },
+     {
+      "id": "fldamCHrkZDJXLfEa",
+      "name": "Field",
+      "type": "select",
+      "typeOptions": {
+       "choiceOrder": [
+        "selaDex2qqfaEiTee",
+        "selC3N7AyD9MU2zDw",
+        "selTpXn7e6zKAbZQG"
+       ],
+       "choices": {
+        "selaDex2qqfaEiTee": {
+         "id": "selaDex2qqfaEiTee",
+         "color": "blueMedium",
+         "name": "Program"
+        },
+        "selC3N7AyD9MU2zDw": {
+         "id": "selC3N7AyD9MU2zDw",
+         "color": "greenMedium",
+         "name": "Market"
+        },
+        "selTpXn7e6zKAbZQG": {
+         "id": "selTpXn7e6zKAbZQG",
+         "color": "pinkMedium",
+         "name": "Special Event"
+        }
+       },
+       "disableColors": false
+      }
+     },
+     {
+      "id": "fldEHpQdXNdTKj0ST",
+      "name": "Field",
+      "type": "formula",
+      "typeOptions": {
+       "formulaTextParsed": "DATETIME_FORMAT({column_value_fld84iTtN1SrGWywj},'M-D-YY')",
+       "dependencies": {
+        "referencedColumnIdsForValue": [
+         "fld84iTtN1SrGWywj"
+        ],
+        "referencedFormulaFunctions": [
+         "DATETIME_FORMAT"
+        ],
+        "dependsOnCurrentRow": true
+       },
+       "resultType": "text",
+       "resultIsArray": false
+      }
+     },
+     {
+      "id": "fldDow0543GYEWzsl",
+      "name": "Day",
+      "type": "formula",
+      "typeOptions": {
+       "formulaTextParsed": "DATETIME_FORMAT(column_value_fldEHpQdXNdTKj0ST,'dddd MMMM D')",
+       "dependencies": {
+        "referencedColumnIdsForValue": [
+         "fldEHpQdXNdTKj0ST"
+        ],
+        "referencedFormulaFunctions": [
+         "DATETIME_FORMAT"
+        ],
+        "dependsOnCurrentRow": true
+       },
+       "resultType": "text",
+       "resultIsArray": false
+      }
+     },
+     {
+      "id": "fldMwhTX5yEicvaYS",
+      "name": "Start Time",
+      "type": "select",
+      "typeOptions": {
+       "choiceOrder": [
+        "selYz8Bpq024aYjaa",
+        "seljwXBJSRabAeUmo",
+        "seld6GjubCBBC1IxJ",
+        "selzly25P7DytOMcM",
+        "sel4WQlNbz0eMDLuO"
+       ],
+       "choices": {
+        "selYz8Bpq024aYjaa": {
+         "id": "selYz8Bpq024aYjaa",
+         "color": "blue",
+         "name": "12:30 PM"
+        },
+        "seljwXBJSRabAeUmo": {
+         "id": "seljwXBJSRabAeUmo",
+         "color": "cyan",
+         "name": "1:00 PM"
+        },
+        "seld6GjubCBBC1IxJ": {
+         "id": "seld6GjubCBBC1IxJ",
+         "color": "teal",
+         "name": "1:30 PM"
+        },
+        "selzly25P7DytOMcM": {
+         "id": "selzly25P7DytOMcM",
+         "color": "green",
+         "name": "2:00 PM"
+        },
+        "sel4WQlNbz0eMDLuO": {
+         "id": "sel4WQlNbz0eMDLuO",
+         "color": "blueMedium",
+         "name": "5:30 PM"
+        }
+       },
+       "disableColors": true
+      }
+     },
+     {
+      "id": "fldTWcIy5XqcbvX6b",
+      "name": "End Time",
+      "type": "select",
+      "typeOptions": {
+       "choiceOrder": [
+        "selCbeQFkeyZaoyL7",
+        "selTmpYvTx0vobOFD",
+        "sel8RLrXcGHT1nJ9j",
+        "sel6WMnp9JmPYEak4",
+        "selHAzD6pQ78PkEK8",
+        "sel4WQlNbz0eMDLuO",
+        "selD16ISshcmThAnY",
+        "selcI1XQjznxDTuUh"
+       ],
+       "choices": {
+        "selCbeQFkeyZaoyL7": {
+         "id": "selCbeQFkeyZaoyL7",
+         "color": "orange",
+         "name": "3:00 PM"
+        },
+        "selTmpYvTx0vobOFD": {
+         "id": "selTmpYvTx0vobOFD",
+         "color": "red",
+         "name": "3:30 PM"
+        },
+        "sel8RLrXcGHT1nJ9j": {
+         "id": "sel8RLrXcGHT1nJ9j",
+         "color": "pink",
+         "name": "4:00 PM"
+        },
+        "sel6WMnp9JmPYEak4": {
+         "id": "sel6WMnp9JmPYEak4",
+         "color": "purple",
+         "name": "4:30 PM"
+        },
+        "selHAzD6pQ78PkEK8": {
+         "id": "selHAzD6pQ78PkEK8",
+         "color": "gray",
+         "name": "5:00 PM"
+        },
+        "sel4WQlNbz0eMDLuO": {
+         "id": "sel4WQlNbz0eMDLuO",
+         "color": "blueMedium",
+         "name": "5:30 PM"
+        },
+        "selD16ISshcmThAnY": {
+         "id": "selD16ISshcmThAnY",
+         "color": "cyanMedium",
+         "name": "6:00 PM"
+        },
+        "selcI1XQjznxDTuUh": {
+         "id": "selcI1XQjznxDTuUh",
+         "color": "yellowMedium",
+         "name": "7:30 PM"
+        }
+       },
+       "disableColors": true
+      }
+     },
+     {
+      "id": "fld1ccVJlPeeilcfy",
+      "name": "Field",
+      "type": "foreignKey",
+      "typeOptions": {
+       "relationship": "one",
+       "foreignTableId": "tblsLrMwUeaEghnSP",
+       "symmetricColumnId": "fldWehkeKnTiiDDdE",
+       "unreversed": true
+      }
+     },
+     {
+      "id": "fldOa87cjoSKoGh36",
+      "name": "Organizer Name",
+      "type": "text"
+     },
+     {
+      "id": "fld84iTtN1SrGWywj",
+      "name": "Date Lookup",
+      "type": "lookup",
+      "typeOptions": {
+       "isDateTime": false,
+       "dateFormat": "US",
+       "timeZone": "UTC",
+       "shouldDisplayTimeZone": false,
+       "relationColumnId": "fld1ccVJlPeeilcfy",
+       "foreignTableRollupColumnId": "fldoN3yudI6wAMByj",
+       "sorts": [
+        {
+         "id": "srteqJ2TbEXSh723X",
+         "columnId": "fldoN3yudI6wAMByj",
+         "ascending": true
+        }
+       ],
+       "canUseSelectResultType": true,
+       "dependencies": {
+        "referencedColumnIdsForValue": [
+         "fld1ccVJlPeeilcfy",
+         "fldoN3yudI6wAMByj"
+        ],
+        "referencedColumnIdsForSorts": [
+         "fldoN3yudI6wAMByj"
+        ]
+       },
+       "resultType": "date",
+       "resultIsArray": true,
+       "foreignTableRollupColumnType": "date"
+      }
+     },
+     {
+      "id": "fldu4JIs0AS6Ffb5v",
+      "name": "Attachment",
+      "type": "multipleAttachment",
+      "typeOptions": {
+       "unreversed": true
+      }
+     },
+     {
+      "id": "fldx5tw6VBuYYJaTk",
+      "name": "Field",
+      "type": "foreignKey",
+      "typeOptions": {
+       "relationship": "many",
+       "foreignTableId": "tbljCwsBWujsTQEd7",
+       "symmetricColumnId": "fldObhTLoLiR2sPSG",
+       "unreversed": true,
+       "filtersForRecordSelection": "REDACTED"
+      }
+     },
+     {
+      "id": "fldtYvzYclKQzWT9g",
+      "name": "Tables Assigned",
+      "type": "count",
+      "typeOptions": {
+       "relationColumnId": "fldx5tw6VBuYYJaTk",
+       "filters": {
+        "filterSet": [
+         {
+          "id": "flt4veVIZQyAWxaUj",
+          "columnId": "fldz1DMwhGWs7yePx",
+          "operator": "=",
+          "value": "sel4Iro2IyHD2rlDX"
+         }
+        ],
+        "conjunction": "and"
+       },
+       "dependencies": {
+        "referencedColumnIdsForValue": [
+         "fldx5tw6VBuYYJaTk"
+        ],
+        "referencedColumnIdsForFilters": [
+         "fldz1DMwhGWs7yePx"
+        ]
+       },
+       "resultType": "number",
+       "resultIsArray": false
+      }
+     },
+     {
+      "id": "fldKeg4TVvDmfcj2J",
+      "name": "Chairs Assigned",
+      "type": "count",
+      "typeOptions": {
+       "relationColumnId": "fldx5tw6VBuYYJaTk",
+       "filters": {
+        "filterSet": [
+         {
+          "id": "fltxcSuxi0Ow2YVqd",
+          "columnId": "fldz1DMwhGWs7yePx",
+          "operator": "=",
+          "value": "selymQBa8vCgDCt8V"
+         }
+        ],
+        "conjunction": "and"
+       },
+       "dependencies": {
+        "referencedColumnIdsForValue": [
+         "fldx5tw6VBuYYJaTk"
+        ],
+        "referencedColumnIdsForFilters": [
+         "fldz1DMwhGWs7yePx"
+        ]
+       },
+       "resultType": "number",
+       "resultIsArray": false
+      }
+     }
+    ],
+    "meaningfulColumnOrder": [
+     {
+      "columnId": "fldC8Qy9Ii0LeXuOG",
+      "visibility": true,
+      "width": 246
+     },
+     {
+      "columnId": "fldNgJH3xCpoONunX",
+      "visibility": true,
+      "width": 114
+     },
+     {
+      "columnId": "fld1ccVJlPeeilcfy",
+      "visibility": true,
+      "width": 90
+     },
+     {
+      "columnId": "fldamCHrkZDJXLfEa",
+      "visibility": true,
+      "width": 105
+     },
+     {
+      "columnId": "fldMwhTX5yEicvaYS",
+      "visibility": true,
+      "width": 100
+     },
+     {
+      "columnId": "fldTWcIy5XqcbvX6b",
+      "visibility": true,
+      "width": 97
+     },
+     {
+      "columnId": "fldOa87cjoSKoGh36",
+      "visibility": true
+     },
+     {
+      "columnId": "fldTlfm8aOxxYGM7c",
+      "visibility": true,
+      "width": 372
+     },
+     {
+      "columnId": "fldu4JIs0AS6Ffb5v",
+      "visibility": false
+     },
+     {
+      "columnId": "fldx5tw6VBuYYJaTk",
+      "visibility": true,
+      "width": 223
+     },
+     {
+      "columnId": "fldtYvzYclKQzWT9g",
+      "visibility": true,
+      "width": 187
+     },
+     {
+      "columnId": "fldKeg4TVvDmfcj2J",
+      "visibility": true,
+      "width": 150
+     },
+     {
+      "columnId": "fldDow0543GYEWzsl",
+      "visibility": false
+     },
+     {
+      "columnId": "fld84iTtN1SrGWywj",
+      "visibility": false,
+      "width": 124
+     },
+     {
+      "columnId": "fldEHpQdXNdTKj0ST",
+      "visibility": false,
+      "width": 141
+     }
+    ],
+    "views": [
+     {
+      "id": "viwH41Z5xlBtIVnCb",
+      "name": "Grid",
+      "type": "grid"
+     }
+    ],
+    "viewOrder": [
+     "viwH41Z5xlBtIVnCb"
+    ],
+    "viewsById": {
+     "viwH41Z5xlBtIVnCb": {
+      "id": "viwH41Z5xlBtIVnCb",
+      "name": "Grid",
+      "type": "grid"
+     }
+    },
+    "viewSectionsById": {},
+    "rowTemplatesById": {},
+    "schemaChecksum": "7f9fc36ba1afe40994d532591bfed73d0ae62613b0674b4b7e7d427978b200c3",
+    "dateDependencySettings": null,
+    "rowUnit": "event",
+    "isHiddenFromSwitcher": false,
+    "columnSetById": {}
+   }
+  ],
+  "preloadPageQueryResults": {
+   "tableDataById": {
+    "tblfzp3rnsq9u11Us": {
+     "partialRowById": {
+      "recblhOb1gaghe41r": {
+       "id": "recblhOb1gaghe41r",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "NY LGBT Network Coming Out Street Fair",
+        "fldMwhTX5yEicvaYS": "selYz8Bpq024aYjaa",
+        "fldTWcIy5XqcbvX6b": "selD16ISshcmThAnY",
+        "fldTlfm8aOxxYGM7c": {
+         "revision": 4,
+         "otDocumentId": "otdGjmUqT7oZJIbRa",
+         "documentValue": [
+          {
+           "insert": "Third annual Coming Out Street Fair. This includes a drag show on the street, information resources, and market vendors.\n"
+          }
+         ]
+        },
+        "fldamCHrkZDJXLfEa": "selTpXn7e6zKAbZQG",
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "recYBya2AFyKtAXAd": "2026-10-17T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "recYBya2AFyKtAXAd"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Saturday October 17",
+        "fldOa87cjoSKoGh36": "Ariana Castillo and Rob Kappel",
+        "fldtYvzYclKQzWT9g": 18,
+        "fldKeg4TVvDmfcj2J": 31
+       }
+      },
+      "recvtcrBT3VvbwouW": {
+       "id": "recvtcrBT3VvbwouW",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "Astoria Farmers Market",
+        "fldMwhTX5yEicvaYS": "selYz8Bpq024aYjaa",
+        "fldTWcIy5XqcbvX6b": "selHAzD6pQ78PkEK8",
+        "fldTlfm8aOxxYGM7c": {
+         "revision": 0,
+         "otDocumentId": "otdqO7XQ2HTzcgklH",
+         "documentValue": [
+          {
+           "insert": "Astorias first full-scale farmers market! Looking to return this year with some extra programming. \n"
+          }
+         ]
+        },
+        "fldamCHrkZDJXLfEa": "selC3N7AyD9MU2zDw",
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "recXPkYAuN4nbr1NY": "2026-10-11T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "recXPkYAuN4nbr1NY"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Sunday October 11",
+        "fldOa87cjoSKoGh36": "Mike & Leigh",
+        "fldtYvzYclKQzWT9g": 0,
+        "fldKeg4TVvDmfcj2J": 0
+       }
+      },
+      "recA8percqr6Je3Zh": {
+       "id": "recA8percqr6Je3Zh",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "Astoria Farmers Market",
+        "fldMwhTX5yEicvaYS": "selYz8Bpq024aYjaa",
+        "fldTWcIy5XqcbvX6b": "selHAzD6pQ78PkEK8",
+        "fldTlfm8aOxxYGM7c": {
+         "revision": 0,
+         "otDocumentId": "otdhUN8O4nvRjfz8s",
+         "documentValue": [
+          {
+           "insert": "Astorias first full-scale farmers market! Looking to return this year with some extra programming. \n"
+          }
+         ]
+        },
+        "fldamCHrkZDJXLfEa": "selC3N7AyD9MU2zDw",
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "recHKZMNw8g2ZyM4G": "2026-10-25T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "recHKZMNw8g2ZyM4G"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Sunday October 25",
+        "fldOa87cjoSKoGh36": "Mike & Leigh",
+        "fldtYvzYclKQzWT9g": 0,
+        "fldKeg4TVvDmfcj2J": 0
+       }
+      },
+      "rec8tzlINEwsSUDnS": {
+       "id": "rec8tzlINEwsSUDnS",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "Astoria Farmers Market",
+        "fldMwhTX5yEicvaYS": "selYz8Bpq024aYjaa",
+        "fldTWcIy5XqcbvX6b": "selHAzD6pQ78PkEK8",
+        "fldTlfm8aOxxYGM7c": {
+         "revision": 0,
+         "otDocumentId": "otdwnsMi2apsrqlw1",
+         "documentValue": [
+          {
+           "insert": "Astorias first full-scale farmers market! Looking to return this year with some extra programming. \n"
+          }
+         ]
+        },
+        "fldamCHrkZDJXLfEa": "selC3N7AyD9MU2zDw",
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "recMXfeDHSiqVNH3y": "2026-11-08T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "recMXfeDHSiqVNH3y"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Sunday November 8",
+        "fldOa87cjoSKoGh36": "Mike & Leigh",
+        "fldtYvzYclKQzWT9g": 0,
+        "fldKeg4TVvDmfcj2J": 0
+       }
+      },
+      "recQ2uSlyPUMLXHJU": {
+       "id": "recQ2uSlyPUMLXHJU",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "Arts & Crafts Market",
+        "fldMwhTX5yEicvaYS": "selYz8Bpq024aYjaa",
+        "fldTWcIy5XqcbvX6b": "sel4WQlNbz0eMDLuO",
+        "fldTlfm8aOxxYGM7c": {
+         "revision": 18,
+         "otDocumentId": "otd2rYAqzfoQEIqaQ",
+         "documentValue": [
+          {
+           "insert": "Need some cool art for your apartment? How about some crafting supplies for your next hobby? Or a cute handmade hat with cat ears? Come join us in Astoria at the Arts & Crafts market, where talented local artists and makers showcase one-of-a-kind handmade goods. Browse beautiful jewelry, ceramics, yarn, paintings, accessories, home décor, candles, craft supplies, and unique gifts you won't find anywhere else. Meet the creators, support small businesses, and experience the energy of New York's thriving creative community. Whether you're searching for the perfect gift or simply looking for inspiration, there's something for everyone. Come shop, explore, and celebrate local artistry!\n\n"
+          },
+          {
+           "insert": "For Vendors",
+           "attributes": {
+            "bold": true
+           }
+          },
+          {
+           "insert": "\n"
+          },
+          {
+           "attributes": {
+            "italic": true
+           },
+           "insert": "Vendor Qualification: For makers of homemade goods!"
+          },
+          {
+           "insert": "\n"
+          },
+          {
+           "attributes": {
+            "italic": true
+           },
+           "insert": "To Apply: "
+          },
+          {
+           "attributes": {
+            "italic": true,
+            "link": "https://forms.gle/wVToJkKJ1ayn2xZSA"
+           },
+           "insert": "https://forms.gle/wVToJkKJ1ayn2xZSA"
+          },
+          {
+           "insert": "\n"
+          },
+          {
+           "attributes": {
+            "italic": true
+           },
+           "insert": "Fee: $50"
+          },
+          {
+           "insert": "\n"
+          }
+         ]
+        },
+        "fldamCHrkZDJXLfEa": "selC3N7AyD9MU2zDw",
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "recZmePftQEAezvj5": "2026-11-14T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "recZmePftQEAezvj5"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Saturday November 14",
+        "fldOa87cjoSKoGh36": "Daphne",
+        "fldtYvzYclKQzWT9g": 0,
+        "fldKeg4TVvDmfcj2J": 0
+       }
+      },
+      "rec1NxxfWDLUbTDbW": {
+       "id": "rec1NxxfWDLUbTDbW",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "Les Petites Gallery",
+        "fldMwhTX5yEicvaYS": "selYz8Bpq024aYjaa",
+        "fldTWcIy5XqcbvX6b": "sel4WQlNbz0eMDLuO",
+        "fldTlfm8aOxxYGM7c": {
+         "otDocumentId": "otdIthvZP2Y88RQML",
+         "revision": 14,
+         "documentValue": [
+          {
+           "attributes": {
+            "bold": true
+           },
+           "insert": "Les Petites Gallery "
+          },
+          {
+           "insert": "(LPG), is the 1st curated open-air art gallery permitted by the DOT on Open Streets. Think of it less like a market stall and more like a gallery that moved outside. The work on display is vetted, the artists are serious, and the setting - one of the most culturally layered streets in New York City. This isn’t browsing a flea market; it’s discovering original work from emerging and established artists who chose Queens as their stage.\n\nFor Vendors:\nTo Apply: "
+          },
+          {
+           "insert": "Les Petites Gallery Application",
+           "attributes": {
+            "link": "https://form.jotform.com/260123865025047"
+           }
+          },
+          {
+           "insert": "\nFee: $50 to $240 (varies depending on space and equipment rental)\n"
+          }
+         ]
+        },
+        "fldamCHrkZDJXLfEa": "selC3N7AyD9MU2zDw",
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "recPRx083V5MjIeNa": "2026-11-21T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "recPRx083V5MjIeNa"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Saturday November 21",
+        "fldOa87cjoSKoGh36": "Nicholas Stebenne",
+        "fldtYvzYclKQzWT9g": 10,
+        "fldKeg4TVvDmfcj2J": 10,
+        "fldu4JIs0AS6Ffb5v": [
+         {
+          "id": "attaNrQGv0IzhWznk",
+          "url": "https://dl.airtable.com/.directUploadAttachment/448c3293dffeaa712623d54ad45ca734/74ac8563/535D731A-9E21-46C0-A23A-5DF47CBF993A_1_105_c.jpeg",
+          "filename": "535D731A-9E21-46C0-A23A-5DF47CBF993A_1_105_c.jpeg",
+          "type": "image/jpeg",
+          "size": 378632,
+          "smallThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/38d6e78e3fa3184868fdab3a3d09521b/8430f8a8",
+          "smallThumbWidth": 27,
+          "smallThumbHeight": 36,
+          "largeThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/26e8c667e33979b7cbf3226ea511ee0d/1ba463be",
+          "largeThumbWidth": 512,
+          "largeThumbHeight": 683,
+          "fullThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/c01e385897200aa0ef51b999985d7f79/08f762b9",
+          "fullThumbWidth": 768,
+          "fullThumbHeight": 1024,
+          "width": 768,
+          "height": 1024
+         },
+         {
+          "id": "attOYnhPRjxEZUHK7",
+          "url": "https://dl.airtable.com/.directUploadAttachment/1d3ef8ef27e4820433c5b4d9bdfb4236/1570f2c0/0B446F76-4215-4F15-8974-D50020EC7931_1_105_c.jpeg",
+          "filename": "0B446F76-4215-4F15-8974-D50020EC7931_1_105_c.jpeg",
+          "type": "image/jpeg",
+          "size": 407855,
+          "smallThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/fd8372f431b0e6231a0b3f5476c04ef0/b6cd9c89",
+          "smallThumbWidth": 27,
+          "smallThumbHeight": 36,
+          "largeThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/83637a5f4f9360fc13722b75590a0a43/a7820cbc",
+          "largeThumbWidth": 512,
+          "largeThumbHeight": 683,
+          "fullThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/912afcb7350a28249bcfe8e423fee5b3/8a3e7054",
+          "fullThumbWidth": 768,
+          "fullThumbHeight": 1024,
+          "width": 768,
+          "height": 1024
+         },
+         {
+          "id": "atteXUvIyPyITfVao",
+          "url": "https://dl.airtable.com/.directUploadAttachment/83932acf8e1744cb02b2e2af9caae654/a9cad9f1/A4D341DF-F6DA-4966-8E1C-683B5E328C7E_1_105_c.jpeg",
+          "filename": "A4D341DF-F6DA-4966-8E1C-683B5E328C7E_1_105_c.jpeg",
+          "type": "image/jpeg",
+          "size": 266687,
+          "smallThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/26473ee2b2d5d0c5dea4af0c7b5ba0a1/fc394217",
+          "smallThumbWidth": 27,
+          "smallThumbHeight": 36,
+          "largeThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/d509d8c87b52a004d1e050280fa8f607/368d4e26",
+          "largeThumbWidth": 512,
+          "largeThumbHeight": 683,
+          "fullThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/2a3307667a5ac18ee70c3110fd6702af/722992ca",
+          "fullThumbWidth": 768,
+          "fullThumbHeight": 1024,
+          "width": 768,
+          "height": 1024
+         },
+         {
+          "id": "attSyjp6UerLodRLY",
+          "url": "https://dl.airtable.com/.directUploadAttachment/a8865369d15e885a2d779fd2e78e1ea7/3ed4a37c/8CA8E8E4-C6F9-417F-B44B-B24E251FAA58_1_105_c.jpeg",
+          "filename": "8CA8E8E4-C6F9-417F-B44B-B24E251FAA58_1_105_c.jpeg",
+          "type": "image/jpeg",
+          "size": 396209,
+          "smallThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/6ec27e901ce7583e682172cdecdc7ce9/d01fc9eb",
+          "smallThumbWidth": 27,
+          "smallThumbHeight": 36,
+          "largeThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/cf36e855899eb90da40d02f23c712ba3/0ca00035",
+          "largeThumbWidth": 512,
+          "largeThumbHeight": 683,
+          "fullThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/c244b2b6d63cea618ff095693add81dd/129f5db0",
+          "fullThumbWidth": 768,
+          "fullThumbHeight": 1024,
+          "width": 768,
+          "height": 1024
+         },
+         {
+          "id": "attH1UozpPtAocXNI",
+          "url": "https://dl.airtable.com/.directUploadAttachment/913b3c65aabf46c69015e17e4f567006/97a34af5/3EA698F6-C9AD-42C5-9AC0-3FDF187526E2_1_105_c.jpeg",
+          "filename": "3EA698F6-C9AD-42C5-9AC0-3FDF187526E2_1_105_c.jpeg",
+          "type": "image/jpeg",
+          "size": 343222,
+          "smallThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/2f116f3de6399a956cecb77406413d33/1dd03daa",
+          "smallThumbWidth": 27,
+          "smallThumbHeight": 36,
+          "largeThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/33fc90b118729eb03315539e053f4555/b6045fb6",
+          "largeThumbWidth": 512,
+          "largeThumbHeight": 683,
+          "fullThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/7c76208e14d77bde9fb2ad70866a140d/246fb132",
+          "fullThumbWidth": 768,
+          "fullThumbHeight": 1024,
+          "width": 768,
+          "height": 1024
+         },
+         {
+          "id": "atte6gV9KW1karJJB",
+          "url": "https://dl.airtable.com/.directUploadAttachment/fa79649dab23d7adc7730d912e9c3814/d269a534/35FD83BE-E103-4DDD-9FD0-7FF9507ECA6F_1_105_c.jpeg",
+          "filename": "35FD83BE-E103-4DDD-9FD0-7FF9507ECA6F_1_105_c.jpeg",
+          "type": "image/jpeg",
+          "size": 371001,
+          "smallThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/31a80fbbf511c91cbfe2f17c7dacbd3b/80848593",
+          "smallThumbWidth": 27,
+          "smallThumbHeight": 36,
+          "largeThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/c1975d65d7848224618f18e458ff939c/2d0d5dff",
+          "largeThumbWidth": 512,
+          "largeThumbHeight": 683,
+          "fullThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/59c4aa65302a68d2e6da5ef670c79704/7484fc3c",
+          "fullThumbWidth": 768,
+          "fullThumbHeight": 1024,
+          "width": 768,
+          "height": 1024
+         }
+        ]
+       }
+      },
+      "recuoQmLZqSD4X1h2": {
+       "id": "recuoQmLZqSD4X1h2",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "NY LGBT Network Coming Out Street Fair Market",
+        "fldMwhTX5yEicvaYS": "selYz8Bpq024aYjaa",
+        "fldTWcIy5XqcbvX6b": "selD16ISshcmThAnY",
+        "fldTlfm8aOxxYGM7c": {
+         "revision": 20,
+         "otDocumentId": "otdGCTcPWpvAge3rg",
+         "documentValue": [
+          {
+           "insert": "Market component for the third annual Coming Out Street Fair.\n"
+          }
+         ]
+        },
+        "fldamCHrkZDJXLfEa": "selC3N7AyD9MU2zDw",
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "recYBya2AFyKtAXAd": "2026-10-17T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "recYBya2AFyKtAXAd"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Saturday October 17",
+        "fldOa87cjoSKoGh36": "Ariana Castillo and Rob Kappel",
+        "fldtYvzYclKQzWT9g": 0,
+        "fldKeg4TVvDmfcj2J": 0
+       }
+      },
+      "recitml3ZYIzycEDA": {
+       "id": "recitml3ZYIzycEDA",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "Sweets & Spells Rolling Apothecary",
+        "fldMwhTX5yEicvaYS": "selYz8Bpq024aYjaa",
+        "fldTWcIy5XqcbvX6b": "sel4WQlNbz0eMDLuO",
+        "fldTlfm8aOxxYGM7c": {
+         "otDocumentId": "otdwxR7NfRDeKZocf",
+         "revision": 0,
+         "documentValue": [
+          {
+           "insert": "Join Queens Families for Palestine for Sweets and Spells Rolling Apothecary! Whether you're seeking spiritual support for turbulent times in the form of tarot and natal chart readings, or just need a sweet treat to brighten your day, stop by our table and participate in some sweet, sweet mutual aid. Shop spiritual support items such as homemade and homeblessed agua florida (cleansing water); Ya Asali local honey made by Ditmars Blvd. bees; sage and rosemary wands; protective satchels, and crystal & flower infused candles and body scrubs for intention-setting and energetic boundary work. We also offer locally, nationally, and internationally made art donated by our widespread community of comrades supporting Khalil & his family. Local bakers will be providing incredible homemade treats and beverages and 100% of donations are sent to the Zeyara Family in Gaza, Palestine.\n"
+          }
+         ]
+        },
+        "fldamCHrkZDJXLfEa": "selaDex2qqfaEiTee",
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "recXPkYAuN4nbr1NY": "2026-10-11T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "recXPkYAuN4nbr1NY"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Sunday October 11",
+        "fldOa87cjoSKoGh36": "Janis Luna",
+        "fldtYvzYclKQzWT9g": 1,
+        "fldKeg4TVvDmfcj2J": 2
+       }
+      },
+      "recytHVmdlCQhQQ8R": {
+       "id": "recytHVmdlCQhQQ8R",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "The People's Pop-Up Cafe",
+        "fldMwhTX5yEicvaYS": "selYz8Bpq024aYjaa",
+        "fldTWcIy5XqcbvX6b": "sel6WMnp9JmPYEak4",
+        "fldTlfm8aOxxYGM7c": {
+         "otDocumentId": "otdK39Xe3tjbELxM0",
+         "revision": 0,
+         "documentValue": [
+          {
+           "insert": "Queens Families for Palestine will be doing a fundraiser in support of families in Gaza! We will have T-shirts, hats, drinks, & stickers, & more!\n\n\n"
+          }
+         ]
+        },
+        "fldamCHrkZDJXLfEa": "selaDex2qqfaEiTee",
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "recXPkYAuN4nbr1NY": "2026-10-11T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "recXPkYAuN4nbr1NY"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Sunday October 11",
+        "fldOa87cjoSKoGh36": "Queens Families for Palestine",
+        "fldtYvzYclKQzWT9g": 1,
+        "fldKeg4TVvDmfcj2J": 2
+       }
+      },
+      "recpUn1b1LnpldNKH": {
+       "id": "recpUn1b1LnpldNKH",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "NYCPS Adult Education School 2 Registration & Information Event",
+        "fldMwhTX5yEicvaYS": "selYz8Bpq024aYjaa",
+        "fldTWcIy5XqcbvX6b": "selTmpYvTx0vobOFD",
+        "fldTlfm8aOxxYGM7c": {
+         "otDocumentId": "otdqo6MHC1gPggmSc",
+         "revision": 0,
+         "documentValue": [
+          {
+           "insert": "Come learn about free adult education opportunities offered by NYC Public Schools Adult Education School 2. Meet our staff, learn about ESL, GED/HSE, and Career and Technical Education (CTE) programs, and start the registration process on the spot. Adults age 21 and older are welcome.\n"
+          }
+         ]
+        },
+        "fldamCHrkZDJXLfEa": "selaDex2qqfaEiTee",
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "recy5osWQjXZj4SRF": "2026-10-24T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "recy5osWQjXZj4SRF"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Saturday October 24",
+        "fldOa87cjoSKoGh36": "Adult Education School 2",
+        "fldtYvzYclKQzWT9g": 2,
+        "fldKeg4TVvDmfcj2J": 6,
+        "fldu4JIs0AS6Ffb5v": [
+         {
+          "id": "attS8J5z7niGfozoD",
+          "url": "https://dl.airtable.com/.directUploadAttachment/4305a9380f24335a067afd66ab037173/5de00cdb/QueensAdultLearningCenter-GeneralFlyer27.pdf",
+          "filename": "Queens Adult Learning Center - General Flyer 27'.pdf",
+          "type": "application/pdf",
+          "size": 522430,
+          "smallThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/278bb34467a78563d97d5d161e52e920/9cbd3880",
+          "smallThumbWidth": 28,
+          "smallThumbHeight": 36,
+          "largeThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/8b7c9dbdd9e6329952e42b46b6a38f5e/2902fb1d",
+          "largeThumbWidth": 512,
+          "largeThumbHeight": 663
+         }
+        ]
+       }
+      },
+      "rec9LCGa4ao2KWufT": {
+       "id": "rec9LCGa4ao2KWufT",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "Carlita's Rainbow Brush",
+        "fldMwhTX5yEicvaYS": "selYz8Bpq024aYjaa",
+        "fldTWcIy5XqcbvX6b": "selTmpYvTx0vobOFD",
+        "fldTlfm8aOxxYGM7c": {
+         "otDocumentId": "otdgusbuHNY52vljF",
+         "revision": 0,
+         "documentValue": [
+          {
+           "insert": "☆Carlita's Rainbow Brush—Bringing Magic to Every Cheek!☆🌈🖌\nAstoria-based face painting duo! \n"
+          }
+         ]
+        },
+        "fldamCHrkZDJXLfEa": "selaDex2qqfaEiTee",
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "rec8bvQWDVtM7jAbH": "2026-10-31T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "rec8bvQWDVtM7jAbH"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Saturday October 31",
+        "fldOa87cjoSKoGh36": "Carlita's Rainbow Brush Face Painting",
+        "fldtYvzYclKQzWT9g": 2,
+        "fldKeg4TVvDmfcj2J": 4,
+        "fldu4JIs0AS6Ffb5v": [
+         {
+          "id": "attMLegja7nTTQ4m9",
+          "url": "https://dl.airtable.com/.directUploadAttachment/57f6a265085c9eef969a646c596300cd/808135aa/Screenshot_20260920_101642_Docs.jpg",
+          "filename": "Screenshot_20260920_101642_Docs.jpg",
+          "type": "image/jpeg",
+          "size": 305002,
+          "smallThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/b448581ccbc98557e74148d395b27d25/95d62620",
+          "smallThumbWidth": 45,
+          "smallThumbHeight": 36,
+          "largeThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/36cfcc6e3d29aabbf892d40b12afd35b/489f313b",
+          "largeThumbWidth": 643,
+          "largeThumbHeight": 512,
+          "fullThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/509a31ca7488a78005a976a87a7e6ec5/03914919",
+          "fullThumbWidth": 2536,
+          "fullThumbHeight": 2019,
+          "width": 2536,
+          "height": 2019
+         }
+        ]
+       }
+      },
+      "recS2BgliQ14j6JCf": {
+       "id": "recS2BgliQ14j6JCf",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "Western Queens Food Co-op: Buying Club distribution",
+        "fldMwhTX5yEicvaYS": "selYz8Bpq024aYjaa",
+        "fldTWcIy5XqcbvX6b": "sel6WMnp9JmPYEak4",
+        "fldTlfm8aOxxYGM7c": {
+         "otDocumentId": "otdmWvPYWUaSq1CMW",
+         "revision": 0,
+         "documentValue": [
+          {
+           "insert": "The Western Queens Food Co-op has launched our first buying club! Buying clubs are when neighbors pool their resources to purchase goods at more affordable prices. In this case, fresh and healthy fruits, vegetables and staple foods! We'll be distributing buying club members' purchases and offering any extra food on a donation-basis.\n"
+          }
+         ]
+        },
+        "fldamCHrkZDJXLfEa": "selaDex2qqfaEiTee",
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "recy5osWQjXZj4SRF": "2026-10-24T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "recy5osWQjXZj4SRF"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Saturday October 24",
+        "fldOa87cjoSKoGh36": "Western Queens Food Co-op",
+        "fldtYvzYclKQzWT9g": 0,
+        "fldKeg4TVvDmfcj2J": 0
+       }
+      },
+      "rec4hKTPHegjrAhSq": {
+       "id": "rec4hKTPHegjrAhSq",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "31OS Community Market",
+        "fldMwhTX5yEicvaYS": "seljwXBJSRabAeUmo",
+        "fldTWcIy5XqcbvX6b": "selHAzD6pQ78PkEK8",
+        "fldTlfm8aOxxYGM7c": {
+         "revision": 35,
+         "otDocumentId": "otdLHNYkMUJTB4vPD",
+         "documentValue": [
+          {
+           "insert": "The 31OS Community Markets are run by 31st Ave Open Street volunteers and spots are available for any vendors on a first come, first served basis. The market has a limited number of spots available, so sign up now if you'd like to participate!\n\n"
+          },
+          {
+           "attributes": {
+            "bold": true
+           },
+           "insert": "For Vendors"
+          },
+          {
+           "insert": "\n"
+          },
+          {
+           "attributes": {
+            "italic": true
+           },
+           "insert": "Vendor Qualifications: Open to all"
+          },
+          {
+           "insert": "\n"
+          },
+          {
+           "insert": "To Apply: ",
+           "attributes": {
+            "italic": true
+           }
+          },
+          {
+           "insert": "https://31OS.org/vendor-form",
+           "attributes": {
+            "italic": true,
+            "link": "https://31OS.org/vendor-form"
+           }
+          },
+          {
+           "insert": "\n"
+          },
+          {
+           "insert": "Fee: $25",
+           "attributes": {
+            "italic": true
+           }
+          },
+          {
+           "insert": "\n"
+          }
+         ]
+        },
+        "fldamCHrkZDJXLfEa": "selC3N7AyD9MU2zDw",
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "reciX0c3bxfQjF3xa": "2026-11-01T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "reciX0c3bxfQjF3xa"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Sunday November 1",
+        "fldOa87cjoSKoGh36": "31st Ave Open Street Collective",
+        "fldtYvzYclKQzWT9g": 10,
+        "fldKeg4TVvDmfcj2J": 10,
+        "fldu4JIs0AS6Ffb5v": [
+         {
+          "id": "attH7x30bCoFU016C",
+          "url": "https://dl.airtable.com/.directUploadAttachment/63df92f518bd1e69022907e08dfa3054/040cb788/CommuntiyMarketsSquareLogo-November1.png",
+          "filename": "Communtiy Markets Square Logo - November 1.png",
+          "type": "image/png",
+          "size": 118183,
+          "smallThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/7ca3046ff97187b8ef8bcbbf1ba372b6/3f6677ba",
+          "smallThumbWidth": 36,
+          "smallThumbHeight": 36,
+          "largeThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/1082a5c0fbe9db2b3f00ffb7d985dde1/b5d8458d",
+          "largeThumbWidth": 512,
+          "largeThumbHeight": 512,
+          "fullThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/98a38a731a18381ed5512109461ec7e3/83bbadb4",
+          "fullThumbWidth": 1080,
+          "fullThumbHeight": 1080,
+          "width": 1080,
+          "height": 1080
+         }
+        ]
+       }
+      },
+      "recxiSsfkDym34f7S": {
+       "id": "recxiSsfkDym34f7S",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "31OS Community Market - Holiday Series",
+        "fldMwhTX5yEicvaYS": "seljwXBJSRabAeUmo",
+        "fldTWcIy5XqcbvX6b": "selHAzD6pQ78PkEK8",
+        "fldTlfm8aOxxYGM7c": {
+         "revision": 0,
+         "otDocumentId": "otd0UyVaSnqL62bgJ",
+         "documentValue": [
+          {
+           "insert": "The 31OS Community Markets are run by 31st Ave Open Street volunteers and spots are available for any vendors on a first come, first served basis. The market has a limited number of spots available, so sign up now if you'd like to participate!\n"
+          }
+         ]
+        },
+        "fldamCHrkZDJXLfEa": "selC3N7AyD9MU2zDw",
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "reckVOX8DSSRI2fEy": "2026-12-05T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "reckVOX8DSSRI2fEy"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Saturday December 5",
+        "fldOa87cjoSKoGh36": "31st Ave Open Street Collective",
+        "fldtYvzYclKQzWT9g": 10,
+        "fldKeg4TVvDmfcj2J": 10,
+        "fldu4JIs0AS6Ffb5v": [
+         {
+          "id": "att94qtRFbPxipS4Y",
+          "url": "https://dl.airtable.com/.directUploadAttachment/38ae56322d67c4b597892e26bf095af0/908da29b/HolidayMarkets.png",
+          "filename": "Holiday Markets.png",
+          "type": "image/png",
+          "size": 257975,
+          "smallThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/74ed138e06d99f004983f6c5b806b132/ba692539",
+          "smallThumbWidth": 36,
+          "smallThumbHeight": 36,
+          "largeThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/18493f947a0a621ca8ffc3352b5215f3/3188992c",
+          "largeThumbWidth": 512,
+          "largeThumbHeight": 512,
+          "fullThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/ce84c131eeb8e659c09e19bfc6cbd7e8/9d971df0",
+          "fullThumbWidth": 2000,
+          "fullThumbHeight": 2000,
+          "width": 2000,
+          "height": 2000
+         }
+        ]
+       }
+      },
+      "recQXKkVlLJym9n3I": {
+       "id": "recQXKkVlLJym9n3I",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "31OS Community Market - Holiday Series",
+        "fldMwhTX5yEicvaYS": "seljwXBJSRabAeUmo",
+        "fldTWcIy5XqcbvX6b": "selHAzD6pQ78PkEK8",
+        "fldTlfm8aOxxYGM7c": {
+         "revision": 0,
+         "otDocumentId": "otdRYWpTKzRh2aWd3",
+         "documentValue": [
+          {
+           "insert": "The 31OS Community Markets are run by 31st Ave Open Street volunteers and spots are available for any vendors on a first come, first served basis. The market has a limited number of spots available, so sign up now if you'd like to participate!\n"
+          }
+         ]
+        },
+        "fldamCHrkZDJXLfEa": "selC3N7AyD9MU2zDw",
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "recUrd7JwqrYZxfBN": "2026-12-06T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "recUrd7JwqrYZxfBN"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Sunday December 6",
+        "fldOa87cjoSKoGh36": "31st Ave Open Street Collective",
+        "fldtYvzYclKQzWT9g": 10,
+        "fldKeg4TVvDmfcj2J": 10,
+        "fldu4JIs0AS6Ffb5v": [
+         {
+          "id": "attQPQrRdTklxcD2a",
+          "url": "https://dl.airtable.com/.directUploadAttachment/f8fdf928ecec9dd0ed68e6b305aa25cb/982dd2a2/HolidayMarkets.png",
+          "filename": "Holiday Markets.png",
+          "type": "image/png",
+          "size": 257975,
+          "smallThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/5d0cca2f2f606e820e2959e7e9f94624/15987dde",
+          "smallThumbWidth": 36,
+          "smallThumbHeight": 36,
+          "largeThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/69cf762039f1a96f553bfe3d164c5e41/451f3fe0",
+          "largeThumbWidth": 512,
+          "largeThumbHeight": 512,
+          "fullThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/7f721e5ad47816ac4e6a202aebbc06d9/5f902328",
+          "fullThumbWidth": 2000,
+          "fullThumbHeight": 2000,
+          "width": 2000,
+          "height": 2000
+         }
+        ]
+       }
+      },
+      "reclzLfiPFl5BRPWA": {
+       "id": "reclzLfiPFl5BRPWA",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "31OS Community Market - Holiday Series",
+        "fldMwhTX5yEicvaYS": "seljwXBJSRabAeUmo",
+        "fldTWcIy5XqcbvX6b": "selHAzD6pQ78PkEK8",
+        "fldTlfm8aOxxYGM7c": {
+         "revision": 0,
+         "otDocumentId": "otdPoOeyPBwKLD4fL",
+         "documentValue": [
+          {
+           "insert": "The 31OS Community Markets are run by 31st Ave Open Street volunteers and spots are available for any vendors on a first come, first served basis. The market has a limited number of spots available, so sign up now if you'd like to participate!\n"
+          }
+         ]
+        },
+        "fldamCHrkZDJXLfEa": "selC3N7AyD9MU2zDw",
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "recbxCI8BxdkNp97U": "2026-12-12T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "recbxCI8BxdkNp97U"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Saturday December 12",
+        "fldOa87cjoSKoGh36": "31st Ave Open Street Collective",
+        "fldtYvzYclKQzWT9g": 10,
+        "fldKeg4TVvDmfcj2J": 10,
+        "fldu4JIs0AS6Ffb5v": [
+         {
+          "id": "attylwV3lf21O2Fwq",
+          "url": "https://dl.airtable.com/.directUploadAttachment/b3f008d9659cc039582ab7b39e282b44/a5a086cf/HolidayMarkets.png",
+          "filename": "Holiday Markets.png",
+          "type": "image/png",
+          "size": 257975,
+          "smallThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/2d9453a80a2991b5d770bfd260e78325/f23ce0e3",
+          "smallThumbWidth": 36,
+          "smallThumbHeight": 36,
+          "largeThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/a3b8c2771ebbbcb955113c4a7234b6d5/12654942",
+          "largeThumbWidth": 512,
+          "largeThumbHeight": 512,
+          "fullThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/842778ec9cd117e81f92d2aff869563b/b33e9f8f",
+          "fullThumbWidth": 2000,
+          "fullThumbHeight": 2000,
+          "width": 2000,
+          "height": 2000
+         }
+        ]
+       }
+      },
+      "reckT3TFdhmqfBiMS": {
+       "id": "reckT3TFdhmqfBiMS",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "31OS Community Market - Holiday Series",
+        "fldMwhTX5yEicvaYS": "seljwXBJSRabAeUmo",
+        "fldTWcIy5XqcbvX6b": "selHAzD6pQ78PkEK8",
+        "fldTlfm8aOxxYGM7c": {
+         "revision": 0,
+         "otDocumentId": "otdvfoZOI8C9CJGtY",
+         "documentValue": [
+          {
+           "insert": "The 31OS Community Markets are run by 31st Ave Open Street volunteers and spots are available for any vendors on a first come, first served basis. The market has a limited number of spots available, so sign up now if you'd like to participate!\n"
+          }
+         ]
+        },
+        "fldamCHrkZDJXLfEa": "selC3N7AyD9MU2zDw",
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "recqmFtXRg1fzR1vy": "2026-12-13T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "recqmFtXRg1fzR1vy"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Sunday December 13",
+        "fldOa87cjoSKoGh36": "31st Ave Open Street Collective",
+        "fldtYvzYclKQzWT9g": 10,
+        "fldKeg4TVvDmfcj2J": 10,
+        "fldu4JIs0AS6Ffb5v": [
+         {
+          "id": "attK6pXWwAF3w8pk5",
+          "url": "https://dl.airtable.com/.directUploadAttachment/0664d95827f791b9d54ad2bdbacecb54/f4ee6c89/HolidayMarkets.png",
+          "filename": "Holiday Markets.png",
+          "type": "image/png",
+          "size": 257975,
+          "smallThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/c126ba732b9bb0c8c3cc5a474898f961/28bd6779",
+          "smallThumbWidth": 36,
+          "smallThumbHeight": 36,
+          "largeThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/6a7dbb5cb92dd794dac6c4fcc0f012c2/c6b85d77",
+          "largeThumbWidth": 512,
+          "largeThumbHeight": 512,
+          "fullThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/f71d8022facaa1624cdd2ed4f15fb211/0e593e53",
+          "fullThumbWidth": 2000,
+          "fullThumbHeight": 2000,
+          "width": 2000,
+          "height": 2000
+         }
+        ]
+       }
+      },
+      "recObqolZXhtKzQTk": {
+       "id": "recObqolZXhtKzQTk",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "Little Egypt Fest ",
+        "fldMwhTX5yEicvaYS": "seljwXBJSRabAeUmo",
+        "fldTWcIy5XqcbvX6b": "selHAzD6pQ78PkEK8",
+        "fldTlfm8aOxxYGM7c": {
+         "otDocumentId": "otduRLBPxtDbYpxdv",
+         "revision": 0,
+         "documentValue": [
+          {
+           "insert": "Little Egypt Fest is a community event celebrating Egyptian culture in Astoria through food, music, performances, local vendors, and activities. The event will bring the community together to celebrate and experience Egyptian culture while highlighting local Egyptian artists, performers, businesses, and community members.\n"
+          }
+         ]
+        },
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "recZmePftQEAezvj5": "2026-11-14T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "recZmePftQEAezvj5"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Saturday November 14",
+        "fldOa87cjoSKoGh36": "Nada Elshafey",
+        "fldtYvzYclKQzWT9g": 0,
+        "fldKeg4TVvDmfcj2J": 0
+       }
+      },
+      "recjidKnLz31g4GDd": {
+       "id": "recjidKnLz31g4GDd",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "Astoria Anime Fest",
+        "fldMwhTX5yEicvaYS": "seljwXBJSRabAeUmo",
+        "fldTWcIy5XqcbvX6b": "selHAzD6pQ78PkEK8",
+        "fldTlfm8aOxxYGM7c": {
+         "otDocumentId": "otdNqHsJp3IAH6W54",
+         "revision": 0,
+         "documentValue": [
+          {
+           "insert": "Come join fellow anime, manga, and gaming fans for a fun-filled day right here in Astoria! Browse unique vendors, check out fun games and activities, show off your cosplay, and meet fellow nerds from the neighborhood. Whether you’re a longtime anime fan or just curious to see what’s happening, there’s something for everyone. Come hang out, play, shop, and celebrate all things anime and fandom with your community!\n"
+          }
+         ]
+        },
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "reciX0c3bxfQjF3xa": "2026-11-01T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "reciX0c3bxfQjF3xa"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Sunday November 1",
+        "fldOa87cjoSKoGh36": "Diana Clemente",
+        "fldtYvzYclKQzWT9g": 10,
+        "fldKeg4TVvDmfcj2J": 10
+       }
+      },
+      "recveHBqMguickGLQ": {
+       "id": "recveHBqMguickGLQ",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "Plant Swap",
+        "fldMwhTX5yEicvaYS": "seljwXBJSRabAeUmo",
+        "fldTWcIy5XqcbvX6b": "selCbeQFkeyZaoyL7",
+        "fldTlfm8aOxxYGM7c": {
+         "otDocumentId": "otdcz2OkMXTH1dKPE",
+         "revision": 0,
+         "documentValue": [
+          {
+           "insert": "Hey Astoria Plant Friends! Please mark your calendars for another outdoor plant swap at 31st Ave Open Street on Sunday, October 11 from 1pm to 3pm!\nBring a plant, take a plant, swap a plant, talk about plants or all of the above!\nFeel free to bring:\n Plants and plant cuttings\n Seeds\n Supplies - Soil, tools, planters and pots\n Fertilizer, pest control products, beneficial bugs, etc.\nPlease bring your own containers/bags!\nThis is a FREE event. Please let us know if you have any questions! \n"
+          }
+         ]
+        },
+        "fldamCHrkZDJXLfEa": "selaDex2qqfaEiTee",
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "recXPkYAuN4nbr1NY": "2026-10-11T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "recXPkYAuN4nbr1NY"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Sunday October 11",
+        "fldOa87cjoSKoGh36": "Mitali P",
+        "fldtYvzYclKQzWT9g": 1,
+        "fldKeg4TVvDmfcj2J": 1
+       }
+      },
+      "recrN0MdgVyWkTiZD": {
+       "id": "recrN0MdgVyWkTiZD",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "Queens Shut It Down Tabling & MECA Fundraising",
+        "fldMwhTX5yEicvaYS": "seljwXBJSRabAeUmo",
+        "fldTWcIy5XqcbvX6b": "selHAzD6pQ78PkEK8",
+        "fldTlfm8aOxxYGM7c": {
+         "otDocumentId": "otdwjdBel97KNCdmN",
+         "revision": 0,
+         "documentValue": [
+          {
+           "insert": "Queens Shut It Down for Palestine volunteers will be distributing our flyers & educational about how to get involved in the movement for Palestine & raising funds for the Middle Eastern Children’s Alliance to providing lifesaving aid to Gaza. \n"
+          }
+         ]
+        },
+        "fldamCHrkZDJXLfEa": "selaDex2qqfaEiTee",
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "recXPkYAuN4nbr1NY": "2026-10-11T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "recXPkYAuN4nbr1NY"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Sunday October 11",
+        "fldOa87cjoSKoGh36": "Queens Shut It Down",
+        "fldtYvzYclKQzWT9g": 1,
+        "fldKeg4TVvDmfcj2J": 2
+       }
+      },
+      "recCpFRGfckZYzoKB": {
+       "id": "recCpFRGfckZYzoKB",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "Queens Shut It Down Tabling & MECA Fundraising",
+        "fldMwhTX5yEicvaYS": "seljwXBJSRabAeUmo",
+        "fldTWcIy5XqcbvX6b": "selHAzD6pQ78PkEK8",
+        "fldTlfm8aOxxYGM7c": {
+         "otDocumentId": "otdA4DEFZBefVIVKO",
+         "revision": 0,
+         "documentValue": [
+          {
+           "insert": "Queens Shut It Down for Palestine volunteers will be distributing our flyers & educational about how to get involved in the movement for Palestine & raising funds for the Middle Eastern Children’s Alliance to providing lifesaving aid to Gaza. \n"
+          }
+         ]
+        },
+        "fldamCHrkZDJXLfEa": "selaDex2qqfaEiTee",
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "rectaIPXOIZ29DP9g": "2026-10-18T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "rectaIPXOIZ29DP9g"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Sunday October 18",
+        "fldOa87cjoSKoGh36": "Queens Shut It Down",
+        "fldtYvzYclKQzWT9g": 1,
+        "fldKeg4TVvDmfcj2J": 2
+       }
+      },
+      "recRR862jGjyUI27t": {
+       "id": "recRR862jGjyUI27t",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "West Coast Swing - Astoria Open Street BYOT Dancing!",
+        "fldMwhTX5yEicvaYS": "seljwXBJSRabAeUmo",
+        "fldTWcIy5XqcbvX6b": "sel6WMnp9JmPYEak4",
+        "fldTlfm8aOxxYGM7c": {
+         "otDocumentId": "otdsZGsc9KZCVJtDL",
+         "revision": 0,
+         "documentValue": [
+          {
+           "insert": "Join your local friends and community in dancing West Coast Swing at Astoria 31st St!\n\nWest Coast Swing is the ultimate modern partner dance! It's all about casual vibes, playful connection, and moving to the music you already love: think pop, R&B, hip-hop, and more. If you've ever been curious about the silky smooth and effortlessly cool dancers grooving to pop music on social media, this is your chance to try it! We're BYOT (Bring Your Own Tiles), a community of WCS dancers in NYC who create pop-up dance floors at the park or at the beach and dance our hearts away. This time, we're bringing our tiles to the 31st Avenue Open Street! \n"
+          }
+         ]
+        },
+        "fldamCHrkZDJXLfEa": "selaDex2qqfaEiTee",
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "recy5osWQjXZj4SRF": "2026-10-24T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "recy5osWQjXZj4SRF"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Saturday October 24",
+        "fldOa87cjoSKoGh36": "Claire Hotvedt",
+        "fldtYvzYclKQzWT9g": 1,
+        "fldKeg4TVvDmfcj2J": 0,
+        "fldu4JIs0AS6Ffb5v": [
+         {
+          "id": "attkBJ8ZTnIF77Y3f",
+          "url": "https://dl.airtable.com/.directUploadAttachment/2441f21e4d44ce55c2f8d7c71e9a481a/d4aa9932/WhatsAppImage2026-08-02at09.58.08.jpeg",
+          "filename": "WhatsApp Image 2026-08-02 at 09.58.08.jpeg",
+          "type": "image/jpeg",
+          "size": 280125,
+          "smallThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/7676367d274746c38975c72e5dae06e5/ebc7e417",
+          "smallThumbWidth": 64,
+          "smallThumbHeight": 36,
+          "largeThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/761ece5bda90083ee8143f60eb25ae00/9ad69f3d",
+          "largeThumbWidth": 910,
+          "largeThumbHeight": 512,
+          "fullThumbUrl": "https://dl.airtable.com/.attachmentThumbnails/95462780562325af82afcf027baa9a61/ff391178",
+          "fullThumbWidth": 2016,
+          "fullThumbHeight": 1134,
+          "width": 2016,
+          "height": 1134
+         }
+        ]
+       }
+      },
+      "rec4Z30qLZh1Gj1xD": {
+       "id": "rec4Z30qLZh1Gj1xD",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "Indivisible Western Queens",
+        "fldMwhTX5yEicvaYS": "seljwXBJSRabAeUmo",
+        "fldTWcIy5XqcbvX6b": "selCbeQFkeyZaoyL7",
+        "fldTlfm8aOxxYGM7c": {
+         "otDocumentId": "otdet88zDg9TJWdbn",
+         "revision": 0,
+         "documentValue": [
+          {
+           "insert": "Come talk to Indivisible Western Queens about protecting our democracy against Trump and standing up for New Yorkers!\n"
+          }
+         ]
+        },
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "recXPkYAuN4nbr1NY": "2026-10-11T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "recXPkYAuN4nbr1NY"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Sunday October 11",
+        "fldOa87cjoSKoGh36": "Indivisible Western Queens",
+        "fldtYvzYclKQzWT9g": 1,
+        "fldKeg4TVvDmfcj2J": 2
+       }
+      },
+      "recQcIKoz4pWWnH2Q": {
+       "id": "recQcIKoz4pWWnH2Q",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "Indivisible Western Queens",
+        "fldMwhTX5yEicvaYS": "seljwXBJSRabAeUmo",
+        "fldTWcIy5XqcbvX6b": "selCbeQFkeyZaoyL7",
+        "fldTlfm8aOxxYGM7c": {
+         "otDocumentId": "otdUYCb7E2JSpBw1i",
+         "revision": 0,
+         "documentValue": [
+          {
+           "insert": "Come talk to Indivisible Western Queens about protecting our democracy against Trump and standing up for New Yorkers!\n"
+          }
+         ]
+        },
+        "fldamCHrkZDJXLfEa": "selaDex2qqfaEiTee",
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "rectaIPXOIZ29DP9g": "2026-10-18T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "rectaIPXOIZ29DP9g"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Sunday October 18",
+        "fldOa87cjoSKoGh36": "Indivisible Western Queens",
+        "fldtYvzYclKQzWT9g": 1,
+        "fldKeg4TVvDmfcj2J": 2
+       }
+      },
+      "recujEnCcIE0BWSCJ": {
+       "id": "recujEnCcIE0BWSCJ",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "Indivisible Western Queens",
+        "fldMwhTX5yEicvaYS": "seljwXBJSRabAeUmo",
+        "fldTWcIy5XqcbvX6b": "selCbeQFkeyZaoyL7",
+        "fldTlfm8aOxxYGM7c": {
+         "otDocumentId": "otdbw0ua6PNHkEMrk",
+         "revision": 0,
+         "documentValue": [
+          {
+           "insert": "Come talk to Indivisible Western Queens about protecting our democracy against Trump and standing up for New Yorkers!\n"
+          }
+         ]
+        },
+        "fldamCHrkZDJXLfEa": "selaDex2qqfaEiTee",
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "recy5osWQjXZj4SRF": "2026-10-24T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "recy5osWQjXZj4SRF"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Saturday October 24",
+        "fldOa87cjoSKoGh36": "Indivisible Western Queens",
+        "fldtYvzYclKQzWT9g": 1,
+        "fldKeg4TVvDmfcj2J": 2
+       }
+      },
+      "rectwdwgTZmHLCWnZ": {
+       "id": "rectwdwgTZmHLCWnZ",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "Indivisible Western Queens",
+        "fldMwhTX5yEicvaYS": "seljwXBJSRabAeUmo",
+        "fldTWcIy5XqcbvX6b": "selCbeQFkeyZaoyL7",
+        "fldTlfm8aOxxYGM7c": {
+         "otDocumentId": "otdqppeFediZuPnNv",
+         "revision": 0,
+         "documentValue": [
+          {
+           "insert": "Come talk to Indivisible Western Queens about protecting our democracy against Trump and standing up for New Yorkers!\n"
+          }
+         ]
+        },
+        "fldamCHrkZDJXLfEa": "selaDex2qqfaEiTee",
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "recHKZMNw8g2ZyM4G": "2026-10-25T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "recHKZMNw8g2ZyM4G"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Sunday October 25",
+        "fldOa87cjoSKoGh36": "Indivisible Western Queens ",
+        "fldtYvzYclKQzWT9g": 1,
+        "fldKeg4TVvDmfcj2J": 2
+       }
+      },
+      "recDrJAxyc4AeO0PA": {
+       "id": "recDrJAxyc4AeO0PA",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "Indivisible Western Queens",
+        "fldMwhTX5yEicvaYS": "seljwXBJSRabAeUmo",
+        "fldTWcIy5XqcbvX6b": "selCbeQFkeyZaoyL7",
+        "fldTlfm8aOxxYGM7c": {
+         "otDocumentId": "otdnzQuh5aHSdP4Ch",
+         "revision": 0,
+         "documentValue": [
+          {
+           "insert": "Come talk to Indivisible Western Queens about protecting our democracy against Trump and standing up for New Yorkers!\n"
+          }
+         ]
+        },
+        "fldamCHrkZDJXLfEa": "selaDex2qqfaEiTee",
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "rec8bvQWDVtM7jAbH": "2026-10-31T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "rec8bvQWDVtM7jAbH"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Saturday October 31",
+        "fldOa87cjoSKoGh36": "Indivisible Western Queens",
+        "fldtYvzYclKQzWT9g": 1,
+        "fldKeg4TVvDmfcj2J": 2
+       }
+      },
+      "rec9BhkXhuQ08gxE9": {
+       "id": "rec9BhkXhuQ08gxE9",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "Sit and Steep Gongfu Tea Tasting",
+        "fldMwhTX5yEicvaYS": "seljwXBJSRabAeUmo",
+        "fldTWcIy5XqcbvX6b": "sel8RLrXcGHT1nJ9j",
+        "fldTlfm8aOxxYGM7c": {
+         "otDocumentId": "otdR1eKV3ckfn51GL",
+         "revision": 0,
+         "documentValue": [
+          {
+           "insert": "Join us for a gongfu tea tasting on the open streets with your neighbors! Whether you're a tea enthusiast or just tea curious, are all welcome.\n\nGongfu tea refers to the Chinese style of brewing tea leaves in a small vessel many times and sharing each round to guests in small cups. Each round reveals a new layer of flavor from the tea. This will be a seated activity where you will be seated at the table with a brewer and your neighbors and have the opportunity to try famous teas from China and Taiwan.\n\nPlease note that this activity has limited seating capacity.\n\nIf you have any questions, please let us know at our instagram! \n"
+          },
+          {
+           "insert": "https://www.instagram.com/sitandsteep/",
+           "attributes": {
+            "link": "https://www.instagram.com/sitandsteep/"
+           }
+          },
+          {
+           "insert": " \n"
+          }
+         ]
+        },
+        "fldamCHrkZDJXLfEa": "selaDex2qqfaEiTee",
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "rectaIPXOIZ29DP9g": "2026-10-18T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "rectaIPXOIZ29DP9g"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Sunday October 18",
+        "fldOa87cjoSKoGh36": "Sit and Steep",
+        "fldtYvzYclKQzWT9g": 2,
+        "fldKeg4TVvDmfcj2J": 8
+       }
+      },
+      "recw9vrNmMbweVRn7": {
+       "id": "recw9vrNmMbweVRn7",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "Astoria Community Stoop Sale",
+        "fldMwhTX5yEicvaYS": "seld6GjubCBBC1IxJ",
+        "fldTWcIy5XqcbvX6b": "sel6WMnp9JmPYEak4",
+        "fldTlfm8aOxxYGM7c": {
+         "revision": 0,
+         "otDocumentId": "otdJFcTxRXU8SXNIF",
+         "documentValue": [
+          {
+           "insert": "Come on down to the Open Streets, mingle with neighbors, and scoop up some gently-used bargains at our second community Stoop Sale! On sale will be clothing for all ages, accessories and jewelry, housewares, kitchen items, decor items, books, toys, games, and much more! Contact astoriastoops@gmail.com for more information. \n"
+          }
+         ]
+        },
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "recDVo7Jq9IrTQfLO": "2026-11-07T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "recDVo7Jq9IrTQfLO"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Saturday November 7",
+        "fldOa87cjoSKoGh36": "Astoria Stoop Sale committee",
+        "fldtYvzYclKQzWT9g": 10,
+        "fldKeg4TVvDmfcj2J": 10
+       }
+      },
+      "recFEpPkI8jGiJRhK": {
+       "id": "recFEpPkI8jGiJRhK",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "STARS Rehabilitation Astoria",
+        "fldMwhTX5yEicvaYS": "selzly25P7DytOMcM",
+        "fldTWcIy5XqcbvX6b": "selHAzD6pQ78PkEK8",
+        "fldTlfm8aOxxYGM7c": {
+         "revision": 0,
+         "otDocumentId": "otdox7GJnTQKVtQ5z",
+         "documentValue": [
+          {
+           "insert": "At STARS Rehabilitation Astoria our licensed therapists offer exceptional care—supporting you every step of the way—in areas including hand therapy, pelvic floor rehabilitation, sports medicine, cancer rehabilitation, and back and spine.\n"
+          }
+         ]
+        },
+        "fldamCHrkZDJXLfEa": "selaDex2qqfaEiTee",
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "recDVo7Jq9IrTQfLO": "2026-11-07T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "recDVo7Jq9IrTQfLO"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Saturday November 7",
+        "fldOa87cjoSKoGh36": "Maria Li Calzi",
+        "fldtYvzYclKQzWT9g": 0,
+        "fldKeg4TVvDmfcj2J": 0
+       }
+      },
+      "recWnZfjl9GAZVDAa": {
+       "id": "recWnZfjl9GAZVDAa",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "STARS Rehabilitation Astoria",
+        "fldMwhTX5yEicvaYS": "selzly25P7DytOMcM",
+        "fldTWcIy5XqcbvX6b": "selD16ISshcmThAnY",
+        "fldTlfm8aOxxYGM7c": {
+         "revision": 0,
+         "otDocumentId": "otdpdd00jSDxI8qqe",
+         "documentValue": [
+          {
+           "insert": "At STARS Rehabilitation Astoria our licensed therapists offer exceptional care—supporting you every step of the way—in areas including hand therapy, pelvic floor rehabilitation, sports medicine, cancer rehabilitation, and back and spine.\n"
+          }
+         ]
+        },
+        "fldamCHrkZDJXLfEa": "selaDex2qqfaEiTee",
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "recPRx083V5MjIeNa": "2026-11-21T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "recPRx083V5MjIeNa"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Saturday November 21",
+        "fldOa87cjoSKoGh36": "Maria Li Calzi",
+        "fldtYvzYclKQzWT9g": 0,
+        "fldKeg4TVvDmfcj2J": 0
+       }
+      },
+      "receRB3lZR1FEb2YN": {
+       "id": "receRB3lZR1FEb2YN",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "STARS Rehabilitation Astoria",
+        "fldMwhTX5yEicvaYS": "selzly25P7DytOMcM",
+        "fldTWcIy5XqcbvX6b": "selD16ISshcmThAnY",
+        "fldTlfm8aOxxYGM7c": {
+         "revision": 0,
+         "otDocumentId": "otd11HVHBij4dkS6z",
+         "documentValue": [
+          {
+           "insert": "At STARS Rehabilitation Astoria our licensed therapists offer exceptional care—supporting you every step of the way—in areas including hand therapy, pelvic floor rehabilitation, sports medicine, cancer rehabilitation, and back and spine.\n"
+          }
+         ]
+        },
+        "fldamCHrkZDJXLfEa": "selaDex2qqfaEiTee",
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "reckVOX8DSSRI2fEy": "2026-12-05T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "reckVOX8DSSRI2fEy"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Saturday December 5",
+        "fldOa87cjoSKoGh36": "Maria Li Calzi",
+        "fldtYvzYclKQzWT9g": 0,
+        "fldKeg4TVvDmfcj2J": 0
+       }
+      },
+      "recIsUnJqkvBKncBD": {
+       "id": "recIsUnJqkvBKncBD",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "STARS Rehabilitation Astoria",
+        "fldMwhTX5yEicvaYS": "selzly25P7DytOMcM",
+        "fldTWcIy5XqcbvX6b": "selD16ISshcmThAnY",
+        "fldTlfm8aOxxYGM7c": {
+         "revision": 0,
+         "otDocumentId": "otdUmA9rCbNVHfK8F",
+         "documentValue": [
+          {
+           "insert": "At STARS Rehabilitation Astoria our licensed therapists offer exceptional care—supporting you every step of the way—in areas including hand therapy, pelvic floor rehabilitation, sports medicine, cancer rehabilitation, and back and spine.\n"
+          }
+         ]
+        },
+        "fldamCHrkZDJXLfEa": "selaDex2qqfaEiTee",
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "recy5osWQjXZj4SRF": "2026-10-24T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "recy5osWQjXZj4SRF"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Saturday October 24",
+        "fldOa87cjoSKoGh36": "Maria Li Calzi",
+        "fldtYvzYclKQzWT9g": 0,
+        "fldKeg4TVvDmfcj2J": 0
+       }
+      },
+      "recP6jqikZW8Vz7vA": {
+       "id": "recP6jqikZW8Vz7vA",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "Tabletop Games with Queens Familiar",
+        "fldMwhTX5yEicvaYS": "selzly25P7DytOMcM",
+        "fldTWcIy5XqcbvX6b": "selD16ISshcmThAnY",
+        "fldTlfm8aOxxYGM7c": {
+         "otDocumentId": "otdUHn7kg2A77SCsD",
+         "revision": 0,
+         "documentValue": [
+          {
+           "insert": "Stop by, say hi to Jamie from Queens Familiar, and play games solo or with fellow guests. We'll have a few dozen games for you to play, and Jamie will teach you any games you want to learn.\n\nQueens Familiar is a game cafe and co-working space opening soon in Astoria.\nSign up for our newsletter for updates: queensfamiliar.com\n"
+          }
+         ]
+        },
+        "fldamCHrkZDJXLfEa": "selaDex2qqfaEiTee",
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "recy5osWQjXZj4SRF": "2026-10-24T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "recy5osWQjXZj4SRF"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Saturday October 24",
+        "fldOa87cjoSKoGh36": "Jamie Caloras",
+        "fldtYvzYclKQzWT9g": 2,
+        "fldKeg4TVvDmfcj2J": 8
+       }
+      },
+      "recSxWegVVO4QPd3G": {
+       "id": "recSxWegVVO4QPd3G",
+       "createdTime": "1234-04-24T00:42:42Z",
+       "cellValuesByColumnId": {
+        "fldC8Qy9Ii0LeXuOG": "A Coordinated Meet Cute: Gay Speed Dating",
+        "fldMwhTX5yEicvaYS": "sel4WQlNbz0eMDLuO",
+        "fldTWcIy5XqcbvX6b": "selcI1XQjznxDTuUh",
+        "fldTlfm8aOxxYGM7c": {
+         "otDocumentId": "otdKAjDDm8aLJld30",
+         "revision": 0,
+         "documentValue": [
+          {
+           "insert": "Y2K style speed-dating on open street. Sit at a table across from a stranger, we set a timer and you date until that timer goes off! \n--------\t\t\t\tSign up here: https://partiful.com/e/BYePSB7IjFZI7QVzWrIP?c=HfmhoqRG\t\t\t\t--------\nReady to meet some cool, gay men in real life? Join us for our first Gay Speed Dating event, a fun, low-pressure time designed to help you meet interesting people from the neighborhood and beyond. Whether you’re looking for a date, a new connection, or just a fun way to meet people, come ready to mingle, flirt, laugh, and see where the night takes you. Dust off those conversation skills and maybe leave with a new connection. We invite you to come participate and find your “meet cute.”\n"
+          }
+         ]
+        },
+        "fldamCHrkZDJXLfEa": "selaDex2qqfaEiTee",
+        "fld84iTtN1SrGWywj": {
+         "valuesByForeignRowId": {
+          "recYBya2AFyKtAXAd": "2026-10-17T00:00:00.000Z"
+         },
+         "foreignRowIdOrder": [
+          "recYBya2AFyKtAXAd"
+         ]
+        },
+        "fldDow0543GYEWzsl": "Saturday October 17",
+        "fldOa87cjoSKoGh36": "Astoria Reading Party",
+        "fldtYvzYclKQzWT9g": 0,
+        "fldKeg4TVvDmfcj2J": 0
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

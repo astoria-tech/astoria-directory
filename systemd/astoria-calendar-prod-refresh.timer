@@ -1,0 +1,12 @@
+[Unit]
+Description=Refresh Astoria Calendar (prod) from known sources every 6h
+
+[Timer]
+# Every 6 hours at :15. Cheap + local (no LLM). Persistent=true catches up after
+# the Pi was off. RandomizedDelaySec staggers dev vs prod.
+OnCalendar=*-*-* 00/6:15:00
+Persistent=true
+RandomizedDelaySec=180
+
+[Install]
+WantedBy=timers.target

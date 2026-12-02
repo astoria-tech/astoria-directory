@@ -1,0 +1,82 @@
+{
+ "events": [
+  {
+   "id": 2943854,
+   "name": "Summer Concert Series - Mixerhead",
+   "text": "Join us for live music from Mixerhead as part of the Sac's Summer Concert Series in our Pizza Garden! Admission is complimentary.\u00a0",
+   "event_date": "2026-08-21T00:00:00.000+00:00",
+   "start_time": "19:00",
+   "all_day": false,
+   "show_on_website": true,
+   "is_template": false,
+   "is_recurring": false,
+   "duration_minutes": 180
+  },
+  {
+   "id": 2960896,
+   "name": "Summer Concert Series - Basil Vasiliu",
+   "text": "Join us for live piano music from Basil Vasiliu as part of the Sac's Summer Concert Series in our Pizza Garden! Admission is complimentary.\u00a0",
+   "event_date": "2026-08-22T00:00:00.000+00:00",
+   "start_time": "19:00",
+   "all_day": false,
+   "show_on_website": true,
+   "is_template": false,
+   "is_recurring": false,
+   "duration_minutes": 180
+  },
+  {
+   "id": 2943885,
+   "name": "Summer Concert Series - CrossFade Nights",
+   "text": "Join us for live music from CrossFade Nights as part of the Sac's Summer Concert Series in our Pizza Garden! Admission is complimentary.\u00a0",
+   "event_date": "2026-08-28T00:00:00.000+00:00",
+   "start_time": "19:00",
+   "all_day": false,
+   "show_on_website": true,
+   "is_template": false,
+   "is_recurring": false,
+   "duration_minutes": 180
+  },
+  {
+   "id": 1,
+   "name": "Hidden Draft",
+   "event_date": "2026-09-04T00:00:00.000+00:00",
+   "start_time": "19:00",
+   "show_on_website": false,
+   "is_template": false
+  },
+  {
+   "id": 2,
+   "name": "Series Template",
+   "event_date": "2026-09-05T00:00:00.000+00:00",
+   "start_time": "19:00",
+   "show_on_website": true,
+   "is_template": true
+  },
+  {
+   "id": 3,
+   "name": "All Day Thing",
+   "event_date": "2026-09-06T00:00:00.000+00:00",
+   "start_time": "19:00",
+   "show_on_website": true,
+   "is_template": false,
+   "all_day": true
+  }
+ ],
+ "linked": {
+  "spots": [
+   {
+    "id": 6754,
+    "name": "Sac's Place",
+    "address": "3511 35th Avenue",
+    "city": "Queens",
+    "state": "NY",
+    "zip": "11106",
+    "time_zone": "America/New_York"
+   }
+  ]
+ },
+ "meta": {
+  "page": 1,
+  "total_records": 6
+ }
+}

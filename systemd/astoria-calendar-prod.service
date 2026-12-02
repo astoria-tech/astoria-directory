@@ -1,0 +1,20 @@
+[Unit]
+# Prod static server — public at calendar.astoria.app. Runs from the built
+# dist/prod, which is self-contained (its own web/ + data/). serve.py is
+# dependency-free (system python3).
+Description=Astoria Calendar (prod) — static server [calendar.astoria.app]
+After=network.target
+
+[Service]
+Type=simple
+User=@USER@
+WorkingDirectory=@REPO_DIR@/dist/prod
+Environment=HOST=127.0.0.1
+Environment=PORT=8781
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/python3 serve.py
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

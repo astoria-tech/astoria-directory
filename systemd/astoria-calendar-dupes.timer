@@ -1,0 +1,11 @@
+[Unit]
+Description=Run the Astoria Calendar self-healing duplicate job daily
+
+[Timer]
+# Daily, after the 6h refresh timers have settled. Persistent catches up after downtime.
+OnCalendar=*-*-* 05:00:00
+Persistent=true
+RandomizedDelaySec=600
+
+[Install]
+WantedBy=timers.target

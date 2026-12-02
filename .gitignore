@@ -1,0 +1,33 @@
+.venv
+__pycache__/
+*.pyc
+
+# Built + served runtime, per env — assembled by `make build/deploy ENV=<env>`
+# from src/ (shared code+web) + data/<env>/ (the instance's file-DB). Holds the
+# copied code + web + sources/venues + ALL generated data (communities.json,
+# caches, reports, .bak). Never tracked; the repo is source only.
+dist/
+
+# Local geocoder secret (GEOCODER=google + GOOGLE_GEOCODING_KEY). Sourced by
+# `make geocode` when present; never committed.
+.geocode.env
+
+# Safety net: any other .env-style file (secrets, local overrides).
+*.env
+.env*
+
+# stray http cache + probe scratch when tooling runs outside dist/
+src/data/.httpcache/
+**/.httpcache/
+src/data/venue_probe.json
+
+# subagent-driven-development scratch
+.superpowers/
+.notify.env
+.notify-curate.env
+
+# Claude Code worktrees (isolated checkouts; never part of the repo)
+.claude/worktrees/
+
+# Host-specific agent notes (routing, monitors, sibling services); never tracked
+CLAUDE.local.md

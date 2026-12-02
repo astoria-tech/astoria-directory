@@ -1,0 +1,15 @@
+[Unit]
+Description=Run the Astoria Calendar nightly curate pass
+
+[Timer]
+# 01:30-01:40, the host's quietest window (Nov 2026: ~3% CPU 01:00-04:00).
+# Clear of the 00:15 refreshes and the 00:03 Govern build; done well before the
+# 04:15 backups and the 05:05 dupe job, which aborts on a dirty tree, so a run
+# that overran would cost the dupe job one night rather than corrupt anything.
+# The 06:15 refreshes are the hard stop: TimeoutStartSec=3h ends it by ~04:40.
+OnCalendar=*-*-* 01:30:00
+Persistent=true
+RandomizedDelaySec=600
+
+[Install]
+WantedBy=timers.target
