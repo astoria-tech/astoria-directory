@@ -2204,6 +2204,13 @@
     "lat": null,
     "tried": "2026-10-03"
   },
+  "Ferox Ninja Park LIC & Gantry Plaza State Park, 27-02 42nd Rd, Long Island City, NY, 11101": {
+    "lat": 40.749166,
+    "lng": -73.940604,
+    "source": "google",
+    "name": "Ferox Ninja Park LIC & Gantry Plaza State Park, 27-02 42nd Rd, Long Island City, NY, 11101",
+    "verified": false
+  },
   "Fifth Hammer Brewing Co., Long Island City": {
     "lat": 40.746501,
     "lng": -73.95154,
