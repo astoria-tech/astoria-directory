@@ -9162,6 +9162,19 @@
     {
       "keep": {
         "date": "2026-12-06",
+        "community": "Medusa Art Studios & Events Bar/Cafe",
+        "title_contains": "Toy Drive"
+      },
+      "defer": {
+        "date": "2026-12-06",
+        "community": "Medusa Art Studios",
+        "title_contains": "Pet Friendly"
+      },
+      "reason": "one-off: a fourth Instagram extraction of Medusa's 2026-12-06 12:00 Krampus photo session ('Photos with Krampus (Pet Friendly)', bare venue spelling), alongside the fuller 'Photos with Krampus Toy Drive & Witchy Winter Market' post already kept over three other duplicate extractions above. Titles share only {krampus} (1 token), below dedupe_fuzzy's 3-shared floor, and the differing venue-name extraction keeps venue_key from bridging them. Keep the fuller, already-established listing. Found via dupe-scan (LLM) 2026-12-03."
+    },
+    {
+      "keep": {
+        "date": "2026-12-06",
         "source_url": "centralastoria.org",
         "title_contains": "Tree Lighting"
       },

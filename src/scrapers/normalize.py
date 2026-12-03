@@ -890,6 +890,14 @@ def _primary_subset_hit(e, candidates):
     return None
 
 
+# Confidence tiers scraper modules tag an event with (normalize.py's event constructor
+# defaults to "medium"); a LAST-resort tie-break below, after the social-permalink
+# check — an IG post can carry "high" confidence too (the extraction itself was
+# clean), so confidence alone can't tell an organizer's own feed from a venue's
+# repost of it. An unrecognized/missing value is treated as "medium".
+_CONFIDENCE_RANK = {"high": 2, "medium": 1, "low": 0}
+
+
 def dedupe_presenter_listing(events, report=None):
     """Cross-venue collapse of a HOST VENUE listing a visiting series under the
     series' own NAME, against the series' own listing of that night: the Ditty's
@@ -902,12 +910,30 @@ def dedupe_presenter_listing(events, report=None):
       - same date AND the same exact start minute (both times required);
       - the presenter's own event is located AT the host venue (the host's venue key
         appears as whole words in the presenter's location).
-    The host's generic copy is dropped; the presenter's specific title survives."""
+    The host's generic copy is dropped; the presenter's specific title survives.
+
+    SECOND, independent bridge (2026-12-03): two different ORGANIZERS cross-post one
+    happening and each one's title names the OTHER's community — Astoria Trash Club's
+    own calendar feed lists 'Viva - clean up' (community 'Astoria Trash Club') while
+    the host venue's own Instagram post is 'Astoria Trash Club Cleanup' (community
+    'VIVA'), both 2026-12-06 15:00. No single-direction bridge sees this (the host's
+    title isn't the presenter's community verbatim, nor vice versa), so this checks a
+    significant-token overlap in BOTH directions instead: event a's title names event
+    b's community, AND event b's title names event a's community. Requiring BOTH
+    directions is the safety rail — a one-sided mention (an aggregator naming a host
+    venue the venue never names back) does not qualify, and is left to
+    dedupe_primary/prefer_primary_over_curator. Same date + exact minute, cross-venue,
+    like the bridge above. Keeps the copy whose `source_url` is NOT a social permalink
+    (Astoria Trash Club's Google Calendar feed over VIVA's Instagram repost) — both
+    sides can carry "high" `confidence` (the IG extraction itself was clean), so that
+    field alone can't tell the organizer's own feed from a venue's repost of it, and
+    is only a later tie-break; a tie after both keeps the fuller title, same as every
+    other pass here."""
     slots = {}
     for e in events:
         if e.get("date") and e.get("time"):
             slots.setdefault((e["date"], e["time"]), []).append(e)
-    drop = {}
+    drop, methods = {}, {}
     for evs in slots.values():
         if len(evs) < 2:
             continue
@@ -926,12 +952,39 @@ def dedupe_presenter_listing(events, report=None):
                 if f" {hv} " not in f" {venue_key(pres.get('location'))} ":
                     continue
                 drop[id(host)] = pres
+                methods[id(host)] = ("host venue lists the presenting series by name, "
+                                      "same date + time, presenter located at host")
+        for i, a in enumerate(evs):
+            if id(a) in drop:
+                continue
+            for b in evs[i + 1:]:
+                if id(b) in drop or id(a) in drop:
+                    continue
+                if venue_key(a.get("community")) == venue_key(b.get("community")):
+                    continue
+                ca, cb = significant_tokens(a.get("community")), significant_tokens(b.get("community"))
+                ta, tb = significant_tokens(a.get("title")), significant_tokens(b.get("title"))
+                if not (ca and cb and (ta & cb) and (tb & ca)):
+                    continue
+                sa = bool(_SOCIAL_PERMALINK.search(a.get("source_url") or ""))
+                sb = bool(_SOCIAL_PERMALINK.search(b.get("source_url") or ""))
+                if sa != sb:
+                    hi, lo = (b, a) if sa else (a, b)
+                else:
+                    ra = _CONFIDENCE_RANK.get(a.get("confidence"), 1)
+                    rb = _CONFIDENCE_RANK.get(b.get("confidence"), 1)
+                    if ra != rb:
+                        hi, lo = (a, b) if ra > rb else (b, a)
+                    else:
+                        hi, lo = ((a, b) if len(a.get("title") or "") >= len(b.get("title") or "")
+                                  else (b, a))
+                drop[id(lo)] = hi
+                methods[id(lo)] = ("mutual cross-post: each title names the other's "
+                                    "community (same date + time)")
     if report is not None:
         for e in events:
             if id(e) in drop:
-                report.append({"method": "host venue lists the presenting series by name, "
-                                         "same date + time, presenter located at host",
-                               "dropped": e, "kept": drop[id(e)]})
+                report.append({"method": methods[id(e)], "dropped": e, "kept": drop[id(e)]})
     return [e for e in events if id(e) not in drop]
 
 

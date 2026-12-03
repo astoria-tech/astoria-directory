@@ -26,9 +26,9 @@ from scrapers.normalize import (
 )
 
 
-def ev(title, community, date=None, time=None, recurring=None, source_url=None):
+def ev(title, community, date=None, time=None, recurring=None, source_url=None, confidence=None):
     return {"title": title, "community": community, "date": date, "time": time,
-            "recurring": recurring, "source_url": source_url}
+            "recurring": recurring, "source_url": source_url, "confidence": confidence}
 
 
 def check(name, cond):
@@ -1281,3 +1281,59 @@ check("is_second_showing: matinee + evening off one page", is_second_showing(_a,
 check("is_second_showing: different pages are not", not is_second_showing(
     _a, ev("Open Mic", "Q.E.D. Astoria", "2026-12-02", "21:15", source_url="https://x.org/e")))
 print("is_second_showing checks passed")
+
+# --- dedupe_presenter_listing: mutual cross-post bridge (2026-12-06 Astoria Trash
+# Club / VIVA cleanup) -- two different organizers each name the OTHER's community
+# in their own title, with no single-direction title==community match.
+_ATC_FEED = ("https://calendar.google.com/calendar/ical/"
+             "cf52c6219637f3ea4bb5f6b054ca79010b903789fc125a0d60b7aeb7f7b5d2ff"
+             "%40group.calendar.google.com/public/basic.ics")
+_atc = ev("Viva - clean up", "Astoria Trash Club", "2026-12-06", "15:00",
+          source_url=_ATC_FEED, confidence="high")
+_viva = ev("Astoria Trash Club Cleanup", "VIVA", "2026-12-06", "15:00",
+           source_url="https://www.instagram.com/p/Dgc4xPUnPpD/", confidence="high")
+_mutual = dedupe_presenter_listing([_atc, _viva])
+check("mutual cross-post (Trash Club / VIVA) merges to one",
+      len(_mutual) == 1 and _mutual[0]["title"] == "Viva - clean up")
+check("mutual cross-post keeps the organizer's own feed over the venue's IG repost "
+      "even though both sides carry 'high' confidence",
+      _mutual[0]["community"] == "Astoria Trash Club")
+
+# SAFETY: a social-permalink copy can still win on confidence when the OTHER side is
+# also a social permalink (no feed on either side) -- falls through to confidence,
+# then to the fuller title.
+_both_social = dedupe_presenter_listing([
+    ev("Viva - clean up", "Astoria Trash Club", "2026-12-06", "15:00",
+       source_url="https://www.instagram.com/p/AAAA/", confidence="medium"),
+    ev("Astoria Trash Club Cleanup", "VIVA", "2026-12-06", "15:00",
+       source_url="https://www.instagram.com/p/BBBB/", confidence="high"),
+])
+check("mutual cross-post, both social: higher confidence wins",
+      len(_both_social) == 1 and _both_social[0]["community"] == "VIVA")
+
+# SAFETY: same-venue pairs are not this pass's job (dedupe_fuzzy/subset/primary handle
+# same-venue collapses) -- a mutual mention at ONE venue must not be touched here.
+check("mutual cross-post bridge needs cross-venue (same venue -> untouched)",
+      len(dedupe_presenter_listing([
+          ev("Viva - clean up", "Astoria Trash Club", "2026-12-06", "15:00"),
+          ev("Astoria Trash Club Cleanup", "Astoria Trash Club", "2026-12-06", "15:00"),
+      ])) == 2)
+
+# SAFETY: a ONE-SIDED mention (aggregator names the host venue, host never names the
+# aggregator back) must NOT merge -- that is dedupe_primary/prefer_primary_over_curator's
+# job, not this bridge's.
+check("mutual cross-post bridge needs BOTH directions named (one-sided -> untouched)",
+      len(dedupe_presenter_listing([
+          ev("Comedy Night at Grove 34", "Old Astoria Neighborhood Association (OANA)",
+             "2026-12-04", "21:30"),
+          ev("Special Night of Comedy at Grove 34", "Grove 34", "2026-12-04", "21:30"),
+      ])) == 2)
+
+# SAFETY: a shared GENERIC word only (no real identity bridge, e.g. both communities'
+# significant-token sets are empty after stopword stripping) never merges.
+check("mutual cross-post bridge needs non-empty significant tokens on both communities",
+      len(dedupe_presenter_listing([
+          ev("Trivia Night", "The Bar", "2026-12-06", "20:00"),
+          ev("Trivia at The Bar", "Trivia Night Co", "2026-12-06", "20:00"),
+      ])) == 2)
+print("dedupe_presenter_listing mutual cross-post checks passed")
