@@ -277,7 +277,8 @@
           "fetch": {
             "type": "bookmanager",
             "store_id": 237163,
-            "url": "https://astoriabookshop.com/events"
+            "url": "https://astoriabookshop.com/events",
+            "reason": "curate 2026-12-03 (unpinned triage, don't re-investigate): the community `venue` above pins the shop's own events correctly, but Bookmanager sometimes supplies the literal location string '[to be announced]', and because that is a NON-EMPTY location the `venue` default (which only fills events that scraped with no location at all) does not apply, and the geocoder refuses it. Tonight's case is astoriabookshop.com/events/6845520270112 ('DOUBLE TAKE by Tashie Bhuiyan, with Chloe Gong', 2027-01-12) — a bigger-name author pairing the shop has not yet placed; its event page is JS-rendered and carries no venue text either. This is GENUINELY unannounced, not a capture miss: leave it unpinned and let it pin itself once Bookmanager carries a real venue. Do NOT add a location_override guessing the shop — these TBA listings are usually the offsite ones"
           }
         },
         {
@@ -539,7 +540,8 @@
           },
           "fetch": {
             "type": "wixevents",
-            "url": "https://www.raisingastoria.org/event-list"
+            "url": "https://www.raisingastoria.org/event-list",
+            "reason": "curate 2026-12-03 (unpinned triage, don't re-investigate): no community `venue` on purpose — this is a roving parents' group, not a room, and its Wix JSON-LD venue pins most events fine. Its two unpinned events tonight are both correctly unpinnable: 'Christmas Tree and Holiday Market Tour' (2026-12-14) carries '55th and 7th Ave. N Train, 7th Ave, New York, NY, USA', which is an N-train meet-up point in BROOKLYN (Sunset Park) for an out-of-neighborhood outing — the bbox guard rightly rejects it, and it should stay off the map; and 'Boo Club: BOYMOM' (2027-01-22) carries the literal string 'Location is TBD'. Neither is a capture miss. Note also that this group lists third-party happenings as its own 'meetups' (its 2026-12-06 'Holiday Festival and Tree Lighting Meetup' is Central Astoria LDC's Astoria Park tree lighting — see the dupe_supersedes), so check new listings against the organizer's own copy before treating them as distinct"
           }
         },
         {
@@ -965,7 +967,8 @@
             "exclude_titles": [
               "PAUSED",
               "Silent Community Meditation"
-            ]
+            ],
+            "reason": "curate 2026-12-03 (unpinned triage, don't re-investigate): no community `venue` even though the group's regular sit is at Astoria Love on 31st Street — the group also runs online sits, retreats and potlucks, so a blanket stamp would put the wrong pin on those. Most events carry a real LOCATION in the Meetup iCal and pin fine. Tonight's unpinned one is locationless BY DESIGN, not a capture miss: meetup.com/mindful-astoria/events/316765274/ ('Queerly Beloveds gathering - Monday 12/7', Mon Dec 7 2026 6:30–8:00 PM) has a 'Where' block reading literally 'Needs a location' and a description saying 'Please RSVP for exact location'. Leave such events unpinned; the address is deliberately withheld from the public page"
           },
           "members": "~2,646",
           "cadence": "Weekly (Wed in person)"
@@ -1973,6 +1976,36 @@
             "reason": "curate 2026-12-02: verified real, in scope and open, flag cleared. The club page publishes its own address, \"36-39 35th St, Astoria, NY\", plus longislandcity@unlmtdsoccer.com and +1 (917) 456-4181, and is headed \"Indoor Soccer in Astoria | UNLMTD Long Island City\"; the footer's LinkedIn is linkedin.com/company/socceroof, corroborating the Socceroof rebrand. Stays `manual`, and probably permanently: the site publishes NO dated events and NO recurrence times. /clubs/long-island-city/schedule is a hard 404; /long-island-city/pickup-soccer says only \"Browse the schedule, book your spot\" with \"Games running: All week\"; /long-island-city/leagues says only \"Every week, all year long, without interruption. Evening sessions, men's/co-ed/women's, all levels\" — no weekday, no clock time, so there is nothing curatable as a `manual_events` rule either. Booking is a first-party flow under /en/booking/long-island-city with no third-party widget, and probe_venues found no iCal/RSS/JSON-LD (\"custom/unknown, manual / no machine-readable\"). No Eventbrite, Luma or Meetup organizer page. Re-probe only if /schedule starts resolving or dated watch parties appear under /activity-type/watch-parties."
           },
           "venue": "36-39 35th St, Astoria, NY"
+        },
+        {
+          "name": "RUN LIC",
+          "url": "https://www.meetup.com/longislandcity-runners/",
+          "platform": "meetup",
+          "description": "A large, friendly, non-competitive Long Island City running group with group runs for all levels several times a week — a Friday evening beginner run from John Murray Park, a Saturday morning 4–10 miler from Cannelle, a Monday evening 4.75-mile social run and a Wednesday morning waterfront 5K.",
+          "tags": [
+            "running",
+            "fitness",
+            "beginner-friendly",
+            "social",
+            "LIC"
+          ],
+          "discovery": {
+            "found_via": "Meetup topic page for Astoria (meetup.com/topics/astoria/us); group page verified with events scheduled Dec 4–11, 2026",
+            "found_on": "2026-12-03"
+          },
+          "last_activity": {
+            "date": "2026-12-02",
+            "summary": "Wednesday Morning Waterfront 5K (most recent of 2,047 past events); 108 upcoming runs posted",
+            "where": "meetup.com",
+            "source_url": "https://www.meetup.com/longislandcity-runners/",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "meetup",
+            "url": "https://www.meetup.com/longislandcity-runners/",
+            "reason": "curate 2026-12-03: VERIFIED real, in scope and very active, flag cleared, and upgraded manual -> meetup. The group page reads 'RUN LIC', is headed 'Long Island City, NY, US', has 4,793 members, a 4.9/1,259 rating, 2,047 past events (latest 'Wednesday Morning Waterfront 5K', Wed Dec 2) and 108 upcoming. Every start point it publishes is in LIC 11101: 'John Murray Park, 11th Street and 45th Road', 'Cannelle, 5-11 47th Ave.' and '5th St & 46th Rd, Queens, NY 11101'. NOT Astoria, Oregon — 'Astoria' appears only as a Meetup topic tag. No `venue` default on purpose: the start point varies by run. CAVEAT for the next pass — this group's Meetup iCal ships EMPTY LOCATION fields, so all 10 events landed unpinned on the night it was wired even though every event page publishes a start point; four `location_overrides` (Beginner Run / Saturday Morning Run / Social Run / Waterfront 5K) now pin them, so if a FIFTH series appears it will arrive unpinned and need its own override. The flood guard (cap_series, 8 dates per title) bounds the series; the iCal currently exposes 10 near-term runs, not the 108 the web page counts."
+          },
+          "members": "~4,800"
         }
       ]
     },
@@ -2037,7 +2070,8 @@
             "title": "h3.mec-event-title",
             "date": ".mec-start-date-label",
             "time": ".mec-start-time",
-            "link": ".mec-color-hover"
+            "link": ".mec-color-hover",
+            "reason": "curate 2026-12-03 (unpinned triage, don't re-investigate): OANA's Modern Events Calendar publishes NO per-event address, so its events fall back to the community name 'Old Astoria Neighborhood Association (OANA)' as their location string, which the geocoder rightly refuses. No community `venue` is possible: OANA is an association, not a room, and it runs its forums at borrowed spaces. Checked tonight's unpinned one specifically — /events/con-ed-winter-community-resource-conference/ (Dec 08 2026, 10:00 am – 12:00 pm) has no 'Location:' or 'Venue:' line at all and the body calls it 'a virtual event', registering through buytickets.at. So that one is GENUINELY locationless, not a capture miss. Revisit only if OANA starts publishing addresses, in which case add a `location` selector rather than a `venue`"
           }
         },
         {
@@ -2065,7 +2099,7 @@
             "type": "nyccb",
             "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
             "venue": "The Marquee at Astoria, 25-22 Astoria Blvd",
-            "reason": "curate 2026-11-29: the ~14 COMMITTEE meetings are deliberately unpinned and should stay that way until the board publishes a room. Checked this pass: the calendar page states a venue ONLY for the full board ('occur at the Astoria World Manor now known as The Marquee at Astoria 25-22 Astoria Boulevard'), and for committees says only 'on the dates listed below each month at 6:30 PM' — no address, no 'hybrid', no Zoom. /agendas/agendas.page and /calendar/public-hearings.page both 404; a002-cbmeetings.nyc.gov does not resolve. The ONLY CB1 address published is the district office, 45-02 Ditmars Boulevard LL Suite 1025, Astoria NY 11105 (from /about/contact.page) — which is NOT stated as the committee venue, so do NOT add it as a community `venue`: that would stamp a guessed room onto every committee meeting. Don't re-investigate without a new published source"
+            "reason": "curate 2026-11-29: the ~14 COMMITTEE meetings are deliberately unpinned and should stay that way until the board publishes a room. Checked this pass: the calendar page states a venue ONLY for the full board ('occur at the Astoria World Manor now known as The Marquee at Astoria 25-22 Astoria Boulevard'), and for committees says only 'on the dates listed below each month at 6:30 PM' — no address, no 'hybrid', no Zoom. /agendas/agendas.page and /calendar/public-hearings.page both 404; a002-cbmeetings.nyc.gov does not resolve. The ONLY CB1 address published is the district office, 45-02 Ditmars Boulevard LL Suite 1025, Astoria NY 11105 (from /about/contact.page) — which is NOT stated as the committee venue, so do NOT add it as a community `venue`: that would stamp a guessed room onto every committee meeting. Don't re-investigate without a new published source. RE-CONFIRMED curate 2026-12-03 (13 committee meetings were still the bulk of the unpinned list, so they got checked again — nothing has changed): the calendar page still carries per-event dates and times ONLY, no location text on any committee entry and no virtual/Zoom/Webex marker, with the Marquee sentence still the single venue statement and still scoped to 'In person Full Board Public Hearings & Meetings'; /about/about-cb1.page now 404s too. These 13 are GENUINELY unpinnable, not an unfinished triage — stop re-checking them"
           }
         },
         {
@@ -2117,7 +2151,8 @@
           "fetch": {
             "type": "jsonld",
             "url": "https://astorialic.org/events/",
-            "fallback": "ical"
+            "fallback": "ical",
+            "reason": "curate 2026-12-03: tonight's 'no schema.org Event data (1 JSON-LD block, none of type Event — likely JS-rendered)' is GENUINE and the 'likely JS-rendered' guess is WRONG — the page is static and simply has nothing upcoming. Fetched it: it renders '0 events found.' and 'There are no upcoming events.', with only a 'Latest Past Events' list whose newest items are the Revolutionary-War season — '\"THE ARROW OF CONFISCATION\" LAST CHANCE TO VISIT REVOLUTIONARY DOOR!' (Aug 31 2026, 11:00 am – 6:00 pm), 'The Summer of 1776' (Aug 30) and 'Hallet's Cove in the American Revolution: A Walking Tour' (Aug 30). It IS a WordPress Events Calendar (Tribe) install — /events/list/, /events/month/, /events/today/, ?eventDisplay=past all present — so `tribe` would normally be the better fetcher, BUT DON'T BOTHER: /wp-json/tribe/events/v1/events returns HTTP 401 (auth-walled, not worked around), and /events/?ical=1 returns a 200 with an EMPTY body, so neither the REST API nor the iCal export is usable here. Leaving `jsonld`+ical fallback, which will emit events again as soon as the society posts one. Don't re-probe before the spring season."
           }
         },
         {
@@ -2590,7 +2625,7 @@
               "noguchi",
               "brickhouse"
             ],
-            "reason": "curate 2026-10-11: the /events JSON-LD held only 12 stale 'ongoing' items; the Tribe REST API lists ~50 LIC events. Aggregator mode: each event filed under its venue. Venues we scrape directly are excluded (their own listing links the event's own page), as are kids' class/camp businesses."
+            "reason": "curate 2026-10-11: the /events JSON-LD held only 12 stale 'ongoing' items; the Tribe REST API lists ~50 LIC events. Aggregator mode: each event filed under its venue. Venues we scrape directly are excluded (their own listing links the event's own page), as are kids' class/camp businesses. curate 2026-12-03 (unpinned triage, don't re-investigate): this feed has a literal Tribe venue named 'Virtual' (address 'Virtual, Zoom, Long Island City, New York, 11101'), so `attribute_venue` files those under a 'Virtual' community and they can never pin — tonight's '3 Conversations to Keep Burnout in Check- Live Workshop' (2026-12-04) is one. That is CORRECT and intended: an online workshop is genuinely locationless, so it stays unpinned rather than being pinned to the fake 11101 Zoom address. Deliberately NOT added to exclude_venues — these are real LIC-org events worth listing, they just have no place on the map."
           }
         },
         {
@@ -2856,6 +2891,34 @@
             "type": "manual",
             "reason": "curate 2026-12-01 VERIFIED real, active and in scope, flag cleared: the site (©2026) says it 'builds and strengthens underserved communities in western Queens', was 'founded in 1889 by… Jacob Riis', and runs its programs out of Queensbridge; /news carries 2026 posts through 11-15 (Fall Family Feast), 10-26 (Lights On Afterschool) and 09-25 (Queensbridge Photo Collective). Card only, and no fetcher to wire: /events is a hard 404, /news is prose posts with no dated upcoming items, and the WordPress feed is freshness-only. The site publishes NO street address on /, /about or /contact (phone 718-784-7447 only), so no `venue` either — nothing to pin until an address or a calendar appears"
           }
+        },
+        {
+          "name": "Shop Small Astoria",
+          "url": "https://www.instagram.com/shopsmallastoria/",
+          "platform": "instagram",
+          "description": "A group of 27+ independently owned Astoria shops, founded in 2015 by The Brass Owl, that runs twice-yearly neighborhood retail crawls — collect passport stamps at participating stores, return the passport to The Brass Owl and win a prize.",
+          "tags": [
+            "small business",
+            "shopping",
+            "retail crawl",
+            "seasonal events"
+          ],
+          "discovery": {
+            "found_via": "Give Me Astoria article on Astoria Bookshop mentioning Shop Small Astoria, then web search: \"Shop Small Astoria\"; Instagram verified with posts through Dec 2, 2026",
+            "found_on": "2026-12-03"
+          },
+          "last_activity": {
+            "date": "2025-11-28",
+            "summary": "11th annual holiday retail crawl, Nov 28 – Dec 7, 2025 (QNS); runs again every spring and holiday season",
+            "where": "qns.com",
+            "source_url": "https://qns.com/2025/11/shop-small-astoria-11th-annual-retail-crawl/",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-03: VERIFIED real and in scope, flag cleared — but it stays `manual` and there is NOTHING to wire from here, so don't re-probe. Corroborated WITHOUT Instagram (login-walled; not worked around) from two local outlets: QNS 2025-11-18 'Shop Small Astoria returns for 11th annual holiday retail crawl' (founded 2015 by The Brass Owl's Nicole Panettieri; 'over 27 local businesses'; passports returned to The Brass Owl by Dec. 10; named participants include Pancakes Records 20-77 Steinway St., Whiskers 19-25 Ditmars Blvd., Gifted in Astoria 29-18 Ditmars Blvd., The Brass Owl 36-19 Ditmars Blvd., Silver Age Comics 22-55 31st St. and The Astoria Bookshop 36-19 30th St. — all 11102/11103/11105), and Give Me Astoria 2025-04-22 on its spring crawl. It has NO website and NO calendar of its own: the handle is the only channel, so the only way to publish its crawl dates is an ig-parser handle (see NEEDS A HUMAN, 2026-12-03). NOT CORROBORATED: the discovery note's 'Fall 2026 crawl runs Nov 27 to Dec 7' — those are the 2025 dates (Nov 28 – Dec 7); no 2026 article turned up, so the claim was dropped from the description rather than restated. The crawl is a multi-day, multi-shop passport affair, not a single dated happening, so even wired it may belong on the card rather than the calendar."
+          },
+          "members": "~10,400 followers"
         }
       ]
     },
@@ -3350,7 +3413,8 @@
           "fetch": {
             "type": "socrates",
             "url": "https://socratessculpturepark.org/programs/all/",
-            "english_only": true
+            "english_only": true,
+            "reason": "curate 2026-12-03: tonight's 'rendered but no dated cards parsed (0 event links in .block-upcoming-events)' is GENUINE, not selector rot — don't re-probe and don't touch the selector. Rendered the live page: `.block-upcoming-events` still matches exactly 1 block and it renders the park's own copy 'There are no upcoming exhibitions.' under the 'Upcoming' heading. The sibling `.block-past-events` block is full and its newest card is '2026 Halloween Harvest Festival / October 31, 2026 | 12 – 5pm' at /event/2026-halloween-harvest-festival-season-closeout/ — a SEASON CLOSEOUT, so this outdoor park is simply dark for the winter and will go `ok` on its own when spring programming posts. Expect `empty` until roughly April."
           }
         },
         {
@@ -4471,7 +4535,7 @@
             "type": "linkedjsonld",
             "url": "https://events.humanitix.com/host/redeemer-concert-series",
             "link_pattern": "https://events.humanitix.com/",
-            "reason": "form submission 2026-11-13: the Humanitix host page links every Redeemer concert, each with Event JSON-LD (same setup as Culture Lab LIC)"
+            "reason": "form submission 2026-11-13: the Humanitix host page links every Redeemer concert, each with Event JSON-LD (same setup as Culture Lab LIC). curate 2026-12-03: tonight's '2 humanitix pages but no Event JSON-LD parsed' is GENUINE — the host page is live and real but currently reads 'There are no live events.' / 'Check back later to see new events from the host', and carries ZERO events.humanitix.com event links (the 2 matched pages are Humanitix's own chrome). So there is nothing to parse, not a parser break; it will go `ok` the moment the series lists a concert. Checked the org's own site as an alternative and it is WORSE, so don't repoint there: redeemerconcerts.org is a static Mobirise site still headed '2023-2024 Concert Season' / 'Stay tuned for information', its newest dated concert is 'June 11, 2023 - Duets for Soprano and Tenor', and it has no /events, /calendar, .ics or RSS. Keep the Humanitix host page — it is the channel the organizers themselves submitted in Nov 2026."
           }
         },
         {
@@ -6429,6 +6493,41 @@
             "url": "https://www.chianfed.org/events",
             "reason": "2026-12-01 (by hand, clearing the curate Needs-you): QUIET, not dead. Real and in scope (footer address 44-01 Broadway 11103, phone, its own events), and the Squarespace collection still serves (200, ?format=json). Its events run on an annual cycle (Homeric Award in November, Vasilopita in January) and the newest is Vasilopita 2026-01-24, so the card's last_activity shows the gap honestly and the next posted event publishes itself. Flag cleared; do not re-raise before 2027-02-15. If nothing is dated by then (no Vasilopita 2027), set it manual and retire the card."
           }
+        },
+        {
+          "name": "Tootles & French",
+          "url": "https://www.tootlesandfrench.com/events",
+          "platform": "web",
+          "description": "A wine bar and restaurant at 3615 Ditmars Blvd (11105) whose Wix Events calendar has carried wine and cocktail classes, wine dinners, a musical-theatre open mic, Dungeons & Decanters and World Cup watch parties.",
+          "tags": [
+            "wine bar",
+            "classes",
+            "open mic",
+            "wine dinner",
+            "Ditmars",
+            "Wix"
+          ],
+          "discovery": {
+            "found_via": "web search: Astoria comedy open mic (AllEvents listing for Dungeons & Decanters at Tootles & French), then QNS coverage and the venue's own Wix site; the events page currently shows only undated class and tasting tickets",
+            "found_on": "2026-12-03"
+          },
+          "last_activity": {
+            "date": "2026-08-08",
+            "summary": "Newest dated listing on the Wix Events calendar: 'INDIGENOUS GRAPES: ITALY $25 POP-UP TASTING' (Sat, Aug 08); the business itself is open with current hours",
+            "where": "www.tootlesandfrench.com",
+            "source_url": "https://www.tootlesandfrench.com/event-list",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "wixevents",
+            "url": "https://www.tootlesandfrench.com/event-list",
+            "exclude_titles": [
+              "TASTING BUNDLE",
+              "TASTING TICKET"
+            ],
+            "reason": "curate 2026-12-03: VERIFIED real, open and in scope, flag cleared, and upgraded manual -> wixevents. The site publishes '3615 Ditmars Blvd' / 'Astoria, NY 11105' under '- LOCATION -' (note: NOT hyphenated '36-15' as the discovery note had it), current hours Mon-Sun, a live OpenTable link (opentable.com/r/tootles-and-french-queens), a Toast gift-card link and a 10Best 2025 'best new restaurant' badge. It IS Wix (static.wixstatic.com '~mv2' media, /_files/ugd/ PDFs, /event-details/<slug> pages). The curated /events page is a hand-built page holding only two UNDATED ticket products, which is why discovery saw no dates; the real Wix Events widget is /event-list, which renders 18 dated listings with /event-details/ links. EXPECT the report to read `ok events=16` WITH ZERO EVENTS PUBLISHED, and leave it alone — that is not a break and not a bug. Every dated listing on /event-list has passed, so the fetcher legitimately harvests 16 past events and the refresh's date window drops all 16 (verified: the detail pages show 'Jul 24, 2026, 8:00 PM' for Dungeons & Decanters, 'Aug 01, 2026, 8:30 PM' for the Musical Theatre Open Mic and 'Jul 28, 2026, 8:00 PM' for the LMAO Comedy Show, all 'Registration is closed' / 'Tickets are not on sale'; the deploy total moved only by RUN LIC's +10 and the tree-lighting supersede's -1). The venue has posted nothing upcoming since August, and wiring it now means the next dated event publishes itself with no human in the loop. The two undated ticket products are excluded by title so they can never land as bogus dateless rows."
+          },
+          "venue": "3615 Ditmars Blvd, Astoria, NY 11105"
         }
       ]
     },
@@ -6680,6 +6779,35 @@
             "type": "manual",
             "reason": "curate 2026-12-02: checked, still `unverified`, and here is why — don't re-probe the same three URLs. The host profile is REAL: it renders the name \"Repair Cafe QNS\", handle @RepairCafeQNS, the bio \"Queens-based community-powered initiative where neighbors come to repair, reuse, & learn\", \"Joined August 2026\", \"5 Hosted\", \"2 Attended\" and a link to instagram.com/repaircafeqns. What could NOT be established is SCOPE: the profile publishes no event titles, dates or venues, so there is no evidence any session happens in Astoria/LIC/Sunnyside rather than elsewhere in Queens, and \"QNS\" is borough-wide branding. Tried and failed: api.lu.ma/ics/get?entity=user&id=RepairCafeQNS → 404; luma.com/repaircafeqns → 404; luma.com/user/RepairCafeQNS/events → 200 but the same 649-char profile shell. Rendered headless too: the DOM yields 8 links, all chrome (/, /discover, /signin), and no event cards — Luma loads a host's event list from its private API. The discovery note's claim of sessions co-hosted at The Collaboratory in LIC is NOT corroborated: we already carry The Collaboratory's own iCal (231 events parsed) and it contains no Repair Café event, so that clause was dropped from the description. Wire this the moment a Luma CALENDAR id surfaces — then `ical` on https://api.lu.ma/ics/get?entity=calendar&id=cal-<id>, exactly as Astoria Game Developers is wired. A user/host profile has no such feed."
           }
+        },
+        {
+          "name": "Tikkun BBQ",
+          "url": "https://www.instagram.com/tikkunbbq/",
+          "platform": "instagram",
+          "description": "A mission-driven Astoria barbecue pop-up founded during the pandemic by Eli Goldman that runs a summer Community Cookout series on the 31st Ave Open Street — free food, live music, free Narcan distribution and outdoor movie nights on a 24-foot screen.",
+          "tags": [
+            "free food",
+            "community cookout",
+            "movie night",
+            "31st Ave",
+            "harm reduction"
+          ],
+          "discovery": {
+            "found_via": "web search: luma Astoria community events (QNS article on 31st Ave Tikkun cookouts); Instagram verified active with posts through Dec 1, 2026",
+            "found_on": "2026-12-03"
+          },
+          "last_activity": {
+            "date": "2025-06-11",
+            "summary": "QNS on the Community Cookout series, with 2025 movie nights on Jun 21, Jul 19 and Aug 23; a 'final cookout of the season' piece followed",
+            "where": "qns.com",
+            "source_url": "https://qns.com/2025/06/31st-ave-tikkuns-community-cookouts/",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-03: VERIFIED real and in scope, flag cleared — stays `manual`, and there is nothing to wire from here. Corroborated WITHOUT Instagram (login-walled; not worked around) from QNS 2025-06-11 '31st Ave Tikkun's community cookouts': 'Tikkun BBQ, the mission-driven pop-up founded during the pandemic' (founder Eli Goldman), cookouts 'Held on 31st Avenue between 33rd and 35th Streets' — the 31st Ave Open Street we already carry, Astoria 11106 — with free Narcan, live music and 24-foot-screen movie nights. Two corrections applied: the org writes itself 'Tikkun BBQ', not 'Tikkun Bar-B-Q' (card renamed), and the discovery note's '\"Feed The Streets\" mission' is NOT corroborated by any page fetched (it may be the IG bio) so it was dropped from the description. CAVEATS: the article also says Tikkun 'hosts pop-ups across Queens', so a future feed would need scope-gating to 31st Ave; the series is summer-only (April–December open-street season), so expect nothing dated in winter; and no `venue` was set because 'between 33rd and 35th Streets' is a block, not a geocodable street address. It has no website and no calendar — the handle is the only channel, so publishing its cookouts needs an ig-parser handle (see NEEDS A HUMAN, 2026-12-03). The 31st Ave Open Street airtable source may already carry these cookouts; check for dupes if the handle is ever added."
+          },
+          "members": "~6,000 followers"
         }
       ]
     },
@@ -6927,7 +7055,8 @@
               "Ridgewood",
               "Huntington",
               "Corona"
-            ]
+            ],
+            "reason": "curate 2026-12-03 (unpinned triage, don't re-investigate the IG rows): a handful of ig-parser events arrive with no usable venue because the POST itself never named one, and they are unrecoverable from here — Instagram is login-walled and this pass does not work around that, so the permalink cannot be re-read to find an address. Tonight's three: 'Zumba class with @fitfamilianyc' (2026-11-29, community 'Astoria') whose whole location string is the bare neighborhood name 'Astoria', which the geocoder rejects on purpose (the centroid guard — a neighborhood pin is worse than none); and '#31DaysOfWalkingQueens Challenge' (2026-12-01) and 'Holiday Book Club: A Married Little Christmas + White Elephant Book Swap' (2026-12-14), both filed under 'Astoria Instagram Events' with no location at all — the first is a month-long borough-wide challenge with no venue by nature. Expect a few of these every pass; they are the known floor of an OCR/LLM extraction over captions, not a regression, and the fix (if ever) is upstream in ig-parser, not in this fetch block"
           }
         },
         {
@@ -9045,6 +9174,19 @@
     },
     {
       "keep": {
+        "date": "2026-12-06",
+        "source_url": "centralastoria.org",
+        "title_contains": "Tree Lighting"
+      },
+      "defer": {
+        "date": "2026-12-06",
+        "source_url": "raisingastoria.org",
+        "title_contains": "Tree Lighting"
+      },
+      "reason": "one-off: a THIRD copy of the same 2026-12-06 15:00 happening, after the events.qns.com one paired above. Raising Astoria (a parents-and-families group) lists 'Holiday Festival and Tree Lighting Meetup' at 'Astoria Park, Q3HG+CV, 19th St, Astoria, NY 11105', Dec 06 3:00 PM – 7:00 PM, with NO description — i.e. its members meeting up at the neighborhood tree lighting, not a separate party. The keeper, Central Astoria LDC's 'Holiday Festival & Tree Lighting Celebration' (Sunday, December 6, 2026, 3:00–5:00 PM), is the organizer's own listing, and the rule above already establishes that it IS the Astoria Park annual tree lighting — same park, same date, same 15:00 start. No keying pass can pair them: the titles share only {tree, lighting, holiday, festival} against different community fields (organizer vs. third-party group), the end times differ (5 PM vs 7 PM, Raising Astoria padding its own hangout), and neither page links the other. Keep the organizer's page over the third-party meetup, per the official-source rule; the supersede resurfaces Raising Astoria's copy on its own if the LDC listing ever disappears. Date-pinned, so Raising Astoria's unrelated 2026-12-14 'Christmas Tree and Holiday Market Tour' is untouched. Found via check-dupes '66% title overlap (festival, holiday, lighting, tree), different venue' 2026-12-03."
+    },
+    {
+      "keep": {
         "date": "2026-12-09",
         "source_url": "qedastoria.com",
         "title_contains": "History of Pasta"
@@ -9254,6 +9396,30 @@
     }
   ],
   "location_overrides": [
+    {
+      "community": "RUN LIC",
+      "title_contains": "Beginner Run",
+      "location": "John Murray Playground, 11th St & 45th Rd, Long Island City, NY 11101",
+      "reason": "curate 2026-12-03: RUN LIC's Meetup iCal ships EMPTY LOCATION fields (all 10 events landed unpinned on the night it was wired) even though every event PAGE publishes a start point, so the four weekly series are pinned by override instead of by a community `venue` — the start point differs per series, which is exactly what location_overrides is for. Friday: location block 'John Murray Park / 11th Street and 45th Road · Long Island City, ny' and description 'Meet at John Murray Park on the corner of 45th Rd. and 11th St. (near the Citibikes)'; NYC Parks' own name for that park is John Murray Playground, used here so Google places it."
+    },
+    {
+      "community": "RUN LIC",
+      "title_contains": "Saturday Morning Run",
+      "location": "Cannelle, 5-11 47th Ave, Long Island City, NY 11101",
+      "reason": "curate 2026-12-03: meetup.com/longislandcity-runners/events/317439374/ location block 'Cannelle / 5-11 47th Ave. · Long Island City, NY', description 'Meet at Cannelle on 5th Street and 47th Ave in Long Island City'."
+    },
+    {
+      "community": "RUN LIC",
+      "title_contains": "Social Run",
+      "location": "5th St & 46th Rd, Long Island City, NY 11101",
+      "reason": "curate 2026-12-03: meetup.com/longislandcity-runners/events/317453579/ location block '5th St & 46th Rd, Queens, NY 11101', description 'Meet at the corner of 46th Road and 5th Street - at the corner of the turf field'. An intersection, so the pin is the corner."
+    },
+    {
+      "community": "RUN LIC",
+      "title_contains": "Waterfront 5K",
+      "location": "46-10 Center Blvd, Long Island City, NY 11109",
+      "reason": "curate 2026-12-03: this one needed the description, not the location block — meetup.com/longislandcity-runners/events/tbkdbvyjcqbfc/ has a vague block ('Long Island City / 46th Ave · New York, NY', no number, no ZIP) but the organizer's own instruction reads 'Where: Meet at 46-10 Center Boulevard', a real Hunters Point South waterfront address in 11109 (in scope) that fits a 'Waterfront 5K'. Trust the stated meeting point over the block."
+    },
     {
       "community": "Astoria Tech Meetup",
       "title_contains": "Hacktoberfest",

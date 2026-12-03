@@ -533,9 +533,23 @@
     "name": "41-04 31st Ave, Astoria, NY 11103",
     "verified": false
   },
+  "46-10 Center Blvd, Long Island City, NY 11109": {
+    "lat": 40.747074,
+    "lng": -73.956722,
+    "source": "google",
+    "name": "46-10 Center Blvd, Long Island City, NY 11109",
+    "verified": false
+  },
   "55th and 7th Ave. N Train, 7th Ave, New York, NY, USA": {
     "lat": null,
     "tried": "2026-12-02"
+  },
+  "5th St & 46th Rd, Long Island City, NY 11101": {
+    "lat": 40.746638,
+    "lng": -73.955288,
+    "source": "google",
+    "name": "5th St & 46th Rd, Long Island City, NY 11101",
+    "verified": false
   },
   "82nd St & 34th Ave, 82nd St & 34th Ave, Jackson Heights": {
     "lat": 40.753692,
@@ -1509,6 +1523,13 @@
     "lng": -73.915858,
     "source": "google",
     "name": "Cannavita, Astoria",
+    "verified": false
+  },
+  "Cannelle, 5-11 47th Ave, Long Island City, NY 11101": {
+    "lat": 40.746132,
+    "lng": -73.95518,
+    "source": "google",
+    "name": "Cannelle, 5-11 47th Ave, Long Island City, NY 11101",
     "verified": false
   },
   "Cathedral of Saint Markella, 22-68 26th Street, Astoria": {
@@ -2880,6 +2901,13 @@
     "lng": -73.915993,
     "source": "google",
     "name": "Jazkaya, 37-11 30th Ave, Astoria, NY 11103",
+    "verified": false
+  },
+  "John Murray Playground, 11th St & 45th Rd, Long Island City, NY 11101": {
+    "lat": 40.747101,
+    "lng": -73.948266,
+    "source": "google",
+    "name": "John Murray Playground, 11th St & 45th Rd, Long Island City, NY 11101",
     "verified": false
   },
   "Joseph Grant, 8-16 43rd Avenue, Long Island City, NY, 11101": {

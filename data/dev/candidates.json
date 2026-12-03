@@ -315,5 +315,16 @@
       "UNLMTD Soccer Long Island City (formerly Socceroof LIC) -> sports"
     ],
     "skipped": []
+  },
+  {
+    "ran_at": "2026-12-03T01:47:11",
+    "returned": 4,
+    "added": [
+      "Shop Small Astoria -> neighborhood",
+      "RUN LIC -> sports",
+      "Tootles & French -> arts",
+      "Tikkun Bar-B-Q -> mutualaid"
+    ],
+    "skipped": []
   }
 ]
