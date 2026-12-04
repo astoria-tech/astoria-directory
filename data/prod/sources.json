@@ -1118,7 +1118,8 @@
             "date": "td.healcode-date-field",
             "time": "td.healcode-time-field",
             "wait_for": "tr.filterable",
-            "min_count": 1
+            "min_count": 1,
+            "reason": "curate 2026-12-04: check-links reports this source's events as `unconfirmed` ('neither title nor date in static HTML') and that is STRUCTURAL, not a wrong url — don't repoint it. /events is a Squarespace page whose only event content is the Mindbody/healcode enrollment widget, injected by JS after load, so a title can never appear in the host page's static HTML; the rendered fetcher reads it correctly (that is what wait_for tr.filterable is for) and the live page does show the events. Same shape as Smiling Hogshead Ranch's Google-Calendar iframe and 31st Ave Open Street's Airtable iframe. Treat `unconfirmed` here as expected"
           },
           "venue": "Sacred Space Astoria, 29-05 21st Ave, Astoria, NY 11105"
         },
@@ -1298,7 +1299,8 @@
               "closed for private",
               "closed - private",
               "private event"
-            ]
+            ],
+            "reason": "curate 2026-12-04: tonight's `error` (Page.goto Timeout 45000ms) is the HOST not answering, not selector rot — left the fetch block untouched. The domain resolves but nothing completes a TCP connect: probe_venues reports 'unreachable (ConnectTimeout)' on plain HTTP, a standalone headless render timed out again at 45s, and an outside fetch of both /event-list AND the homepage timed out with no HTTP status at all. Not a 403/429/bot wall, so nothing to work around — either the site is down or its host is dropping us. The 7 events still publishing are the last good run's. If this is still erroring in a few passes it needs a human to check the cafe is still trading."
           },
           "venue": "ebb & bloom cafe, 35-01 36th Ave, Astoria, NY 11106"
         },
@@ -1538,6 +1540,34 @@
             "reason": "curate 2026-12-02: verified real, in scope and active, flag cleared. Its own site publishes \"1210 Astoria Blvd, Astoria, NY 11102\" and the Squarespace site data gives \"12-10 Astoria Boulevard\" / \"Astoria, NY, 11102\" with mapLat 40.7719672, mapLng -73.9297285 — Astoria Blvd at 12th St, Queens, NOT Astoria, Oregon (the one Oregon-looking detail, the (971) 373-5248 phone, is a VoIP area code; the state field, ZIP and coordinates are all Queens). Site is live and recently edited (contentModifiedOn ~2026-11-30). Stays `manual`: there is NO events collection. The only dated page, /classes, is a Squarespace PRODUCTS collection (type 13, typeName \"products\", calendarView:false, recordType 11 items) whose one listing hides its date in excerpt prose (\"Saturday, November 14, 2026 | 2:00 - 6:00 PM\") with no startDate field, and ?format=json returns no `upcoming` array (probe_venues: squarespace_events=upcoming=0). Nav has no /events, /calendar or /whats-on — only /classes, /membership, /shop-access, /schedule-safety-orientation and /schedule-shop-time (booking forms, not public events). Re-probe only if an events collection appears."
           },
           "venue": "12-10 Astoria Blvd, Astoria, NY 11102"
+        },
+        {
+          "name": "Ladies First Astoria",
+          "url": "https://www.instagram.com/ladiesfirstastoria/",
+          "platform": "instagram",
+          "description": "Since 2018 this women's collective has hosted Astoria happy hours, movie nights, talks and charity events where members build friendships and professional connections.",
+          "tags": [
+            "women",
+            "social",
+            "networking",
+            "charity"
+          ],
+          "discovery": {
+            "found_via": "web search: Astoria community events luma calendar (mentioned in qns.com cook-club article); Instagram verified active Nov 2026",
+            "found_on": "2026-12-04"
+          },
+          "last_activity": {
+            "date": "2026-10-21",
+            "summary": "Verified (curate 2026-12-04): real, active and in Astoria — the group's own posts are ALREADY reaching this calendar through the Instagram curator path ('6th Annual Murder Mystery Party', CLUE theme, 2026-10-21 18:45 at Medusa Art Studios; 'End of Summer Dessert Crawl' on Steinway, 2026-09-20; LFA Book Club 'The Astral Library'; LFA Podcast Club), and two existing dupe_supersedes rules already arbitrate its posts against Medusa's and We Heart Astoria's copies. '6th Annual' corroborates the since-2018 claim",
+            "where": "instagram.com/ladiesfirstastoria",
+            "source_url": "https://www.instagram.com/ladiesfirstastoria/",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-04: verified, flag cleared, nothing to wire — Instagram is the group's only channel. ladiesfirstastoria.com is a PARKED domain ('This Domain Name is for sale or lease'), so don't repoint the url there; lu.ma/ladiesfirstastoria and lu.ma/u/ladiesfirstastoria both 404 (the 'luma calendar' in the discovery note was the unrelated group in the same qns.com article); no website, feed or JSON-LD exists. Its events already arrive via the IG curator source, so this card is a directory entry, not a fetch target. Don't re-probe"
+          },
+          "members": "~5,900 followers"
         }
       ]
     },
@@ -2685,10 +2715,11 @@
             "title": "h3",
             "date_attr": "datetime",
             "date_attr_sel": "time",
+            "link": "a:not([href*='/2020-'])",
             "exclude_titles": [
               "zoom"
             ],
-            "reason": "curate 2026-11-30: upgraded manual -> rendered. The earlier note said 'AJAX table, no clean CSS target', but the Featured Events cards ARE in the rendered DOM and each carries a machine-readable stamp: item '.featured-event' (>=10 items), title 'h3', and a child <time datetime=\"2026-12-01 18:00:00\"> that gives BOTH the date and the start time, so date_attr/date_attr_sel beat the display text ('Dec 1' has no year). Zoom-only classes are excluded, as on Noguchi. CAVEAT for the next pass: the site publishes no per-event address, and not every event is in the Crescent St building — the weekly Bible Club detail page reads 'at Cornerstone After School Program in Astoria NYCHA Housing' (no street address anywhere), so it inherits the community `venue` pin. Refine with a location_override if that address ever gets published"
+            "reason": "curate 2026-12-04: FIXED the `dead` link check-links flagged (HTTP 404 on /events/event/251/worship-service/2020-10-11) in config, no code change needed. Rendered the live page: each `.featured-event` holds exactly ONE anchor, and the recurring Worship Service series' card hard-codes the series' 2020 START date in its href while every other card carries a current date — the 404 is the church site's own bug, and there is no second anchor for a smarter code rule to prefer (so the fix suggested in the 2026-12-03 pass would not have worked; the same-path URL with the instance date, .../2026-12-06, does return 200 but renders 'December 13, 2026', so the server ignores the date segment anyway). The `link` selector now configured above matches nothing on exactly the 2 Worship Service cards, so they fall back to source.url (the events listing, which DOES render them) while all 32 other cards keep their own detail link. Verified with render_probe: items [2] and [8] (both 'Worship Service') return [], every other item matches its anchor. | curate 2026-11-30: upgraded manual -> rendered. The earlier note said 'AJAX table, no clean CSS target', but the Featured Events cards ARE in the rendered DOM and each carries a machine-readable stamp: item '.featured-event' (>=10 items), title 'h3', and a child <time datetime=\"2026-12-01 18:00:00\"> that gives BOTH the date and the start time, so date_attr/date_attr_sel beat the display text ('Dec 1' has no year). Zoom-only classes are excluded, as on Noguchi. CAVEAT for the next pass: the site publishes no per-event address, and not every event is in the Crescent St building — the weekly Bible Club detail page reads 'at Cornerstone After School Program in Astoria NYCHA Housing' (no street address anywhere), so it inherits the community `venue` pin. Refine with a location_override if that address ever gets published"
           },
           "venue": "Astoria Community Church, 27-35 Crescent St, Astoria, NY 11102"
         },
@@ -4873,7 +4904,8 @@
           "fetch": {
             "type": "spothopper",
             "spot_id": 6754,
-            "url": "https://sacsplace.com/entertainment"
+            "url": "https://sacsplace.com/entertainment",
+            "reason": "curate 2026-12-04: the 'SpotHopper events empty (returned=0)' empty is GENUINE, not a wrong spot_id — don't re-probe. Fetched the venue's own /entertainment page and it reads, in full, 'We are updating our events' / 'Please stay tuned': there is nothing dated to capture. spot_id 6754 is confirmed correct by the site's own widgets (its reservations link is tmt.spotapps.co/reservations?spot_id=6754). The restaurant is open and trading (dining-room hours published, 'Pizza Garden Hours (weather pending)', closed Tuesdays) and the homepage still advertises 'recurring live music events', so this will go `ok` on its own when they repost. The Pizza Garden concerts are warm-weather; expect `empty` through the winter."
           }
         },
         {
@@ -6528,6 +6560,36 @@
             "reason": "curate 2026-12-03: VERIFIED real, open and in scope, flag cleared, and upgraded manual -> wixevents. The site publishes '3615 Ditmars Blvd' / 'Astoria, NY 11105' under '- LOCATION -' (note: NOT hyphenated '36-15' as the discovery note had it), current hours Mon-Sun, a live OpenTable link (opentable.com/r/tootles-and-french-queens), a Toast gift-card link and a 10Best 2025 'best new restaurant' badge. It IS Wix (static.wixstatic.com '~mv2' media, /_files/ugd/ PDFs, /event-details/<slug> pages). The curated /events page is a hand-built page holding only two UNDATED ticket products, which is why discovery saw no dates; the real Wix Events widget is /event-list, which renders 18 dated listings with /event-details/ links. EXPECT the report to read `ok events=16` WITH ZERO EVENTS PUBLISHED, and leave it alone — that is not a break and not a bug. Every dated listing on /event-list has passed, so the fetcher legitimately harvests 16 past events and the refresh's date window drops all 16 (verified: the detail pages show 'Jul 24, 2026, 8:00 PM' for Dungeons & Decanters, 'Aug 01, 2026, 8:30 PM' for the Musical Theatre Open Mic and 'Jul 28, 2026, 8:00 PM' for the LMAO Comedy Show, all 'Registration is closed' / 'Tickets are not on sale'; the deploy total moved only by RUN LIC's +10 and the tree-lighting supersede's -1). The venue has posted nothing upcoming since August, and wiring it now means the next dated event publishes itself with no human in the loop. The two undated ticket products are excluded by title so they can never land as bogus dateless rows."
           },
           "venue": "3615 Ditmars Blvd, Astoria, NY 11105"
+        },
+        {
+          "name": "Show N Tell Open Mic",
+          "url": "https://www.instagram.com/showyandtelly/",
+          "platform": "instagram",
+          "description": "Dave and Drew host this open mic and potluck every Sunday at 7pm in the Astoria Food Pantry's community space on Steinway Street, and anyone can sign up to perform.",
+          "tags": [
+            "open-mic",
+            "potluck",
+            "weekly",
+            "performance",
+            "queer-friendly"
+          ],
+          "unverified": true,
+          "discovery": {
+            "found_via": "Queens CB1 community-organizations page; Instagram verified active Nov 2026",
+            "found_on": "2026-12-04"
+          },
+          "last_activity": {
+            "date": null,
+            "summary": "Discovered automatically; NOT yet verified — three independent corroboration attempts on 2026-12-04 all came up empty (see fetch.reason). Left flagged rather than published or deleted",
+            "where": "www.instagram.com",
+            "source_url": "https://www.instagram.com/showyandtelly/",
+            "confidence": "unknown"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-04: COULD NOT VERIFY, flag deliberately left up — needs a human with Instagram. The discovery note's own citation does not exist: https://www.nyc.gov/site/queenscb1/community/community-organizations.page returns 404. The claimed host's site corroborates nothing either — astoriafoodpantry.com (25-82 Steinway Street, Astoria, NY 11103, the venue we already track as Astoria Mutual Aid Network) lists only Community Meetings, Game Night and 'Rent or Borrow Our Space' under its Events nav, with no open mic, no Sunday event and no dated listings; its space-lending page says only 'Borrowing our space is free, and is dependent on our schedule'. The Curious Astoria curator's Dec 4-12 listings and its holiday guide name no 'Show N Tell' or open mic. So the venue and the ZIP are real and in scope and a free-space open mic there is plausible, but nothing outside the (login-walled) Instagram account attests the event runs — not enough to publish, not enough to call it fake. Don't re-probe these three; only @showyandtelly can settle it"
+          },
+          "members": "~1,900 followers"
         }
       ]
     },
@@ -7056,7 +7118,7 @@
               "Huntington",
               "Corona"
             ],
-            "reason": "curate 2026-12-03 (unpinned triage, don't re-investigate the IG rows): a handful of ig-parser events arrive with no usable venue because the POST itself never named one, and they are unrecoverable from here — Instagram is login-walled and this pass does not work around that, so the permalink cannot be re-read to find an address. Tonight's three: 'Zumba class with @fitfamilianyc' (2026-11-29, community 'Astoria') whose whole location string is the bare neighborhood name 'Astoria', which the geocoder rejects on purpose (the centroid guard — a neighborhood pin is worse than none); and '#31DaysOfWalkingQueens Challenge' (2026-12-01) and 'Holiday Book Club: A Married Little Christmas + White Elephant Book Swap' (2026-12-14), both filed under 'Astoria Instagram Events' with no location at all — the first is a month-long borough-wide challenge with no venue by nature. Expect a few of these every pass; they are the known floor of an OCR/LLM extraction over captions, not a regression, and the fix (if ever) is upstream in ig-parser, not in this fetch block"
+            "reason": "curate 2026-12-03 (unpinned triage, don't re-investigate the IG rows): a handful of ig-parser events arrive with no usable venue because the POST itself never named one, and they are unrecoverable from here — Instagram is login-walled and this pass does not work around that, so the permalink cannot be re-read to find an address. Tonight's three: 'Zumba class with @fitfamilianyc' (2026-11-29, community 'Astoria') whose whole location string is the bare neighborhood name 'Astoria', which the geocoder rejects on purpose (the centroid guard — a neighborhood pin is worse than none); and '#31DaysOfWalkingQueens Challenge' (2026-12-01) and 'Holiday Book Club: A Married Little Christmas + White Elephant Book Swap' (2026-12-14), both filed under 'Astoria Instagram Events' with no location at all — the first is a month-long borough-wide challenge with no venue by nature. Expect a few of these every pass; they are the known floor of an OCR/LLM extraction over captions, not a regression, and the fix (if ever) is upstream in ig-parser, not in this fetch block. | curate 2026-12-04: re-triaged the same three rows (they are still the only unlocated IG ones) and closed the loop OFF Instagram, so this is now settled: the Curious Astoria curator's Dec 4-12 listings AND its full /guides/holiday-2026 holiday guide contain no Zumba/@fitfamilianyc class and no Dec 14 holiday book club or white-elephant book swap at all, so there is no second source naming a venue for either. Leave them unpinned"
           }
         },
         {
@@ -7170,6 +7232,34 @@
           "fetch": {
             "type": "manual",
             "reason": "discovered 2026-10-04; unverified"
+          }
+        },
+        {
+          "name": "Curious Astoria",
+          "url": "https://curiousastoria.com/",
+          "platform": "web",
+          "description": "An Astoria resident runs this weekly guide to neighborhood classes, comedy, game nights and workshops, with a Monday email and a seasonal holiday guide.",
+          "tags": [
+            "events",
+            "aggregator",
+            "newsletter",
+            "workshops",
+            "things-to-do"
+          ],
+          "discovery": {
+            "found_via": "web search: Astoria Queens events this week newsletter calendar",
+            "found_on": "2026-12-04"
+          },
+          "last_activity": {
+            "date": "2026-12-13",
+            "summary": "Verified (curate 2026-12-04): real, live and Astoria NY (not Oregon) — title 'Curious Astoria | Astoria, NY Events and Things to Do', about page 'I live in Astoria with my husband and our cat' / 'Made with ❤ in Astoria, NY', run by a resident named Colleen. Current through mid-December: homepage leads with 'Light Up Ditmars — Winter Wonderland Block Party' (Fri Dec 4, 4:00 PM) and /guides/holiday-2026 carries dated listings to Dec 13 ('Zipper Pouch-Palooza — Holiday Edition', Home Ec NYC, 11:30 AM)",
+            "where": "curiousastoria.com",
+            "source_url": "https://curiousastoria.com/",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-04: verified, flag cleared, left manual ON PURPOSE — this is a CURATOR, not a host. Every listing on /, /more-this-month.html and /guides/* is someone else's event, with the card's 'Event details →' pointing back at the venue's own page (destinationditmars.org, movingimage.org, noguchi.org, homeecnyc.com — all venues we already carry), and the site hosts nothing of its own. It IS scrapable (dated cards with a day/time line, plus per-card Google-Calendar template links carrying date+time+location in the query string; no JSON-LD, no iCal/RSS linked), so wiring a `rendered` fetcher is easy if the maintainer ever wants aggregator coverage — but it would re-list events we already have from the primary source, which is the exact shape this calendar's dupe rules exist to undo (and the house rule prefers the venue's own page over an aggregator or curator). Kept as a directory card instead. Useful as a CROSS-CHECK for curate passes: tonight it confirmed Sac's Place has nothing booked and that neither the Dec 14 IG book club nor the @fitfamilianyc Zumba class appears anywhere outside Instagram. Note its scope is a little wider than ours (it lists LIC addresses too), so any future fetcher needs the usual zip scope gate"
           }
         }
       ]

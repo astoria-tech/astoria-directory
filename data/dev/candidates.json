@@ -326,5 +326,15 @@
       "Tikkun Bar-B-Q -> mutualaid"
     ],
     "skipped": []
+  },
+  {
+    "ran_at": "2026-12-04T01:44:12",
+    "returned": 3,
+    "added": [
+      "Curious Astoria -> media",
+      "Ladies First Astoria -> meetups",
+      "Show N Tell Open Mic -> arts"
+    ],
+    "skipped": []
   }
 ]
