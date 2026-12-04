@@ -822,6 +822,13 @@
     "name": "Astoria Food Pantry, 25-82 Steinway St., Astoria",
     "verified": false
   },
+  "Astoria Food Pantry, 25-82 Steinway Street, Astoria": {
+    "lat": 40.766098,
+    "lng": -73.913568,
+    "source": "google",
+    "name": "Astoria Food Pantry, 25-82 Steinway Street, Astoria",
+    "verified": false
+  },
   "Astoria Food Pantry, Astoria": {
     "lat": 40.766075,
     "lng": -73.913512,
@@ -911,6 +918,13 @@
     "lng": -73.922834,
     "source": "google",
     "name": "Astoria Park Great Lawn, Astoria",
+    "verified": false
+  },
+  "Astoria Park Great Lawn, Astoria Park, Astoria": {
+    "lat": 40.778536,
+    "lng": -73.922834,
+    "source": "google",
+    "name": "Astoria Park Great Lawn, Astoria Park, Astoria",
     "verified": false
   },
   "Astoria Park Lawn (in Astoria Park)": {
@@ -1446,6 +1460,13 @@
     "lng": -73.926981,
     "source": "google",
     "name": "Broadway & 29th St, Astoria, NY 11106",
+    "verified": false
+  },
+  "Broadway Library, Astoria": {
+    "lat": 40.758542,
+    "lng": -73.918539,
+    "source": "google",
+    "name": "Broadway Library, Astoria",
     "verified": false
   },
   "Brooklyn Boulders Queensbridge, 23-10 41st Ave, Queens": {
@@ -3769,6 +3790,13 @@
     "name": "MoMA PS1, Long Island City",
     "verified": false
   },
+  "MoMI (Museum of the Moving Image), Astoria": {
+    "lat": 40.756345,
+    "lng": -73.92395,
+    "source": "google",
+    "name": "MoMI (Museum of the Moving Image), Astoria",
+    "verified": false
+  },
   "Mokafe Astoria, 25-73 Steinway St, Astoria, NY 11103": {
     "lat": 40.766139,
     "lng": -73.912944,
@@ -4010,6 +4038,13 @@
     "lng": -73.921244,
     "source": "google",
     "name": "Newtown Ave and 30th St (in Athens Square)",
+    "verified": false
+  },
+  "Off City, Astoria": {
+    "lat": 40.761541,
+    "lng": -73.924043,
+    "source": "google",
+    "name": "Off City, Astoria",
     "verified": false
   },
   "Off The Top Astoria, Astoria": {
@@ -4829,6 +4864,13 @@
     "name": "Salsa in Queens, 40-06 Astoria Blvd, Astoria",
     "verified": false
   },
+  "Sanger Hall, 48-20 Skillman Ave, Sunnyside": {
+    "lat": 40.74615,
+    "lng": -73.915413,
+    "source": "google",
+    "name": "Sanger Hall, 48-20 Skillman Ave, Sunnyside",
+    "verified": false
+  },
   "Sanger Hall, 48-20 Skillman Avenue": {
     "lat": 40.74615,
     "lng": -73.915413,
@@ -5223,6 +5265,13 @@
     "lat": null,
     "tried": "2026-10-04"
   },
+  "Street Tree Care Astoria, 21-25 31st Ave, Astoria": {
+    "lat": 40.767082,
+    "lng": -73.928772,
+    "source": "google",
+    "name": "Street Tree Care Astoria, 21-25 31st Ave, Astoria",
+    "verified": false
+  },
   "Stuart Cinema & Cafe": {
     "lat": 40.751924,
     "lng": -73.925419,
@@ -5326,6 +5375,13 @@
     "lng": -73.925618,
     "source": "google",
     "name": "Sunnyside Community Services, 43-31 39th Street, Queens, New York, 11104",
+    "verified": false
+  },
+  "Sunnyside Community Services, 43-31 39th Street, Sunnyside": {
+    "lat": 40.745104,
+    "lng": -73.925618,
+    "source": "google",
+    "name": "Sunnyside Community Services, 43-31 39th Street, Sunnyside",
     "verified": false
   },
   "Sunnyside Gardens Park, 48-21 39th Avenue, Sunnyside": {
@@ -6049,6 +6105,13 @@
     "lng": -73.911009,
     "source": "google",
     "name": "The Quays Pub, 45-02 30th Ave",
+    "verified": false
+  },
+  "The Queensboro, 80-02 Northern Blvd, Jackson Heights": {
+    "lat": 40.755152,
+    "lng": -73.886991,
+    "source": "google",
+    "name": "The Queensboro, 80-02 Northern Blvd, Jackson Heights",
     "verified": false
   },
   "The Rabbit HOle Astoria, 38-04 Broadway, Astoria, NY 11103, USA": {
