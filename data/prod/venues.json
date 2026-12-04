@@ -217,6 +217,13 @@
     "name": "31st Ave Open Street, 31st Ave between 33rd & 35th Streets, Astoria",
     "verified": false
   },
+  "31st Ave Open Street, 31st Ave between 33rd and 35th Streets, Astoria": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "31st Ave Open Street, 31st Ave between 33rd and 35th Streets, Astoria",
+    "verified": false
+  },
   "31st Ave Open Street, 31st Ave between 33rd-35th St, Astoria": {
     "lat": 40.763145,
     "lng": -73.920994,
@@ -806,6 +813,13 @@
     "lng": -73.913568,
     "source": "google",
     "name": "Astoria Food Pantry, 25-82 Steinway St, Astoria, NY 11103",
+    "verified": false
+  },
+  "Astoria Food Pantry, 25-82 Steinway St., Astoria": {
+    "lat": 40.766098,
+    "lng": -73.913568,
+    "source": "google",
+    "name": "Astoria Food Pantry, 25-82 Steinway St., Astoria",
     "verified": false
   },
   "Astoria Food Pantry, Astoria": {
