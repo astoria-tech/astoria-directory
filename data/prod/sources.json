@@ -9496,6 +9496,29 @@
         "title_contains": "Astoria Mystic Coven Krampus Market"
       },
       "reason": "one-off: a sixth Instagram extraction of Medusa's 2026-12-06 12:00 Krampus toy-drive market, branded around the in-house 'Astoria Mystic Coven' tarot/vendor act appearing at the same market, alongside the other same-day flyer copies already kept over above. No source lists 'Astoria Mystic Coven' as an independent organizer elsewhere. Keep the fuller, already-established listing. Found via dupe-scan (LLM) 2026-12-02."
+    },
+    {
+      "keep": {
+        "source_url": "31staveopenstreet.org",
+        "title_contains": "Holiday"
+      },
+      "defer": {
+        "community": "31st Ave Open Street",
+        "source_url": "instagram.com",
+        "title_contains": "Holiday Market"
+      },
+      "reason": "standing: an Instagram post ('31st Ave Open Street Holiday Market', instagram.com/p/DgginuhhO_g/) reposting 31st Ave Open Street's own weekly Holiday Series market listing ('31OS Community Market - Holiday Series') from its official events page — same date/time/end/location on every occurrence checked (2026-12-05, 12-06, 12-12, 12-13). Below dedupe_fuzzy's merge floor since the titles don't share enough significant tokens. Keep the organizer's own official-site listing over the Instagram copy. Date-paired. Found via check-dupes 2026-12-04."
+    },
+    {
+      "keep": {
+        "community": "Astoria Market",
+        "title_contains": "Holiday Market"
+      },
+      "defer": {
+        "community": "Bohemian Hall & Beer Garden",
+        "title_contains": "Holiday Market"
+      },
+      "reason": "standing: Astoria Market's own organizer listing ('Astoria Holiday Market', astoriamarket.com/blog/, manual_events) for its Dec 6 & 13, 2026 pop-up vs an Instagram repost tagged under the host venue ('Astoria Market Holiday Market', instagram.com/p/DgfmjA4EXBQ/) — same date/time (12:00) on both occurrences checked. Cross-community (organizer 'Astoria Market' vs venue 'Bohemian Hall & Beer Garden') so the venue-scoped passes miss it. Keep the organizer's own listing over the venue's Instagram copy. Date-paired, scoped to 'Holiday Market' so it never touches the venue's other events. Found via dupe-scan (LLM) 2026-12-04."
     }
   ],
   "location_overrides": [

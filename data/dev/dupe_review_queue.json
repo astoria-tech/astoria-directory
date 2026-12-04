@@ -1221,3 +1221,29 @@
     "deferred_on": "2026-12-02",
     "ruled_on": "2026-12-03",
     "ruling": "Leave both — DIFFERENT happenings, settled by the venue's own copy. Rendered sacredspaceastoria.com/events: the Mindbody widget carries two separate enrollments on Fri Dec 11, 6:00-9:00 PM — 'Community Cookie Swap' (class_schedule_id 5109, class_description_id 4349) and 'Monthly Crafting Social' (5089 / 4340). The cookie-swap description says it is held 'alongside our December Crafting Social' and that you can 'Join our crafting social from 6-9 PM for $15 (separate registration)'; the swap itself is free and bring-a-batch, while the crafting social is a standing monthly $15 open-make night (its own page lists Nov. 13 and Dec. 11 and never mentions a cookie swap). Two co-located offerings at different prices with separate registrations, not one event under two names — and showing both is what a user needs. No dupe_supersedes added."
+  },
+  {
+    "date": "2026-12-04",
+    "members": [
+      {
+        "title": "Grove Comedy",
+        "community": "Grove34",
+        "time": "19:30",
+        "url": "https://grove34.com/shows/grove-comedy-4dec",
+        "source_url": "https://grove34.com/shows/grove-comedy-4dec"
+      },
+      {
+        "title": "Comedy Night at Grove 34",
+        "community": "Old Astoria Neighborhood Association (OANA)",
+        "time": "21:30",
+        "url": "https://oana-ny.org/events/comedy-night-at-grove-34/",
+        "source_url": "https://oana-ny.org/events/comedy-night-at-grove-34/"
+      }
+    ],
+    "reason": "dupe-scan (LLM) flagged these as the same Friday comedy night at Grove34: the venue's own listing vs a neighborhood association's repost of the same show.",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. Already settled by a prior investigation of this exact OANA listing: the existing dupe_supersedes rule dated 2026-11-29 (keep OANA's 'Comedy Night at Grove 34' 21:30 over the events.qns.com aggregator's 'Special Night of Comedy at Grove 34') was deliberately narrowed on 2026-12-01 because a broader defer selector was ALSO dropping Grove34's own 19:30 'Grove Comedy' listing — which that narrowing note says must be kept as a separate event. This differs from the 2026-11-20 OANA/Grove34 pair (also in this queue's dupe_supersedes history), where OANA's time was an obviously-wrong 08:00; here OANA's 21:30 is a plausible distinct late show, consistent with Grove34 regularly running two shows a night (e.g. 12/11 has both a 19:30 'Grove Comedy' and a 21:30 'Ben Miller - Medical Marvel'). Treat 19:30 'Grove Comedy' and 21:30 'Comedy Night at Grove 34' as two different shows, not a mislabeled repost. Found via dupe-scan (LLM) 2026-12-04.",
+    "deferred_on": "2026-12-04",
+    "ruled_on": "2026-12-04",
+    "ruling": "Leave both — settled by the existing 2026-11-29 / 2026-12-01 dupe_supersedes investigation of this same OANA listing. No new rule needed."
+  }
+]
