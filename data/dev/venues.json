@@ -410,6 +410,13 @@
     "name": "31st Avenue Open Street, 31st Avenue, Astoria, Queens",
     "verified": false
   },
+  "31st Avenue Open Street, Astoria": {
+    "lat": 40.763145,
+    "lng": -73.920994,
+    "source": "google",
+    "name": "31st Avenue Open Street, Astoria",
+    "verified": false
+  },
   "31st Avenue Open Streets, 31st Ave & 34th St, Astoria": {
     "lat": 40.763145,
     "lng": -73.920994,
@@ -725,6 +732,13 @@
     "lng": -73.929207,
     "source": "google",
     "name": "Art House Astoria, Astoria",
+    "verified": false
+  },
+  "Art Strong NYC, 10-34 49th Ave, Long Island City, NY 11101, USA": {
+    "lat": 40.743088,
+    "lng": -73.952912,
+    "source": "google",
+    "name": "Art Strong NYC, 10-34 49th Ave, Long Island City, NY 11101, USA",
     "verified": false
   },
   "Art Strong, 10-34 49th Ave, Long Island City": {
@@ -3823,6 +3837,13 @@
     "lng": -73.90842,
     "source": "google",
     "name": "More Today Skincare & Wellness Studio, Astoria",
+    "verified": false
+  },
+  "Mosaic Astoria, New York": {
+    "lat": 40.774629,
+    "lng": -73.918449,
+    "source": "google",
+    "name": "Mosaic Astoria, New York",
     "verified": false
   },
   "Mosaic of Ideas, Astoria": {
