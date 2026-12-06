@@ -3309,6 +3309,13 @@
     "name": "Mad Donkey Beer Bar & Grill, 32-07 36th Ave, Astoria",
     "verified": false
   },
+  "Mad Donkey Beer Bar & Grill, 32-07 36th Ave, Astoria NY 11106, Astoria": {
+    "lat": 40.756226,
+    "lng": -73.928531,
+    "source": "google",
+    "name": "Mad Donkey Beer Bar & Grill, 32-07 36th Ave, Astoria NY 11106, Astoria",
+    "verified": false
+  },
   "Mad Donkey Beer Bar & Grill, 32-07 36th Ave, Astoria, NY 11106, Astoria": {
     "lat": 40.756226,
     "lng": -73.928531,
@@ -5005,6 +5012,13 @@
     "name": "Single Cut Beersmiths Qns, Astoria",
     "verified": false
   },
+  "Single Cut Beersmiths, 19-33 37th St, Astoria": {
+    "lat": 40.778301,
+    "lng": -73.901536,
+    "source": "google",
+    "name": "Single Cut Beersmiths, 19-33 37th St, Astoria",
+    "verified": false
+  },
   "SingleCut Beersmiths": {
     "lat": 40.778297,
     "lng": -73.90168,
@@ -5846,6 +5860,13 @@
     "lng": -73.908876,
     "source": "google",
     "name": "The GAF Astoria, 47-22 30th Ave, Astoria, NY 11103, Astoria",
+    "verified": false
+  },
+  "The GAF Astoria, 47-22 30th Ave, Queens": {
+    "lat": 40.760798,
+    "lng": -73.908876,
+    "source": "google",
+    "name": "The GAF Astoria, 47-22 30th Ave, Queens",
     "verified": false
   },
   "The GAF Astoria, 47-22 30th Avenue, Astoria": {
