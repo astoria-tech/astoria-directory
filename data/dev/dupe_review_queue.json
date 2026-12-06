@@ -1245,5 +1245,27 @@
     "deferred_on": "2026-12-04",
     "ruled_on": "2026-12-04",
     "ruling": "Leave both — settled by the existing 2026-11-29 / 2026-12-01 dupe_supersedes investigation of this same OANA listing. No new rule needed."
+  },
+  {
+    "date": "2026-12-12",
+    "members": [
+      {
+        "title": "December to Dismember 2026",
+        "community": "Zero Vision Cinema",
+        "time": "12:00",
+        "url": "https://www.zerovisioncinema.com/events",
+        "source_url": "https://www.zerovisioncinema.com/events"
+      },
+      {
+        "title": "December to Dismember Horror Brunch",
+        "community": "Medusa Art Studio",
+        "time": "12:00",
+        "url": "https://www.instagram.com/p/Dgkwg_PM002/",
+        "source_url": "https://www.instagram.com/p/Dgkwg_PM002/"
+      }
+    ],
+    "reason": "dupe-scan (LLM) flagged these as the same 12/12 noon happening under matching 'December to Dismember' branding — Zero Vision Cinema's own events-page listing vs a Medusa Art Studio Instagram post calling it a 'Horror Brunch'; the finder itself marked this pair not generalizable.",
+    "why_deferred": "UNCERTAIN — deferred rather than superseded. Zero Vision Cinema reads like a touring/pop-up horror-screening program rather than a fixed address of its own, which would make this one program (Zero Vision's) hosted at Medusa and promoted from both the organizer's and the venue's side — consistent with Medusa's established pattern of hosting other organizers' dedicated promos alongside its own digest posts (Bruja and Brew, Scream Scene, Krampus, etc. elsewhere in this queue/sources.json). But the titles diverge enough ('December to Dismember 2026' vs '... Horror Brunch') that it could also be a same-theme, same-time coincidence between two separate programs. This unattended run has no fetch/browser access (WebFetch denied), so neither zerovisioncinema.com/events nor the Instagram post could be read to confirm which venue/address either side actually names. Needs a human or a future pass with fetch access to check both before merging or superseding either way. Found via dupe-scan (LLM) 2026-12-06.",
+    "deferred_on": "2026-12-06"
   }
 ]
