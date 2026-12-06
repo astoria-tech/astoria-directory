@@ -990,6 +990,13 @@
     "name": "Astoria Park Running Track",
     "verified": false
   },
+  "Astoria Park Running Track, 24-02 19th St, Astoria, NY 11102": {
+    "lat": 40.777354,
+    "lng": -73.922744,
+    "source": "google",
+    "name": "Astoria Park Running Track, 24-02 19th St, Astoria, NY 11102",
+    "verified": false
+  },
   "Astoria Park Tennis Courts, Astoria": {
     "lat": 40.775629,
     "lng": -73.924397,

@@ -336,5 +336,18 @@
       "Show N Tell Open Mic -> arts"
     ],
     "skipped": []
+  },
+  {
+    "ran_at": "2026-12-06T01:45:07",
+    "returned": 6,
+    "added": [
+      "Astoria Park Recreational Soccer League -> sports",
+      "NYC Footy (Astoria leagues) -> sports",
+      "Gotham Pickleball -> sports",
+      "Dutch Kills CSA -> mutualaid",
+      "The Connected Chef -> mutualaid",
+      "Karaoke Shout -> arts"
+    ],
+    "skipped": []
   }
 ]

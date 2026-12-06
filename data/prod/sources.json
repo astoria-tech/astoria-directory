@@ -1300,7 +1300,7 @@
               "closed - private",
               "private event"
             ],
-            "reason": "curate 2026-12-04: tonight's `error` (Page.goto Timeout 45000ms) is the HOST not answering, not selector rot — left the fetch block untouched. The domain resolves but nothing completes a TCP connect: probe_venues reports 'unreachable (ConnectTimeout)' on plain HTTP, a standalone headless render timed out again at 45s, and an outside fetch of both /event-list AND the homepage timed out with no HTTP status at all. Not a 403/429/bot wall, so nothing to work around — either the site is down or its host is dropping us. The 7 events still publishing are the last good run's. If this is still erroring in a few passes it needs a human to check the cafe is still trading."
+            "reason": "curate 2026-12-06: RECOVERED on its own — reads `ok events=17` tonight, so the 2026-12-04 outage was transient and no one needs to check whether the cafe is still trading. Keeping the history because it will probably recur: on 2026-12-04 this went `error` (Page.goto Timeout 45000ms) and the cause was the HOST not answering rather than selector rot — the domain resolved but nothing completed a TCP connect (probe_venues 'unreachable (ConnectTimeout)' on plain HTTP, a standalone headless render timed out at 45s, and an outside fetch of both /event-list and the homepage returned no HTTP status at all). It was not a 403/429/bot wall, so the right move was to leave the fetch block alone and wait, and waiting worked. Do the same next time: a flaky host here is not a parser break."
           },
           "venue": "ebb & bloom cafe, 35-01 36th Ave, Astoria, NY 11106"
         },
@@ -2036,6 +2036,68 @@
             "reason": "curate 2026-12-03: VERIFIED real, in scope and very active, flag cleared, and upgraded manual -> meetup. The group page reads 'RUN LIC', is headed 'Long Island City, NY, US', has 4,793 members, a 4.9/1,259 rating, 2,047 past events (latest 'Wednesday Morning Waterfront 5K', Wed Dec 2) and 108 upcoming. Every start point it publishes is in LIC 11101: 'John Murray Park, 11th Street and 45th Road', 'Cannelle, 5-11 47th Ave.' and '5th St & 46th Rd, Queens, NY 11101'. NOT Astoria, Oregon — 'Astoria' appears only as a Meetup topic tag. No `venue` default on purpose: the start point varies by run. CAVEAT for the next pass — this group's Meetup iCal ships EMPTY LOCATION fields, so all 10 events landed unpinned on the night it was wired even though every event page publishes a start point; four `location_overrides` (Beginner Run / Saturday Morning Run / Social Run / Waterfront 5K) now pin them, so if a FIFTH series appears it will arrive unpinned and need its own override. The flood guard (cap_series, 8 dates per title) bounds the series; the iCal currently exposes 10 near-term runs, not the 108 the web page counts."
           },
           "members": "~4,800"
+        },
+        {
+          "name": "Astoria Park Recreational Soccer League",
+          "url": "https://www.meetup.com/astoria-park-recreational-soccer-league/",
+          "platform": "meetup",
+          "description": "A recreational coed soccer league for adults that plays Friday evenings, 8–10pm, on the lit turf field at the Astoria Park running track, with monthly tournaments, no tackling allowed, and spots for teams or solo free agents.",
+          "venue": "Astoria Park Running Track, 24-02 19th St, Astoria, NY 11102",
+          "tags": [
+            "soccer",
+            "coed",
+            "astoria park",
+            "free agents",
+            "friday night",
+            "meetup events"
+          ],
+          "discovery": {
+            "found_via": "web search: Astoria Queens volleyball/pickleball/kickball league; verified Meetup page shows 16 upcoming Friday 8pm games (Dec 11, 2026 onward), organizer Rodrigo Cortez, not affiliated with nycsoccer.com",
+            "found_on": "2026-12-06"
+          },
+          "last_activity": {
+            "date": "2026-12-11",
+            "summary": "Verified (curate 2026-12-06): real and active — 501 members, 4.8/29 ratings, 168 past events and 16 upcoming, organizer Rodrigo Cortez; next game Fri 2026-12-11, 20:00",
+            "where": "www.meetup.com",
+            "source_url": "https://www.meetup.com/astoria-park-recreational-soccer-league/",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "meetup",
+            "url": "https://www.meetup.com/astoria-park-recreational-soccer-league/",
+            "reason": "curate 2026-12-06: VERIFIED real, in scope and active, flag cleared, upgraded manual -> meetup. Astoria, QUEENS, NY — NOT Astoria, Oregon: the group's location line reads 'Astoria, NY, US', every event's venue line reads 'Astoria Park Running Track, Astoria Park 24-02 19th St Astoria, NY 11102' (a Queens ZIP), the About text says it plays 'at Astoria Park in Queens, New York' and the iCal's TZID is America/New_York. The iCal (`/events/ical/`) returns HTTP 200 text/calendar with 10 VEVENTs (first: SUMMARY 'Astoria Park | CoEd Soccer | 8-10pm | Outdoor Field with Lights', DTSTART;TZID=America/New_York:20261211T200000); the web page counts 16 upcoming, so the feed exposes only the near-term subset — the flood guard bounds it either way. CAVEAT, same as RUN LIC: this iCal ships NO LOCATION field on any VEVENT, so a `venue` default is doing all the pinning here; it is safe to use one because, unlike RUN LIC, this league plays every game at the one fixed field. Distinct from the two soccer sources we already carry — 'NYC Soccer — Astoria Park' is nycsoccer.com (a different operator, no Astoria winter division) and Sporting Astoria is a Cosmopolitan-League men's club — so no dupe risk. The About section's 'weekdays' wording and a referee notice citing 'Spring 2025' shifts are stale; the listings are Friday-only. Payment is by personal Zelle/Venmo/CashApp handles and coordination is on WhatsApp, which is why there is no site of its own to scrape."
+          },
+          "members": "~501"
+        },
+        {
+          "name": "Gotham Pickleball",
+          "url": "https://www.gotham-pickleball.com/",
+          "platform": "web",
+          "description": "An indoor pickleball club with two Long Island City locations — 4 cushioned courts at 5-25 46th Ave and 8 courts at 52-37 2nd St in Hunters Point — open daily for all-levels open play, clinics and leagues, booked through PodPlay.",
+          "venue": "5-25 46th Ave, Long Island City, NY 11101",
+          "tags": [
+            "pickleball",
+            "indoor",
+            "open play",
+            "leagues",
+            "LIC",
+            "hunters point"
+          ],
+          "discovery": {
+            "found_via": "QNS 2026 guide to Western Queens adult sports leagues; verified site (© 2026, both locations open). Note: it is in Hunters Point, LIC, not Astoria proper",
+            "found_on": "2026-12-06"
+          },
+          "last_activity": {
+            "date": "2026-12-06",
+            "summary": "Verified (curate 2026-12-06): real and open — '© 2026 Gotham Pickleball', both LIC locations listed 'Now Open', LIC courts open daily 6:00 AM–1:00 AM",
+            "where": "www.gotham-pickleball.com",
+            "source_url": "https://www.gotham-pickleball.com/",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-06: VERIFIED real and in scope, flag cleared — stays `manual`, and the PodPlay calendar is a DEAD END; don't re-probe it. Both locations are in scope and are the only two it has: '5-25 46th Avenue, Long Island City, NY 11101' (4 indoor Laykold courts) and '52-37 2nd Street, Long Island City, NY 11101' (8 Pro Cushion courts, 6 indoor + 2 outdoor); the site names nothing in Manhattan or Brooklyn and calls them 'two homes in LIC'. The site links no iCal, RSS, Google Calendar, Eventbrite or JSON-LD — only gotham.podplay.app/community/events, which returns a 47-byte JS app shell to a plain fetch. I rendered it headless (render_probe) and it DOES populate 10 event cards, but it is still unwirable for two independent reasons: (1) every single card — all 8 open-play/clinic sessions and both featured multi-session leagues ('Rossetti Bros Chutes and Ladders League Season 18', 'Clinic Series - Path to Intermediate') — reads location 'New Haven', not LIC, so this PodPlay tenant serves another club's programming and a fetcher here would import out-of-area events; and (2) the cards carry no event DATE at all — only a time-of-day ('9:00 AM – 11:00 AM EST'), a skill band and a registration countdown ('Opens in 9d 10h'), so there is nothing for a `rendered` block to parse a date from. Its own programming is paid court-booking and clinics rather than community events anyway. A `venue` is set so the card geocodes to the 46th Ave site."
+          }
         }
       ]
     },
@@ -6590,6 +6652,35 @@
             "reason": "curate 2026-12-04: COULD NOT VERIFY, flag deliberately left up — needs a human with Instagram. The discovery note's own citation does not exist: https://www.nyc.gov/site/queenscb1/community/community-organizations.page returns 404. The claimed host's site corroborates nothing either — astoriafoodpantry.com (25-82 Steinway Street, Astoria, NY 11103, the venue we already track as Astoria Mutual Aid Network) lists only Community Meetings, Game Night and 'Rent or Borrow Our Space' under its Events nav, with no open mic, no Sunday event and no dated listings; its space-lending page says only 'Borrowing our space is free, and is dependent on our schedule'. The Curious Astoria curator's Dec 4-12 listings and its holiday guide name no 'Show N Tell' or open mic. So the venue and the ZIP are real and in scope and a free-space open mic there is plausible, but nothing outside the (login-walled) Instagram account attests the event runs — not enough to publish, not enough to call it fake. Don't re-probe these three; only @showyandtelly can settle it"
           },
           "members": "~1,900 followers"
+        },
+        {
+          "name": "Karaoke Shout",
+          "url": "https://www.karaokeshout.com/",
+          "venue": "32-46 Steinway St, Astoria, NY 11103",
+          "platform": "web",
+          "description": "A Steinway Street karaoke bar with ten private rooms and a main stage, open late every night — 5pm–2am Mon–Wed, 5pm–4am Thu–Fri and 1pm–4am weekends — and bookable for parties.",
+          "tags": [
+            "karaoke",
+            "nightlife",
+            "Steinway Street",
+            "private rooms",
+            "late night"
+          ],
+          "discovery": {
+            "found_via": "web search: Astoria karaoke/drag/improv venues; verified ma.to venue page (past events May and Apr 2026, no upcoming dates posted)",
+            "found_on": "2026-12-06"
+          },
+          "last_activity": {
+            "date": "2026-05-25",
+            "summary": "Verified (curate 2026-12-06): real and trading — its own site is live with current hours and a reservation flow; the newest dated listing anywhere is a past 'Karaoke Night' on Mon 2026-05-25 (via ma.to)",
+            "where": "www.karaokeshout.com",
+            "source_url": "https://www.karaokeshout.com/",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-06: VERIFIED real and in scope, flag cleared — stays `manual`, nothing to wire. Two corrections to the discovery note: it DOES have an official site (karaokeshout.com, which discovery said it could not find), so `url` was repointed there off the ma.to aggregator, and the claimed 'Monday karaoke nights are free with a drink' is NOT on any page fetched — dropped from the description. Address confirmed in scope on its own site: '32-46 Steinway St. Astoria, NY 11103', 'Between Broadway & 34th Ave', 718.569.0080 (its own Google Maps link mislabels the city as 'Long Island City, NY 11103', which is wrong but harmless — the street address and ZIP are Astoria's). Nothing machine-readable exists: the site publishes only weekly opening HOURS (no calendar, no /events path, no iCal/RSS/Google Calendar/Eventbrite/Resy/Tock) and reservations are a request form. The ma.to aggregator is the only place it is listed at all and it says 'No dates announced right now' — just 2 past events since April 2026 ('Karaoke Night' Mon 25 May, 'Easter Emo Night 2' Sat 4 Apr). Instagram (@karaokeshout) is its live channel and stayed login-walled, not worked around. A recurring rule would be a guess: no page states which nights are karaoke-night rather than room rentals."
+          }
         }
       ]
     },
@@ -6870,6 +6961,34 @@
             "reason": "curate 2026-12-03: VERIFIED real and in scope, flag cleared — stays `manual`, and there is nothing to wire from here. Corroborated WITHOUT Instagram (login-walled; not worked around) from QNS 2025-06-11 '31st Ave Tikkun's community cookouts': 'Tikkun BBQ, the mission-driven pop-up founded during the pandemic' (founder Eli Goldman), cookouts 'Held on 31st Avenue between 33rd and 35th Streets' — the 31st Ave Open Street we already carry, Astoria 11106 — with free Narcan, live music and 24-foot-screen movie nights. Two corrections applied: the org writes itself 'Tikkun BBQ', not 'Tikkun Bar-B-Q' (card renamed), and the discovery note's '\"Feed The Streets\" mission' is NOT corroborated by any page fetched (it may be the IG bio) so it was dropped from the description. CAVEATS: the article also says Tikkun 'hosts pop-ups across Queens', so a future feed would need scope-gating to 31st Ave; the series is summer-only (April–December open-street season), so expect nothing dated in winter; and no `venue` was set because 'between 33rd and 35th Streets' is a block, not a geocodable street address. It has no website and no calendar — the handle is the only channel, so publishing its cookouts needs an ig-parser handle (see NEEDS A HUMAN, 2026-12-03). The 31st Ave Open Street airtable source may already carry these cookouts; check for dupes if the handle is ever added."
           },
           "members": "~6,000 followers"
+        },
+        {
+          "name": "Dutch Kills CSA",
+          "url": "https://www.dutchkillscsa.com/",
+          "platform": "web",
+          "description": "A neighbor-run community-supported agriculture share serving Astoria and Long Island City in partnership with Hepworth Farms, with a weekly Tuesday veggie box over a 24-week summer season plus fruit shares and volunteer shifts.",
+          "tags": [
+            "CSA",
+            "farm share",
+            "local food",
+            "volunteer",
+            "Dutch Kills"
+          ],
+          "discovery": {
+            "found_via": "Queens CB1 community-based organizations page; verified site and blog (latest posts Nov 2025, so the 2026–27 season hasn't been posted yet)",
+            "found_on": "2026-12-06"
+          },
+          "last_activity": {
+            "date": "2026-11-17",
+            "summary": "Verified (curate 2026-12-06): real and in scope — 'Serving Astoria and Long Island City … In partnership with Hepworth farms'; its 2026 season ran 24 weeks, 'from June 9 to November 17', which has just ended",
+            "where": "www.dutchkillscsa.com",
+            "source_url": "https://www.dutchkillscsa.com/",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-06: VERIFIED real and in scope, flag cleared — stays `manual`, nothing dated to scrape. Address confirmed in scope: '34-30 42nd Street #3L, Queens, NY, 11101' in every page footer — but the site never labels it as the PICKUP site, so no `venue` was set rather than guess one (the pickup location is not published anywhere I could fetch). Season confirmed from /veggieshepworth: 'Our 2026 season runs for 24 weeks, from June 9 to November 17' and 'you will get a veggie box every Tuesday for 24 weeks' — so it is a recurring weekly pickup inside a summer window, not a calendar of events, and as of today (2026-12-06) the 2026 season is OVER with no 2027 signup posted. Nothing machine-readable: /events covers recipe classes and community events with no dates, /calendar holds only an A/B-week image, and there is no iCal or calendar subscription. probe_venues recommends only 'rss (freshness only)' off the Squarespace blog, which was deliberately NOT wired — it is a 'Weekly Shares Archive' whose newest post is 'Fruit Shares 2025', November 20, 2025, so it would add a permanently-0-event `signal` row and no events. Re-check around May for a 2027 season; if dated distributions ever appear on the blog it becomes worth an rss/squarespace block. Dormant-looking out of season is expected — compare the Hellgate CSA card."
+          }
         }
       ]
     },
@@ -9519,6 +9638,19 @@
         "title_contains": "Holiday Market"
       },
       "reason": "standing: Astoria Market's own organizer listing ('Astoria Holiday Market', astoriamarket.com/blog/, manual_events) for its Dec 6 & 13, 2026 pop-up vs an Instagram repost tagged under the host venue ('Astoria Market Holiday Market', instagram.com/p/DgfmjA4EXBQ/) — same date/time (12:00) on both occurrences checked. Cross-community (organizer 'Astoria Market' vs venue 'Bohemian Hall & Beer Garden') so the venue-scoped passes miss it. Keep the organizer's own listing over the venue's Instagram copy. Date-paired, scoped to 'Holiday Market' so it never touches the venue's other events. Found via dupe-scan (LLM) 2026-12-04."
+    },
+    {
+      "keep": {
+        "date": "2026-12-05",
+        "community": "Astoria Community Church",
+        "title_contains": "Community Resource Fair"
+      },
+      "defer": {
+        "date": "2026-12-05",
+        "community": "Connected Chef",
+        "title_contains": "Community Resource Fair"
+      },
+      "reason": "one-off: the same Dec 5, 2026 11:00 resource fair, listed twice — Astoria Community Church's own event page (astoriachurch.org/events/event/487/community-resource-fair/2026-12-05) and an Instagram copy filed under the host venue ('Connected Chef Community Resource Fair', instagram.com/p/DgiqEN0EkyT/). Settled by fetching the church page: the fair is organized by 'The Diaconate' with 'Hope Astoria Church Community Partners' and is held 'at Connected Chef's space', 11:00am–5:00pm — so Connected Chef is the VENUE, not a second event, and the two rows are one happening split across organizer and venue. Connected Chef's own site corroborates it on connectedchef.org/events as 'Community Resource Fair / Saturday, December 5th / 11AM-3PM' at its HQ (the two sources disagree on the end time, 3pm vs 5pm, which is a detail mismatch, not a second fair). Keep the organizer's own dated event page over the Instagram copy. Date-pinned. NOTE for whoever sees this again: Connected Chef's HQ is 37-31 58th St, Woodside 11377, i.e. OUT of the 11101-11106/11109 scope, so the kept row's pin follows the church rather than the actual room — an in-scope org holding one event just outside the neighborhood, not a scope bug. Found via check-dupes 2026-12-06."
     }
   ],
   "location_overrides": [
