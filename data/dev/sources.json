@@ -2168,6 +2168,7 @@
         },
         {
           "name": "Queens Community Board 1",
+          "venue": "45-02 Ditmars Boulevard, Astoria, NY 11105",
           "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
           "platform": "web",
           "description": "Official board for Astoria & LIC — public meetings and land use.",
@@ -2191,7 +2192,7 @@
             "type": "nyccb",
             "url": "https://www.nyc.gov/site/queenscb1/calendar/calendar.page",
             "venue": "The Marquee at Astoria, 25-22 Astoria Blvd",
-            "reason": "curate 2026-11-29: the ~14 COMMITTEE meetings are deliberately unpinned and should stay that way until the board publishes a room. Checked this pass: the calendar page states a venue ONLY for the full board ('occur at the Astoria World Manor now known as The Marquee at Astoria 25-22 Astoria Boulevard'), and for committees says only 'on the dates listed below each month at 6:30 PM' — no address, no 'hybrid', no Zoom. /agendas/agendas.page and /calendar/public-hearings.page both 404; a002-cbmeetings.nyc.gov does not resolve. The ONLY CB1 address published is the district office, 45-02 Ditmars Boulevard LL Suite 1025, Astoria NY 11105 (from /about/contact.page) — which is NOT stated as the committee venue, so do NOT add it as a community `venue`: that would stamp a guessed room onto every committee meeting. Don't re-investigate without a new published source. RE-CONFIRMED curate 2026-12-03 (13 committee meetings were still the bulk of the unpinned list, so they got checked again — nothing has changed): the calendar page still carries per-event dates and times ONLY, no location text on any committee entry and no virtual/Zoom/Webex marker, with the Marquee sentence still the single venue statement and still scoped to 'In person Full Board Public Hearings & Meetings'; /about/about-cb1.page now 404s too. These 13 are GENUINELY unpinnable, not an unfinished triage — stop re-checking them"
+            "reason": "curate 2026-11-29: the ~14 COMMITTEE meetings are deliberately unpinned and should stay that way until the board publishes a room. Checked this pass: the calendar page states a venue ONLY for the full board ('occur at the Astoria World Manor now known as The Marquee at Astoria 25-22 Astoria Boulevard'), and for committees says only 'on the dates listed below each month at 6:30 PM' — no address, no 'hybrid', no Zoom. /agendas/agendas.page and /calendar/public-hearings.page both 404; a002-cbmeetings.nyc.gov does not resolve. The ONLY CB1 address published is the district office, 45-02 Ditmars Boulevard LL Suite 1025, Astoria NY 11105 (from /about/contact.page) — which is NOT stated as the committee venue, so do NOT add it as a community `venue`: that would stamp a guessed room onto every committee meeting. Don't re-investigate without a new published source. RE-CONFIRMED curate 2026-12-03 (13 committee meetings were still the bulk of the unpinned list, so they got checked again — nothing has changed): the calendar page still carries per-event dates and times ONLY, no location text on any committee entry and no virtual/Zoom/Webex marker, with the Marquee sentence still the single venue statement and still scoped to 'In person Full Board Public Hearings & Meetings'; /about/about-cb1.page now 404s too. These 13 are GENUINELY unpinnable, not an unfinished triage — stop re-checking them. SUPERSEDED curate 2026-12-07 — the committee venue IS published, just not on the calendar page: the two earlier passes looked at /agendas/agendas.page (404) and never reached the live path /calendar/committee-meeting-agendas.page, which links a PDF agenda per committee meeting. Fetched the Land Use & Zoning agenda for Wed Dec 2 2026 (/assets/queenscb1/downloads/pdf/2026/2026-LUZ-Memo-Agenda-12-02F.pdf) and it states the room verbatim under the committee heading: 'In Person Meeting / 45-02 Ditmars Boulevard - 46th Street entrance / Astoria, NY 11105', with 'Committee members must attend in person for in-person quorum.' The same address heads the agenda as the board office (The Pistilli Grand Manor, 45-02 Ditmars Boulevard, LL Suite 1025). So a community `venue` of 45-02 Ditmars Boulevard is now a PUBLISHED committee address, not the guessed room the 2026-11-29 note rightly refused. CAVEAT for the next pass: committees are sometimes virtual instead — the agendas index labels each meeting either 'In-Person' or '@ Zoom Virtual Meetings' (Dec 2 LUZ, Dec 7 Parks/Rec and Dec 10 Consumer Affairs all read 'In-person'; Nov 12 Consumer Affairs and Nov 24 Business Economic Development read Zoom), and the Dec 10 agenda PDF is hybrid (filename '2026-Zoom-YouTube-Consumer-Affairs-12_10', Zoom + YouTube links inside) — so an occasional Zoom-only committee meeting will now carry a pin at the board office. Accepted deliberately: the board office is the committee's own stated locus and the per-meeting mode is NOT on the calendar page we scrape, so it cannot be distinguished at fetch time. The nyccb fetcher emits location=None for committees, so this `venue` stamps ONLY them — full-board meetings keep their own 'The Marquee at Astoria' from fetch.venue"
           }
         },
         {
@@ -3358,6 +3359,36 @@
             "reason": "curate 2026-12-01: real and in scope — /contact gives '25-30 Skillman Ave / Long Island City, NY 11101' and (t) 347.509.4464, and /about describes 'a group of Long Island City neighbors'. /calendar embeds a PUBLIC Google Calendar (calendar.google.com/calendar/embed?src=smilinghogsheadranch%40gmail.com, read out of the rendered DOM), so the matching /public/basic.ics is the feed — manual -> ical, same recovery as Astoria Trash Club. Flag cleared: the website copy is stale (newest post 12/14/24, a COVID-era notice still on /contact) but the CALENDAR is live — a 'Sunny Saturday workday' VEVENT dated 2026-11-21 with LAST-MODIFIED 2026-11-25, and a 'Western Queens Composting Network' call LAST-MODIFIED 2026-11-26. NOTE for the next pass: the feed parses 595 VEVENTs and publishes 0, because its workday series are RRULEs anchored on past DTSTARTs (e.g. 'Farming Friday' FREQ=WEEKLY from 2022) and ical.py reads DTSTART only, never expanding RRULE — so a recurring series that is still running reads as past. Nothing to fix in config; left wired so any singly-dated event publishes itself"
           },
           "members": "~3,500 Instagram followers"
+        },
+        {
+          "name": "Friends of Astoria Heights Park",
+          "url": "https://www.facebook.com/groups/Astoriaheightspark/",
+          "platform": "facebook",
+          "description": "A volunteer group of parents and neighbors who have looked after Astoria Heights Playground (30th Rd & 45th St) since 2013, running cleanups, book swaps, compost drop-off and the Pedal for Parks family ride.",
+          "tags": [
+            "park stewardship",
+            "volunteer",
+            "families",
+            "Astoria Heights",
+            "cleanups"
+          ],
+          "venue": "Astoria Heights Playground, 30th Road and 45th Street, Astoria, NY 11103",
+          "discovery": {
+            "found_via": "Queens Community Board 1 community-organizations page → web search: \"Friends of Astoria Heights Park\"; public Facebook group verified (1.9K members; recent post dates not visible, and the old site friendsofastoriaheightspark.org no longer resolves)",
+            "found_on": "2026-12-07"
+          },
+          "last_activity": {
+            "date": null,
+            "summary": "Public Facebook group, active: '6 [posts] in the last month' on its About tab, 1,905 members, created Oct 5 2013. No individual post date is visible logged-out, so no dated last activity",
+            "where": "www.facebook.com",
+            "source_url": "https://www.facebook.com/groups/Astoriaheightspark/",
+            "confidence": "medium"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-07: VERIFIED real, active and in scope, flag cleared — stays `manual`, nothing to wire. Real and active: the group URL returns 200 logged-out as a PUBLIC group named 'Friends of Astoria Heights Park', About tab shows '1,905 total members', created October 5 2013 (matching the 'since 2013' claim), 5 admins, and an activity line of '6 [posts] in the last month' — so it is current, not a dormant 2013 page. Its description reads 'Friends of Astoria Heights Park is a group of neighbors who are committed to making Astoria Heights Park a beautiful, clean, safe, fun and insp…' (truncated by Facebook). IN SCOPE: Facebook lists only 'New York', and nycgovparks.org answers automated fetches with HTTP 403 (not worked around), so the park was placed from OpenStreetMap instead — Nominatim returns 'Astoria Heights Playground, Queens, Queens County, New York, 11103', lat 40.7603562 / lon -73.9117887, i.e. ZIP 11103, inside the 11101-11106 scope. The discovery note's '30th Rd & 45th St' cross-streets are NOT confirmed by anything fetched (OSM returns no street field), so the curated `venue` leans on the park name + that OSM ZIP; if the geocoder rejects it, drop to 'Astoria Heights Playground, Astoria, NY 11103'. NOTHING MACHINE-READABLE EXISTS: the group's old site friendsofastoriaheightspark.org no longer resolves (DNS failure on both the apex and www), and a Facebook GROUP has no iCal/RSS/public events endpoint — group event pages are login-walled, which this pass does not work around. So there is no fetcher to wire; its cleanups will reach the calendar only if a curator (We Heart Astoria / the IG sources) or NYC Parks lists them. Re-check only if a new site appears"
+          },
+          "members": "~1,900"
         }
       ]
     },
@@ -6681,6 +6712,37 @@
             "type": "manual",
             "reason": "curate 2026-12-06: VERIFIED real and in scope, flag cleared — stays `manual`, nothing to wire. Two corrections to the discovery note: it DOES have an official site (karaokeshout.com, which discovery said it could not find), so `url` was repointed there off the ma.to aggregator, and the claimed 'Monday karaoke nights are free with a drink' is NOT on any page fetched — dropped from the description. Address confirmed in scope on its own site: '32-46 Steinway St. Astoria, NY 11103', 'Between Broadway & 34th Ave', 718.569.0080 (its own Google Maps link mislabels the city as 'Long Island City, NY 11103', which is wrong but harmless — the street address and ZIP are Astoria's). Nothing machine-readable exists: the site publishes only weekly opening HOURS (no calendar, no /events path, no iCal/RSS/Google Calendar/Eventbrite/Resy/Tock) and reservations are a request form. The ma.to aggregator is the only place it is listed at all and it says 'No dates announced right now' — just 2 past events since April 2026 ('Karaoke Night' Mon 25 May, 'Easter Emo Night 2' Sat 4 Apr). Instagram (@karaokeshout) is its live channel and stayed login-walled, not worked around. A recurring rule would be a guess: no page states which nights are karaoke-night rather than room rentals."
           }
+        },
+        {
+          "name": "Mosaic of Ideas",
+          "venue": "31-89 Crescent St, Astoria, NY 11106",
+          "url": "http://www.mosaicofideas.com",
+          "platform": "eventbrite",
+          "description": "A small craft studio on the corner of Broadway and Crescent St in Astoria running beginner-friendly workshops — paint & sip, soap making, candle making, macrame and junk journaling — most weekends, plus private parties and laser engraving.",
+          "tags": [
+            "crafts",
+            "workshops",
+            "paint and sip",
+            "candle making",
+            "eventbrite calendar",
+            "11106"
+          ],
+          "discovery": {
+            "found_via": "oazis.app Astoria venue listings → web search: \"Mosaic of Ideas\" Astoria; Eventbrite organizer page verified with dated events Dec 10–20, 2026 and Jan 7",
+            "found_on": "2026-12-07"
+          },
+          "last_activity": {
+            "date": "2026-12-10",
+            "summary": "One Grape at a Time: Creative Wellness & Soap Making Workshop (next of 8 upcoming Eventbrite listings through Jan 7)",
+            "where": "www.eventbrite.com",
+            "source_url": "https://www.eventbrite.com/o/mosaic-of-ideas-121313132908",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "eventbrite",
+            "url": "https://www.eventbrite.com/o/mosaic-of-ideas-121313132908",
+            "reason": "curate 2026-12-07: VERIFIED real and in scope, flag cleared, manual -> eventbrite. Its OWN site (mosaicofideas.com, which discovery missed) prints the address twice — '3189 Crescent Street / Astoria, NY 11106 / Corner of Broadway and Crescent' — so `url` was repointed off the Eventbrite organizer page onto the studio's own site, and the ZIP is confirmed 11106, in scope. (Both the site and Eventbrite write the house number unhyphenated as '3189'; the `venue` uses the standard Queens form '31-89' that Eventbrite's own event cards show, which is what the geocoder wants.) The Eventbrite organizer page is the live calendar and carries 8 dated upcoming events — Dec 10 soap making, Dec 11 Paint & Sip: Nature Landscapes, Dec 12 + Dec 19 Weekend Soap Making, Dec 13 Candle Making (marked Cancelled), Dec 17 + Jan 7 Junk Journal with Summer, Dec 20 Candle Making — so it goes `ok` rather than staying manual. Organizer id 121313132908; the slug form of the URL is what resolves (bare /o/<digits> untested). NOTE for a future pass: the studio ALSO sells through Luma (lu.ma/mosaic-of-ideas) and its own /class-tickets page, and some homepage classes link individual Eventbrite event pages; if Eventbrite listings thin out, Luma is the fallback channel. No iCal or RSS anywhere on the site. Hours are 'Weekends: Saturday & Sunday, 1-7 pm; Weekdays: by appointment only', phone (347) 990-0161"
+          }
         }
       ]
     },
@@ -7237,7 +7299,7 @@
               "Huntington",
               "Corona"
             ],
-            "reason": "curate 2026-12-03 (unpinned triage, don't re-investigate the IG rows): a handful of ig-parser events arrive with no usable venue because the POST itself never named one, and they are unrecoverable from here — Instagram is login-walled and this pass does not work around that, so the permalink cannot be re-read to find an address. Tonight's three: 'Zumba class with @fitfamilianyc' (2026-11-29, community 'Astoria') whose whole location string is the bare neighborhood name 'Astoria', which the geocoder rejects on purpose (the centroid guard — a neighborhood pin is worse than none); and '#31DaysOfWalkingQueens Challenge' (2026-12-01) and 'Holiday Book Club: A Married Little Christmas + White Elephant Book Swap' (2026-12-14), both filed under 'Astoria Instagram Events' with no location at all — the first is a month-long borough-wide challenge with no venue by nature. Expect a few of these every pass; they are the known floor of an OCR/LLM extraction over captions, not a regression, and the fix (if ever) is upstream in ig-parser, not in this fetch block. | curate 2026-12-04: re-triaged the same three rows (they are still the only unlocated IG ones) and closed the loop OFF Instagram, so this is now settled: the Curious Astoria curator's Dec 4-12 listings AND its full /guides/holiday-2026 holiday guide contain no Zumba/@fitfamilianyc class and no Dec 14 holiday book club or white-elephant book swap at all, so there is no second source naming a venue for either. Leave them unpinned"
+            "reason": "curate 2026-12-03 (unpinned triage, don't re-investigate the IG rows): a handful of ig-parser events arrive with no usable venue because the POST itself never named one, and they are unrecoverable from here — Instagram is login-walled and this pass does not work around that, so the permalink cannot be re-read to find an address. Tonight's three: 'Zumba class with @fitfamilianyc' (2026-11-29, community 'Astoria') whose whole location string is the bare neighborhood name 'Astoria', which the geocoder rejects on purpose (the centroid guard — a neighborhood pin is worse than none); and '#31DaysOfWalkingQueens Challenge' (2026-12-01) and 'Holiday Book Club: A Married Little Christmas + White Elephant Book Swap' (2026-12-14), both filed under 'Astoria Instagram Events' with no location at all — the first is a month-long borough-wide challenge with no venue by nature. Expect a few of these every pass; they are the known floor of an OCR/LLM extraction over captions, not a regression, and the fix (if ever) is upstream in ig-parser, not in this fetch block. | curate 2026-12-04: re-triaged the same three rows (they are still the only unlocated IG ones) and closed the loop OFF Instagram, so this is now settled: the Curious Astoria curator's Dec 4-12 listings AND its full /guides/holiday-2026 holiday guide contain no Zumba/@fitfamilianyc class and no Dec 14 holiday book club or white-elephant book swap at all, so there is no second source naming a venue for either. Leave them unpinned. | curate 2026-12-07: ONE correction to the note above — a public Instagram PERMALINK can in fact be read logged-out (the caption is in the logged-out HTML behind the login prompt; it is the profile/feed listing that is walled), so a future pass CAN re-read a specific post. Did exactly that for the 2026-12-14 'Holiday Book Club: A Married Little Christmas + White Elephant Book Swap' (instagram.com/p/DfSgcTyhHg8, HTTP 200): posted by @ladiesfirstastoria, caption 'Join us December 14th for a holiday themed book club discussion!' and 'See you in the private back room at 7PM!' — it names a time but NO bar, shop or address, only 'the private back room'. So that one is now confirmed unpinnable from the source itself rather than merely unreachable, and it is settled: don't re-chase it. The other two stand as triaged ('#31DaysOfWalkingQueens Challenge' is borough-wide by nature; the Zumba row's bare 'Astoria' is a centroid the geocoder rejects on purpose). Also triaged tonight and likewise settled: 'California International Marathon (club members racing)' (2026-12-06, instagram.com/p/DglmTUUPg9Y, filed under its own 'California International Marathon' community) carries the location 'California International Marathon, Sacramento' — a race in CALIFORNIA that local runners travelled to, so the Astoria bbox guard rightly refuses it. Correctly unpinned, and correctly still LISTED (it is an Astoria running club's own news); don't try to pin it and don't delete it"
           }
         },
         {
@@ -7399,10 +7461,24 @@
     "Medusa Art Studio & Event Bar": "Medusa Art Studios",
     "Medusa Art Studio & Events": "Medusa Art Studios",
     "Medusa Art Studios and Events": "Medusa Art Studios",
+    "Medusa Art Studios & Events Bar/Cafe": "Medusa Art Studios",
     "Ditmars Blvd (between 31st & 37th)": "Destination Ditmars",
     "Ditmars Blvd Block Party": "Destination Ditmars"
   },
   "dupe_supersedes": [
+    {
+      "keep": {
+        "date": "2026-12-12",
+        "community": "Zero Vision Cinema",
+        "title_contains": "December to Dismember"
+      },
+      "defer": {
+        "date": "2026-12-12",
+        "source_url": "instagram.com/p/Dgkwg_PM002",
+        "title_contains": "December to Dismember"
+      },
+      "reason": "one-off (dupe-queue #52, ruled curate 2026-12-07): CONFIRMED the same happening, which the 2026-12-06 dupe pass could not check because it had no fetch access. Fetched both sides. zerovisioncinema.com/events lists 'December to Dismember 2026' under the category 'Horror Brunch', 'Dec 12, 2026, 12:00 PM', venue 'Medusa Art Studios'. The Instagram post instagram.com/p/Dgkwg_PM002 is posted by @zerovisioncinema itself (not by Medusa), tags @medusaartstudios and @astoriahorrorclub, carries the location tag 'Medusa Studios and Cafe', and its caption reads 'DECEMBER TO DISMEMBER!' / 'Our annual Horror Brunch tradition is back' / 'at @medusaartstudios' / 'The fun starts at noon on 12/12' — one event, promoted from the organizer's site and the organizer's own IG, which ig-parser filed under the tagged venue as 'Medusa Art Studio'. Keeping the organizer's own events-page listing (the official source) and deferring the IG copy. Confirms the queue entry's hypothesis about Zero Vision: its About reads 'Zero Vision Cinema screens films at venues throughout NYC, from bars and breweries to block parties', it has a 'Pop-Up Venues' section, and its only footer address is a registered office in Albany NY — a touring program with no room of its own, so EVERY Zero Vision listing names a host venue (Astoria Horror Club at The Ditty on 12/7, 12/14, 12/21; Fridays at Medusa on 12/18). Kept as a one-off rather than standing: the pairing is per-event, and apply_dupe_supersedes retains the IG copy on its own if the organizer's page drops the listing"
+    },
     {
       "keep": {
         "community": "Astoria Park Alliance",

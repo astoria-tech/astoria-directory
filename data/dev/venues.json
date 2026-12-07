@@ -168,6 +168,13 @@
     "name": "31-47 Steinway St, Astoria, NY 11103",
     "verified": false
   },
+  "31-89 Crescent St, 31-89 Crescent Street, Queens, NY 11106, Queens": {
+    "lat": 40.76353,
+    "lng": -73.928165,
+    "source": "google",
+    "name": "31-89 Crescent St, 31-89 Crescent Street, Queens, NY 11106, Queens",
+    "verified": false
+  },
   "31st Ave & 34th St, 31st Ave & 34th St, Astoria": {
     "lat": 40.763212,
     "lng": -73.9211,
@@ -545,6 +552,13 @@
     "lng": -73.916236,
     "source": "google",
     "name": "41-04 31st Ave, Astoria, NY 11103",
+    "verified": false
+  },
+  "45-02 Ditmars Boulevard, Astoria, NY 11105": {
+    "lat": 40.770077,
+    "lng": -73.903373,
+    "source": "google",
+    "name": "45-02 Ditmars Boulevard, Astoria, NY 11105",
     "verified": false
   },
   "46-10 Center Blvd, Long Island City, NY 11109": {
@@ -3862,6 +3876,20 @@
     "lng": -73.918449,
     "source": "google",
     "name": "Mosaic Astoria, New York",
+    "verified": false
+  },
+  "Mosaic of Ideas, 31-89 Crescent Street, Astoria, NY 11106, Astoria": {
+    "lat": 40.76353,
+    "lng": -73.928165,
+    "source": "google",
+    "name": "Mosaic of Ideas, 31-89 Crescent Street, Astoria, NY 11106, Astoria",
+    "verified": false
+  },
+  "Mosaic of Ideas, 31-89 Crescent Street, Queens, NY 11106, Queens": {
+    "lat": 40.76353,
+    "lng": -73.928165,
+    "source": "google",
+    "name": "Mosaic of Ideas, 31-89 Crescent Street, Queens, NY 11106, Queens",
     "verified": false
   },
   "Mosaic of Ideas, Astoria": {
