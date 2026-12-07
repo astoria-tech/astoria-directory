@@ -5995,6 +5995,13 @@
     "name": "The Greats of Craft, 10-15 43rd Ave, Long Island City, NY 11101",
     "verified": false
   },
+  "The Greats of Craft, 10-15 43rd Ave., Long Island City, NY 11101": {
+    "lat": 40.752139,
+    "lng": -73.948072,
+    "source": "google",
+    "name": "The Greats of Craft, 10-15 43rd Ave., Long Island City, NY 11101",
+    "verified": false
+  },
   "The Honey House at Astor Apiaries, Astoria": {
     "lat": 40.773085,
     "lng": -73.911287,
