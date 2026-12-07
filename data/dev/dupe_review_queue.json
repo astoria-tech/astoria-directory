@@ -1269,5 +1269,29 @@
     "deferred_on": "2026-12-06",
     "ruled_on": "2026-12-07",
     "ruling": "SAME event — dupe_supersedes added keeping Zero Vision Cinema's own events-page listing over the Instagram copy. Fetched both: zerovisioncinema.com/events gives 'December to Dismember 2026' / Horror Brunch / Dec 12 2026 12:00 PM / venue 'Medusa Art Studios', and instagram.com/p/Dgkwg_PM002 is @zerovisioncinema's OWN post ('Our annual Horror Brunch tradition is back ... at @medusaartstudios ... The fun starts at noon on 12/12'), tagged to Medusa and filed by ig-parser under the venue. The entry's hypothesis was right: Zero Vision is a touring pop-up ('screens films at venues throughout NYC'), its only address is a registered office in Albany, and it hosts at Medusa and The Ditty."
+  },
+  {
+    "date": "2026-12-08",
+    "members": [
+      {
+        "title": "Open Mic Night",
+        "community": "Grove 34",
+        "time": "22:00",
+        "url": "https://www.instagram.com/explore/locations/266928442/astoria-queens/",
+        "source_url": "http://127.0.0.1:3001/api/upcoming",
+        "date": "2026-12-08"
+      },
+      {
+        "title": "Open Mic Night",
+        "community": "Grove 34",
+        "time": "22:00",
+        "url": "https://www.instagram.com/explore/locations/266928442/astoria-queens/",
+        "source_url": "http://127.0.0.1:3001/api/upcoming",
+        "date": "2026-12-09"
+      }
+    ],
+    "reason": "dupe-scan (LLM) flagged identical title + venue + 22:00 start + generic IG-location url/source_url on two adjacent dates (Tue 12/8, Wed 12/9) as the same listing duplicated across two guessed dates; marked generalizable.",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. Same 'different dates' class as the many QED open-mic / Culture Lab / 3AM Theatre / Turning Leaves entries above: identical title+venue+time on DIFFERENT DATES off a non-permalink source url is not evidence of a dup, and dropping either would risk deleting a real night. Here there is direct corroboration it's a genuine two-night pattern, not a scraper artifact: Grove34's OWN Instagram post (instagram.com/p/DgX73comNr-/, community 'Grove34', no space) already lists 'Open Mics' on BOTH 2026-12-01 (Tue) and 2026-12-02 (Wed), same 22:00 start, one week earlier — confirming the venue runs open mic on consecutive Tue+Wed nights, not once. Grove34's own site/events collection (grove34.com) has nothing listed for the 12/8-12/9 week specifically (its posted shows jump from 12/7 to 12/11), so there is no official keeper to supersede onto for this particular week either. Not generalizable into a normalize.py rule: a keying change that folds adjacent-date+identical-title+identical-venue+identical-time events would delete this exact kind of legitimate two-night-a-week programming. Found via dupe-scan (LLM) 2026-12-07.",
+    "deferred_on": "2026-12-07"
   }
 ]
