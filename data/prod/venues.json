@@ -2805,6 +2805,13 @@
     "name": "Heart of Gold, 37-14 31st Ave, Queens",
     "verified": false
   },
+  "Heart of Gold, 3714 31st Ave, Astoria": {
+    "lat": 40.761614,
+    "lng": -73.918324,
+    "source": "google",
+    "name": "Heart of Gold, 3714 31st Ave, Astoria",
+    "verified": false
+  },
   "Heart of Gold, Astoria": {
     "lat": 40.761662,
     "lng": -73.918202,
@@ -3433,6 +3440,13 @@
     "lng": -73.92524,
     "source": "google",
     "name": "McLoughlin's Bar, 31-06 Broadway, Long Island City, NY 11106",
+    "verified": false
+  },
+  "Medusa": {
+    "lat": 40.763715,
+    "lng": -73.904288,
+    "source": "google",
+    "name": "Medusa",
     "verified": false
   },
   "Medusa Art Studio & Event Bar, 1814 Astoria Blvd, Astoria": {
@@ -4274,6 +4288,13 @@
     "lng": -73.918682,
     "source": "google",
     "name": "Ovelia Psistaria, Astoria",
+    "verified": false
+  },
+  "PS84 The Steinway School, Astoria": {
+    "lat": 40.771182,
+    "lng": -73.906108,
+    "source": "google",
+    "name": "PS84 The Steinway School, Astoria",
     "verified": false
   },
   "Pancakes Records, 20-77 Steinway St, Astoria, NY 11105": {
@@ -6581,6 +6602,13 @@
     "lng": -73.927238,
     "source": "google",
     "name": "Veronica's Irish Bar",
+    "verified": false
+  },
+  "Vesta Trattoria & Wine Bar, Astoria": {
+    "lat": 40.769658,
+    "lng": -73.927767,
+    "source": "google",
+    "name": "Vesta Trattoria & Wine Bar, Astoria",
     "verified": false
   },
   "Victory Garden Cafe, 21-69 Steinway Street, Astoria, NY, New York": {
