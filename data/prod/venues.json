@@ -6016,6 +6016,13 @@
     "name": "The Gaf, 47-22 30th Ave, Queens",
     "verified": false
   },
+  "The Gaf, Astoria": {
+    "lat": 40.760798,
+    "lng": -73.908876,
+    "source": "google",
+    "name": "The Gaf, Astoria",
+    "verified": false
+  },
   "The Greats Of Craft LIC Warehouse, Long Island City": {
     "lat": 40.752139,
     "lng": -73.948072,
