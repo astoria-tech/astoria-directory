@@ -3733,6 +3733,13 @@
     "name": "Melrose Ballroom, 36-08 33rd Street, Astoria, NY, 11106, United States",
     "verified": false
   },
+  "Melrose Ballroom, 36-08 33rd Street, Queens, NY 11106, Queens": {
+    "lat": 40.755593,
+    "lng": -73.928602,
+    "source": "google",
+    "name": "Melrose Ballroom, 36-08 33rd Street, Queens, NY 11106, Queens",
+    "verified": false
+  },
   "Mettra (formerly Jacx&Co), Long Island City": {
     "lat": 40.748856,
     "lng": -73.938451,
@@ -6014,6 +6021,13 @@
     "lng": -73.908876,
     "source": "google",
     "name": "The Gaf, 47-22 30th Ave, Queens",
+    "verified": false
+  },
+  "The Gaf, Astoria": {
+    "lat": 40.760798,
+    "lng": -73.908876,
+    "source": "google",
+    "name": "The Gaf, Astoria",
     "verified": false
   },
   "The Greats Of Craft LIC Warehouse, Long Island City": {
