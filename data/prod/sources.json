@@ -7780,13 +7780,14 @@
     },
     {
       "keep": {
-        "community": "Grove34"
+        "community": "Grove34",
+        "source_url": "grove34.com"
       },
       "defer": {
         "community": "Grove 34",
         "source_url": "instagram.com/"
       },
-      "reason": "standing: Grove34's comprehensive per-show website (grove34.com) is read alongside its Instagram by ig-parser; the IG post carries a vague curator-style caption (e.g. Aug 29 'Grove Comedy Lineup Show' vs the site's named 'Inside Jokes' at the identical 21:30) that shares no title tokens with the authoritative listing, so no keying pass can catch it. Keep the venue's own site. Date-paired (community 'Grove34' vs the IG's spaced 'Grove 34' normalize distinctly), so an IG-only Grove night on a date the site doesn't list is retained."
+      "reason": "standing: Grove34's comprehensive per-show website (grove34.com) is read alongside its Instagram by ig-parser; the IG post carries a vague curator-style caption (e.g. Aug 29 'Grove Comedy Lineup Show' vs the site's named 'Inside Jokes' at the identical 21:30, or 12/11 'Stand Up' vs the site's 'Grove Comedy' at 19:30) that shares no title tokens with the authoritative listing, so no keying pass can catch it. Keep the venue's own site. `keep.source_url` pins this to the grove34.com listing specifically — venue_key folds 'Grove34' and the IG's spaced 'Grove 34' to the SAME key (see _DIGIT_SPACE), so without a source_url guard the IG copy itself also matched `keep` and the rule never fired (apply_dupe_supersedes never drops a keeper itself); community alone can no longer tell the two apart. Fixed 2026-12-08 after dupe-scan caught a live instance (12/11 'Stand Up') the stale rule had silently stopped catching."
     },
     {
       "keep": {
@@ -9769,6 +9770,19 @@
         "title_contains": "Community Resource Fair"
       },
       "reason": "one-off: the same Dec 5, 2026 11:00 resource fair, listed twice — Astoria Community Church's own event page (astoriachurch.org/events/event/487/community-resource-fair/2026-12-05) and an Instagram copy filed under the host venue ('Connected Chef Community Resource Fair', instagram.com/p/DgiqEN0EkyT/). Settled by fetching the church page: the fair is organized by 'The Diaconate' with 'Hope Astoria Church Community Partners' and is held 'at Connected Chef's space', 11:00am–5:00pm — so Connected Chef is the VENUE, not a second event, and the two rows are one happening split across organizer and venue. Connected Chef's own site corroborates it on connectedchef.org/events as 'Community Resource Fair / Saturday, December 5th / 11AM-3PM' at its HQ (the two sources disagree on the end time, 3pm vs 5pm, which is a detail mismatch, not a second fair). Keep the organizer's own dated event page over the Instagram copy. Date-pinned. NOTE for whoever sees this again: Connected Chef's HQ is 37-31 58th St, Woodside 11377, i.e. OUT of the 11101-11106/11109 scope, so the kept row's pin follows the church rather than the actual room — an in-scope org holding one event just outside the neighborhood, not a scope bug. Found via check-dupes 2026-12-06."
+    },
+    {
+      "keep": {
+        "date": "2026-12-10",
+        "community": "Q.E.D. Astoria",
+        "source_url": "qedastoria.com"
+      },
+      "defer": {
+        "date": "2026-12-10",
+        "community": "QED Astoria",
+        "source_url": "instagram.com/"
+      },
+      "reason": "one-off: QED's own ticketed product-page listing ('Good For You: A One-Man Show About Teach for America, Lost Ambition, and Bruce Springsteen', qedastoria.com/products/good-for-you-..., 21:00) vs an Instagram promo teaser for the same show ('Math Class Meets Comedy: One-Man Show Debut', instagram.com/p/Dgpan3KAEdB/, no time posted). The two titles share no significant tokens, so no token-overlap pass can bridge them; the IG post has no time, so the exact-minute provenance passes don't apply either. Keep QED's own authoritative listing over the Instagram teaser. Found via dupe-scan (LLM) 2026-12-08."
     }
   ],
   "location_overrides": [
