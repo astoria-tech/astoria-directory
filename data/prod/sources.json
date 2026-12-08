@@ -2718,7 +2718,7 @@
               "noguchi",
               "brickhouse"
             ],
-            "reason": "curate 2026-10-11: the /events JSON-LD held only 12 stale 'ongoing' items; the Tribe REST API lists ~50 LIC events. Aggregator mode: each event filed under its venue. Venues we scrape directly are excluded (their own listing links the event's own page), as are kids' class/camp businesses. curate 2026-12-03 (unpinned triage, don't re-investigate): this feed has a literal Tribe venue named 'Virtual' (address 'Virtual, Zoom, Long Island City, New York, 11101'), so `attribute_venue` files those under a 'Virtual' community and they can never pin — tonight's '3 Conversations to Keep Burnout in Check- Live Workshop' (2026-12-04) is one. That is CORRECT and intended: an online workshop is genuinely locationless, so it stays unpinned rather than being pinned to the fake 11101 Zoom address. Deliberately NOT added to exclude_venues — these are real LIC-org events worth listing, they just have no place on the map."
+            "reason": "curate 2026-10-11: the /events JSON-LD held only 12 stale 'ongoing' items; the Tribe REST API lists ~50 LIC events. Aggregator mode: each event filed under its venue. Venues we scrape directly are excluded (their own listing links the event's own page), as are kids' class/camp businesses. curate 2026-12-03 (unpinned triage, don't re-investigate): this feed has a literal Tribe venue named 'Virtual' (address 'Virtual, Zoom, Long Island City, New York, 11101'), so `attribute_venue` files those under a 'Virtual' community and they can never pin — tonight's '3 Conversations to Keep Burnout in Check- Live Workshop' (2026-12-04) is one. That is CORRECT and intended: an online workshop is genuinely locationless, so it stays unpinned rather than being pinned to the fake 11101 Zoom address. Deliberately NOT added to exclude_venues — these are real LIC-org events worth listing, they just have no place on the map. curate 2026-12-08 — DIAGNOSED, NOT FIXED (needs a code change, so the fetch block was deliberately left alone): this source has gone `error` with 'ReadTimeout … (read timeout=15)' on three consecutive refreshes tonight (01:37, 01:44, 01:54). It is NOT selector rot, NOT a bot wall and NOT a dead host — the endpoint answers fine. Fetched by hand: `/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=…&end_date=…` returns HTTP 200 with total=43, total_pages=1 — but the body is 222,152 characters, roughly 5.2-5.8 KB per event, because the Tribe REST payload is very fat. The same endpoint at per_page=10 returns 57,625 chars and answers quickly (total=87, total_pages=9). So the origin simply cannot stream ~222 KB of generated JSON inside `Http`'s 15s READ timeout from this box, and tribe.py asks for PER_PAGE=50 in one shot. THE FIX IS IN CODE, one of: drop tribe.PER_PAGE (50 → 10-20, paging more times — MAX_PAGES=6 is already enough for 87 events at 20), or make per_page/timeout a per-source config key, or raise Http(timeout=) for slow origins. I did NOT paper over it by swapping the fetcher: `?ical=1` does return a clean 30-VEVENT, 48 KB feed that would fetch fine, but it only reaches 2026-12-26 (~18 days out) and includes already-running exhibits, whereas REST reaches 2027-02-11 — the exact one-list-page cap this fetcher's docstring exists to avoid, and the reason this source was moved OFF jsonld (12 stale 'ongoing' items) on 2026-10-11. Switching would be a silent horizon downgrade. Meanwhile LICP contributes 0 new events and its venue-attributed rows (The Bordone, Foodcellar Market Court Square, 'Virtual', …) are last-good-run leftovers."
           }
         },
         {
@@ -7051,6 +7051,34 @@
             "type": "manual",
             "reason": "curate 2026-12-06: VERIFIED real and in scope, flag cleared — stays `manual`, nothing dated to scrape. Address confirmed in scope: '34-30 42nd Street #3L, Queens, NY, 11101' in every page footer — but the site never labels it as the PICKUP site, so no `venue` was set rather than guess one (the pickup location is not published anywhere I could fetch). Season confirmed from /veggieshepworth: 'Our 2026 season runs for 24 weeks, from June 9 to November 17' and 'you will get a veggie box every Tuesday for 24 weeks' — so it is a recurring weekly pickup inside a summer window, not a calendar of events, and as of today (2026-12-06) the 2026 season is OVER with no 2027 signup posted. Nothing machine-readable: /events covers recipe classes and community events with no dates, /calendar holds only an A/B-week image, and there is no iCal or calendar subscription. probe_venues recommends only 'rss (freshness only)' off the Squarespace blog, which was deliberately NOT wired — it is a 'Weekly Shares Archive' whose newest post is 'Fruit Shares 2025', November 20, 2025, so it would add a permanently-0-event `signal` row and no events. Re-check around May for a 2027 season; if dated distributions ever appear on the blog it becomes worth an rss/squarespace block. Dormant-looking out of season is expected — compare the Hellgate CSA card."
           }
+        },
+        {
+          "name": "Astoria Cat Rescue",
+          "url": "https://astoriacatrescue.com/",
+          "platform": "web",
+          "description": "A volunteer-run nonprofit (PO Box 3070, Astoria, NY 11103) whose \"Kitty Crew\" feeds street-cat colonies around Astoria and LIC every night and does trap-neuter-return, fostering and adoptions, and anyone can sign up to help.",
+          "tags": [
+            "animals",
+            "volunteer",
+            "TNR",
+            "fostering",
+            "adoption"
+          ],
+          "discovery": {
+            "found_via": "web search: Astoria Queens cat rescue volunteer TNR group; Astoria NY 11103 address confirmed on the site's contact page and Best Friends partner page",
+            "found_on": "2026-12-08"
+          },
+          "last_activity": {
+            "date": "2026-12-01",
+            "summary": "Site maintained: the one event page was re-saved 2026-12-01 (wp-sitemap lastmod + wp-json `modified` agree). Nothing upcoming posted",
+            "where": "astoriacatrescue.com",
+            "source_url": "https://astoriacatrescue.com/event-calendar/",
+            "confidence": "medium"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-08: VERIFIED real, in scope and active, flag cleared — stays `manual`, nothing dated to scrape. ASTORIA QUEENS, not Oregon: contact page gives 'PO Box 3070 Astoria, New York 11103', no Oregon/503/97103 marker anywhere, and the one event it ever published was at 'Sweet Scene Astoria (35-13 34th Avenue)'. REAL: ProPublica Nonprofit Explorer has it as 'Astoria Cat Rescue Inc', EIN 47-2163466, 501(c)(3) 'Tax exemption issued: Nov. 2014', with an unbroken run of 990-N postcard filings for FY2014 through FY2024 (gross receipts under $50k, so no financials). ACTIVE: its single event page was edited 2026-12-01, one week before this pass (wp-sitemap-posts-buzz_event-1.xml lastmod 2026-12-01T04:07:39, matching wp-json's `modified`); the apply-to-volunteer form is live and complete; About says 'we feed over 150 furry friends every night' across '15 colonies'. NOTHING TO WIRE, and this is settled rather than merely unprobed: the site is WordPress on the 'Buzz to the Rescue' rescue template, whose events live in a custom `buzz_event` post type. `wp-json/wp/v2/buzz_event` returns 200 with exactly ONE entry — 'Astoria Cat Rescue Adoption Event', 'June 15, 2024 2:00 pm - 5:00 pm' at Sweet Scene Astoria — and that post type carries NO event-date field at all (meta is just `{give_campaign_id:0}`, no acf), so the only dates in the payload are WordPress publish/modify stamps, which are not event dates. A headless render of /event-calendar/ confirms the widget is live and current (it draws an 'December 2026' month heading and a 'Past Adoption Events' section) and that 'Upcoming' is genuinely EMPTY — 0 items, so there is no item selector to verify and a `rendered` block would be a permanently-0 row. The RSS feed is a red herring, NOT evidence of dormancy: /feed/ holds only the two WordPress placeholder posts ('Sample Post' 2023-09-25, 'Hello world!' 2017-11-16), i.e. the blog was never used. No iCal, Eventbrite, Luma, Meetup or Google Calendar link exists; tribe_rest and tribe_ical both HTTPError. They announce on Facebook/Instagram/TikTok instead. RE-CHECK: if a new adoption event appears, /wp-json/wp/v2/buzz_event will show it — but it will still need its date parsed out of the body prose, so a date-bearing page would be needed before this is wirable. Note their own site has a broken button: the homepage 'apply to Volunteer' link is the malformed 'https://astoriacatrescue.com/https://astoriacatrescue.com/apply-to-volunteer/-with-us/' — their bug, not ours; the working pages are /apply-to-volunteer/ and /volunteer-with-us/."
+          }
         }
       ]
     },
@@ -8615,6 +8643,20 @@
         "title_contains": "Chess"
       },
       "reason": "standing: Bohemian Hall's own event-detail page for the weekly Astoria Chess Club night (e.g. 'Astoria Chess Club' @18:00) vs an Instagram post about that same night's featured segment (e.g. 'October Blitz Tournament - Astoria Chess Club' @19:15, or 'Astoria Chess Club Tournament') — the IG caption and later time make it read as a separate event, but it's the same club night, just the tournament portion. Shared tokens (astoria/chess/club) clear dedupe_fuzzy's floor but the >60-minute time gap keeps the venue-scoped fuzzy pass from firing. Keep the venue's own listing; date-paired so an IG post on a week the site hasn't published yet (coverage) is retained."
+    },
+    {
+      "keep": {
+        "date": "2026-12-08",
+        "community": "Astoria Center of Israel",
+        "title_contains": "Community Menorah Lighting"
+      },
+      "defer": {
+        "date": "2026-12-08",
+        "community": "Athens Square Park",
+        "source_url": "instagram.com",
+        "title_contains": "Menorah Lighting"
+      },
+      "reason": "one-off (curate 2026-12-08, found via check-dupes): ONE happening, listed twice. Astoria Center of Israel's own Hanukkah schedule page (astoriacenter.org/news/2026/celebrate-hanukkah-...) carries 'Community Menorah Lighting, Hot Cocoa & Doughnuts — Tuesday, December 8, 2026 · 5:30 PM – 7:00 PM ET — Athens Square Park, Astoria, NY' ('join ACI for an outdoor Hanukkah celebration at Athens Square Park', with Hazzan Adam Feder from ShulBand). The second row, 'ACI Community Menorah Lighting' @17:30 filed under Athens Square Park, is the ig-parser's copy of @astorialive's weekly roundup — same date, same 17:30, same venue, and the title still says 'ACI'. The deterministic passes can't fold it because the two copies sit under DIFFERENT communities (organizer vs. venue), which puts it outside the venue-scoped dedupe. Keep the organizer's own dated page per the house rule (ACI hosts it; @astorialive is a local news account re-listing it). Worth knowing for future passes: that Instagram permalink's CAPTION contains no Hanukkah text at all — it is a holiday-markets roundup — because the events come from the post's VIDEO (alt text: 'Video by Astoria Live: Events in Queens on December 07, 2026 … image of christmas tree, tinsel and text'), i.e. an on-screen events graphic. So don't read a mismatched caption as a mis-parse; the extracted date/time/venue check out against ACI's own page. Date-paired, so a future year's lighting is unaffected."
     },
     {
       "keep": {

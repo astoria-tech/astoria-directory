@@ -358,5 +358,15 @@
       "Friends of Astoria Heights Park -> parks"
     ],
     "skipped": []
+  },
+  {
+    "ran_at": "2026-12-08T01:42:37",
+    "returned": 3,
+    "added": [
+      "Astoria Cat Rescue -> mutualaid",
+      "Foster Cats Collective of Queens -> mutualaid",
+      "Oazis — What's on in Astoria -> media"
+    ],
+    "skipped": []
   }
 ]
