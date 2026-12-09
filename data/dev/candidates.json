@@ -368,5 +368,14 @@
       "Oazis — What's on in Astoria -> media"
     ],
     "skipped": []
+  },
+  {
+    "ran_at": "2026-12-09T01:45:26",
+    "returned": 2,
+    "added": [
+      "Eventbrite — Events in Astoria, Queens -> media",
+      "AllEvents — Astoria -> media"
+    ],
+    "skipped": []
   }
 ]

@@ -2271,7 +2271,8 @@
           },
           "fetch": {
             "type": "squarespace",
-            "url": "https://www.centralastoria.org/events-directory"
+            "url": "https://www.centralastoria.org/events-directory",
+            "reason": "curate 2026-12-09: this source has shown as `empty` on every recent pass with no triage note, so here is one. The empty is GENUINE and the fetcher is fine — the Squarespace events collection answers with upcoming=0 against past=30, and that count comes from the collection JSON itself, which is authoritative about what the org has posted rather than a selector guess. The pattern fits the org: Central Astoria LDC is a seasonal programmer (summer concerts, movies and festivals in Astoria Park, plus the December tree lighting), so its directory legitimately empties out between seasons. Its most recent in-scope event, the 2026-12-06 Astoria Park Holiday Festival and Tree Lighting, is now PAST — corroborated inside this repo by the Raising Astoria card, whose note records that group re-listing the CALDC tree lighting as its own meetup on that date. Expect `empty` until the next season posts; it will go `ok` on its own. Don't re-probe or change the fetcher"
           }
         },
         {
@@ -2718,7 +2719,7 @@
               "noguchi",
               "brickhouse"
             ],
-            "reason": "curate 2026-10-11: the /events JSON-LD held only 12 stale 'ongoing' items; the Tribe REST API lists ~50 LIC events. Aggregator mode: each event filed under its venue. Venues we scrape directly are excluded (their own listing links the event's own page), as are kids' class/camp businesses. curate 2026-12-03 (unpinned triage, don't re-investigate): this feed has a literal Tribe venue named 'Virtual' (address 'Virtual, Zoom, Long Island City, New York, 11101'), so `attribute_venue` files those under a 'Virtual' community and they can never pin — tonight's '3 Conversations to Keep Burnout in Check- Live Workshop' (2026-12-04) is one. That is CORRECT and intended: an online workshop is genuinely locationless, so it stays unpinned rather than being pinned to the fake 11101 Zoom address. Deliberately NOT added to exclude_venues — these are real LIC-org events worth listing, they just have no place on the map. curate 2026-12-08 — DIAGNOSED, NOT FIXED (needs a code change, so the fetch block was deliberately left alone): this source has gone `error` with 'ReadTimeout … (read timeout=15)' on three consecutive refreshes tonight (01:37, 01:44, 01:54). It is NOT selector rot, NOT a bot wall and NOT a dead host — the endpoint answers fine. Fetched by hand: `/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=…&end_date=…` returns HTTP 200 with total=43, total_pages=1 — but the body is 222,152 characters, roughly 5.2-5.8 KB per event, because the Tribe REST payload is very fat. The same endpoint at per_page=10 returns 57,625 chars and answers quickly (total=87, total_pages=9). So the origin simply cannot stream ~222 KB of generated JSON inside `Http`'s 15s READ timeout from this box, and tribe.py asks for PER_PAGE=50 in one shot. THE FIX IS IN CODE, one of: drop tribe.PER_PAGE (50 → 10-20, paging more times — MAX_PAGES=6 is already enough for 87 events at 20), or make per_page/timeout a per-source config key, or raise Http(timeout=) for slow origins. I did NOT paper over it by swapping the fetcher: `?ical=1` does return a clean 30-VEVENT, 48 KB feed that would fetch fine, but it only reaches 2026-12-26 (~18 days out) and includes already-running exhibits, whereas REST reaches 2027-02-11 — the exact one-list-page cap this fetcher's docstring exists to avoid, and the reason this source was moved OFF jsonld (12 stale 'ongoing' items) on 2026-10-11. Switching would be a silent horizon downgrade. Meanwhile LICP contributes 0 new events and its venue-attributed rows (The Bordone, Foodcellar Market Court Square, 'Virtual', …) are last-good-run leftovers."
+            "reason": "curate 2026-10-11: the /events JSON-LD held only 12 stale 'ongoing' items; the Tribe REST API lists ~50 LIC events. Aggregator mode: each event filed under its venue. Venues we scrape directly are excluded (their own listing links the event's own page), as are kids' class/camp businesses. curate 2026-12-03 (unpinned triage, don't re-investigate): this feed has a literal Tribe venue named 'Virtual' (address 'Virtual, Zoom, Long Island City, New York, 11101'), so `attribute_venue` files those under a 'Virtual' community and they can never pin — tonight's '3 Conversations to Keep Burnout in Check- Live Workshop' (2026-12-04) is one. That is CORRECT and intended: an online workshop is genuinely locationless, so it stays unpinned rather than being pinned to the fake 11101 Zoom address. Deliberately NOT added to exclude_venues — these are real LIC-org events worth listing, they just have no place on the map. curate 2026-12-08 — DIAGNOSED, NOT FIXED (needs a code change, so the fetch block was deliberately left alone): this source has gone `error` with 'ReadTimeout … (read timeout=15)' on three consecutive refreshes tonight (01:37, 01:44, 01:54). It is NOT selector rot, NOT a bot wall and NOT a dead host — the endpoint answers fine. Fetched by hand: `/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=…&end_date=…` returns HTTP 200 with total=43, total_pages=1 — but the body is 222,152 characters, roughly 5.2-5.8 KB per event, because the Tribe REST payload is very fat. The same endpoint at per_page=10 returns 57,625 chars and answers quickly (total=87, total_pages=9). So the origin simply cannot stream ~222 KB of generated JSON inside `Http`'s 15s READ timeout from this box, and tribe.py asks for PER_PAGE=50 in one shot. THE FIX IS IN CODE, one of: drop tribe.PER_PAGE (50 → 10-20, paging more times — MAX_PAGES=6 is already enough for 87 events at 20), or make per_page/timeout a per-source config key, or raise Http(timeout=) for slow origins. I did NOT paper over it by swapping the fetcher: `?ical=1` does return a clean 30-VEVENT, 48 KB feed that would fetch fine, but it only reaches 2026-12-26 (~18 days out) and includes already-running exhibits, whereas REST reaches 2027-02-11 — the exact one-list-page cap this fetcher's docstring exists to avoid, and the reason this source was moved OFF jsonld (12 stale 'ongoing' items) on 2026-10-11. Switching would be a silent horizon downgrade. Meanwhile LICP contributes 0 new events and its venue-attributed rows (The Bordone, Foodcellar Market Court Square, 'Virtual', …) are last-good-run leftovers. curate 2026-12-09 UPDATE — RECOVERED ON ITS OWN, and NOT by a code change: this source reads `ok` with 32 events on all three of tonight's refreshes (01:47, 01:59, 02:08), so the 222 KB body did drain inside the 15s read timeout tonight. Nothing in the repo changed to make that happen — `git log` shows tribe.py untouched since the initial public commit and PER_PAGE is still 50 — so the condition is MARGINAL (a slow-origin race against the timeout), not resolved: expect this source to flip between `ok` and a ReadTimeout `error` depending on how the origin feels, and do NOT treat a future recurrence as a new bug or go chasing selectors. The code options listed above are still the real fix and are still open; they are a hardening, not an emergency. Corollary for triage: because this flaps, a single `error` night here is not evidence the feed is broken — re-deploy once before investigating."
           }
         },
         {
@@ -4038,21 +4039,21 @@
             "drag",
             "nightlife"
           ],
-          "unverified": true,
+          "venue": "Albatross Bar, 36-19 24th Ave, Astoria, NY 11103",
           "discovery": {
             "found_via": "web search: Astoria gay bar events calendar",
             "found_on": "2026-07-12"
           },
           "last_activity": {
             "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "summary": "Recurring weekly programming curated as rules from the venue's own /events page",
             "where": "www.albatrossastoria.com",
             "source_url": "https://www.albatrossastoria.com/events",
-            "confidence": "unknown"
+            "confidence": "high"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-07-12; unverified"
+            "reason": "curate 2026-12-09 VERIFIED real and in scope, flag cleared: /events prints '3619 24th Ave (37th St. & 24th Ave) Astoria, NY 11103' and '(718) 204-9707' — Astoria QUEENS, no Oregon marker. Open and trading: published hours 'Mon-Fri 5pm-4am, Sat-Sun 3pm-4am'. Stays `manual` ON PURPOSE and don't re-probe the page shape: the site is Wix but NOT the Wix Events app — probe_venues reports 'custom parser needed (wix)' with no events-app API, and /events is a static prose-and-photo page with no dated cards, no RSVP/ticket buttons, no JSON-LD and no iCal/RSS. What it DOES carry is an explicit weekday-by-weekday slate in the venue's own words, so its nights are curated as recurring manual_events instead (Mon karaoke 10pm, Tue drag bingo 9pm, Fri 'Primetime' 9pm + karaoke 10pm, Sat two free drag shows 8pm and 11pm, Sun bingo 3:30pm). Deliberately NOT curated: 'Wednesday - Music Video Request' and the Wednesday 'Bear Nights and Lesbian Nights' (no start time stated anywhere), and 'GAYme Night!' (no weekday and no time). Happy hour is stated two contradictory ways on the same page ('(Mon-Fri) 5pm until 6pm' vs '2-4-1 Happy Hour from 5-8pm') and is a standing special, not an event, so it is out. One-off specials — 'Albatross IDOL Season 3 will be coming soon' is the only forward-looking item and is UNDATED — are posted to Instagram/Facebook ('Daily Updates'), which is login-walled, so expect the rules to be the whole of this source's coverage"
           }
         },
         {
@@ -4065,21 +4066,20 @@
             "drag",
             "nightlife"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "web search: Astoria gay bar events calendar",
             "found_on": "2026-07-12"
           },
           "last_activity": {
             "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "summary": "Verified open and in scope; no published schedule to capture",
             "where": "www.iconastoria.com",
             "source_url": "https://www.iconastoria.com/weekly-events",
-            "confidence": "unknown"
+            "confidence": "medium"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-07-12; unverified"
+            "reason": "curate 2026-12-09 VERIFIED real and in scope, flag cleared, and the page shape is SETTLED — don't re-probe. /weekly-events prints '31-84 33rd Street Astoria, NY 11106' and 'P. 917.832.6364' (Astoria Queens, no Oregon marker) and publishes hours 'Mon-Sat 5pm-4am, Sundays 3pm-4am', so the bar is trading. But despite its name the page carries NO schedule at all: its entire body is the sentence 'Visit Icon to experience a diverse range of events, from lively karaoke nights to electrifying dance parties' plus 'Stay updated on upcoming shows and events by following our social media channels'. I ruled out JS-injection rather than assuming it — rendered the page headless and `main` comes back with that same single prose block and nothing else (no cards, no weekday list). So there is nothing to wire AND nothing to curate as a recurring rule: no weekday, activity or start time is stated anywhere. Unlike Albatross (same sweep, same night) this one cannot be turned into manual_events without inventing the nights. Re-check only if the page ever gains an actual weekly list; its real schedule lives on login-walled Instagram"
           }
         },
         {
@@ -4106,7 +4106,7 @@
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-07-12; unverified"
+            "reason": "curate 2026-12-09 checked, STILL unverified — and deliberately so: katchastoria.com answers HTTP 403 Forbidden to every automated fetch (both the probe and a plain page fetch). That is a bot wall on a live host, NOT a dead domain, so per house policy it was LEFT ALONE — no user-agent spoofing, no retry with different headers. So nothing on its own site could be read tonight: no address, no hours, no calendar. One piece of INDEPENDENT corroboration did turn up while verifying another card: Queens Craft Brigade's application-policies page names 'the inside restaurant area of Katch' as a holiday-market venue, so the place is real and does host third-party events. The card's claim that tickets run via Eventbrite is therefore the most promising route to wiring it, but finding that organizer page needs a web search, which was not available to this pass. NEXT PASS: look for a Katch Astoria Eventbrite organizer URL and wire `eventbrite` — do not re-fetch the 403 site expecting a different answer"
           }
         },
         {
@@ -4834,7 +4834,7 @@
           "name": "The Bier & Cheese Collective",
           "url": "https://www.bierandcheese.com/events",
           "platform": "web",
-          "description": "A Ditmars craft-beer-and-cheese shop and bar whose events page runs weekly Thursday trivia alongside paint-and-sip nights and beer launches.",
+          "description": "A craft-beer-and-cheese shop and bar with an events page (paint-and-sip nights, beer launches); its site publishes no schedule, so the specifics are unconfirmed.",
           "tags": [
             "trivia",
             "craft beer",
@@ -4848,14 +4848,14 @@
           },
           "last_activity": {
             "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "summary": "Discovered automatically; site is a JS shell — could not be verified",
             "where": "www.bierandcheese.com",
             "source_url": "https://www.bierandcheese.com/events",
             "confidence": "unknown"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-08-16; unverified"
+            "reason": "curate 2026-12-09 checked, STILL unverified — the whole site is a client-rendered shell with no readable content, and that is now established rather than assumed, so DON'T repeat these four dead ends: (1) a plain fetch of /events returns HTTP 200 with 37 characters, the title 'Events | The Bier & Cheese Collective' and no body; (2) the homepage returns HTTP 200 with 92 characters, just the title 'Craft Beer, Cheeses, Charcuterie, & Specialty Groceries | NYC | The Bier & Cheese Collective' — no address, no hours, no links, so no about/contact page can even be discovered from it; (3) rendering /events headless does NOT help, unlike Icon or Sacred Space — `main` comes back as the empty string and the page has ZERO h1 and ZERO h2 elements, so there is no item selector to anchor a `rendered` fetch block on; (4) probe_venues finds no iCal, RSS, JSON-LD, Eventbrite, Luma or Meetup channel. It is not a bot wall (no 403/429) and not a dead domain, so it was left alone as-is. ALSO CORRECTED TONIGHT: this card's description used to assert 'weekly Thursday trivia' as fact — that claim appears on NO page I could fetch, so it was softened out rather than curated into a recurring rule. Do not add a Thursday rule on the strength of the old wording. Verifying this one needs a human in a browser (or its Instagram), not another fetch"
           }
         },
         {
@@ -5285,35 +5285,34 @@
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-09-14; unverified"
+            "reason": "curate 2026-12-09 checked, STILL unverified — real and in scope, but I could not establish it is still ACTIVE, so per house rule the flag stays. In scope: its own application-policies page says 'Our 2025 holiday market season will once be at QED' and names 'the inside restaurant area of Katch' — both Astoria venues we already carry, so its markets happen in-neighborhood rather than borough-wide, despite the 'makers from the borough' blurb. Real: the Squarespace site answers 200, /shop sells a 'Queens Craft Brigade Glow in the Dark Enamel Pin' at $10. The problem is staleness: the NEWEST date anywhere on the fetchable site is that 2025 holiday season, a full year old, and there is no 2026 market announced. Dead ends, don't repeat them: /events returns HTTP 404 (the probe's 'squarespace_events upcoming=0' signal comes off the homepage collection, not a real calendar page); the site links no iCal/Eventbrite/Luma/Meetup; and the homepage itself says 'For the latest information, follow us on Instagram', which is login-walled. Cross-checked the deployed calendar too: no Queens Craft Brigade market appears in Q.E.D.'s 93 published events, so nothing contradicts the dormancy reading either way. Worth knowing: if it does run again at QED or Katch, those venues' own feeds would carry it, which is the right way round — so leave this as a directory card and re-check only if Instagram shows a 2027 season"
           }
         },
         {
           "name": "Greektown Week NYC",
           "url": "https://greektown.nyc/",
           "platform": "web",
-          "description": "An eight-day citywide celebration of Greek New York centered on Astoria, running November 14–21, 2026 with concerts, food, nightlife and venue specials added as they are confirmed.",
+          "description": "An annual eight-day citywide celebration of Greek New York, promoted as centered on Astoria; its 2026 edition ran November 14–21 and no 2027 edition has been announced yet.",
           "tags": [
             "greek",
             "festival",
             "annual",
             "music"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "web search: Astoria Queens Greek cultural events 2026 calendar",
             "found_on": "2026-09-14"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "date": "2026-11-20",
+            "summary": "Greek America Honors (Nov 20, 2026) — the 2026 edition has finished; no 2027 dates posted",
             "where": "greektown.nyc",
             "source_url": "https://greektown.nyc/",
-            "confidence": "unknown"
+            "confidence": "high"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-09-14; unverified"
+            "reason": "curate 2026-12-09 VERIFIED real and active, flag cleared, but read the SCOPE caveat before ever wiring it. Real and recent: the site ran a genuine 2026 edition, header and footer still read 'November 14-21, 2026' and the newest dated item is 'NOVEMBER 20, 2026' (Greek America Honors), i.e. three weeks ago — so this is a live annual, not a dead domain. It is simply BETWEEN editions right now: every date on the site is in the past and no 2027 edition is announced, so there is nothing to publish and the stale 'running November 14-21, 2026' wording in the old description was corrected tonight. THE CAVEAT: despite being branded around Astoria's Greektown, its 2026 DATED events were mostly out of our scope — 'Glykeria & Kostas Ageris Live' at Manhattan Center, 311 West 34th Street (Manhattan) and 'Greek America Honors' at The Sanctuary on Roosevelt Island. Its Astoria entries (Avenue Astoria, Thame Kafe, Souvlaki Lady) are undated 'Week special' restaurant promotions, and its Astoria landmarks (Athens Square, Socrates Sculpture Park, the Heritage Museum of Epirus) are directory entries, not events. So a future fetcher on its /schedule page MUST carry the usual zip scope gate or it will import Manhattan concerts. Re-check next autumn when the 2027 dates post; no iCal/RSS/organizer page exists (individual concerts link one-off Eventbrite event pages, not an organizer feed)"
           }
         },
         {
@@ -5444,49 +5443,21 @@
             "ditmars",
             "weekly"
           ],
-          "unverified": true,
+          "venue": "The Last Word, 31-30 Ditmars Blvd, Astoria, NY 11105",
           "discovery": {
             "found_via": "web search: Astoria Queens live music jazz bar Ditmars; verified the bar's own site says 'Live Jazz every Sunday at 7 PM'",
             "found_on": "2026-09-23"
           },
           "last_activity": {
             "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "summary": "Verified open and in scope; weekly Sunday jazz curated as a rule",
             "where": "www.tlwcocktailbar.com",
             "source_url": "https://www.tlwcocktailbar.com/",
-            "confidence": "unknown"
+            "confidence": "high"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-09-23; unverified"
-          }
-        },
-        {
-          "name": "Face Off Unlimited",
-          "url": "https://www.faceoffunlimited.com/",
-          "platform": "web",
-          "description": "An improv comedy company based on Astoria Blvd since 2014 that teaches improv classes and holds a monthly Face Off Jam where students and cast members perform.",
-          "tags": [
-            "improv",
-            "comedy",
-            "classes",
-            "performance"
-          ],
-          "unverified": true,
-          "discovery": {
-            "found_via": "web search: Astoria Queens improv sketch drag show weekly venue (homepage verified live; no machine-readable calendar)",
-            "found_on": "2026-09-27"
-          },
-          "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
-            "where": "www.faceoffunlimited.com",
-            "source_url": "https://www.faceoffunlimited.com/",
-            "confidence": "unknown"
-          },
-          "fetch": {
-            "type": "manual",
-            "reason": "discovered 2026-09-27; unverified"
+            "reason": "curate 2026-12-09 VERIFIED real and in scope, flag cleared, and the weekly night it was discovered for is now ACTUALLY curated as a manual_event rule — it had been sitting in the description since September without ever reaching the calendar. Re-read the bar's own site tonight: address '3130 Ditmars Blvd, Astoria, NY 11105' (in scope), full week of hours published (Mon closed, Tue-Thu 5pm-12:30am, Fri 5pm-2am, Sat 3pm-2am, Sun 3pm-1am), so it is trading. Its EVENTS section states, verbatim, 'Live Jazz every Sunday at 7 PM' — the only weekly night on the page, and the basis for the new Sun 19:00 rule. Stays `manual`: the site is Wix but NOT the Wix Events app (probe_venues: 'custom parser needed (wix)', no events-app API), there are no dated event cards and no /events or /calendar page, and it links no iCal, RSS or ticketing feed — only a mailto, TikTok, Facebook and Instagram. Nothing further to wire; one-off bookings would come through Instagram, which is login-walled"
           }
         },
         {
@@ -5532,21 +5503,21 @@
             "folk",
             "weekly"
           ],
-          "unverified": true,
+          "venue": "Sweet Afton, 30-09 34th St, Astoria, NY 11103",
           "discovery": {
             "found_via": "web search: Astoria jazz/folk weekly music night; BentoBox site has no dated listings, so add a manual weekly Monday rule",
             "found_on": "2026-10-04"
           },
           "last_activity": {
             "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "summary": "Verified open and in scope; no public event schedule on its site",
             "where": "www.sweetaftonbar.com",
             "source_url": "https://www.sweetaftonbar.com/",
-            "confidence": "unknown"
+            "confidence": "medium"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-10-04; unverified"
+            "reason": "curate 2026-12-09 VERIFIED real and in scope, flag cleared: '30-09 34th St, Astoria, NY 11103' (11103 IS in scope) with a full week of hours (Mon-Thu 4pm-4am, Fri 3pm-4am, Sat-Sun 10am-4pm brunch, 'Kitchen open daily until 1:00 AM'), so it is trading. Stays `manual`, nothing curated, and the two obvious leads are both dead ends I checked tonight so they need not be rechecked: (1) the site HAS an /events/ page but it is 'Private Events' — a buy-out enquiry form ('Book an Event' / 'Inquire Now'), not a public calendar; (2) the discovery note's 'Music Mondays, 9-11pm' is NOT on the site anywhere — the only music text is a booking address, 'Music booking: livemusic@sweetaftonbar.com', so no Monday rule was added and the description's claim should be treated as unconfirmed. No iCal, RSS, Eventbrite, Luma or Dice link; the Resy link is plain reservations. Worth knowing for dupe passes: third-party promoters DO run ticketed nights here (Eventbrite's Astoria page carries a 'Sweet Afton Singles Mixer'), and those reach us correctly through the promoter's own Eventbrite organizer source — the Brolly Dating shape — rather than through this card"
           }
         },
         {
@@ -5561,21 +5532,21 @@
             "karaoke",
             "comedy"
           ],
-          "unverified": true,
+          "venue": "Cronin & Phelan's, 38-14 Broadway, Astoria, NY 11103",
           "discovery": {
             "found_via": "web search: Astoria open mic weekly 2026; site resolves but has no events page, so these would be manual weekly rules",
             "found_on": "2026-10-04"
           },
           "last_activity": {
             "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "summary": "Verified open and in scope; site carries no event content at all",
             "where": "croninandphelans.com",
             "source_url": "https://croninandphelans.com/",
-            "confidence": "unknown"
+            "confidence": "medium"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-10-04; unverified"
+            "reason": "curate 2026-12-09 VERIFIED real and in scope, flag cleared — and note HOW, because a plain fetch is misleading here: croninandphelans.com returns HTTP 200 with the single word 'HOME' and nothing else (a Wix client-rendered shell, not a bot wall and not a dead domain). Rendering it headless resolves it: the page prints '38-14 BROADWAY • ASTORIA NY 11103 • (718) 545 8999', which is in scope, with a live menus/gallery site. But the rendered DOM also settles that there is NOTHING here to capture: the whole nav is HOME / ABOUT US / MENUS / GALLERY / DINNER / MORE, there is no events or calendar page, no dated content, not even opening hours, and probe_venues finds no iCal, RSS, JSON-LD, Eventbrite, Luma or Meetup channel. Consequently NO rules were curated and the card's claim of 'a Monday open mic plus karaoke, stand-up and darts nights' is uncorroborated by the pub's own site — do not curate those nights off the description. Re-check only if the site gains an events page; its programming, if any, is announced on social"
           }
         },
         {
@@ -6006,21 +5977,21 @@
             "weekly",
             "broadway"
           ],
-          "unverified": true,
+          "venue": "Hei Tiki & Sushi Bar, 34-20 Broadway, Astoria, NY 11106",
           "discovery": {
             "found_via": "web search: Astoria trivia night bar weekly; its site runs on SpotApps with no feed or JSON-LD, so this is a manual source with a weekly Tuesday rule (34-20 Broadway, Astoria 11106). It is also listed on NYC Trivia League, so check that source doesn't already carry it.",
             "found_on": "2026-10-25"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "date": "2026-12-08",
+            "summary": "Trivia Tuesdays posted for Tuesday December 8th, plus holiday hours into Feb 2027",
             "where": "heitikinyc.com",
             "source_url": "https://heitikinyc.com/events",
-            "confidence": "unknown"
+            "confidence": "high"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-10-25; unverified"
+            "reason": "curate 2026-12-09 VERIFIED real, in scope and active, flag cleared, and its weekly trivia is now curated as a manual_event rule. Both / and /events print '34-20 Broadway / Astoria, NY / 11106' — in scope. Active: the events calendar carries 'Trivia Tuesdays' for 'Tuesday December 8th' (yesterday) and forward entries to Feb 2027. The page DOES state the rule in its own words: 'Trivia Tuesdays', 'Every Tuesday', '07:00 PM - 09:00 PM'. Checked for a double-listing first, as the discovery note asked: the NYC Trivia League source is `manual` and publishes nothing, and no Hei Tiki event exists in the deployed calendar (the one other 'Trivia Tuesdays' string in there is The Bonnie's card, a different venue with its own Tue rule), so the new rule adds no duplicate. DELIBERATELY NOT wired as a `rendered` fetcher even though the calendar renders fine — I probed it and the whole dated inventory is the trivia night plus 'Christmas', \"New Year's Eve\" and \"Valentine's Day\" entries that are HOLIDAY OPENING HOURS, not events ('Christmas' is 11:00 AM - 12:00 AM, NYE 11:00 AM - 10:30 PM); a fetcher would publish 'Christmas, 11am' as a happening. It is also not Modern Events Calendar — `.mec-event-article` matches 0 items, so OANA's selectors do not transfer, and the default month view renders 'No events for this month.' One honest wrinkle behind the rule: the calendar itself skips some Tuesdays (no entry on Dec 15 or Jan 5) while the page text says 'Every Tuesday', so the weekly rule may occasionally show a night the bar has quietly dropped. The page's own 'Every Tuesday' wording is the better authority, and verify-rules will re-check it nightly"
           }
         },
         {
@@ -6035,21 +6006,21 @@
             "run club",
             "lic"
           ],
-          "unverified": true,
+          "venue": "Rockaway Brewing Company, 46-01 5th St, Long Island City, NY 11101",
           "discovery": {
             "found_via": "web search: Rockaway Brewing LIC events; its site has no events page, so this is a manual source with recurring rules for Wed bingo and Thu trivia (confirmed on its NYC Trivia League listing) at 46-01 5th St, LIC 11101. Event news is on Instagram @rockawaybrewco.",
             "found_on": "2026-10-25"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "date": "2026-12-09",
+            "summary": "Taproom site live and current — beer menu header reads 'Wed, Dec 9'",
             "where": "rockaway.beer",
             "source_url": "https://rockaway.beer/",
-            "confidence": "unknown"
+            "confidence": "high"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-10-25; unverified"
+            "reason": "curate 2026-12-09 VERIFIED real, in scope and open, flag cleared: the site's 'Find Us' gives '46-01 5th St, LIC 11101' — in scope — and it is the ONLY location the site lists (the company's Rockaway Beach location, which would be out of scope, is not even on the page). Unusually crisp activity evidence: the beer-menu header is dated 'Wed, Dec 9', i.e. today, plus '© 2026' and taproom hours (Mon-Wed 4-10, Thu-Fri 2-10, Sat 12-10, Sun 12-9). Stays `manual`: no /events or /calendar page exists, no iCal, RSS, JSON-LD, Eventbrite, Luma or Meetup channel (probe_venues agrees), and the only outbound link is Instagram @rockawaybrewco. IMPORTANT CAVEAT, and the reason no rules were curated tonight: this card's description asserts 'Mixtape Bingo on Wednesdays at 7 PM, Trivia Thursdays at 8 PM' and a Monday run club, but the venue's OWN site states none of that — its only recurring line is 'Happy Hour: Open til 6pm Mon - Fri', a daily drink special, not an event. Those weekly nights come solely from the third-party NYC Trivia League listing cited at discovery. NEXT PASS: re-read that NYC Trivia League listing (we carry it as its own source) and, if it still shows the Wed bingo / Thu trivia slots, curate them as manual_events with the league page as `source_url` — the Bar Dalia rule is the precedent. Do not curate them from this card's own prose"
           }
         },
         {
@@ -6245,21 +6216,21 @@
             "karaoke",
             "36th Ave"
           ],
-          "unverified": true,
+          "venue": "Mad Donkey Beer Bar & Grill, 32-07 36th Ave, Astoria, NY 11106",
           "discovery": {
             "found_via": "web search: Astoria trivia nights (Astoria Live guide lists Wed 8 PM trivia); the site has no events calendar, so manual recurring rules fit best",
             "found_on": "2026-11-08"
           },
           "last_activity": {
             "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "summary": "Verified open and in scope; site publishes food specials but no dated events",
             "where": "maddonkeybar.com",
             "source_url": "https://maddonkeybar.com/",
-            "confidence": "unknown"
+            "confidence": "medium"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-11-08; unverified"
+            "reason": "curate 2026-12-09 VERIFIED real and in scope, flag cleared: the site prints '32-07 36th Ave / Astoria, NY 11106' — in scope — and publishes hours 'ALL 7 DAYS OF THE WEEK : 11:00 am - 3am', so it is trading. Stays `manual` and NO rules were curated, deliberately: the page has a heading 'Check out our upcoming events:' with NOTHING listed under it, and the only recurring items are food specials with no start time ('Ortega Taco Tuesday', 'Wing Wednesday! $12 Wings All Day (Dine-in Only)') — the same standing-special category as a happy hour, which this calendar leaves out. So the card's claim of 'weekly trivia, bingo and karaoke nights' is NOT corroborated by the venue's own site; it traces to the third-party Astoria Live guide's 'Wed 8 PM trivia' cited at discovery. Don't curate a Wednesday rule off that alone — Wing Wednesday is what the venue itself advertises for that night, and a trivia rule layered on top would be a guess. Dead ends, don't repeat: no /events or /calendar page (nav is in-page anchors only, #about #menu #gallery #contact), no iCal, no Eventbrite/Luma/Meetup; probe_venues sees a WordPress RSS (freshness only) and its tribe endpoints answer non-JSON/non-iCal, i.e. The Events Calendar is not installed"
           }
         },
         {
@@ -10958,6 +10929,132 @@
       "recurring": {
         "freq": "weekly",
         "byday": "Fri"
+      }
+    },
+    {
+      "title": "Trivia Tuesdays at Hei Tiki",
+      "time": "19:00",
+      "community": "Hei Tiki & Sushi Bar",
+      "category": "meetups",
+      "url": "https://heitikinyc.com/events",
+      "location": "Hei Tiki & Sushi Bar, 34-20 Broadway, Astoria, NY 11106",
+      "source_url": "https://heitikinyc.com/events",
+      "confidence": "high",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Tue"
+      }
+    },
+    {
+      "title": "Live Jazz at The Last Word",
+      "time": "19:00",
+      "community": "The Last Word",
+      "category": "arts",
+      "url": "https://www.tlwcocktailbar.com/",
+      "location": "The Last Word, 31-30 Ditmars Blvd, Astoria, NY 11105",
+      "source_url": "https://www.tlwcocktailbar.com/",
+      "confidence": "high",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Sun"
+      }
+    },
+    {
+      "title": "Monday Karaoke at Albatross",
+      "time": "22:00",
+      "community": "Albatross Bar",
+      "category": "arts",
+      "url": "https://www.albatrossastoria.com/events",
+      "location": "Albatross Bar, 36-19 24th Ave, Astoria, NY 11103",
+      "source_url": "https://www.albatrossastoria.com/events",
+      "confidence": "high",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Mon"
+      }
+    },
+    {
+      "title": "Drag Bingo at Albatross",
+      "time": "21:00",
+      "community": "Albatross Bar",
+      "category": "arts",
+      "url": "https://www.albatrossastoria.com/events",
+      "location": "Albatross Bar, 36-19 24th Ave, Astoria, NY 11103",
+      "source_url": "https://www.albatrossastoria.com/events",
+      "confidence": "high",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Tue"
+      }
+    },
+    {
+      "title": "Primetime Drag Show at Albatross",
+      "time": "21:00",
+      "community": "Albatross Bar",
+      "category": "arts",
+      "url": "https://www.albatrossastoria.com/events",
+      "location": "Albatross Bar, 36-19 24th Ave, Astoria, NY 11103",
+      "source_url": "https://www.albatrossastoria.com/events",
+      "confidence": "medium",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Fri"
+      }
+    },
+    {
+      "title": "Double Feature Fridays Karaoke at Albatross",
+      "time": "22:00",
+      "community": "Albatross Bar",
+      "category": "arts",
+      "url": "https://www.albatrossastoria.com/events",
+      "location": "Albatross Bar, 36-19 24th Ave, Astoria, NY 11103",
+      "source_url": "https://www.albatrossastoria.com/events",
+      "confidence": "high",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Fri"
+      }
+    },
+    {
+      "title": "Free Live Drag Show at Albatross",
+      "time": "20:00",
+      "community": "Albatross Bar",
+      "category": "arts",
+      "url": "https://www.albatrossastoria.com/events",
+      "location": "Albatross Bar, 36-19 24th Ave, Astoria, NY 11103",
+      "source_url": "https://www.albatrossastoria.com/events",
+      "confidence": "high",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Sat"
+      }
+    },
+    {
+      "title": "Late Night Drag Show at Albatross",
+      "time": "23:00",
+      "community": "Albatross Bar",
+      "category": "arts",
+      "url": "https://www.albatrossastoria.com/events",
+      "location": "Albatross Bar, 36-19 24th Ave, Astoria, NY 11103",
+      "source_url": "https://www.albatrossastoria.com/events",
+      "confidence": "high",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Sat"
+      }
+    },
+    {
+      "title": "Sunday Bingo at Albatross",
+      "time": "15:30",
+      "community": "Albatross Bar",
+      "category": "arts",
+      "url": "https://www.albatrossastoria.com/events",
+      "location": "Albatross Bar, 36-19 24th Ave, Astoria, NY 11103",
+      "source_url": "https://www.albatrossastoria.com/events",
+      "confidence": "medium",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Sun"
       }
     },
     {

@@ -671,6 +671,13 @@
     "name": "Agenda, 28-18 31st St, Astoria, NY 11102, 28-18 31st St, Astoria, NY, 11102, United States",
     "verified": false
   },
+  "Albatross Bar, 36-19 24th Ave, Astoria, NY 11103": {
+    "lat": 40.770192,
+    "lng": -73.91218,
+    "source": "google",
+    "name": "Albatross Bar, 36-19 24th Ave, Astoria, NY 11103",
+    "verified": false
+  },
   "Albatross, Astoria": {
     "lat": 40.770192,
     "lng": -73.91218,
@@ -2824,6 +2831,13 @@
     "lng": -73.918202,
     "source": "google",
     "name": "Heart of Gold, Astoria",
+    "verified": false
+  },
+  "Hei Tiki & Sushi Bar, 34-20 Broadway, Astoria, NY 11106": {
+    "lat": 40.760378,
+    "lng": -73.922435,
+    "source": "google",
+    "name": "Hei Tiki & Sushi Bar, 34-20 Broadway, Astoria, NY 11106",
     "verified": false
   },
   "Home Ec NYC, Astoria": {
@@ -6091,6 +6105,13 @@
     "lng": -73.912238,
     "source": "google",
     "name": "The Irish Whiskey Bar, 22-48 31st Street, Astoria, NY, 11102, United States",
+    "verified": false
+  },
+  "The Last Word, 31-30 Ditmars Blvd, Astoria, NY 11105": {
+    "lat": 40.775369,
+    "lng": -73.909978,
+    "source": "google",
+    "name": "The Last Word, 31-30 Ditmars Blvd, Astoria, NY 11105",
     "verified": false
   },
   "The Last Word, Astoria": {
