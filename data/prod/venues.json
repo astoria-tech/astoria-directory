@@ -3275,7 +3275,7 @@
   },
   "Location is TBD": {
     "lat": null,
-    "tried": "2026-11-25"
+    "tried": "2026-12-09"
   },
   "Lockwood, Astoria": {
     "lat": 40.763271,
@@ -3731,6 +3731,13 @@
     "lng": -73.928602,
     "source": "google",
     "name": "Melrose Ballroom, 36-08 33rd Street, Astoria, NY, 11106, United States",
+    "verified": false
+  },
+  "Melrose Ballroom, 36-08 33rd Street, Queens, NY 11106, Queens": {
+    "lat": 40.755593,
+    "lng": -73.928602,
+    "source": "google",
+    "name": "Melrose Ballroom, 36-08 33rd Street, Queens, NY 11106, Queens",
     "verified": false
   },
   "Mettra (formerly Jacx&Co), Long Island City": {
