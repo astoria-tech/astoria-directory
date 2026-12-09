@@ -1448,6 +1448,13 @@
     "name": "Bonnie, Astoria",
     "verified": false
   },
+  "Boske Astoria, Boske Astoria - 28-43 Steinway St, Queens, NY, 11103": {
+    "lat": 40.764321,
+    "lng": -73.914316,
+    "source": "google",
+    "name": "Boske Astoria, Boske Astoria - 28-43 Steinway St, Queens, NY, 11103",
+    "verified": false
+  },
   "Boske, 28-43 Steinway St, Astoria, NY, 11103, United States": {
     "lat": 40.764321,
     "lng": -73.914316,
@@ -3250,6 +3257,13 @@
     "lng": -73.910241,
     "source": "google",
     "name": "Level Astoria Nightclub, 23-66 Steinway Street, Queens, NY, 11105",
+    "verified": false
+  },
+  "Level Astoria, 23-66 Steinway Street, Queens, NY, 11105": {
+    "lat": 40.769788,
+    "lng": -73.910241,
+    "source": "google",
+    "name": "Level Astoria, 23-66 Steinway Street, Queens, NY, 11105",
     "verified": false
   },
   "Lic Bar, 45-58 Vernon Boulevard Long Island City, NY 11101, Long Island City, 11101": {
@@ -5648,6 +5662,13 @@
     "name": "TIGER J TAEKWONDO, 4-20 49th AVE, Long Island City, NY, 11101",
     "verified": false
   },
+  "The Afterschool Collective, 1145 47th Ave, Long Island City, N, 11101": {
+    "lat": 40.744952,
+    "lng": -73.949128,
+    "source": "google",
+    "name": "The Afterschool Collective, 1145 47th Ave, Long Island City, N, 11101",
+    "verified": false
+  },
   "The Astoria Bookshop, 36-19 30th St, Astoria, NY 11106": {
     "lat": 40.756361,
     "lng": -73.930775,
@@ -6711,6 +6732,13 @@
     "lng": -73.915428,
     "source": "google",
     "name": "Wolfhound, Astoria",
+    "verified": false
+  },
+  "Woodbines LIC, 47-10 Vernon Blvd, Long Island City, 11101": {
+    "lat": 40.745223,
+    "lng": -73.95347,
+    "source": "google",
+    "name": "Woodbines LIC, 47-10 Vernon Blvd, Long Island City, 11101",
     "verified": false
   },
   "Wula Drum": {
