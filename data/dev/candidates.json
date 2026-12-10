@@ -377,5 +377,16 @@
       "AllEvents — Astoria -> media"
     ],
     "skipped": []
+  },
+  {
+    "ran_at": "2026-12-10T01:44:11",
+    "returned": 4,
+    "added": [
+      "Out LIC -> media",
+      "Cucala Salsa Classes — Astoria -> meetups",
+      "Koukla Espresso Bar -> arts",
+      "AllEvents — Astoria (Queens) -> media"
+    ],
+    "skipped": []
   }
 ]

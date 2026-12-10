@@ -1568,6 +1568,35 @@
             "reason": "curate 2026-12-04: verified, flag cleared, nothing to wire — Instagram is the group's only channel. ladiesfirstastoria.com is a PARKED domain ('This Domain Name is for sale or lease'), so don't repoint the url there; lu.ma/ladiesfirstastoria and lu.ma/u/ladiesfirstastoria both 404 (the 'luma calendar' in the discovery note was the unrelated group in the same qns.com article); no website, feed or JSON-LD exists. Its events already arrive via the IG curator source, so this card is a directory entry, not a fetch target. Don't re-probe"
           },
           "members": "~5,900 followers"
+        },
+        {
+          "name": "Cucala Salsa Classes — Astoria",
+          "url": "https://cucaladance.com/salsa-classes-astoria",
+          "platform": "web",
+          "description": "Beginner New York-style salsa (On2) every Saturday afternoon at Cathy's Dance Studio, 33-19 Crescent St, Astoria — a 4 PM shines/footwork class then a 5 PM partnerwork class, no partner needed and a free trial class. The company's own studio and socials are at 47-10 32nd Pl in Long Island City.",
+          "tags": [
+            "dance",
+            "salsa",
+            "weekly",
+            "beginners",
+            "squarespace"
+          ],
+          "venue": "Cathy's Dance Studio, 33-19 Crescent St, Astoria, NY 11106",
+          "discovery": {
+            "found_via": "web search: Astoria Queens dance studio salsa bachata social calendar; SalsaVida lists the next session as Sat Dec 12, 2026; studio phone (347) 389-4277; site is Squarespace with an Events page",
+            "found_on": "2026-12-10"
+          },
+          "last_activity": {
+            "date": "2026-12-19",
+            "summary": "Upcoming: 'Cucala 2026 Winter Ball' — 'Saturday, December 19, 2026', doors 7:30 PM / show 8:00 PM at the LaGuardia Performing Arts Center Little Theater, social after at the studio",
+            "where": "cucaladance.com",
+            "source_url": "https://www.cucaladance.com/events/-cucala-2026-winter-ball",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-10 VERIFIED real, active and in scope, flag cleared, 2 weekly rules + 1 dated one-off curated. Astoria QUEENS, not Oregon: the Astoria class page prints '📍Astoria 3319 Crescent St, Astoria, NY 11106' and 'Cathy's Dance Studio Inc 3319 Crescent St, Astoria, NY 11106' (the homepage writes the same address hyphenated, '33-19 Crescent St'), phone (347) 389-4277; no 97103/503/Clatsop marker anywhere. The company's own studio, 47-10 32nd Pl 2nd Fl, Long Island City, NY 11101, is also in scope; its THIRD location, 97-12 Roosevelt Ave, is Corona 11368 and is OUT of scope, so nothing from there may be curated. Active: 'Copyright ⓒ 2026 Cucala Dance Company LLC', site contentModifiedOn ~2026-12-07, bookings live on PunchPass (app.punchpass.com/org/16201/classes). Stays `manual` and DON'T re-probe the platform: probe_venues reports 'manual / no machine-readable' with squarespace_events upcoming=0, and /events is a Squarespace BLOG collection (blog-masonry, 58 items) whose per-item dates live only in body prose ('📅 Friday, November 13, 2026') — the dates beside the titles in the listing are POST dates, not event dates, so a squarespace/jsonld fetcher would read 0 events or wrong ones. What the site does state cleanly is its weekly grid, so the two Astoria Saturday classes are curated as manual_events ('Every Saturday, 4- 6 PM' on the Astoria page; the homepage grid splits it as '4 PM Beginner Salsa Shines @Astoria' and '5 PM Beginner Salsa Partnerwork @Astoria'). Only the Saturday rows are tagged @Astoria — every other weekday row in that grid is unlabelled or @Cucala/@LICSB, so no weekday rule may be inferred for the other locations. The one upcoming dated event, the 2026-12-19 Winter Ball, is curated as a dated manual_event pinned at LPAC (its page says the showcase is 'at the LaGuardia Performing Arts Center Theater(Little Theater), located directly across the street from the Cucala Dance Studio'; LPAC's street address is not printed on the page, so the location string reuses the one already in the geocode cache). NEXT PASS: the /events blog is the only place one-off balls and socials are announced — re-read it for the next dated item (Summer Ball etc.); the $55/$65 Winter Ball tiers printed on that page are already expired, $75 at the door is the live one"
+          }
         }
       ]
     },
@@ -2163,7 +2192,7 @@
             "date": ".mec-start-date-label",
             "time": ".mec-start-time",
             "link": ".mec-color-hover",
-            "reason": "curate 2026-12-03 (unpinned triage, don't re-investigate): OANA's Modern Events Calendar publishes NO per-event address, so its events fall back to the community name 'Old Astoria Neighborhood Association (OANA)' as their location string, which the geocoder rightly refuses. No community `venue` is possible: OANA is an association, not a room, and it runs its forums at borrowed spaces. Checked tonight's unpinned one specifically — /events/con-ed-winter-community-resource-conference/ (Dec 08 2026, 10:00 am – 12:00 pm) has no 'Location:' or 'Venue:' line at all and the body calls it 'a virtual event', registering through buytickets.at. So that one is GENUINELY locationless, not a capture miss. Revisit only if OANA starts publishing addresses, in which case add a `location` selector rather than a `venue`"
+            "reason": "curate 2026-12-10 (unpinned triage, SETTLED for the second event too — don't re-investigate either): tonight's other unpinned OANA row, /events/small-business-in-nyc-what-the-future-holds/ (Dec 17 2026, 6:30–8:30 pm), is ALSO genuinely locationless by design — fetched it: no Location/Venue field, no address, no map, and the body reads 'Join OANA for a virtual discussion about small businesses in Astoria' with 'Questions to be taken live during the stream', registering through an Eventbrite listing literally titled 'OANA Virtual Meeting'. So both of this source's unpinned events are virtual, not capture misses. Worth knowing for the `location` selector idea below: MEC here is INCONSISTENT rather than always address-free — the Dec 10 Martha Graham row did print 'Noguchi Museum' / '9-01 33rd Rd' in its location field (which is why a `title_contains` location_override exists for it), while the Dec 17 row prints nothing. | curate 2026-12-03: OANA's Modern Events Calendar publishes NO per-event address for its own forums, so its events fall back to the community name 'Old Astoria Neighborhood Association (OANA)' as their location string, which the geocoder rightly refuses. No community `venue` is possible: OANA is an association, not a room, and it runs its forums at borrowed spaces. Checked tonight's unpinned one specifically — /events/con-ed-winter-community-resource-conference/ (Dec 08 2026, 10:00 am – 12:00 pm) has no 'Location:' or 'Venue:' line at all and the body calls it 'a virtual event', registering through buytickets.at. So that one is GENUINELY locationless, not a capture miss. Revisit only if OANA starts publishing addresses, in which case add a `location` selector rather than a `venue`"
           }
         },
         {
@@ -6714,6 +6743,37 @@
             "url": "https://www.eventbrite.com/o/mosaic-of-ideas-121313132908",
             "reason": "curate 2026-12-07: VERIFIED real and in scope, flag cleared, manual -> eventbrite. Its OWN site (mosaicofideas.com, which discovery missed) prints the address twice — '3189 Crescent Street / Astoria, NY 11106 / Corner of Broadway and Crescent' — so `url` was repointed off the Eventbrite organizer page onto the studio's own site, and the ZIP is confirmed 11106, in scope. (Both the site and Eventbrite write the house number unhyphenated as '3189'; the `venue` uses the standard Queens form '31-89' that Eventbrite's own event cards show, which is what the geocoder wants.) The Eventbrite organizer page is the live calendar and carries 8 dated upcoming events — Dec 10 soap making, Dec 11 Paint & Sip: Nature Landscapes, Dec 12 + Dec 19 Weekend Soap Making, Dec 13 Candle Making (marked Cancelled), Dec 17 + Jan 7 Junk Journal with Summer, Dec 20 Candle Making — so it goes `ok` rather than staying manual. Organizer id 121313132908; the slug form of the URL is what resolves (bare /o/<digits> untested). NOTE for a future pass: the studio ALSO sells through Luma (lu.ma/mosaic-of-ideas) and its own /class-tickets page, and some homepage classes link individual Eventbrite event pages; if Eventbrite listings thin out, Luma is the fallback channel. No iCal or RSS anywhere on the site. Hours are 'Weekends: Saturday & Sunday, 1-7 pm; Weekdays: by appointment only', phone (347) 990-0161"
           }
+        },
+        {
+          "name": "Koukla Espresso Bar",
+          "url": "https://www.kouklaespressobar.com/monthly-pop-ups-and-private-events/",
+          "platform": "web",
+          "description": "A Greek-inspired all-day café at 30-09 35th Ave in Astoria that hosts a monthly Mediterranean-inspired pop-up and posts its event news on Instagram (@kouklaespressobar).",
+          "tags": [
+            "cafe",
+            "pop-ups",
+            "dj",
+            "social",
+            "greek",
+            "bentobox"
+          ],
+          "venue": "Koukla Espresso Bar, 30-09 35th Ave, Astoria, NY 11106",
+          "discovery": {
+            "found_via": "web search: Astoria coffee shop events; confirmed via ma.to venue page (11106 address), site phone (718) 440-7448, and Instagram active as of Dec 9, 2026; past Golden Hour events were ticketed on Eventbrite",
+            "found_on": "2026-12-10"
+          },
+          "last_activity": {
+            "date": null,
+            "summary": "Verified open and in scope; monthly pop-ups advertised but never dated on the site",
+            "where": "www.kouklaespressobar.com",
+            "source_url": "https://www.kouklaespressobar.com/monthly-pop-ups-and-private-events/",
+            "confidence": "medium"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-10 VERIFIED real and in scope, flag cleared, and the page shape is SETTLED — nothing to wire and nothing to curate as a rule. Astoria QUEENS, not Oregon: the Hours & Location page prints '30-09 35th Ave, Astoria, NY 11106' and '(718) 440-7448', the homepage says 'located in Astoria, NY' / 'Astoria, Queens'; no 97103/503/Clatsop marker. Open and trading: published hours 'Monday - Friday 7:00am - 7:00pm' and 'Saturday - Sunday 8:00am - 7:00pm', plus 'Happy Hour runs Monday through Friday from 1 to 5 PM'. But the events page carries NO dated event at all — its whole event copy is 'Every month, we bring the community together for exclusive, Mediterranean-inspired pop-ups' followed by a private-hire 'Inquire Now' form, and the homepage hero reads 'One Time Every Month Pop Up Event' whose 'Learn More' is a mailto: to kouklanyc@gmail.com. No weekday, no date, no start time is stated anywhere, so a recurring rule would have to be invented (same call as Icon Astoria). The site is BentoBox with no JSON-LD, no iCal/RSS and no /events or /calendar path, and the discovery note's Eventbrite lead did NOT hold up: there is no Eventbrite, Luma, Resy, Tock or OpenTable link on any page — the only outbound links are Instagram (@kouklaespressobar), the mailto and a TikTok handle. The 'Golden Hour' party name the discovery note mentions appears nowhere on the live site. So its real calendar is login-walled Instagram, which the ig-parser curator source already watches. Re-check only if a dated pop-up list or an Eventbrite organizer ever appears"
+          },
+          "members": "~8,000 Instagram followers"
         }
       ]
     },
@@ -7440,6 +7500,36 @@
           "fetch": {
             "type": "manual",
             "reason": "curate 2026-12-04: verified, flag cleared, left manual ON PURPOSE — this is a CURATOR, not a host. Every listing on /, /more-this-month.html and /guides/* is someone else's event, with the card's 'Event details →' pointing back at the venue's own page (destinationditmars.org, movingimage.org, noguchi.org, homeecnyc.com — all venues we already carry), and the site hosts nothing of its own. It IS scrapable (dated cards with a day/time line, plus per-card Google-Calendar template links carrying date+time+location in the query string; no JSON-LD, no iCal/RSS linked), so wiring a `rendered` fetcher is easy if the maintainer ever wants aggregator coverage — but it would re-list events we already have from the primary source, which is the exact shape this calendar's dupe rules exist to undo (and the house rule prefers the venue's own page over an aggregator or curator). Kept as a directory card instead. Useful as a CROSS-CHECK for curate passes: tonight it confirmed Sac's Place has nothing booked and that neither the Dec 14 IG book club nor the @fitfamilianyc Zumba class appears anywhere outside Instagram. Note its scope is a little wider than ours (it lists LIC addresses too), so any future fetcher needs the usual zip scope gate"
+          }
+        },
+        {
+          "name": "Out LIC",
+          "url": "https://outlic.org/",
+          "platform": "web",
+          "description": "A community-run LGBTQIA+ event board for western Queens that lists events at the Queens LGBT Center in Astoria, Bohemian Hall and nearby LIC spots, and anyone can submit an event to it for free.",
+          "tags": [
+            "lgbtq",
+            "events",
+            "aggregator",
+            "astoria",
+            "lic",
+            "wordpress",
+            "newsletter"
+          ],
+          "discovery": {
+            "found_via": "web search: Astoria Queens queer social events group; page verified Dec 2026 with 12 listings dated Dec 10–21, 2026 (WordPress site with event pages under /event/; the Tribe REST endpoint returned 404, so there's no confirmed iCal/JSON feed)",
+            "found_on": "2026-12-10"
+          },
+          "last_activity": {
+            "date": "2026-12-21",
+            "summary": "Live board, 12 listings dated Dec 10–21 2026 (newest: 'LGBT Network – Drawing Is A Drag (21+): Hannukah edition with Alvah Klempt', Dec 21)",
+            "where": "outlic.org",
+            "source_url": "https://outlic.org/",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-10 VERIFIED real, active and in scope, flag cleared — but left `manual` ON PURPOSE: this is a CURATOR, not a host, and wiring it would re-list a source we already carry. Astoria QUEENS, not Oregon: every address on the board is New York ('35-11 35th Ave, Astoria, NY 11106', '29-19 24th Ave, Astoria, NY 11105', '27-35 Jackson Ave, Long Island City, NY'); no 97103/503/Clatsop marker. Active: 12 listings dated Dec 10–21 2026, a 'Load more events' control and an open submission form at /event-details-form/ ('Want to promote your LGBTQIA+ event? Complete the Event Details Form to post it on our site'); it describes itself as 'The go-to slay-all-day source for LGBTQIA+ community events and networking opportunities' and hosts nothing of its own. DECISIVE against wiring: 9 of the 12 listings are LGBT Network events at the Queens LGBT Center, 35-11 35th Ave — which we already publish from the Network's OWN calendar (the 'Queens LGBT Center (Q-Center)' source, lgbtnetwork.org/calendar/, ~19 events). Those copies would NOT fold automatically, because the two sets would sit under DIFFERENT communities (curator vs. venue), outside the venue-scoped dedupe — the same shape as the 2026-12-08 menorah dupe, nine times over. The house rule prefers the venue's own page over an aggregator or curator, so this stays a directory card. Of the 3 non-Network listings, one is out of scope (Mr. Nancy's 'Dykemas', 7-02 Seneca Ave, Ridgewood 11385) and two are in scope and NOT currently in our calendar — 'Astoria Trans Collective presents the 2026 Queer Holiday Market' at Bohemian Hall & Beer Garden, 29-19 24th Ave (Dec 12, 12–7 PM) and 'Breaking Bread: LIC LGBTQIA+ and Ally Dinners @ Jing Li', 27-35 Jackson Ave LIC (Dec 17, 6:30–8 PM). Astoria Trans Collective is the better target: it is an ORGANIZER we don't carry, so see NOTES/discovery rather than scraping this board. Feeds, settled so nobody re-probes: /events/?ical=1 returns HTTP 200 of normal HTML (no VCALENDAR/VEVENT), /feed/ is a valid WordPress 7.2 RSS channel with ZERO items, and /wp-json/tribe/events/v1/events is HTTP 404 — so despite Tribe-ish markup ('Find Events', 'Load more events', /event/<slug> detail URLs) there is no machine-readable export. It IS scrapable as `rendered` if the maintainer ever wants queer-events coverage from one place — each card carries a day/month block, an h3 title linking /event/<slug>/, a 'Dec 10, 2026 @ 05:30 PM – …' line and a venue line with a full street address — but that is a deliberate maintainer call about dupes, not a fix"
           }
         }
       ]
@@ -8629,6 +8719,19 @@
         "title_contains": "Menorah Lighting"
       },
       "reason": "one-off (curate 2026-12-08, found via check-dupes): ONE happening, listed twice. Astoria Center of Israel's own Hanukkah schedule page (astoriacenter.org/news/2026/celebrate-hanukkah-...) carries 'Community Menorah Lighting, Hot Cocoa & Doughnuts — Tuesday, December 8, 2026 · 5:30 PM – 7:00 PM ET — Athens Square Park, Astoria, NY' ('join ACI for an outdoor Hanukkah celebration at Athens Square Park', with Hazzan Adam Feder from ShulBand). The second row, 'ACI Community Menorah Lighting' @17:30 filed under Athens Square Park, is the ig-parser's copy of @astorialive's weekly roundup — same date, same 17:30, same venue, and the title still says 'ACI'. The deterministic passes can't fold it because the two copies sit under DIFFERENT communities (organizer vs. venue), which puts it outside the venue-scoped dedupe. Keep the organizer's own dated page per the house rule (ACI hosts it; @astorialive is a local news account re-listing it). Worth knowing for future passes: that Instagram permalink's CAPTION contains no Hanukkah text at all — it is a holiday-markets roundup — because the events come from the post's VIDEO (alt text: 'Video by Astoria Live: Events in Queens on December 07, 2026 … image of christmas tree, tinsel and text'), i.e. an on-screen events graphic. So don't read a mismatched caption as a mis-parse; the extracted date/time/venue check out against ACI's own page. Date-paired, so a future year's lighting is unaffected."
+    },
+    {
+      "keep": {
+        "date": "2026-12-10",
+        "community": "The Noguchi Museum",
+        "title_contains": "Martha Graham"
+      },
+      "defer": {
+        "date": "2026-12-10",
+        "community": "Old Astoria Neighborhood Association (OANA)",
+        "title_contains": "Martha Graham"
+      },
+      "reason": "one-off (curate 2026-12-10, found via check-dupes): ONE happening, listed twice under different communities. The museum's own calendar publishes 'Artists at Noguchi: Martha Graham Dance Company' at 18:00 on THREE consecutive nights — 2026-12-10, 12-11 and 12-12, each with its own /museum/calendar/event/<date>-1800-... page — and OANA, a neighborhood association that re-lists other orgs' events, carries a single announcement row, 'Martha Graham Dance Company to Perform at the Noguchi' @18:30, for the Dec 10 night only. Fetched OANA's side directly: its page prints 'Dec 10 2026', '6:30 pm - 7:00 pm', location 'Noguchi Museum' / '9-01 33rd Rd', no presenter line, no price, and NO link to noguchi.org — i.e. a third-party listing of the museum's program, not a separate event (OANA's /events/ list shows only two upcoming items, this and its own Dec 17 virtual meeting). The Noguchi side could NOT be fetched for comparison: www.noguchi.org answers HTTP 402 Payment Required to automated requests, which was left alone rather than worked around — so the keeper is corroborated from our own scrape of the museum's calendar instead, where the title, date and venue all match and only one Martha Graham entry exists that evening. The 30-minute time gap is OANA's own transcription (it also trims the end time to 7:00 pm), and because the two copies sit under DIFFERENT communities the venue-scoped dedupe can't fold them. Keep the venue's own dated page per the house rule. Date-paired, so the 12-11 and 12-12 nights and any future run are unaffected"
     },
     {
       "keep": {
@@ -11056,6 +11159,45 @@
         "freq": "weekly",
         "byday": "Sun"
       }
+    },
+    {
+      "title": "Beginner Salsa Shines at Cathy's Dance Studio (Cucala)",
+      "time": "16:00",
+      "community": "Cucala Salsa Classes — Astoria",
+      "category": "meetups",
+      "url": "https://cucaladance.com/salsa-classes-astoria",
+      "location": "Cathy's Dance Studio, 33-19 Crescent St, Astoria, NY 11106",
+      "source_url": "https://cucaladance.com/salsa-classes-astoria",
+      "confidence": "high",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Sat"
+      }
+    },
+    {
+      "title": "Beginner Salsa Partnerwork at Cathy's Dance Studio (Cucala)",
+      "time": "17:00",
+      "community": "Cucala Salsa Classes — Astoria",
+      "category": "meetups",
+      "url": "https://cucaladance.com/salsa-classes-astoria",
+      "location": "Cathy's Dance Studio, 33-19 Crescent St, Astoria, NY 11106",
+      "source_url": "https://cucaladance.com/salsa-classes-astoria",
+      "confidence": "high",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Sat"
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "time": "19:30",
+      "title": "Cucala 2026 Winter Ball",
+      "community": "Cucala Salsa Classes — Astoria",
+      "category": "meetups",
+      "url": "https://www.cucaladance.com/events/-cucala-2026-winter-ball",
+      "location": "LaGuardia Performing Arts Center, 31-10 Thomson Ave, Long Island City, NY, 11101",
+      "source_url": "https://www.cucaladance.com/events/-cucala-2026-winter-ball",
+      "confidence": "high"
     },
     {
       "date": "2026-08-23",

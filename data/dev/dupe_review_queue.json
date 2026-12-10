@@ -1293,5 +1293,28 @@
     "reason": "dupe-scan (LLM) flagged identical title + venue + 22:00 start + generic IG-location url/source_url on two adjacent dates (Tue 12/8, Wed 12/9) as the same listing duplicated across two guessed dates; marked generalizable.",
     "why_deferred": "NOT a duplicate — DO NOT merge or supersede. Same 'different dates' class as the many QED open-mic / Culture Lab / 3AM Theatre / Turning Leaves entries above: identical title+venue+time on DIFFERENT DATES off a non-permalink source url is not evidence of a dup, and dropping either would risk deleting a real night. Here there is direct corroboration it's a genuine two-night pattern, not a scraper artifact: Grove34's OWN Instagram post (instagram.com/p/DgX73comNr-/, community 'Grove34', no space) already lists 'Open Mics' on BOTH 2026-12-01 (Tue) and 2026-12-02 (Wed), same 22:00 start, one week earlier — confirming the venue runs open mic on consecutive Tue+Wed nights, not once. Grove34's own site/events collection (grove34.com) has nothing listed for the 12/8-12/9 week specifically (its posted shows jump from 12/7 to 12/11), so there is no official keeper to supersede onto for this particular week either. Not generalizable into a normalize.py rule: a keying change that folds adjacent-date+identical-title+identical-venue+identical-time events would delete this exact kind of legitimate two-night-a-week programming. Found via dupe-scan (LLM) 2026-12-07.",
     "deferred_on": "2026-12-07"
+  },
+  {
+    "date": "2026-12-10",
+    "members": [
+      {
+        "title": "Artists at Noguchi: Martha Graham Dance Company",
+        "community": "The Noguchi Museum",
+        "time": "18:00",
+        "url": "https://www.noguchi.org/museum/calendar/event/2026-12-10-1800-artists-at-noguchi-martha-graham-dance-company/",
+        "source_url": "https://www.noguchi.org/museum/calendar/event/2026-12-10-1800-artists-at-noguchi-martha-graham-dance-company/"
+      },
+      {
+        "title": "Martha Graham Dance Company to Perform at the Noguchi",
+        "community": "Old Astoria Neighborhood Association (OANA)",
+        "time": "18:30",
+        "url": "https://oana-ny.org/events/martha-graham-dance-company-to-perform-at-the-noguchi/",
+        "source_url": "https://oana-ny.org/events/martha-graham-dance-company-to-perform-at-the-noguchi/"
+      }
+    ],
+    "reason": "check-dupes (deterministic) flagged these as '66% title overlap (dance, graham, martha, noguchi), different venue' on 2026-12-10 — the museum's own listing at 18:00 against OANA's announcement row at 18:30.",
+    "deferred_on": "2026-12-10",
+    "ruled_on": "2026-12-10",
+    "ruling": "SAME happening — dupe_supersedes added keeping The Noguchi Museum's own dated listing over OANA's announcement (see the rule's reason in sources.json). OANA's page was fetched and carries no presenter line, no price and no link to noguchi.org, i.e. a neighborhood association re-listing the museum's program; the museum runs the same 18:00 program on 12-10, 12-11 and 12-12, and OANA copies only the first night at a transcribed 18:30. www.noguchi.org answers HTTP 402 to automated fetches and was left alone, so the keeper side was corroborated from our own scrape of the museum's calendar rather than its page. Date-paired so the other two nights are untouched."
   }
 ]
