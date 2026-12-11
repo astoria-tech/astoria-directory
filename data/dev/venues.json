@@ -1897,6 +1897,13 @@
     "name": "Court Square Theater, NY Deaf Theatre, 44-02 23rd St, Queens",
     "verified": false
   },
+  "Cozy Art Land, 10-40 45th Avenue #3F, Long Island City, NY, 11101": {
+    "lat": 40.7479,
+    "lng": -73.950832,
+    "source": "google",
+    "name": "Cozy Art Land, 10-40 45th Avenue #3F, Long Island City, NY, 11101",
+    "verified": false
+  },
   "Cucala Dance Company, 47-10 32nd Place, 2nd Floor, Long Island City, NY, 11101": {
     "lat": 40.742597,
     "lng": -73.933287,
@@ -2536,6 +2543,13 @@
     "lng": -73.952065,
     "source": "google",
     "name": "Gantry Kids & Teens, 10-19 46th Rd, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "Gantry Kids & Teens, 10-19 46th Rd, Long Island City, New York, 11101": {
+    "lat": 40.746122,
+    "lng": -73.952095,
+    "source": "google",
+    "name": "Gantry Kids & Teens, 10-19 46th Rd, Long Island City, New York, 11101",
     "verified": false
   },
   "Gantry Kids & Teens, 10-19 47th Road, Long Island City, NY, 11101": {
@@ -5484,6 +5498,13 @@
     "lng": -73.925419,
     "source": "google",
     "name": "Stuart Cinema, Long Island City",
+    "verified": false
+  },
+  "Studio 41, 27-15 41st Avenue, Long Island City, NY, 11101": {
+    "lat": 40.751676,
+    "lng": -73.937722,
+    "source": "google",
+    "name": "Studio 41, 27-15 41st Avenue, Long Island City, NY, 11101",
     "verified": false
   },
   "Sunnyside Arch, Sunnyside": {
