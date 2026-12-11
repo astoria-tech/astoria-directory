@@ -1316,5 +1316,51 @@
     "deferred_on": "2026-12-10",
     "ruled_on": "2026-12-10",
     "ruling": "SAME happening — dupe_supersedes added keeping The Noguchi Museum's own dated listing over OANA's announcement (see the rule's reason in sources.json). OANA's page was fetched and carries no presenter line, no price and no link to noguchi.org, i.e. a neighborhood association re-listing the museum's program; the museum runs the same 18:00 program on 12-10, 12-11 and 12-12, and OANA copies only the first night at a transcribed 18:30. www.noguchi.org answers HTTP 402 to automated fetches and was left alone, so the keeper side was corroborated from our own scrape of the museum's calendar rather than its page. Date-paired so the other two nights are untouched."
+  },
+  {
+    "date": "2026-12-12",
+    "members": [
+      {
+        "title": "Ah-Molla Dance Collective Showcase",
+        "community": "3AM Theatre",
+        "time": "14:00",
+        "url": "https://www.eventbrite.com/e/ah-molla-dance-collective-showcase-tickets-2001004626704",
+        "source_url": "https://www.3amtheatre.com/whats-on"
+      },
+      {
+        "title": "Ah-Molla Dance Collective Showcase",
+        "community": "3AM Theatre",
+        "time": "19:00",
+        "url": "https://www.eventbrite.com/e/ah-molla-dance-collective-showcase-tickets-2001004626704",
+        "source_url": "https://www.3amtheatre.com/whats-on"
+      }
+    ],
+    "reason": "dupe-scan (LLM) flagged these as a duplicate: identical title/venue/date, same Eventbrite url and 3amtheatre.com source_url, only the time differs (14:00 vs 19:00) — its 'reason' field read this as one listing duplicated into two calendar rows.",
+    "why_deferred": "Uncertain, not auto-fixed: this pair's exact shape (same title+venue+date+source page, two distinct known times) is what normalize.py's is_second_showing()/split_second_showings() was built to PROTECT as a legitimate matinee+evening double-showing (see its docstring and the QED open-mic case), so collapsing it risks silently dropping a real second performance for a one-off dance showcase — a plausible schedule (2 PM + 7 PM) I could not independently confirm (WebFetch to eventbrite.com/3amtheatre.com was unavailable in this run). Needs a human (or a run with fetch access) to check whether the Eventbrite listing actually offers two session times before ruling.",
+    "deferred_on": "2026-12-11"
+  },
+  {
+    "date": "2026-12-09",
+    "members": [
+      {
+        "title": "Trivia night at Heart of Gold",
+        "community": "Troublesome Trivia (Astoria)",
+        "time": "20:00",
+        "url": "https://troublesometrivia.com/locations/heart-of-gold",
+        "source_url": "https://troublesometrivia.com/events"
+      },
+      {
+        "title": "Trivia night at Madam Marie’s",
+        "community": "Troublesome Trivia (Astoria)",
+        "time": "20:00",
+        "url": "https://troublesometrivia.com/locations/madam-marie-s",
+        "source_url": "https://troublesometrivia.com/events"
+      }
+    ],
+    "reason": "check-dupes (deterministic) flags this pair every week it runs (2026-12-09, 12-16, 12-23, 12-30, 2027-01-06/13/20/27): same community label 'Troublesome Trivia (Astoria)' + exact same 20:00 start, run-together name match, below the auto-merge floor.",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. 'Troublesome Trivia (Astoria)' is one feed-level community label for a trivia company that runs DIFFERENT weekly games at several distinct Astoria bars (Judy & Punch Tue 8pm, Heart of Gold AND Madam Marie's both Wed 8pm, Fifth Hammer in LIC Tue 7pm — see the source's own description in sources.json). Heart of Gold (37-14 31st Ave) and Madam Marie's (35-15 Broadway) are two physically separate venues ~0.3mi apart (confirmed via data/dev/venues.json geocodes: 40.761614/-73.918324 vs 40.760417/-73.921501), each with its own troublesometrivia.com/locations page — two genuinely distinct trivia nights that happen to share a company name and start time. Logged so a later unattended pass doesn't re-litigate this every week; check_dupes's MIN_SHARED floor is intentionally not being raised to silence it (per the skill's own instructions, those thresholds aren't a curator's to change).",
+    "deferred_on": "2026-12-11",
+    "ruled_on": "2026-12-11",
+    "ruling": "NOT a duplicate — two distinct venues under one trivia-company community label. No fix applied."
   }
 ]
