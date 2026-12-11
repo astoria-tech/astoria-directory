@@ -388,5 +388,15 @@
       "AllEvents — Astoria (Queens) -> media"
     ],
     "skipped": []
+  },
+  {
+    "ran_at": "2026-12-11T01:44:22",
+    "returned": 3,
+    "added": [
+      "AllEvents — Astoria -> media",
+      "Queensboro Dance Festival -> arts",
+      "Transportation Alternatives — Queens Activist Committee -> neighborhood"
+    ],
+    "skipped": []
   }
 ]

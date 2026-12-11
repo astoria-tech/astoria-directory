@@ -2301,7 +2301,7 @@
           "fetch": {
             "type": "squarespace",
             "url": "https://www.centralastoria.org/events-directory",
-            "reason": "curate 2026-12-09: this source has shown as `empty` on every recent pass with no triage note, so here is one. The empty is GENUINE and the fetcher is fine — the Squarespace events collection answers with upcoming=0 against past=30, and that count comes from the collection JSON itself, which is authoritative about what the org has posted rather than a selector guess. The pattern fits the org: Central Astoria LDC is a seasonal programmer (summer concerts, movies and festivals in Astoria Park, plus the December tree lighting), so its directory legitimately empties out between seasons. Its most recent in-scope event, the 2026-12-06 Astoria Park Holiday Festival and Tree Lighting, is now PAST — corroborated inside this repo by the Raising Astoria card, whose note records that group re-listing the CALDC tree lighting as its own meetup on that date. Expect `empty` until the next season posts; it will go `ok` on its own. Don't re-probe or change the fetcher"
+            "reason": "curate 2026-12-09: this source has shown as `empty` on every recent pass with no triage note, so here is one. The empty is GENUINE and the fetcher is fine — the Squarespace events collection answers with upcoming=0 against past=30, and that count comes from the collection JSON itself, which is authoritative about what the org has posted rather than a selector guess. The pattern fits the org: Central Astoria LDC is a seasonal programmer (summer concerts, movies and festivals in Astoria Park, plus the December tree lighting), so its directory legitimately empties out between seasons. Its most recent in-scope event, the 2026-12-06 Astoria Park Holiday Festival and Tree Lighting, is now PAST — corroborated inside this repo by the Raising Astoria card, whose note records that group re-listing the CALDC tree lighting as its own meetup on that date. Expect `empty` until the next season posts; it will go `ok` on its own. Don't re-probe or change the fetcher. UPDATE curate 2026-12-11: it did exactly that — the source is `ok` again with 1 event, 'Strolling Mariachi Band on 36th Avenue', Saturday December 19 2026, 12:00–4:00 PM (the Google-Calendar export on the page encodes 20261219T170000Z/20261219T210000Z). No fetcher change was needed; the prediction above held. That row is UNPINNED and stays unpinned ON PURPOSE — don't re-investigate it: the event page prints a title, a date, a time and the two calendar-export links and NOTHING else. There is no Location/venue field, no address, no cross street, no block range and no description text at all; I rendered the page and its only image is the site wordmark (CentralAstoria_Wordmark_White.png), so there is no flyer to read a route off. The site footer's '25-69 38th Street Astoria, NY 11103' is the org's office, printed on every page, not where a strolling band plays. The title's 'on 36th Avenue' is a merchant CORRIDOR, not a point — and the org's own 2025 analogue ('Strolling performance by Academia De Mariachi Nuevo Amanecer', 2025-12-20) also published no location, so this is how it posts strolling events, not a capture miss. A corridor centroid is exactly the fallback the geocoder rejects, so inventing '36th Avenue, Astoria' would be a guess. Note for a future pass: this calendar DOES print real locations when there is a fixed venue ('30-31 Steinway Street Queens, NY, 11103' for the Cultural Fest, '32nd Street between Newtown Avenue & 30th Avenue' for Spring Fling, 'Astoria Park Great lawn' for the tree lighting), so a `location_override` per event is the right tool for those, and the squarespace fetcher already carries them through"
           }
         },
         {
@@ -3766,7 +3766,7 @@
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-06-27; unverified"
+            "reason": "curate 2026-12-11: STILL `unverified`, and now with a hard warning attached — DO NOT point this card at apacny.org. That domain (APAC's historic address) has been taken over and now serves an unrelated gambling-affiliate site: /, /events/, /season/, /shows/ and /tickets/ all return HTTP 200 of the same sportsbook-review page, footed '© 2026 New York Sports Betting. All rights reserved.' with a 'UPDATED: 8TH OF DECEMBER 2026' banner, 1-800-GAMBLER / 1-877-8-HOPENY helplines and affiliate links out to sportsbooks. No theater content, no address, no Event JSON-LD, no feed. Other candidate domains are dead or parked: astoriaperformingartscenter.org, apac-ny.org and astoriaperformingarts.org all fail DNS (getaddrinfo ENOTFOUND), and apacny.com 302s to a hugedomains.com for-sale profile. So the card's only surviving channel is the login-walled facebook.com/APACNY/ page, which was NOT opened or worked around. That leaves the verify/close call unmakeable from here — it needs either Facebook or a web search, and WebSearch has been denied to this runner three nights running. See NEEDS A HUMAN 2026-12-11: either confirm APAC's current home from the Facebook page's own website field, or close the card with closed_on. Don't burn another pass re-probing the domains above"
           }
         },
         {
@@ -5084,7 +5084,7 @@
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-08-23; unverified"
+            "reason": "curate 2026-12-11: STILL `unverified`, with a hard warning attached — DO NOT point this card at kaufmanartsdistrict.org. Both kaufmanartsdistrict.org and www.kaufmanartsdistrict.org return HTTP 200 of an Indonesian online-gambling spam page titled 'Bakso108 Situs Game Online: Komunitas, Pengalaman, dan Hiburan Digital Masa Kini', pitching 'Slot Online, Tembak Ikan, Live Casino, Sportsbook, hingga Togel' with a 'DAFTAR BAKSO108 SEKARANG!' call to action and a 'Copyright 2026 BAKSO108' line, on a reused news template; it even claims its own domain is 'baru didaftarkan (domain age 2 minggu)'. Not parked, not for sale — hijacked/re-registered. Nothing on it mentions the district, Kaufman Astoria Studios or the Backlot Festival, and it has no address, no events and no feed. kaufmanartsdistrict.com and www.kaufmanartsdistrict.nyc both fail DNS (getaddrinfo ENOTFOUND). kaufmanastoria.com is live but is the STUDIO, a different entity — 'A World-Class Destination for Film & TV Production in New York', footer 'KAUFMAN ASTORIA STUDIOS | 34-12 36th STREET | 718-392-5600', nav of Stages & Offices / At Kaufman / Our Legacy / News / About Us, no dated events and no arts-district or Backlot section in that nav. So the district's only surviving channel is the login-walled facebook.com/KaufmanArtsDistrict/ page, which was NOT opened or worked around, and the verify/close call cannot be made from here (WebSearch denied to this runner three nights running). See NEEDS A HUMAN 2026-12-11. Don't re-probe the domains above"
           }
         },
         {
@@ -6774,6 +6774,37 @@
             "reason": "curate 2026-12-10 VERIFIED real and in scope, flag cleared, and the page shape is SETTLED — nothing to wire and nothing to curate as a rule. Astoria QUEENS, not Oregon: the Hours & Location page prints '30-09 35th Ave, Astoria, NY 11106' and '(718) 440-7448', the homepage says 'located in Astoria, NY' / 'Astoria, Queens'; no 97103/503/Clatsop marker. Open and trading: published hours 'Monday - Friday 7:00am - 7:00pm' and 'Saturday - Sunday 8:00am - 7:00pm', plus 'Happy Hour runs Monday through Friday from 1 to 5 PM'. But the events page carries NO dated event at all — its whole event copy is 'Every month, we bring the community together for exclusive, Mediterranean-inspired pop-ups' followed by a private-hire 'Inquire Now' form, and the homepage hero reads 'One Time Every Month Pop Up Event' whose 'Learn More' is a mailto: to kouklanyc@gmail.com. No weekday, no date, no start time is stated anywhere, so a recurring rule would have to be invented (same call as Icon Astoria). The site is BentoBox with no JSON-LD, no iCal/RSS and no /events or /calendar path, and the discovery note's Eventbrite lead did NOT hold up: there is no Eventbrite, Luma, Resy, Tock or OpenTable link on any page — the only outbound links are Instagram (@kouklaespressobar), the mailto and a TikTok handle. The 'Golden Hour' party name the discovery note mentions appears nowhere on the live site. So its real calendar is login-walled Instagram, which the ig-parser curator source already watches. Re-check only if a dated pop-up list or an Eventbrite organizer ever appears"
           },
           "members": "~8,000 Instagram followers"
+        },
+        {
+          "name": "Queensboro Dance Festival",
+          "url": "https://queensborodancefestival.org/calendar/",
+          "platform": "web",
+          "description": "A Queens dance festival, running since 2014, that tours free performances and classes around the borough each summer and fall — its 2026 season included a Sunset Silent Disco at Hunter's Point South Park and a Kamayan dinner-performance at Culture Lab LIC. Nothing is scheduled between seasons; ticketed shows go up on its Eventbrite organizer page.",
+          "tags": [
+            "dance",
+            "free performances",
+            "outdoor",
+            "Culture Lab LIC",
+            "Hunters Point South Park",
+            "seasonal"
+          ],
+          "cadence": "Summer/fall season",
+          "discovery": {
+            "found_via": "web search: Queensboro Dance Festival Astoria; site fetched (2026 season active, calendar page at /calendar/; individual events also ticketed via Eventbrite organizer 14315618742)",
+            "found_on": "2026-12-11"
+          },
+          "last_activity": {
+            "date": "2026-10-03",
+            "summary": "2026 summer tour wrapped (30+ free performances and classes across 15 Queens neighborhoods); last dated event on the site is the Oct 3 Kamayan at Culture Lab LIC",
+            "where": "queensborodancefestival.org",
+            "source_url": "https://queensborodancefestival.org/",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "eventbrite",
+            "url": "https://www.eventbrite.com/o/queensboro-dance-festival-14315618742",
+            "reason": "curate 2026-12-11 VERIFIED real, active and in scope; flag cleared and wired to the ONE machine-readable handle it has. Queens NEW YORK, not Astoria Oregon: the site reads 'strengthen the dance community in Queens', the calendar page is headed 'Free Dance Events in Queens' and a quoted Times Ledger line spans 'Briarwood to Long Island City, Floral Park to Howard Beach'; no 97103/503/Clatsop marker anywhere, and contact is email-only (hello@queensborodancefestival.org) with no street address or phone. Active: 'Our 2026 Summer Tour is wrapped, and we're gearing up for fall!', 'We hosted over 30 free performances and classes across 15 Queens neighborhoods', a '2026 Season Sizzle Reel' and 'Copyright © 2026 Queensboro Dance Festival Inc.'; launched 2014. IN SCOPE on its own evidence, which is why it is kept despite being a borough-wide tour: two of its 2026 shows are named with 11101 venues — 'Sunset Silent Disco at the Waterfront', Friday September 25, 6-9pm, Hunter's Point South Park, Long Island City, and 'Kamayan at Culture Lab LIC', Saturday October 3, doors 6pm (Culture Lab is a venue we already carry). Both are PAST as of tonight, so this source legitimately publishes 0 right now and will show as `empty` with 'upcomingEventsTotal=0' until the next season books — same genuine pattern as the other 5 Eventbrite organizers in that bucket. The eventbrite fetcher is the right type precisely BECAUSE the tour is borough-wide: it drops out-of-area rows itself (see Brolly Dating's note), so only Astoria/LIC/Sunnyside dates can ever publish, with no hand-filtering. DEAD END, settled so nobody re-probes the website: /calendar/ renders NOTHING of its own — it is a Timely embed, three iframes pointing at https://events.timely.fun/ox01h7lf/ (calendar id 54734316, 'QDF Events Calendar', product 'Starter Event Calendar', meta description still '2025 QDF Events Calendar'). Rendering that iframe URL directly with ?range=upcoming yields a single <timely-calendar> custom element whose rows live in shadow DOM, so BeautifulSoup sees zero cards, zero <a href*='/event/'>, zero headings — a `rendered` fetch block cannot be written against it at all. probe_venues on the site returns 'wordpress / rss (freshness only)' with tribe_rest=HTTPError and tribe_ical=not-ical; the theme is Divi, there is no JSON-LD, no Tribe/MEC/EventON markup and no /events path. Ticketing is split (the silent disco sold on Eventbrite, the Kamayan on events.humanitix.com/kamayan), so Eventbrite coverage is partial but it is the only feed we can read — Humanitix is the same host that leaves 'Redeemer Concert Series' empty under linkedjsonld, so it is not worth a second source. Re-check the Timely embed only if the maintainer ever wants full free-show coverage; that needs a shadow-DOM-piercing render, i.e. code"
+          }
         }
       ]
     },
@@ -6951,21 +6982,20 @@
             "mutual aid",
             "clothing swap"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "Queens CB1 community-based organizations list, plus web search: Astoria Trans Collective",
             "found_on": "2026-09-23"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
-            "where": "www.instagram.com",
-            "source_url": "https://www.instagram.com/astoriatranscollective/",
-            "confidence": "unknown"
+            "date": "2026-12-12",
+            "summary": "'Astoria Trans Collective presents the 2026 Queer Holiday Market' — Sat Dec 12 2026, 12–7 PM at Bohemian Hall & Beer Garden, 29-19 24th Ave; '150+ makers!', live music, $10, a fundraiser for Miss Major Middle",
+            "where": "outlic.org",
+            "source_url": "https://outlic.org/event/astoria-trans-collective-2026-queer-holiday-market/",
+            "confidence": "high"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-09-23; unverified"
+            "reason": "curate 2026-12-11 VERIFIED real, active and IN SCOPE — flag cleared after 2.5 months, WITHOUT touching Instagram (login-walled; not worked around). The corroboration is third-party but first-hand: outlic.org, the queer-events board we already carry as a card, publishes a detail page at /event/astoria-trans-collective-2026-queer-holiday-market/ reading 'Astoria Trans Collective presents the 2026 Queer Holiday Market', 'Date & Time: Sat, Dec 12th | 12–7 PM' ('Dec 12, 2026 @ 12:00 PM to Dec 12, 2026 @ 07:00 PM'), 'Location: Bohemian Hall & Beer Garden, 29-19 24th Ave, Astoria, NY 11105', '150+ makers!', 'Live music!', tickets '$10', 'Fundraiser for Miss Major Middle!' — a dated, addressed, in-scope happening 11105, so Astoria QUEENS, no Oregon ambiguity. That market is now carried as a dated `manual_events` one-off under this community (it was in NO source before tonight — the only two hits for 'Astoria Trans' in the built communities.json were this card itself). STAYS `manual`, and this is a settled dead end, not a to-do: the collective has NO site of its own (astoriatranscollective.org and .com both fail DNS, getaddrinfo ENOTFOUND), no Linktree and no Eventbrite/Luma organizer; the Out LIC listing's own outbound links are a per-event Givebutter page (givebutter.com/2026-queer-holiday-market-595k8w), a single Instagram POST (not an account) and the beneficiary's handle, so there is nothing calendar-shaped to point a fetcher at. Its only standing channels are the login-walled Instagram account and a Discord. Scraping Out LIC instead is ruled out for the same reason recorded on that card: 9 of its 12 listings duplicate the Queens LGBT Center calendar we already publish, under a different community, outside the venue-scoped dedupe. So the pattern for this org is a hand-curated one-off per announced event; the next pass should re-read outlic.org/events/ rather than re-probe dead domains"
           }
         },
         {
@@ -11197,6 +11227,17 @@
       "url": "https://www.cucaladance.com/events/-cucala-2026-winter-ball",
       "location": "LaGuardia Performing Arts Center, 31-10 Thomson Ave, Long Island City, NY, 11101",
       "source_url": "https://www.cucaladance.com/events/-cucala-2026-winter-ball",
+      "confidence": "high"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "12:00",
+      "title": "2026 Queer Holiday Market (Astoria Trans Collective)",
+      "community": "Astoria Trans Collective",
+      "category": "mutualaid",
+      "url": "https://outlic.org/event/astoria-trans-collective-2026-queer-holiday-market/",
+      "location": "Bohemian Hall & Beer Garden, 29-19 24th Ave, Astoria, NY 11105",
+      "source_url": "https://outlic.org/event/astoria-trans-collective-2026-queer-holiday-market/",
       "confidence": "high"
     },
     {
