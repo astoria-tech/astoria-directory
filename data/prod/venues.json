@@ -3365,6 +3365,13 @@
     "name": "Lowery Plaza, 40th St, Sunnyside",
     "verified": false
   },
+  "METTRA Food Hall, 28-17 Jackson Ave, Long Island City, NY, 11101": {
+    "lat": 40.748959,
+    "lng": -73.938738,
+    "source": "google",
+    "name": "METTRA Food Hall, 28-17 Jackson Ave, Long Island City, NY, 11101",
+    "verified": false
+  },
   "MTS Productions, Skyport Marina NYC 2430 FDR Drive, New York, NY, 10010": {
     "lat": 40.753013,
     "lng": -73.932925,
