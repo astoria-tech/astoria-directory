@@ -1606,6 +1606,13 @@
     "lat": null,
     "tried": "2026-12-06"
   },
+  "Cannavita Dispensary, 30-30 Steinway St, Astoria": {
+    "lat": 40.763241,
+    "lng": -73.915895,
+    "source": "google",
+    "name": "Cannavita Dispensary, 30-30 Steinway St, Astoria",
+    "verified": false
+  },
   "Cannavita Dispensary, 30-30 Steinway St, Queens, NY, 11103, United States": {
     "lat": 40.763241,
     "lng": -73.915895,
@@ -3948,6 +3955,13 @@
     "name": "Mom's Astoria, Astoria",
     "verified": false
   },
+  "Mom's Kitchen & Bar, 33-01 31st Ave, Astoria, NY 11106": {
+    "lat": 40.763654,
+    "lng": -73.921565,
+    "source": "google",
+    "name": "Mom's Kitchen & Bar, 33-01 31st Ave, Astoria, NY 11106",
+    "verified": false
+  },
   "Mom's, Astoria": {
     "lat": 40.763611,
     "lng": -73.921667,
@@ -4474,6 +4488,13 @@
     "lng": -73.925213,
     "source": "google",
     "name": "Pig Beach BBQ Queens, 35-37 36th Street, Astoria, NY 11106, Astoria",
+    "verified": false
+  },
+  "Pig Beach BBQ, 35-37 36th St, Astoria, NY 11106": {
+    "lat": 40.754731,
+    "lng": -73.925213,
+    "source": "google",
+    "name": "Pig Beach BBQ, 35-37 36th St, Astoria, NY 11106",
     "verified": false
   },
   "Pig Beach BBQ, Astoria": {

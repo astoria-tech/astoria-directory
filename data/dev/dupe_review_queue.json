@@ -1337,7 +1337,9 @@
     ],
     "reason": "dupe-scan (LLM) flagged these as a duplicate: identical title/venue/date, same Eventbrite url and 3amtheatre.com source_url, only the time differs (14:00 vs 19:00) — its 'reason' field read this as one listing duplicated into two calendar rows.",
     "why_deferred": "Uncertain, not auto-fixed: this pair's exact shape (same title+venue+date+source page, two distinct known times) is what normalize.py's is_second_showing()/split_second_showings() was built to PROTECT as a legitimate matinee+evening double-showing (see its docstring and the QED open-mic case), so collapsing it risks silently dropping a real second performance for a one-off dance showcase — a plausible schedule (2 PM + 7 PM) I could not independently confirm (WebFetch to eventbrite.com/3amtheatre.com was unavailable in this run). Needs a human (or a run with fetch access) to check whether the Eventbrite listing actually offers two session times before ruling.",
-    "deferred_on": "2026-12-11"
+    "deferred_on": "2026-12-11",
+    "ruled_on": "2026-12-12",
+    "ruling": "NOT a duplicate — a real matinee+evening double showing, confirmed on both pages. Eventbrite (HTTP 200) is titled 'Ah-Molla Dance Collective Showcase Tickets, Multiple dates', shows the date line 'Multiple dates' and spells it out in the details: 'Dates & Times: December 12th Saturday 2026, 2pm & 7pm'. The venue's own what's-on page independently lists 'AH-MOLLA DANCE COLLECTIVE SHOWCASE  12/12 - 2:00 + 7:00PM'. So the 14:00 and 19:00 rows are two separate performances and split_second_showings() handled this exactly right — both kept, no supersede, no fix. (Aside, not acted on: the two pages disagree on the street number, Eventbrite '9-20 35th Avenue #3N Queens, NY 11106' vs the theatre's own '920 35th Ave, Unit 3N, Long Island City, NY 11106'; our 3AM Theatre events already pin, so nothing to change.)"
   },
   {
     "date": "2026-12-09",

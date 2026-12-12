@@ -398,5 +398,13 @@
       "Transportation Alternatives — Queens Activist Committee -> neighborhood"
     ],
     "skipped": []
+  },
+  {
+    "ran_at": "2026-12-12T01:47:44",
+    "returned": 1,
+    "added": [
+      "Newtown Creek Alliance -> parks"
+    ],
+    "skipped": []
   }
 ]

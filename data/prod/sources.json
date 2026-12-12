@@ -541,7 +541,7 @@
           "fetch": {
             "type": "wixevents",
             "url": "https://www.raisingastoria.org/event-list",
-            "reason": "curate 2026-12-03 (unpinned triage, don't re-investigate): no community `venue` on purpose — this is a roving parents' group, not a room, and its Wix JSON-LD venue pins most events fine. Its two unpinned events tonight are both correctly unpinnable: 'Christmas Tree and Holiday Market Tour' (2026-12-14) carries '55th and 7th Ave. N Train, 7th Ave, New York, NY, USA', which is an N-train meet-up point in BROOKLYN (Sunset Park) for an out-of-neighborhood outing — the bbox guard rightly rejects it, and it should stay off the map; and 'Boo Club: BOYMOM' (2027-01-22) carries the literal string 'Location is TBD'. Neither is a capture miss. Note also that this group lists third-party happenings as its own 'meetups' (its 2026-12-06 'Holiday Festival and Tree Lighting Meetup' is Central Astoria LDC's Astoria Park tree lighting — see the dupe_supersedes), so check new listings against the organizer's own copy before treating them as distinct"
+            "reason": "curate 2026-12-03 (unpinned triage, don't re-investigate): no community `venue` on purpose — this is a roving parents' group, not a room, and its Wix JSON-LD venue pins most events fine. Its two unpinned events tonight are both correctly unpinnable: 'Christmas Tree and Holiday Market Tour' (2026-12-14) carries '55th and 7th Ave. N Train, 7th Ave, New York, NY, USA', an N-train meet-up point for an out-of-neighborhood outing — the bbox guard rightly rejects it, and it should stay off the map; and 'Boo Club: BOYMOM' (2027-01-22) carries the literal string 'Location is TBD'. Neither is a capture miss. Note also that this group lists third-party happenings as its own 'meetups' (its 2026-12-06 'Holiday Festival and Tree Lighting Meetup' is Central Astoria LDC's Astoria Park tree lighting — see the dupe_supersedes), so check new listings against the organizer's own copy before treating them as distinct | curate 2026-12-12: CORRECTION to the line above — the earlier note asserted the Dec 14 meet-up point was 'BROOKLYN (Sunset Park)', which the page does not support. Re-fetched /event-details/christmas-tree-and-holiday-market-tour (HTTP 200): the whole page is 'Mon, Dec 14', 'Dec 14, 2026, 3:30 PM – 5:30 PM', header '55th and 7th Ave. N Train' and location '55th and 7th Ave. N Train, 7th Ave, New York, NY, USA' — no description, no 'meet at' line, and the words Brooklyn, Manhattan, Queens, Astoria, Long Island City and Sunnyside appear nowhere. The only N-train station on 7th Avenue is Manhattan's 57 St–7 Av (N/Q/R/W); the Brooklyn N (Sea Beach) line has no 7th Avenue stop at all. Verdict unchanged either way — out of neighborhood, outside the bbox, correctly unpinned — so this is a record fix, not a new finding. Settled: don't re-fetch it"
           }
         },
         {
@@ -1336,28 +1336,27 @@
           "name": "Astoria Philosophy Book Club",
           "url": "https://luma.com/astoriaphilosophy",
           "platform": "web",
-          "description": "A friendly book club for neighbors who want to read and talk through philosophy together, no background needed; it usually meets at Q.E.D. Astoria and is reading Fanon's The Wretched of the Earth this fall, with the next session on Dec 6.",
+          "description": "A friendly book club for neighbors who want to read and talk through philosophy together, no background needed; it meets at Q.E.D. Astoria and is working through Fanon's The Wretched of the Earth, next session Jan 31 2027.",
           "tags": [
             "book club",
             "philosophy",
             "reading",
             "discussion"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "web search: Astoria Philosophy Book Club (named in the Astoria Live book-clubs guide); its old Meetup group is gone, so Luma is the live channel and posts every meeting",
             "found_on": "2026-11-08"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "date": "2027-01-31",
+            "summary": "Active with a dated upcoming session: 'Astoria Philosophy Book Club: The Wretched of the Earth (Ch. 3-5)', 'Sunday, January 31, 2027', '1:00 PM', at 'QED Astoria', '27-16 23rd Ave, Astoria, NY 11105, USA', hosted by 'Astoria Philosophy', registration open",
             "where": "luma.com",
-            "source_url": "https://luma.com/astoriaphilosophy",
-            "confidence": "unknown"
+            "source_url": "https://luma.com/vvsol763",
+            "confidence": "high"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-11-08; unverified"
+            "reason": "curate 2026-12-12: VERIFIED real, in scope and active after a month as `unverified` — flag cleared, stays `manual` deliberately, and NO event was added. REAL AND IN SCOPE: the Luma calendar is titled 'Astoria Philosophy · Events Calendar', bio 'Our group aims to bring together open-minded, curious and enthusiastic members of the Astoria & NYC community to read/ discuss Philosophy together!', links instagram.com/astoriaphilosophy and a Goodreads group, and its one upcoming event page (luma.com/vvsol763) states the venue in full: 'QED Astoria', '27-16 23rd Ave, Astoria, NY 11105, USA' (ZIP 11105), map pin 40.7756/-73.9149. WHY NO EVENT WAS CURATED — the important bit: Q.E.D.'s OWN calendar is the canonical publisher of this series and we already scrape it. Our last refresh carried 'Astoria Philosophy Book Club' on 2026-12-06 at 14:30 under community 'Q.E.D. Astoria', url qedastoria.com/products/astoria-philosophy-book-club. Hand-adding the Jan 31 session under this second community would reproduce the known cross-community dupe shape (the Dec-8 menorah failure) for an event QED will list itself. If a future pass finds QED has NOT posted the Jan 31 session by mid-January, add it as a dated one-off then. NOT WIREABLE, don't retry these: Luma serves a host/calendar's event list from a private API, so api.lu.ma/ics/get?entity=calendar&id=astoriaphilosophy returns 404 (the slug is not the calendar id) and no `cal-` id appears anywhere — not on the calendar page, not on the event page, which has no 'Add to Calendar', .ics or webcal control at all. Rendered headless too: the DOM yields 8 links, all chrome (/, /discover, /signin), exactly as with Repair Café QNS. The moment a `cal-` id surfaces, wire `ical` on https://api.lu.ma/ics/get?entity=calendar&id=cal-<id>, as Astoria Game Developers is wired"
           }
         },
         {
@@ -1817,7 +1816,7 @@
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-07-19; unverified"
+            "reason": "curate 2026-12-12: checked, STILL `unverified` — the club page is behind a queue wall this pass does not work around. www.nyrr.org/getinvolved/club/ditmars-dashers answers 302 Found and redirects to virtualcorral.nyrr.org, NYRR's virtual waiting-room ('NYRR Queue'), not the club page, so no club name, description, member count, contact, website, social link, activity date or group-run schedule could be read. The redirect was not followed and no headers were changed. Nothing is published from this card, so the wall costs us nothing. Re-check when nyrr.org is not queueing; if the queue is permanent, the club needs a non-NYRR URL (its own site or Strava) before this can be verified at all"
           }
         },
         {
@@ -3419,6 +3418,36 @@
             "reason": "curate 2026-12-07: VERIFIED real, active and in scope, flag cleared — stays `manual`, nothing to wire. Real and active: the group URL returns 200 logged-out as a PUBLIC group named 'Friends of Astoria Heights Park', About tab shows '1,905 total members', created October 5 2013 (matching the 'since 2013' claim), 5 admins, and an activity line of '6 [posts] in the last month' — so it is current, not a dormant 2013 page. Its description reads 'Friends of Astoria Heights Park is a group of neighbors who are committed to making Astoria Heights Park a beautiful, clean, safe, fun and insp…' (truncated by Facebook). IN SCOPE: Facebook lists only 'New York', and nycgovparks.org answers automated fetches with HTTP 403 (not worked around), so the park was placed from OpenStreetMap instead — Nominatim returns 'Astoria Heights Playground, Queens, Queens County, New York, 11103', lat 40.7603562 / lon -73.9117887, i.e. ZIP 11103, inside the 11101-11106 scope. The discovery note's '30th Rd & 45th St' cross-streets are NOT confirmed by anything fetched (OSM returns no street field), so the curated `venue` leans on the park name + that OSM ZIP; if the geocoder rejects it, drop to 'Astoria Heights Playground, Astoria, NY 11103'. NOTHING MACHINE-READABLE EXISTS: the group's old site friendsofastoriaheightspark.org no longer resolves (DNS failure on both the apex and www), and a Facebook GROUP has no iCal/RSS/public events endpoint — group event pages are login-walled, which this pass does not work around. So there is no fetcher to wire; its cleanups will reach the calendar only if a curator (We Heart Astoria / the IG sources) or NYC Parks lists them. Re-check only if a new site appears"
           },
           "members": "~1,900"
+        },
+        {
+          "name": "Newtown Creek Alliance",
+          "url": "https://www.newtowncreekalliance.org/events/",
+          "platform": "web",
+          "description": "A community group restoring the Newtown Creek waterfront along the Queens–Brooklyn border, with volunteer planting days at Plank Road in Maspeth and walking and bike tours of Dutch Kills and the creek's industrial edges.",
+          "tags": [
+            "environment",
+            "waterfront",
+            "volunteering",
+            "walking tours",
+            "Dutch Kills",
+            "western Queens"
+          ],
+          "discovery": {
+            "found_via": "web search: Newtown Creek Alliance events volunteer 2026 (events page checked; 2026 listings run through Nov 21, 2026; tickets also sold via Eventbrite organizer 6350090643)",
+            "found_on": "2026-12-12"
+          },
+          "last_activity": {
+            "date": "2026-11-21",
+            "summary": "Active: events page footed 'Copyright 2026 - Newtown Creek Alliance', newest listing 'Planting @ Plank Road Public Shoreline!' 11/21/2026 10:00 am - 1:00 pm, and an open homepage call to action 'Tell NY State No More Sewage Overflow! … Submit comments by December 18th!'. 2026 programme also included the 9th Annual Tidal Toast (Oct 22), a 'Dutch Kills Marsh Weekly Summer Survey' (visit #1 June 16 2026) and 'WALKING DUTCH KILLS' (May 15 2026)",
+            "where": "www.newtowncreekalliance.org",
+            "source_url": "https://www.newtowncreekalliance.org/events/",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "eventbrite",
+            "url": "https://www.eventbrite.com/o/newtown-creek-alliance-6350090643",
+            "reason": "curate 2026-12-12: VERIFIED real, active and partly in scope — flag cleared and upgraded `manual` → `eventbrite`. REAL: site and Eventbrite organizer carry the same mission text ('a community-based organization dedicated to restoring, revealing and revitalizing Newtown Creek', 'Since 2002…'); WordPress (wp-content/themes/Minamaze_Pro), footed 'Copyright 2026'. Queens/Brooklyn, no Oregon marker. SCOPE, the close call: it is a single-waterway org, not borough-wide or virtual-first, but most of its 2026 field work sits OUTSIDE 11101-11106/11109 — Plank Road planting is 'Plank Road in Maspeth, Queens' (11378), Penny Bridge Park (Meeker Avenue) and the Manhattan Avenue Street End are the Greenpoint side, and the Tidal Toast gala was '100 Sutton Street Brooklyn, NY 11222'. It is kept because its Dutch Kills programming IS in 11101 (the 'WALKING DUTCH KILLS' tour and the Dutch Kills Marsh survey) — same call as Queensboro Dance Festival, and safe for the same reason: the `eventbrite` fetcher drops out-of-area rows itself, so a Maspeth or Greenpoint planting day can never publish here. Expect `empty` much of the year: the organizer page reads 'December 2026 — Nothing planned right now' (fall planting season ended 11/21; plantings and tours resume in spring). DEAD ENDS, don't re-probe: probe_venues returns 'wordpress / rss (freshness only)' with tribe_rest=HTTPError and no tribe iCal; /events/ has no .ics, RSS events feed, FullCalendar or JSON-LD Event data, and its listings link straight out to Eventbrite/GiveLively rather than to /event/ detail pages, so there is no richer fetcher to write. Its own site also mislinks (the 'Planting @ Penny Bridge!' row points at the Plank Road Eventbrite URL), which is a second reason to read Eventbrite rather than the page"
+          }
         }
       ]
     },
@@ -4201,60 +4230,57 @@
             "lgbtq",
             "workshops"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "curate discovery pass: web search, Astoria bar venue events",
             "found_on": "2026-07-17"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered in a curate pass; not yet verified",
-            "where": "www.heartofgoldnyc.com",
-            "source_url": "https://www.heartofgoldnyc.com/",
-            "confidence": "unknown"
+            "date": "2026-12-09",
+            "summary": "Trading, corroborated off-site rather than on: troublesometrivia.com/locations/heart-of-gold carries it as a current venue and we already publish its weekly 20:00 trivia (next dates 2026-12-09, 12-16, 12-23, 12-30 and on into 2027). Its own site posts no dates at all and says 'check our instagram for up to date info and events'",
+            "where": "troublesometrivia.com",
+            "source_url": "https://troublesometrivia.com/locations/heart-of-gold",
+            "confidence": "medium"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-07-17 (curate); unverified, no machine-readable feed"
+            "reason": "curate 2026-12-12: VERIFIED real, in scope and trading after 5 months as `unverified` — flag cleared, stays `manual`, nothing to wire. REAL: the site identifies the bar as 'heart of gold' at '37-14 31st ave' / 'Astoria, nyc' and pitches 'the best of local craft'; not a parked or spam domain. NOTE THE SITE PRINTS NO ZIP — do not add a `venue` to this card off a guessed one; its 5 published events already pin from the trivia company's own location page. TRADING: established off-site, because the bar's own pages carry no dated content whatsoever — no hours, no copyright year, no news, and /parties is boilerplate ('Information about a venue's policies on parties and event bookings…'). The live evidence is that troublesometrivia.com lists it as a current venue and our nightly scrape of that source publishes its Wednesday 20:00 trivia weeks ahead, which also corroborates the 'weekly Wednesday trivia' clause in this card's description. NOTHING MACHINE-READABLE: probe_venues returns 'squarespace — manual / no machine-readable' with squarespace_events upcoming=0, and the site's own answer to 'where are your events' is its Instagram (login-walled, not opened). So the bar reaches the calendar only through Troublesome Trivia; the description's OTHER claims (Sunday piano sing-alongs, ceramics/screen-printing/film workshops) are NOT corroborated by anything fetchable — do not curate a rule for any of them"
           }
         },
         {
           "name": "Mom's Kitchen & Bar (Astoria)",
-          "url": "https://www.eatatmomsnyc.com/happenings/",
+          "url": "https://www.eatatmomsnyc.com/store/events/",
           "platform": "web",
-          "description": "A 31st Ave restaurant-bar with a regular events program — monthly themed trivia, weekend drag brunch, and ticketed pop-ups sold through its own Eventbrite organizer page.",
+          "description": "A 31st Ave restaurant-bar, the Astoria room of a three-location group, with occasional ticketed nights sold through its own site — themed 'Tipsy Trivia' evenings and a 'Y2K Fridays' DJ night.",
           "tags": [
             "bar",
             "trivia",
-            "drag brunch",
+            "dj night",
             "events"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "curate discovery pass: web search, Astoria bar trivia eventbrite",
             "found_on": "2026-07-17"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered in a curate pass; not yet verified",
+            "date": "2026-12-16",
+            "summary": "Open and trading, with a live ticket store: 'Mom's Tipsy Trivia: Holiday Movie Classics', '12/16 07:00 PM', filed under the heading 'All Tipsy Trivia- Astoria' ('Join Us for a Tipsy Trivia featuring all the Holiday Classics including Elf & Home Alone!'). Astoria hours run 9 AM-10 PM Mon-Thu/Sun and 9 AM-11 PM Fri-Sat",
             "where": "www.eatatmomsnyc.com",
-            "source_url": "https://www.eatatmomsnyc.com/happenings/",
-            "confidence": "unknown"
+            "source_url": "https://www.eatatmomsnyc.com/store/events/",
+            "confidence": "high"
           },
+          "venue": "Mom's Kitchen & Bar, 33-01 31st Ave, Astoria, NY 11106",
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-07-17 (curate); unverified, no machine-readable feed"
+            "reason": "curate 2026-12-12: VERIFIED real, in scope and trading after 5 months as `unverified` — flag cleared, url repointed to the ticket store, and the one live dated night curated as a one-off (see manual_events). REAL AND IN SCOPE: location page titled 'Astoria | Hours + Location | Mom's Kitchen & Bar | American Restaurant in NYC', '33-01 31st Ave., Queens, NY 11106' (ZIP 11106), phone (718) 267-0142. DESCRIPTION CORRECTED: the discovery text claimed 'ticketed pop-ups sold through its own Eventbrite organizer page' — there is NO Eventbrite link anywhere on the site and no organizer page; tickets are sold on the site's own BentoBox store at /store/events/. It also claimed 'weekend drag brunch' and 'monthly themed trivia': no drag brunch appears anywhere, and trivia is not stated to be monthly — the store shows individual dated Tipsy Trivia nights. Both claims pulled. WHY NOT WIRED, don't re-probe the same way: /store/events/ renders, but its two cards expose no usable DOM — probe_venues says 'custom/unknown — manual / no machine-readable', '.store-item' matches 0 nodes, '[class*=event]' matches only <html> and <body> (via the body class 'store-events-index-template'), there is no <time>, no '.date' and no per-event link, and BOTH the title and the date string sit in bare heading tags, so a `rendered` block has no item container to key on. Second and harder blocker: the store is SHARED by the whole group — the page's own keywords read 'Brunch Restaurant, Midtown Restaurant, Hell's Kitchen Bar, Astoria, Milkshakes' and its social links are the Midtown handle @momsmidtown — so even a working rendered block would pull Hell's Kitchen and Midtown events with no way to filter to Astoria. The ONLY location marker is a heading like 'Tipsy Trivia- Astoria' beside the card. Curate dated one-offs by hand from that heading instead. NOT CURATED as a weekly rule: 'Y2K FRIDAYS AT MOM'S!' reads 'Kick back at Mom's every Friday as we blast the hottest Y2K jams and vibes all night long!', which sounds weekly, but its only listing is dated '10/16 08:00 PM' (past) and carries no Astoria marker — it may well be the Midtown room, so no rule was written off it"
           }
         },
         {
           "name": "Sunswick 35/35",
-          "url": "https://sunswick3535.com/",
           "platform": "web",
-          "description": "A long-running Astoria gastropub at 35th Ave & 35th St, reopened under new ownership with 25 beers on tap and an events page carrying recurring bar programming like trivia.",
+          "description": "A long-running Astoria gastropub at 35th Ave & 35th St. Its own domain has been lost to gambling spam and nothing of the bar's is reachable, so its status is unconfirmed and no programming is curated from it.",
           "tags": [
             "bar",
             "craft beer",
-            "trivia",
             "gastropub"
           ],
           "unverified": true,
@@ -4264,125 +4290,121 @@
           },
           "last_activity": {
             "date": null,
-            "summary": "Discovered in a curate pass; not yet verified",
+            "summary": "Unknown and unconfirmable from here: the bar's own domain no longer serves the bar (see fetch.reason), and no non-social page about it could be reached",
             "where": "sunswick3535.com",
-            "source_url": "https://sunswick3535.com/",
+            "source_url": null,
             "confidence": "unknown"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-07-17 (curate); unverified, no machine-readable feed"
+            "reason": "curate 2026-12-12: DOMAIN LOST TO GAMBLING SPAM — `url` REMOVED rather than repointed, because there is no page I could fetch and verify as the real bar. sunswick3535.com now answers 301 Moved Permanently to morethanmusicllc.com, which serves an Indonesian online-slots affiliate page titled 'AKUNJP: Link Situs Slot777 Online Agen Slot88 Gacor Hari Ini Gampang Menang x5000', self-described as 'dikenal sebagai link situs slot777 online' and footed '© Copyright 2015 - 2026 AKUNJP | DEEP SEEK'. It mentions no bar, no restaurant, no Astoria and no Sunswick, and has no address. sunswick3535.com/events 301s to the same place. The old description's claim of 'an events page carrying recurring bar programming like trivia' therefore rests on a page that no longer exists, so it has been pulled: DO NOT curate a trivia night here off that sentence. Stays `unverified` and NOT marked closed, because a hijacked domain is not proof a bar shut — only Instagram/Facebook remain and this pass does not open login walls, so whether Sunswick 35/35 is still trading is a call for a human (flagged in the pass summary). DO NOT re-fetch sunswick3535.com or morethanmusicllc.com; the redirect is permanent and the destination is spam"
           }
         },
         {
           "name": "Sala Astoria",
           "url": "https://www.salarestaurants.com/",
           "platform": "web",
-          "description": "Spanish restaurant & tapas bar on 31st St with a regular live-music program — flamenco on select Tuesdays, live performances Wednesday nights, and featured musicians in the lounge Thursday evenings.",
+          "description": "Spanish restaurant & tapas bar at 34-39 31st St (shares its building with Sotto la Luna) that runs live shows including flamenco, though it publishes no schedule for them.",
           "tags": [
             "restaurant",
             "live music",
             "flamenco",
-            "jazz",
             "tapas"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "curate research pass (user-named / similar-venue search)",
             "found_on": "2026-07-17"
           },
           "last_activity": {
             "date": null,
-            "summary": "Weekly live-music program (Wed/Thu)",
+            "summary": "Open and trading on its own published hours (dinner Mon-Thu 5-10 PM, Fri 4-11 PM, Sat brunch 12-4 PM + dinner 4-11 PM, Sun brunch 12-4 PM + dinner 4-9:30 PM; happy hour Mon 5-10 PM, Tue-Fri 5-7 PM). Live shows are asserted but undated — the events page is one line, 'Check out our live shows!', over a poster image whose filename is 'flamenco poster end of 2026.png'. No copyright year on the site, so no dated last activity",
             "where": "www.salarestaurants.com",
-            "source_url": "https://www.salarestaurants.com/",
+            "source_url": "https://www.salarestaurants.com/live-shows-and-events",
             "confidence": "medium"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-07-17 (curate); no machine-readable calendar"
+            "reason": "curate 2026-12-12: VERIFIED real, in scope and trading after 5 months as `unverified` — flag cleared, stays `manual`. REAL AND IN SCOPE: titled 'Sala Astoria | Spanish | 34-39 31st Street, Astoria, NY, USA', address '34-39 31st St. / Queens, NY 11106' (ZIP 11106), phone (929) 556-3037, one location only. DESCRIPTION CUT BACK HARD: it used to claim three separate weekly music nights — 'flamenco on select Tuesdays, live performances Wednesday nights, and featured musicians in the lounge Thursday evenings'. NOT ONE of those weekdays appears anywhere on the site. Both pages were read to the end this pass (homepage incl. the tail an earlier truncated fetch missed, plus /live-shows-and-events): the ONLY weekday text on the whole site is dining and happy-hour hours, and /live-shows-and-events is a single heading, 'Check out our live shows!', above one image with no readable text, alt 'flamenco poster end of 2026.png', linking to resy.com/cities/new-york-ny/venues/sala-astoria?seats=2&date=2026-08-12 (a Resy reservation parameter, NOT a show date). So: live shows exist, no weekday is published, and the poster's text is unreadable to a fetcher. The 'Featured Musicians at Sala' Thu 18:30 rule in manual_events is therefore KEPT (the activity is corroborated by the venue's own page) but dropped to confidence 'low' and flagged here — if a future pass finds a different weekday stated, trust the site over the rule. Do not re-add Tuesday or Wednesday rules; there is no evidence for either. NOTHING MACHINE-READABLE: probe_venues returns 'wix — custom parser needed'; the site's only platform links are Resy, Facebook and Instagram, with no events feed. verify_rules will keep flagging the Thu rule as 'no activity keyword derivable from title' — that is its vocabulary, not drift"
           }
         },
         {
           "name": "Sotto la Luna",
           "url": "https://www.sottolalunanyc.com/",
           "platform": "web",
-          "description": "Italian pasta-and-pizza bar on 31st St (shares its building with Sala) with live music on Friday evenings; events are announced mainly via Instagram.",
+          "description": "Italian pasta-and-pizza bar at 3439 31st St (shares its building with Sala Astoria). Its site is a menu-and-hours site with no events of any kind.",
           "tags": [
             "restaurant",
-            "italian",
-            "live music"
+            "italian"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "curate research pass (user-named / similar-venue search)",
             "found_on": "2026-07-17"
           },
           "last_activity": {
             "date": null,
-            "summary": "Live music Fridays (via Instagram)",
+            "summary": "Open and trading on its own published hours (Sun-Thu 12:00 PM-10:00 PM, Fri & Sat 12:00 PM-11:00 PM). No copyright year, no news and no events anywhere on the site, so no dated last activity",
             "where": "www.sottolalunanyc.com",
             "source_url": "https://www.sottolalunanyc.com/",
-            "confidence": "low"
+            "confidence": "medium"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-07-17 (curate); no machine-readable calendar"
+            "reason": "curate 2026-12-12: VERIFIED real, in scope and trading after 5 months as `unverified` — flag cleared, stays `manual`, AND its weekly rule was REMOVED. REAL AND IN SCOPE: titled 'Restaurant | Sotto La Luna | New York', 'Pasta & Pizza Bar', '3439 31st Street, Astoria NY 11106' (ZIP 11106 — note the site writes the house number '3439' where Sala next door writes '34-39'), phone +1 631 380 3569. RULE REMOVED, and this is the substantive change: the 'Live Music at Sotto la Luna' Fri 18:00 entry in manual_events cited this site as its own source_url, and the site disproves it — the homepage, /contact and /menu were each read to the end this pass and NONE mentions live music, a band, a DJ, or any event at all; the only weekday text on the site is opening hours, and the nav is just Order Online (getsauce.com), Reservation, Menu, Contact and 'More'. Publishing a weekly live-music night here was telling readers to turn up for something no page we can reach says happens, so it is gone rather than left to drift. Honest gap: the 'More' dropdown's targets did not render in any fetch, so an events page COULD hide behind it — if a later pass reads that menu and finds live music with a weekday, restore the rule with the quote. Until then do not re-add it. NOTHING MACHINE-READABLE: probe_venues returns 'wix — custom parser needed'; outbound links are getsauce.com, Yelp, Grubhub and Instagram, no events feed"
           }
         },
         {
           "name": "Mars — A New York Brasserie",
           "url": "https://lifeatmars.com/",
-          "platform": "web",
-          "description": "Upscale (Michelin-listed) brasserie on 34th Ave. Geared to dining and private events rather than public programming — recurring items are food-and-drink specials (Martini Monday, Tap Wine Tuesday, daily happy hour).",
+          "platform": "wordpress",
+          "description": "Upscale (Michelin-listed) brasserie on 34th Ave, styled \"Mar's\" on its own site. Geared to dining and private events rather than public programming — recurring items are food-and-drink specials (Martini Monday, Tap Wine Tuesday, 4:30-7pm happy hour).",
           "tags": [
             "restaurant",
             "brasserie",
             "happy hour"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "curate research pass (user-named / similar-venue search)",
             "found_on": "2026-07-17"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Dining & private events; no public event calendar",
+            "date": "2026-12-24",
+            "summary": "Open and trading: footed '© 2026 Mar's Restaurant. All rights reserved. Crafted with Care in Astoria', hours 'Kitchen 5pm - 10pm Bar 4:30pm - Midnight', and two dated dinners on the site — a 'Holiday Shindig at Mar's — Wednesday, December 9th' (past) and 'Christmas Eve · Thursday, December 24' prix-fixe at $99, booked through Resy",
             "where": "lifeatmars.com",
             "source_url": "https://lifeatmars.com/",
-            "confidence": "low"
+            "confidence": "high"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-07-17 (curate); no machine-readable calendar"
+            "reason": "curate 2026-12-12: VERIFIED real, in scope and trading after 5 months as `unverified` — flag cleared, stays `manual`, nothing curated. REAL AND IN SCOPE: titled 'Mar's — A New York Brasserie | Astoria, Queens', '34-21 34th Avenue Astoria, NY 11106' (ZIP 11106), footed '© 2026 Mar's Restaurant'. Note the house styling is 'Mar's' with an apostrophe; this card's name keeps 'Mars' so existing events and any geocode entry stay keyed the same. NOTHING CURATED, ON PURPOSE — the original triage holds and is now evidenced: the only dated items are RESTAURANT BOOKINGS, not public programming. 'Christmas Eve · Thursday, December 24' is 'A prix-fixe dinner · $99' with a 'Reserve at RESY' button (Dec 24 2026 is indeed a Thursday), and the December 9 'Holiday Shindig' is past. The recurring items are drink specials — 'Martini Monday', 'Tap Wine Tuesday', 'Happy Hour 4:30pm - 7pm', 'Aperitivo', 'Nightcap' — and a priced dinner reservation is not a neighbourhood event, so no rule and no one-off was written. Same call as Pig Beach's happy hour. DEAD END: probe_venues returns 'wordpress / rss (freshness only)' with tribe_rest=HTTPError and no tribe iCal; the only platform links are Resy (resy.com/cities/ny/mars), Instagram and Facebook. Re-check only if it starts a real programme (live music, a supper club) rather than more prix-fixe nights"
           }
         },
         {
           "name": "Pig Beach BBQ (Queens)",
-          "url": "https://www.pigbeachnyc.com/queens-ny-events/",
+          "url": "https://www.pigbeachbbq.com/location/pig-beach-queens-ny/",
           "platform": "web",
-          "description": "Large BBQ restaurant and backyard beer garden on the Astoria/LIC border (live-music stage, sports jumbotron). Programming is mostly big one-off events — e.g. the annual Jeff Michner BBQ Benefit — rather than a recurring weekly calendar.",
+          "description": "Large BBQ restaurant and backyard beer garden on the Astoria/LIC border (live-music stage, sports jumbotron) with weekly Wednesday karaoke and Thursday trivia at 7pm, plus occasional big one-offs like the annual Jeff Michner BBQ Benefit.",
           "tags": [
             "bbq",
             "beer garden",
-            "events",
+            "karaoke",
+            "trivia",
             "live music"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "curate research pass (user-named / similar-venue search)",
             "found_on": "2026-07-17"
           },
           "last_activity": {
             "date": null,
-            "summary": "Occasional large events (annual BBQ benefit)",
-            "where": "www.pigbeachnyc.com",
-            "source_url": "https://www.pigbeachnyc.com/queens-ny-events/",
-            "confidence": "low"
+            "summary": "Open and trading: the Queens location page publishes a current week's hours grid (Monday CLOSED, Tue-Thu '2pm-9pm Kitchen/ 10pm Bar', Fri-Sun '12pm-10pmish') with 'Karaoke 7pm' on Wednesday and 'Trivia 7pm' on Thursday. No copyright year on the page, so no dated last activity",
+            "where": "www.pigbeachbbq.com",
+            "source_url": "https://www.pigbeachbbq.com/location/pig-beach-queens-ny/",
+            "confidence": "high"
           },
+          "venue": "35-37 36th St, Astoria, NY 11106",
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-07-17 (curate); no machine-readable calendar"
+            "reason": "curate 2026-12-12: VERIFIED real, in scope and trading after 5 months as `unverified` — flag cleared, url repointed, and two weekly rules curated (see manual_events). REAL AND IN SCOPE: '35-37 36th St, Astoria, NY 11106' (ZIP 11106), phone (718) 362-6111, page titled 'Queens, NY | Hours + Location | Pig Beach BBQ | Barbecue Restaurant in NY & FL'. URL REPOINTED: the old pigbeachnyc.com/queens-ny-events/ 301s to pigbeachbbq.com (a same-owner rebrand, not a hijack), and the new target is the LOCATION page rather than the events page because that is where the weekly grid lives. THE TWO RULES come from the venue's own hours block, quoted verbatim: 'Wednesday 2pm-9pm Kitchen /10pm Bar / Happy Hour 3pm-6pm / Karaoke 7pm' and 'Thursday 2pm-9pm Kitchen/ 10pm Bar / Happy Hour 3pm-6pm / Trivia 7pm'. Honest limit on them: the page never prints the word 'weekly' — recurrence is implied by these lines sitting inside a Mon-Sun hours grid, which is how a standing weekly night is normally published. If a later pass finds either night contradicted, drop the rule rather than shifting the day. NOT CURATED: 'Happy Hour 3pm-6pm' (Tue-Fri) is a drink special, not programming, same call as Mar's. STAYS `manual` on evidence: probe_venues returns 'custom/unknown — manual / no machine-readable' for both the old and new domains, /queens-ny-events/ lists only undated 'PAST EVENT' cards (Halloween Weekend, '3rd Annual Jeff Michner BBQ Benefit 2023') behind a 'Load More Events' button, and the site's only outbound booking links are Tripleseat private-party portals. No Eventbrite, Resy or Tock. Note this is a multi-state group (Boston MA, West Palm Beach FL, Citi Field) — anything curated here must be the Queens room"
           }
         },
         {
@@ -4889,30 +4911,32 @@
         },
         {
           "name": "Cannavita",
-          "url": "https://cannavita.us/",
-          "platform": "web",
-          "description": "A Steinway Street dispensary and art gallery hosting free Friday gallery-night openings for local artists, plus comedy and yoga nights, for the 21-and-over crowd.",
+          "url": "https://cannavitanyc.com/events-cannavita-dispensary-nyc/",
+          "platform": "wordpress",
+          "description": "A Steinway Street dispensary and art gallery with a weekly Friday Art Gallery Night for local artists (ticketed via Eventbrite), a monthly comedy night, and Tuesday/Thursday morning yoga inside the shop, all 21-and-over.",
           "tags": [
             "art gallery",
             "gallery night",
             "steinway",
-            "comedy"
+            "comedy",
+            "yoga"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "web search: Astoria art gallery studio events Eventbrite 2026",
             "found_on": "2026-08-16"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
-            "where": "cannavita.us",
-            "source_url": "https://cannavita.us/",
-            "confidence": "unknown"
+            "date": "2026-12-25",
+            "summary": "Active with a live dated calendar: 'Gallery Night: Exhibition' Fri Dec 4 2026 6-11 PM, 'High Notes Comedy' Wed Dec 9 7:30-8:30 PM, 'Gallery Night' Fri Dec 11, 'Art & Jazz Night' Fri Dec 18, 'Holiday Special' Fri Dec 25, plus 'Yoga every Thursday' (Dec 10, 9-10 AM) and 'Yoga every Tuesday' (Dec 15, 9:30-10:30 AM). Footed 'CANNAVITA © 2026. ALL RIGHTS RESERVED.'",
+            "where": "cannavitanyc.com",
+            "source_url": "https://cannavitanyc.com/events-cannavita-dispensary-nyc/",
+            "confidence": "high"
           },
+          "venue": "30-30 Steinway St, Astoria, NY 11103",
           "fetch": {
-            "type": "manual",
-            "reason": "discovered 2026-08-16; unverified"
+            "type": "jsonld",
+            "url": "https://cannavitanyc.com/events-cannavita-dispensary-nyc/",
+            "reason": "curate 2026-12-12: VERIFIED real, in scope and active after 4 months as `unverified` — flag cleared, url repointed and upgraded `manual` → `jsonld`. REAL AND IN SCOPE: '30-30 Steinway St, Astoria, NY 11103' (ZIP 11103), phone (347) 527-2565, 'a licensed dispensary on Steinway Street in Queens' with licence OCM-CAURD-24-000052, titled 'Premium Cannabis Dispensary… in Astoria Queens NY - Cannavita' and footed '© 2026'. URL REPOINTED because the old one no longer serves the site: cannavita.us 301s to cannavitanyc.com (a same-owner move, not a hijack — the destination is the same business). THE WIRE: probe_venues on /events-cannavita-dispensary-nyc/ returns 'wordpress / jsonld' with jsonld_events=7, so the dated listings are real schema.org Events, not prose. Tribe REST errors and there is no tribe iCal, so `jsonld` on the events page is the right type, not `tribe`. DESCRIPTION CORRECTED on three counts the old discovery text got wrong: Art Gallery Night is 'Every Friday' but NOT free (every December Gallery Night listing carries a 'Get tickets' Eventbrite link); 'High Notes Comedy' is 'A monthly comedy night' and its only dated instance is a WEDNESDAY (Dec 9, 7:30 PM), not a Friday; and yoga is two MORNING slots ('Yoga every Thursday' 9 AM, 'Yoga every Tuesday' 9:30 AM), not a night. No weekly `manual_events` rule was curated for any of them — the jsonld feed publishes each dated instance itself, so a rule would duplicate it. NOT CURATED ON PURPOSE: the calendar also carries 'In-Store Brand Pop-Ups' (e.g. 'PUFF POP-UP 3PM - 6PM') — brand activations, not neighbourhood programming; if the feed starts publishing those as Events, add an `exclude_titles` for 'POP-UP' rather than dropping the source"
           }
         },
         {
@@ -10155,6 +10179,45 @@
   ],
   "manual_events": [
     {
+      "title": "Mom's Tipsy Trivia: Holiday Movie Classics",
+      "date": "2026-12-16",
+      "time": "19:00",
+      "community": "Mom's Kitchen & Bar (Astoria)",
+      "category": "meetups",
+      "url": "https://www.eatatmomsnyc.com/store/events/",
+      "location": "Mom's Kitchen & Bar, 33-01 31st Ave, Astoria, NY 11106",
+      "source_url": "https://www.eatatmomsnyc.com/store/events/",
+      "confidence": "high"
+    },
+    {
+      "title": "Karaoke at Pig Beach BBQ",
+      "time": "19:00",
+      "community": "Pig Beach BBQ (Queens)",
+      "category": "arts",
+      "url": "https://www.pigbeachbbq.com/location/pig-beach-queens-ny/",
+      "location": "Pig Beach BBQ, 35-37 36th St, Astoria, NY 11106",
+      "source_url": "https://www.pigbeachbbq.com/location/pig-beach-queens-ny/",
+      "confidence": "high",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Wed"
+      }
+    },
+    {
+      "title": "Trivia Night at Pig Beach BBQ",
+      "time": "19:00",
+      "community": "Pig Beach BBQ (Queens)",
+      "category": "meetups",
+      "url": "https://www.pigbeachbbq.com/location/pig-beach-queens-ny/",
+      "location": "Pig Beach BBQ, 35-37 36th St, Astoria, NY 11106",
+      "source_url": "https://www.pigbeachbbq.com/location/pig-beach-queens-ny/",
+      "confidence": "high",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Thu"
+      }
+    },
+    {
       "title": "Free Pool Night at McLoughlin's",
       "time": "18:00",
       "community": "McLoughlin's Bar",
@@ -11016,24 +11079,10 @@
       "url": "https://www.salarestaurants.com/live-shows-and-events",
       "location": "Sala Astoria, 34-39 31st St",
       "source_url": "https://www.salarestaurants.com/live-shows-and-events",
-      "confidence": "medium",
-      "recurring": {
-        "freq": "weekly",
-        "byday": "Thu"
-      }
-    },
-    {
-      "title": "Live Music at Sotto la Luna",
-      "time": "18:00",
-      "community": "Sotto la Luna",
-      "category": "arts",
-      "url": "https://www.sottolalunanyc.com/",
-      "location": "Sotto la Luna, 34-39 31st St",
-      "source_url": "https://www.sottolalunanyc.com/",
       "confidence": "low",
       "recurring": {
         "freq": "weekly",
-        "byday": "Fri"
+        "byday": "Thu"
       }
     },
     {
