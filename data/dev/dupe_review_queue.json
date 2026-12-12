@@ -1364,5 +1364,51 @@
     "deferred_on": "2026-12-11",
     "ruled_on": "2026-12-11",
     "ruling": "NOT a duplicate — two distinct venues under one trivia-company community label. No fix applied."
+  },
+  {
+    "date": "2026-12-11",
+    "members": [
+      {
+        "title": "Movie Night @ Medusa: A Holiday \"I Do\"",
+        "community": "Medusa",
+        "time": "18:00",
+        "url": "https://www.instagram.com/p/DgqAE-7u5P6/",
+        "source_url": "https://www.instagram.com/p/DgqAE-7u5P6/"
+      },
+      {
+        "title": "Movie Night Pyjama Party @ Medusa",
+        "community": "Medusa",
+        "time": "18:00",
+        "url": "https://www.instagram.com/p/DgWesCKm8cR/",
+        "source_url": "https://www.instagram.com/p/DgWesCKm8cR/"
+      }
+    ],
+    "reason": "check-dupes (deterministic) flags this pair: same venue (Medusa) + exact 18:00 start, shares 'medusa'+'movie' (2 significant tokens, below dedupe_fuzzy's >=3 floor). Both rows also carry an identical 23:15 end time from two different Instagram posts.",
+    "why_deferred": "Ambiguous — same venue, date, start AND end time, but the titles name different angles ('A Holiday \"I Do\"' plausibly the film's theme vs 'Pyjama Party' plausibly the night's dress code) with zero overlap beyond the generic 'movie'/'medusa' words. Could be one movie night promoted via two differently-angled IG posts (matching the venue's established pattern of cross-posting one happening under varying captions — see the 2026-11-04/07/12/25 Medusa entries above), or two back-to-back/distinct movie nights that coincidentally share Medusa's standard doors-close time. Needs a human to check both posts' full captions before merging, superseding, or ruling it apart.",
+    "deferred_on": "2026-12-12"
+  },
+  {
+    "date": "2026-12-12",
+    "members": [
+      {
+        "title": "Ah-Molla Dance Collective Showcase",
+        "community": "3AM Theatre",
+        "time": "14:00",
+        "url": "https://www.eventbrite.com/e/ah-molla-dance-collective-showcase-tickets-2001004626704",
+        "source_url": "https://www.3amtheatre.com/whats-on"
+      },
+      {
+        "title": "Ah-Molla Dance Collective Showcase",
+        "community": "3AM Theatre",
+        "time": "19:00",
+        "url": "https://www.eventbrite.com/e/ah-molla-dance-collective-showcase-tickets-2001004626704",
+        "source_url": "https://www.3amtheatre.com/whats-on"
+      }
+    ],
+    "reason": "dupe-scan (LLM) flags this pair every run: identical title, venue, date, and Eventbrite ticket URL, just split into a 14:00 and a 19:00 row.",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede. 3AM Theatre's own manual_events in sources.json already establish this venue's pattern of listing the SAME show at two showtimes on one day when it has both a matinee and an evening performance — see 'The Room We Carry' on 2026-11-07, curated by hand as both 16:00 and 19:30 rows under the identical ticketstripe URL. Ah-Molla Dance Collective Showcase at 14:00 and 19:00 on 2026-12-12 matches that exact pattern (a matinee + evening showcase, same Eventbrite listing covering both sessions). Logged so a later unattended pass doesn't re-litigate it or merge away a real showtime.",
+    "deferred_on": "2026-12-12",
+    "ruled_on": "2026-12-12",
+    "ruling": "NOT a duplicate — matinee + evening showtimes of one showcase, matching 3AM Theatre's established multi-showtime pattern. No fix applied."
   }
 ]

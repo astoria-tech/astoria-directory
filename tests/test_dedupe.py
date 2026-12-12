@@ -793,6 +793,26 @@ concat_notdup = [
 check("shared bare word (no multi-word bridge) does NOT merge",
       len(prefer_primary_over_curator(concat_notdup, CUR)) == 2)
 
+# --- curator re-post with a HANDLE carrying a trailing "NYC"/"QNS" suffix --------
+# A curator tags the host group's handle run-together with a geo suffix the group's
+# own spaced name never carries ("@RaisingAstoriaNYC" vs "Raising Astoria"), which used
+# to beat even the run-together bridge (the "nyc" tail made the fused forms unequal).
+cookie_nyc = [
+    igev("Cookie swap with @RaisingAstoriaNYC", "Ebb & Bloom", "11:00", "weheartastoria", date="2026-12-13"),
+    ev("Baked Good Sale w/ Raising Astoria", "ebb & bloom cafe", "2026-12-13", "11:00"),
+]
+out = prefer_primary_over_curator(cookie_nyc, CUR)
+check("curator handle with trailing NYC suffix drops against the spaced primary name",
+      len(out) == 1)
+check("the non-curator primary copy survives", out[0].get("_ig_source") is None)
+
+# SAFETY: stripping the geo suffix must not bridge two genuinely different events
+check("unrelated NYC-suffixed handle does not accidentally bridge different events",
+      len(prefer_primary_over_curator([
+          igev("Trivia Night with @QuizmastersNYC", "Heart of Gold", "20:00", "weheartastoria", date="2026-12-13"),
+          igev("Bingo Night", "Heart of Gold", "20:00", "somegroup", date="2026-12-13"),
+      ], CUR)) == 2)
+
 # --- venue-type descriptor fold: "Mad Donkey" == "Mad Donkey Beer Bar & Grill" ----
 # A venue posts its own IG as bare "Mad Donkey" while an aggregator/second IG names it
 # "Mad Donkey Beer Bar & Grill"; the trailing venue-type descriptors used to split the

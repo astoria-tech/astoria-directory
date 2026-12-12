@@ -425,6 +425,13 @@ def significant_tokens(s):
     return out
 
 
+# A geo suffix an Instagram handle appends with no space ("@RaisingAstoriaNYC",
+# "@SomethingQNS") that the handle's own spaced name never carries ("Raising
+# Astoria"). _fused_tokens ONLY, same spirit as _GEO_QUALIFIER (which needs a
+# preceding space and so can't see a fused suffix like this).
+_HANDLE_GEO_SUFFIX = re.compile(r"(?:nyc|qns)$")
+
+
 def _fused_tokens(s):
     """Run-together forms of a normalized title, split by how many words each spans:
     `singles` (one long word >=8 chars — a name written run-together, 'catvideofest',
@@ -435,7 +442,12 @@ def _fused_tokens(s):
 
     Used ONLY by the tightly-guarded curator pass + the human-adjudicated dupe audit,
     NEVER the >=3 fuzzy floor — inflating shared counts there would fold two different
-    simultaneous events together (the reason fusion is kept out of significant_tokens)."""
+    simultaneous events together (the reason fusion is kept out of significant_tokens).
+
+    ADDITIVE: a curator tagging a handle with no space also strips a trailing "nyc"/
+    "qns" the spaced primary title never repeats ("@RaisingAstoriaNYC" vs "Raising
+    Astoria"), so each candidate also registers its geo-suffix-stripped form alongside
+    the full one (both kept; nothing is replaced)."""
     words = _normalize_text(s).split()
     singles, multi = set(), set()
     n = len(words)
@@ -444,7 +456,11 @@ def _fused_tokens(s):
         for j in range(i, n):
             acc += words[j]
             if len(acc) >= 8:
-                (singles if j == i else multi).add(acc)
+                bucket = singles if j == i else multi
+                bucket.add(acc)
+                stripped = _HANDLE_GEO_SUFFIX.sub("", acc)
+                if len(stripped) >= 8:
+                    bucket.add(stripped)
     return singles, multi
 
 

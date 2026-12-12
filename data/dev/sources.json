@@ -9911,6 +9911,45 @@
         "source_url": "instagram.com/"
       },
       "reason": "one-off: QED's own ticketed product-page listing ('Good For You: A One-Man Show About Teach for America, Lost Ambition, and Bruce Springsteen', qedastoria.com/products/good-for-you-..., 21:00) vs an Instagram promo teaser for the same show ('Math Class Meets Comedy: One-Man Show Debut', instagram.com/p/Dgpan3KAEdB/, no time posted). The two titles share no significant tokens, so no token-overlap pass can bridge them; the IG post has no time, so the exact-minute provenance passes don't apply either. Keep QED's own authoritative listing over the Instagram teaser. Found via dupe-scan (LLM) 2026-12-08."
+    },
+    {
+      "keep": {
+        "date": "2026-12-13",
+        "community": "Maggie Hall's",
+        "title_contains": "Holiday Cookie Exchange"
+      },
+      "defer": {
+        "date": "2026-12-13",
+        "community": "Maggie Halls",
+        "title_contains": "Cookie swap"
+      },
+      "reason": "one-off: the same Dec 13, 2026 14:30 cookie swap at Maggie Hall's, listed twice — @LadiesFirstAstoria's own Instagram post ('Holiday Cookie Exchange', instagram.com/p/DgDUY8hBbl0/) and a @weheartastoria curator-roundup copy filed under the venue ('Cookie swap with @LadiesFirstAstoria', instagram.com/p/Dg0r0vCEvyt/). The curator's paraphrase shares only the single token 'cookie' with the primary's title, below prefer_primary_over_curator's >=2 floor, and there is no run-together name to bridge either. Keep the hosting group's own post over the curator repost. Found via dupe-scan (LLM) 2026-12-12."
+    },
+    {
+      "keep": {
+        "date": "2026-12-14",
+        "community": "Zero Vision Cinema",
+        "title_contains": "Silent Night"
+      },
+      "defer": {
+        "date": "2026-12-14",
+        "community": "The Ditty",
+        "title_contains": "Silent Night"
+      },
+      "reason": "one-off: another Zero Vision Cinema touring screening (see the Dec 12 'December to Dismember' entry above for the standing explanation of why every Zero Vision listing names a host venue instead of its own room) — zerovisioncinema.com/events lists 'Silent Night, Bloody Night (1972)' at 19:00 on 12/14, while a @weheartastoria curator-roundup copy files the same screening under the host venue ('Silent Night, Bloody Night with Astoria Horror Club', instagram.com/p/Dg0r0vCEvyt/), same date and exact start minute. The titles share only 'silent'+'bloody' (2 tokens, below the cross-venue floors), and the community fields never match (organizer vs. host venue), so no deterministic pass can bridge it. Keep the organizer's own events-page listing over the curator copy. Found via dupe-scan (LLM) 2026-12-12."
+    },
+    {
+      "keep": {
+        "date": "2026-12-13",
+        "community": "Q.E.D. Astoria",
+        "title_contains": "Queens Get The Funny"
+      },
+      "defer": {
+        "date": "2026-12-13",
+        "community": "QED",
+        "title_contains": "All-POC"
+      },
+      "reason": "one-off: the same Dec 13, 2026 19:00 comedy show at QED, listed twice — QED's own ticketed product page ('Queens Get The Funny', qedastoria.com/products/queens-get-the-funny) and the same @weheartastoria curator-roundup post implicated in the Maggie Hall's and Zero Vision entries above, filed under the bare venue name ('All-POC all Queens comedy line-up', instagram.com/p/Dg0r0vCEvyt/). The curator's paraphrase shares ZERO significant tokens with the primary's title ('queens' is a stopword on both sides), so even the >=2 provenance-assisted floor can't see it; same venue+exact-minute is the only evidence, which is strong here since QED is a single small room. Keep QED's own authoritative listing over the curator repost. Found via dupe-scan (LLM) 2026-12-12."
     }
   ],
   "location_overrides": [
