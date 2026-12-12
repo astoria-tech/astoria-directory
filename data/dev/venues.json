@@ -755,6 +755,10 @@
     "name": "Art House Astoria, Astoria",
     "verified": false
   },
+  "Art Retail Therapy, Jackson Heights": {
+    "lat": null,
+    "tried": "2026-12-12"
+  },
   "Art Strong NYC, 10-34 49th Ave, Long Island City, NY 11101, USA": {
     "lat": 40.743088,
     "lng": -73.952912,
@@ -768,6 +772,10 @@
     "source": "google",
     "name": "Art Strong, 10-34 49th Ave, Long Island City",
     "verified": false
+  },
+  "Art Strong, Astoria": {
+    "lat": null,
+    "tried": "2026-12-12"
   },
   "Artist Studio, 34-01 38th Ave, Astoria": {
     "lat": 40.752672,
@@ -785,13 +793,20 @@
   },
   "Astoria": {
     "lat": null,
-    "tried": "2026-11-28"
+    "tried": "2026-12-12"
   },
   "Astoria Anime Fest - 31st Ave Open Streets, 31st Ave, Astoria": {
     "lat": 40.763145,
     "lng": -73.920994,
     "source": "google",
     "name": "Astoria Anime Fest - 31st Ave Open Streets, 31st Ave, Astoria",
+    "verified": false
+  },
+  "Astoria Art Center, Astoria": {
+    "lat": 40.777668,
+    "lng": -73.913075,
+    "source": "google",
+    "name": "Astoria Art Center, Astoria",
     "verified": false
   },
   "Astoria Bookshop Book Clubs": {
@@ -1016,6 +1031,13 @@
     "lng": -73.922744,
     "source": "google",
     "name": "Astoria Park Running Track, 24-02 19th St, Astoria, NY 11102",
+    "verified": false
+  },
+  "Astoria Park Tennis Courts, 21st Street & Hoyt Avenue, Astoria": {
+    "lat": 40.775629,
+    "lng": -73.924397,
+    "source": "google",
+    "name": "Astoria Park Tennis Courts, 21st Street & Hoyt Avenue, Astoria",
     "verified": false
   },
   "Astoria Park Tennis Courts, Astoria": {
@@ -2348,6 +2370,13 @@
     "name": "Ebb & Bloom Café, 35-01 36th Avenue, Astoria",
     "verified": false
   },
+  "Ebb & Bloom, Astoria": {
+    "lat": 40.755081,
+    "lng": -73.926128,
+    "source": "google",
+    "name": "Ebb & Bloom, Astoria",
+    "verified": false
+  },
   "El Búho Mezcal (and participating locations: Mayahuel, de Mole, Ay Guey), Astoria": {
     "lat": 40.762692,
     "lng": -73.912846,
@@ -2910,6 +2939,13 @@
     "name": "Hope Astoria Vineyard Church, 36-14 35th St, Astoria, NY 11106",
     "verified": false
   },
+  "Horton's Market, Astoria": {
+    "lat": 40.767543,
+    "lng": -73.929927,
+    "source": "google",
+    "name": "Horton's Market, Astoria",
+    "verified": false
+  },
   "Hoyt Avenue North and 19th Street (in Astoria Park)": {
     "lat": 40.776534,
     "lng": -73.923755,
@@ -3038,6 +3074,13 @@
     "lng": -73.950914,
     "source": "google",
     "name": "JCC- CHABAD LIC, 12-01 Jackson Avenue, Long Island City, New York, 11101",
+    "verified": false
+  },
+  "Jackson Hewitt Tax Service, 28-17 Steinway Street, Astoria": {
+    "lat": 40.764877,
+    "lng": -73.913848,
+    "source": "google",
+    "name": "Jackson Hewitt Tax Service, 28-17 Steinway Street, Astoria",
     "verified": false
   },
   "Jazkaya, 37-11 30th Ave, Astoria, NY 11103": {
@@ -3456,6 +3499,13 @@
     "name": "Madam Marie’s, 35-15 Broadway, Astoria, NY 11106",
     "verified": false
   },
+  "Madame Marie's, Astoria": {
+    "lat": 40.760417,
+    "lng": -73.921501,
+    "source": "google",
+    "name": "Madame Marie's, Astoria",
+    "verified": false
+  },
   "Maggie Hall's, 34-06 30th Ave, Astoria": {
     "lat": 40.76551,
     "lng": -73.918884,
@@ -3468,6 +3518,13 @@
     "lng": -73.918884,
     "source": "google",
     "name": "Maggie Hall's, Astoria",
+    "verified": false
+  },
+  "Maggie Halls, Astoria": {
+    "lat": 40.76551,
+    "lng": -73.918884,
+    "source": "google",
+    "name": "Maggie Halls, Astoria",
     "verified": false
   },
   "Malikah, 25-61 Steinway St, Astoria, NY 11103": {
@@ -3948,6 +4005,13 @@
     "name": "Mokafe Astoria, 25-73 Steinway St, Astoria, NY 11103",
     "verified": false
   },
+  "Mokafe, Astoria": {
+    "lat": 40.766048,
+    "lng": -73.912909,
+    "source": "google",
+    "name": "Mokafe, Astoria",
+    "verified": false
+  },
   "Mom's Astoria, Astoria": {
     "lat": 40.763611,
     "lng": -73.921667,
@@ -4381,6 +4445,13 @@
     "name": "Ovelia Psistaria, Astoria",
     "verified": false
   },
+  "Ovelia, Astoria": {
+    "lat": 40.765913,
+    "lng": -73.918682,
+    "source": "google",
+    "name": "Ovelia, Astoria",
+    "verified": false
+  },
   "PS84 The Steinway School, Astoria": {
     "lat": 40.771182,
     "lng": -73.906108,
@@ -4765,6 +4836,10 @@
     "name": "Queens Landing Boathouse & Environmental Center, 57-28 2nd St & Borden Ave, long island city, New York, 11101",
     "verified": false
   },
+  "Queens Museum, Queens": {
+    "lat": null,
+    "tried": "2026-12-12"
+  },
   "Queens Night Market, Queens": {
     "lat": null,
     "tried": "2026-09-19"
@@ -4978,6 +5053,13 @@
     "lng": -73.909,
     "source": "google",
     "name": "Rivercrest, Ditmars Blvd & 35th St, Astoria",
+    "verified": false
+  },
+  "Rockaway Brew, Long Island City": {
+    "lat": 40.747179,
+    "lng": -73.954928,
+    "source": "google",
+    "name": "Rockaway Brew, Long Island City",
     "verified": false
   },
   "Rockaway Brewing, Long Island City": {
