@@ -3075,7 +3075,8 @@
           },
           "fetch": {
             "type": "squarespace",
-            "url": "https://www.astoriaparkalliance.org/events"
+            "url": "https://www.astoriaparkalliance.org/events",
+            "reason": "curate 2026-12-13: this was the ONE source in the `empty` bucket with no note on it, so documenting it — tonight's 'Squarespace events collection empty (upcoming=0, past=30, items=0)' is GENUINE and the parser is fine. Fetched /events (HTTP 200, a real Squarespace events page using ?format=ical links and /events/YYYY/M/D/ URLs, headed 'Astoria Park New York City Event Schedule'): the newest TWO listings are both Saturday December 5 2026 and both say in their own titles that the season is over — 'Astoria Park Alliance End of Year Social' (12:30-2:00 PM) and 'APA Volunteer Day - Final Park Beautification Day of 2026!' (10:00 AM-12:00 PM). Nothing is dated after that, and there is no empty-state message for the scraper to misread. So an outdoor park-stewardship group has simply wrapped its year; expect `empty` until 2027 programming posts, and it will go `ok` on its own. Two findings for a future pass, neither actionable now: there is NO collection-level iCal/RSS/Eventbrite/Google feed (only per-event ?format=ical links, so `ical` is not an upgrade), and the listing cards print only month+day with the year in the detail line, so don't 'fix' this by scraping cards. Don't re-probe before spring"
           }
         },
         {
@@ -6829,6 +6830,66 @@
             "url": "https://www.eventbrite.com/o/queensboro-dance-festival-14315618742",
             "reason": "curate 2026-12-11 VERIFIED real, active and in scope; flag cleared and wired to the ONE machine-readable handle it has. Queens NEW YORK, not Astoria Oregon: the site reads 'strengthen the dance community in Queens', the calendar page is headed 'Free Dance Events in Queens' and a quoted Times Ledger line spans 'Briarwood to Long Island City, Floral Park to Howard Beach'; no 97103/503/Clatsop marker anywhere, and contact is email-only (hello@queensborodancefestival.org) with no street address or phone. Active: 'Our 2026 Summer Tour is wrapped, and we're gearing up for fall!', 'We hosted over 30 free performances and classes across 15 Queens neighborhoods', a '2026 Season Sizzle Reel' and 'Copyright © 2026 Queensboro Dance Festival Inc.'; launched 2014. IN SCOPE on its own evidence, which is why it is kept despite being a borough-wide tour: two of its 2026 shows are named with 11101 venues — 'Sunset Silent Disco at the Waterfront', Friday September 25, 6-9pm, Hunter's Point South Park, Long Island City, and 'Kamayan at Culture Lab LIC', Saturday October 3, doors 6pm (Culture Lab is a venue we already carry). Both are PAST as of tonight, so this source legitimately publishes 0 right now and will show as `empty` with 'upcomingEventsTotal=0' until the next season books — same genuine pattern as the other 5 Eventbrite organizers in that bucket. The eventbrite fetcher is the right type precisely BECAUSE the tour is borough-wide: it drops out-of-area rows itself (see Brolly Dating's note), so only Astoria/LIC/Sunnyside dates can ever publish, with no hand-filtering. DEAD END, settled so nobody re-probes the website: /calendar/ renders NOTHING of its own — it is a Timely embed, three iframes pointing at https://events.timely.fun/ox01h7lf/ (calendar id 54734316, 'QDF Events Calendar', product 'Starter Event Calendar', meta description still '2025 QDF Events Calendar'). Rendering that iframe URL directly with ?range=upcoming yields a single <timely-calendar> custom element whose rows live in shadow DOM, so BeautifulSoup sees zero cards, zero <a href*='/event/'>, zero headings — a `rendered` fetch block cannot be written against it at all. probe_venues on the site returns 'wordpress / rss (freshness only)' with tribe_rest=HTTPError and tribe_ical=not-ical; the theme is Divi, there is no JSON-LD, no Tribe/MEC/EventON markup and no /events path. Ticketing is split (the silent disco sold on Eventbrite, the Kamayan on events.humanitix.com/kamayan), so Eventbrite coverage is partial but it is the only feed we can read — Humanitix is the same host that leaves 'Redeemer Concert Series' empty under linkedjsonld, so it is not worth a second source. Re-check the Timely embed only if the maintainer ever wants full free-show coverage; that needs a shadow-DOM-piercing render, i.e. code"
           }
+        },
+        {
+          "name": "The Queens Poet",
+          "url": "https://www.instagram.com/thequeenspoet/",
+          "platform": "instagram",
+          "description": "A friendly monthly open mic for poetry, spoken word and singer-songwriters that meets the first Saturday of each month from 3:30 to 5 pm at Q.E.D. (27-16 23rd Ave, Astoria 11105); it is free with a $5 purchase and sign-up opens at 3.",
+          "tags": [
+            "open mic",
+            "poetry",
+            "spoken word",
+            "singer-songwriter",
+            "monthly",
+            "first Saturday"
+          ],
+          "discovery": {
+            "found_via": "web search: Astoria Queens open mic poetry night; Instagram has posts through December 2026, and doNYC lists recurring dates into February 2027",
+            "found_on": "2026-12-13"
+          },
+          "last_activity": {
+            "date": "2027-01-02",
+            "summary": "The Queens Poet - A Poetry, Singer/Songwriter & Spoken Word Open Mic, Sat Jan 2 2027, 3:30 PM at Q.E.D.",
+            "where": "qedastoria.com",
+            "source_url": "http://qedastoria.com/products/queens-poet-open-mic?event=2027-01-02T15:30:00",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-13 VERIFIED real, active and in scope — flag cleared — but DELIBERATELY left `manual`: WE ALREADY PUBLISH THIS SERIES and a second fetcher would duplicate it. The open mic runs at Q.E.D. Astoria (27-16 23rd Ave, 11105), a venue we already carry, and it arrives through Q.E.D.'s own product feed: our deployed calendar carries 'The Queens Poet - A Poetry, Singer/Songwriter & Spoken Word Open Mic' under the community 'Q.E.D. Astoria' at http://qedastoria.com/products/queens-poet-open-mic, next occurrence 2027-01-02 15:30 — the first Saturday of January, matching the first-Saturday/3:30 PM cadence the find describes. Queens NEW YORK, not Astoria Oregon: the host venue is our own 11105 address, no 97103/503 marker anywhere. Active: the series has a dated upcoming listing on the venue's live commerce site. There is also already a STANDING `dupe_supersedes` rule for it (keep Q.E.D. Astoria / 'Queens Poet', defer '@thequeenspoet'), written because a curator roundup re-posts the same mic 30 minutes off QED's listing — more proof the series is covered. Its only own channel is instagram.com/thequeenspoet, which is login-walled and which we have no `instagram` fetch type for (IG events reach us through the separate ig-parser roundup pipeline, not a per-source fetcher), so there is no feed to wire even if we wanted one. Kept as a directory card for the organizer. Don't re-probe; revisit only if The Queens Poet starts running mics at venues we DON'T carry"
+          },
+          "members": "~410 Instagram followers"
+        },
+        {
+          "name": "Record Room LIC",
+          "url": "https://recordroomlic.com/",
+          "platform": "web",
+          "description": "A cozy all-vinyl listening lounge behind a hidden door at 4709 Center Blvd in Long Island City (11109), open Tuesday to Sunday evenings, with guest DJ nights posted on its Instagram (@recordroomlic) rather than on its own site.",
+          "tags": [
+            "vinyl",
+            "listening bar",
+            "DJ nights",
+            "music",
+            "LIC",
+            "squarespace"
+          ],
+          "venue": "4709 Center Blvd, Long Island City, NY 11109",
+          "discovery": {
+            "found_via": "web search: Astoria Queens record shop in-store events vinyl listening, then a check of recordroomlic.com (live Squarespace site, no on-site event calendar)",
+            "found_on": "2026-12-13"
+          },
+          "last_activity": {
+            "date": "2026-12-13",
+            "summary": "Site live and trading: full current hours (Tues-Wed 6pm-12am, Thurs-Sat 6pm-1am+, Sun 6pm-12am, Monday closed) and a working Resy reservation link",
+            "where": "recordroomlic.com",
+            "source_url": "https://recordroomlic.com/",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-13 VERIFIED real, active and in scope; flag cleared, but there is NOTHING machine-readable to wire — it stays `manual`. Fetched the live site: 'Record Room LIC', footer 'by Record Room Hospitality Group', 'At Record Room, music isn't just heard, it's felt', 'Located behind a hidden door, our intimate all-vinyl listening lounge offers a cozy, living room setting'. IN SCOPE on its own Contact block: '4709 Center Blvd / Long Island City, NY 11109' — a 11109 ZIP, and Long Island City NEW YORK, so not Astoria Oregon (no 97103 ZIP, no 503 number; the site prints no phone number at all). Active and trading, not a parked domain: it publishes current hours ('Monday: CLOSED', 'Tues-Wed: 6pm-12am', 'Thurs: 6pm-1am', 'Fri-Sat: 6pm-1am+', 'Sun: 6pm-12am', '(Note: Tuesday's are Reservation Only, No Walk-Ins)') and a live booking link to resy.com/cities/new-york-ny/venues/record-room, plus /drink, Visit, FAQ and Gallery pages. DEAD END for a fetcher, settled so nobody re-probes: probe_venues reports 'squarespace / manual / no machine-readable' with squarespace_events upcoming=0, and BOTH /events and /calendar return HTTP 404 — the paths do not exist. The site itself hands events off to social: 'Follow us on Instagram @recordroomlic to stay up to date on the latest events, guest DJs and daily vinyl vibes.' Its only outbound links are Instagram (instagram.com/recordroomlic and instagram.com/recordroom), Resy, Yelp, Facebook and Giphy — NO Eventbrite, ra.co, Dice, Posh, Partiful or ma.to organizer page to wire instead. Instagram is login-walled and we have no `instagram` fetch type (IG events arrive via the separate ig-parser roundup, not a per-source fetcher), so this is a directory card until the lounge posts a real calendar. Re-probe only if a /events path appears"
+          }
         }
       ]
     },
@@ -7401,7 +7462,8 @@
               "greeley plaza",
               "queens night market",
               "queens farm,",
-              "queens county farm"
+              "queens county farm",
+              "queens museum"
             ],
             "exclude_cities": [
               "New York",
@@ -7410,9 +7472,10 @@
               "Bronx",
               "Ridgewood",
               "Huntington",
-              "Corona"
+              "Corona",
+              "Jackson Heights"
             ],
-            "reason": "curate 2026-12-03 (unpinned triage, don't re-investigate the IG rows): a handful of ig-parser events arrive with no usable venue because the POST itself never named one, and they are unrecoverable from here — Instagram is login-walled and this pass does not work around that, so the permalink cannot be re-read to find an address. Tonight's three: 'Zumba class with @fitfamilianyc' (2026-11-29, community 'Astoria') whose whole location string is the bare neighborhood name 'Astoria', which the geocoder rejects on purpose (the centroid guard — a neighborhood pin is worse than none); and '#31DaysOfWalkingQueens Challenge' (2026-12-01) and 'Holiday Book Club: A Married Little Christmas + White Elephant Book Swap' (2026-12-14), both filed under 'Astoria Instagram Events' with no location at all — the first is a month-long borough-wide challenge with no venue by nature. Expect a few of these every pass; they are the known floor of an OCR/LLM extraction over captions, not a regression, and the fix (if ever) is upstream in ig-parser, not in this fetch block. | curate 2026-12-04: re-triaged the same three rows (they are still the only unlocated IG ones) and closed the loop OFF Instagram, so this is now settled: the Curious Astoria curator's Dec 4-12 listings AND its full /guides/holiday-2026 holiday guide contain no Zumba/@fitfamilianyc class and no Dec 14 holiday book club or white-elephant book swap at all, so there is no second source naming a venue for either. Leave them unpinned. | curate 2026-12-07: ONE correction to the note above — a public Instagram PERMALINK can in fact be read logged-out (the caption is in the logged-out HTML behind the login prompt; it is the profile/feed listing that is walled), so a future pass CAN re-read a specific post. Did exactly that for the 2026-12-14 'Holiday Book Club: A Married Little Christmas + White Elephant Book Swap' (instagram.com/p/DfSgcTyhHg8, HTTP 200): posted by @ladiesfirstastoria, caption 'Join us December 14th for a holiday themed book club discussion!' and 'See you in the private back room at 7PM!' — it names a time but NO bar, shop or address, only 'the private back room'. So that one is now confirmed unpinnable from the source itself rather than merely unreachable, and it is settled: don't re-chase it. The other two stand as triaged ('#31DaysOfWalkingQueens Challenge' is borough-wide by nature; the Zumba row's bare 'Astoria' is a centroid the geocoder rejects on purpose). Also triaged tonight and likewise settled: 'California International Marathon (club members racing)' (2026-12-06, instagram.com/p/DglmTUUPg9Y, filed under its own 'California International Marathon' community) carries the location 'California International Marathon, Sacramento' — a race in CALIFORNIA that local runners travelled to, so the Astoria bbox guard rightly refuses it. Correctly unpinned, and correctly still LISTED (it is an Astoria running club's own news); don't try to pin it and don't delete it"
+            "reason": "curate 2026-12-03 (unpinned triage, don't re-investigate the IG rows): a handful of ig-parser events arrive with no usable venue because the POST itself never named one, and they are unrecoverable from here — Instagram is login-walled and this pass does not work around that, so the permalink cannot be re-read to find an address. Tonight's three: 'Zumba class with @fitfamilianyc' (2026-11-29, community 'Astoria') whose whole location string is the bare neighborhood name 'Astoria', which the geocoder rejects on purpose (the centroid guard — a neighborhood pin is worse than none); and '#31DaysOfWalkingQueens Challenge' (2026-12-01) and 'Holiday Book Club: A Married Little Christmas + White Elephant Book Swap' (2026-12-14), both filed under 'Astoria Instagram Events' with no location at all — the first is a month-long borough-wide challenge with no venue by nature. Expect a few of these every pass; they are the known floor of an OCR/LLM extraction over captions, not a regression, and the fix (if ever) is upstream in ig-parser, not in this fetch block. | curate 2026-12-04: re-triaged the same three rows (they are still the only unlocated IG ones) and closed the loop OFF Instagram, so this is now settled: the Curious Astoria curator's Dec 4-12 listings AND its full /guides/holiday-2026 holiday guide contain no Zumba/@fitfamilianyc class and no Dec 14 holiday book club or white-elephant book swap at all, so there is no second source naming a venue for either. Leave them unpinned. | curate 2026-12-07: ONE correction to the note above — a public Instagram PERMALINK can in fact be read logged-out (the caption is in the logged-out HTML behind the login prompt; it is the profile/feed listing that is walled), so a future pass CAN re-read a specific post. Did exactly that for the 2026-12-14 'Holiday Book Club: A Married Little Christmas + White Elephant Book Swap' (instagram.com/p/DfSgcTyhHg8, HTTP 200): posted by @ladiesfirstastoria, caption 'Join us December 14th for a holiday themed book club discussion!' and 'See you in the private back room at 7PM!' — it names a time but NO bar, shop or address, only 'the private back room'. So that one is now confirmed unpinnable from the source itself rather than merely unreachable, and it is settled: don't re-chase it. The other two stand as triaged ('#31DaysOfWalkingQueens Challenge' is borough-wide by nature; the Zumba row's bare 'Astoria' is a centroid the geocoder rejects on purpose). Also triaged tonight and likewise settled: 'California International Marathon (club members racing)' (2026-12-06, instagram.com/p/DglmTUUPg9Y, filed under its own 'California International Marathon' community) carries the location 'California International Marathon, Sacramento' — a race in CALIFORNIA that local runners travelled to, so the Astoria bbox guard rightly refuses it. Correctly unpinned, and correctly still LISTED (it is an Astoria running club's own news); don't try to pin it and don't delete it | curate 2026-12-13: the unpinned count jumped 8 → 12 and ALL FOUR new rows came from ONE @weheartastoria roundup carousel (instagram.com/p/Dg0r0vCEvyt/, 2026-12-12). Triaged all four, and two of them were OUT OF SCOPE events we should never have published, now gated in config above rather than left to the bbox guard: (1) 'Queens Museum Holiday Market', location 'Queens Museum, Queens' — the museum is in the NYC Building, Flushing Meadows Corona Park, ZIP 11368, well outside 11101-11106/11109. It slipped both gates because `exclude_cities` matches the structured `city` field WHOLE and this row's city is the bare borough 'Queens', not 'Corona', so the existing 'Corona' entry never fired. Added 'queens museum' to `exclude` instead, which is a SUBSTRING match on the full location string and therefore catches it however the city is spelled. No in-scope venue's location string can contain 'queens museum' (the Museum of the Moving Image reads 'Museum of the Moving Image'), so this cannot over-match. (2) '\"No Bad Art\" Exhibit Opening Party', location 'Art Retail Therapy, Jackson Heights' — Jackson Heights is ZIP 11372, out of scope; added 'Jackson Heights' to `exclude_cities`, the right gate since the city field is explicit here. Both are the documented fail-open design working as intended ('Name what to exclude') — a curator roundup covers the whole borough, so expect to keep naming neighborhoods as they appear. (3) 'Gingerbread house party for kids' (community 'Art Strong') was RECOVERABLE and is fixed by a new community-wide `location_override` — see that entry for the evidence that Art Strong's one studio is 10-34 49th Ave, LIC 11101 and that the curator's 'Astoria' label was wrong. (4) 'Foodjoyclub Christmas Party', community AND location both the bare string 'Astoria', stays unpinned: the roundup named no venue at all, so this is the same centroid-guard case as the Zumba row above (a neighborhood pin is worse than none) and there is nothing to recover without inventing an address. Don't re-investigate rows 1, 2 or 4. IMPORTANT FOLLOW-UP, so nobody thinks the new gates are broken: after deploying them, the Queens Museum and Art Retail Therapy rows were STILL in the unpinned list, and that is expected, not a failed fix. Both rows carry `\"retained\": true` — they are last-run leftovers held by `retain_started` (refresh.py RETAIN_DAYS=7), which re-adds already-started events from the PREVIOUS artifact, while `exclude`/`exclude_cities` can only gate what the fetcher returns NOW. ig-parser's /api/upcoming no longer returns either (both are 2026-12-12, already past; the source re-read `ok` with 65 events and printed no 'exclude list dropped' note, i.e. nothing out-of-scope was on offer tonight). So the two stale copies age out of the 7-day retention window by 2026-12-19 on their own, and the gates will bite the next time a roundup names either venue while the event is still upcoming. Do NOT 'fix' this by reaching into the retention layer"
           }
         },
         {
@@ -7609,6 +7672,19 @@
     "Ditmars Blvd Block Party": "Destination Ditmars"
   },
   "dupe_supersedes": [
+    {
+      "keep": {
+        "date": "2026-12-12",
+        "community": "Pancakes Records",
+        "title_contains": "Mousky Vinyl Set"
+      },
+      "defer": {
+        "date": "2026-12-12",
+        "source_url": "instagram.com/p/Dg0uq9Wy9-u",
+        "title_contains": "Mousky"
+      },
+      "reason": "one-off (check-dupes cluster, ruled curate 2026-12-13): CONFIRMED the same happening — fetched both sides. ma.to/event/mousky-vinyl-set-at-pancakes-12-dec-2026 (HTTP 200) reads 'Mousky Vinyl Set at Pancakes', 'Saturday, 12 December', '13:00-18:00 America/New_York', venue 'Pancakes Records, New York / 20-77 Steinway St, Astoria NY', organiser 'Pancakes Records', 'Mousky plays vinyl from his personal collection at Pancakes Records in Astoria'. The Instagram permalink instagram.com/p/Dg0uq9Wy9-u (HTTP 200, caption readable logged-out behind the login prompt) is posted by @lemousky — the DJ himself, not the shop — tagging @pancakes.records, caption 'Playing vinyl on Saturday December 12th at one of my favorite record stores @pancakes.records 1-6 PM! Come say whatup, hear tunes from my collection, and pick up some vinyl'. Same performer, same Saturday Dec 12, same 1-6 PM window, same shop, same format, and NO conflicting detail; our two rows are both 13:00 under 'Pancakes Records'. KEEPING THE MA.TO COPY, which is the official venue channel here, not an aggregator scrape: ma.to/venue/pancakes.records is the source we deliberately configured for this venue (linkedjsonld, added curate 2026-11-14 because 'Shopify site with no events page, so Instagram is the live channel'), so it is the shop's own platform page — same standing as a venue's Eventbrite organizer page. It is also the better reader link: a real event page carrying the street address and the 18:00 end time, where the IG side is a login-prompted post by the performer with no address. Same shape as the Zero Vision Cinema precedent above (configured website/platform listing kept over the ig-parser copy). Date-scoped one-off rather than standing: a guest DJ set does not recur under this title, and apply_dupe_supersedes resurfaces the IG copy on its own if the ma.to listing ever disappears. Not added to the review queue — it is ruled, not deferred"
+    },
     {
       "keep": {
         "date": "2026-12-12",
@@ -9976,6 +10052,11 @@
       "title_contains": "Waterfront 5K",
       "location": "46-10 Center Blvd, Long Island City, NY 11109",
       "reason": "curate 2026-12-03: this one needed the description, not the location block — meetup.com/longislandcity-runners/events/tbkdbvyjcqbfc/ has a vague block ('Long Island City / 46th Ave · New York, NY', no number, no ZIP) but the organizer's own instruction reads 'Where: Meet at 46-10 Center Boulevard', a real Hunters Point South waterfront address in 11109 (in scope) that fits a 'Waterfront 5K'. Trust the stated meeting point over the block."
+    },
+    {
+      "community": "Art Strong",
+      "location": "Art Strong, 10-34 49th Ave, Long Island City",
+      "reason": "curate 2026-12-13 (unpinned triage, RECOVERED): ig-parser files @weheartastoria's roundup copies of Art Strong's kids' workshops under the location string 'Art Strong, Astoria' — a bare studio name plus the wrong neighborhood, which the geocoder rightly refuses (venues.json has 'Art Strong, Astoria' cached as lat:null, tried 2026-12-12), so 'Gingerbread house party for kids' (2026-12-12 09:00) sat unpinned with no 'see on map' button. Read the studio's own site to settle the address: artstrongnyc.com is headed 'Art studio based in long island city , queens', 'Art Strong is a Queens Arts Studio founded by NYC Art Teachers Ashley Cavadas and Hannah Lokken', every page carries the banner \"We've MOVED! WE ARE NOW LOCATED AT 10-34 49th Ave!\" and /our-studio reads 'We are located at 10-34th 49th Ave in Long Island City, Queens'. There is exactly ONE studio and NO Astoria location — the word 'Astoria' does not appear anywhere on the site — so the curator's neighborhood label is simply wrong and 49th Ave is the real room. IN SCOPE: 10-34 49th Ave is Hunters Point, 11101. Community-wide (no title_contains) rather than per-event, because every Art Strong row is the same single studio, so this pins future workshops too. The address is already in the geocode cache at 40.743088,-73.952912 (from the LIC Partnership Tribe feed, which carries Art Strong as a venue and is why 'art strong' sits in that source's exclude_venues), so this needed no new geocode. The site publishes class times ('Ages 18mo - 3 yrs', 'Monday - Friday from 10:15 - 11am') but no dated calendar and no iCal/RSS, so there is nothing to wire as a source of its own — this override is the whole fix"
     },
     {
       "community": "Astoria Tech Meetup",

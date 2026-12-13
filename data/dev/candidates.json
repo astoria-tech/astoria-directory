@@ -406,5 +406,14 @@
       "Newtown Creek Alliance -> parks"
     ],
     "skipped": []
+  },
+  {
+    "ran_at": "2026-12-13T01:39:55",
+    "returned": 2,
+    "added": [
+      "The Queens Poet -> arts",
+      "Record Room LIC -> arts"
+    ],
+    "skipped": []
   }
 ]
