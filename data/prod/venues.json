@@ -13,6 +13,13 @@
     "name": "10st Between 44th Ave and 44th Rd, 9-03 44th Rd, Long Island City, Long Island City, NY, 11101",
     "verified": false
   },
+  "11th St & 36th Ave, Long Island City, NY": {
+    "lat": 40.761105,
+    "lng": -73.939987,
+    "source": "google",
+    "name": "11th St & 36th Ave, Long Island City, NY",
+    "verified": false
+  },
   "12th St & 31st Ave, Queens, NY (in Astoria Park)": {
     "lat": 40.768823,
     "lng": -73.933453,
@@ -746,6 +753,13 @@
     "lng": -73.929828,
     "source": "google",
     "name": "Arcadia Bar, Astoria",
+    "verified": false
+  },
+  "Art Barrio, 34-14 Broadway, astoria, NY 11106, astoria": {
+    "lat": 40.760531,
+    "lng": -73.92258,
+    "source": "google",
+    "name": "Art Barrio, 34-14 Broadway, astoria, NY 11106, astoria",
     "verified": false
   },
   "Art House Astoria, Astoria": {
@@ -1482,6 +1496,13 @@
     "lng": -73.914316,
     "source": "google",
     "name": "Boske Astoria, Boske Astoria - 28-43 Steinway St, Queens, NY, 11103",
+    "verified": false
+  },
+  "Boske, 28-43 Steinway St, Astoria, NY 11103": {
+    "lat": 40.764321,
+    "lng": -73.914316,
+    "source": "google",
+    "name": "Boske, 28-43 Steinway St, Astoria, NY 11103",
     "verified": false
   },
   "Boske, 28-43 Steinway St, Astoria, NY, 11103, United States": {
@@ -5011,6 +5032,13 @@
     "lng": -73.952192,
     "source": "google",
     "name": "Renew Queens, 10-15 46th Rd, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "Ritmos 60, 32-23 Steinway St, Astoria, NY 11103": {
+    "lat": 40.758418,
+    "lng": -73.919269,
+    "source": "google",
+    "name": "Ritmos 60, 32-23 Steinway St, Astoria, NY 11103",
     "verified": false
   },
   "Rivercrest NYC, Astoria": {

@@ -1422,7 +1422,7 @@
                 "11109"
               ]
             },
-            "reason": "curate 2026-11-14: the events page carries Event JSON-LD for every hosted night; the feed also lists Scruffy Duffy's in Hell's Kitchen (10036), so it is ZIP-scoped to the neighborhood"
+            "reason": "curate 2026-11-14: the events page carries Event JSON-LD for every hosted night; the feed also lists Scruffy Duffy's in Hell's Kitchen (10036), so it is ZIP-scoped to the neighborhood. | curate 2026-12-14 (check-dupes triage, SETTLED — don't re-rule this every pass): `make check-dupes` flags 'Trivia night at Heart of Gold' vs 'Trivia night at Madam Marie’s' as a suspected duplicate on EVERY Tuesday it scans (7 of tonight's 10 clusters were this one pair, 2026-12-09 through 2027-01-27). They are GENUINELY DISTINCT and both stay: two different bars whose weekly trivia the same company runs at the same hour, confirmed by their published rows — 'Heart of Gold, 37-14 31st Ave, Astoria, NY 11103' (40.761614, -73.918324) and 'Madam Marie’s, 35-15 Broadway, Astoria, NY 11106' (40.760417, -73.921501), each with its own /locations/<slug> page. The checker pairs them only because this is an ORGANIZER source: every night it hosts lands under the one community 'Troublesome Trivia (Astoria)', so 'same venue + exact time' is true of the community label while the actual venues differ, and the shared 'Trivia night at' prefix supplies the name match. Nothing to fix in config — a `dupe_supersedes` here would HIDE a real trivia night. Expect this pair (and any future two-venues-one-night pairing from this source) in check-dupes indefinitely"
           }
         },
         {
@@ -2328,7 +2328,7 @@
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-06-27; unverified"
+            "reason": "curate 2026-12-14: REAL and in scope, but `unverified` deliberately KEPT because activity could not be established — leave it, don't delete it, and don't re-probe the group page. Fetched actionnetwork.org/groups/astoria-tenants-union (HTTP 200, no login wall): it is a live group profile reading 'We are the Astoria Tenants Union, a group of renters organizing Astoria to build the power of working class tenants against landlords and real estate developers' and 'We typically meet the third Thursday of each month.' So it is a genuine Astoria-specific tenants' union, not a borough-wide or virtual-first org, and nothing on it points at Astoria Oregon. WHAT IS MISSING is any dated activity: the page renders an 'Our Actions' heading with a List/Search control and an 'Apply To Join' heading but NO event titles and NO dates, publishes no last-activity stamp, and links no website, Instagram or email of the group's own — so there is no way from here to tell whether the union still meets or went quiet, and no address to confirm a ZIP. NOT WIRED and no recurring rule added: 'third Thursday of each month' is a stated pattern, not a confirmed live series, and the page gives no time and no venue, so a rule would be two guesses stacked on an unconfirmed cadence. Re-check only if the group's Action Network page starts listing dated actions (that is where they would appear), or if a human finds its organizing channel"
           }
         },
         {
@@ -2356,7 +2356,8 @@
           },
           "fetch": {
             "type": "airtable",
-            "url": "https://www.31staveopenstreet.org/events"
+            "url": "https://www.31staveopenstreet.org/events",
+            "reason": "curate 2026-12-14: tonight's 'shared page preloaded 0 rows' is GENUINE, not an embed break or a stale share link — don't re-probe before spring. Verified end to end: /events still renders its 'ALL UPCOMING EVENTS' section and still embeds airtable.com/embed/appzf33AaJ5Yi6GdD/shronySuDnT9YfvJs, and rendering that embed directly shows the Interface loading fine — '31OS Website Interfaces - Upcoming Events' with its 'All events' and 'Markets' tabs — and reporting the collective's own copy 'No events yet'. So the fetcher is following the right share link and the org's upcoming view is simply empty. Consistent with the page's own stated season, 'April through December': the car-free programming has wound down for the winter. This source will go `ok` on its own when spring listings are entered. (The 12 events published under this community come from the ig-parser and aggregator scrapes of events held ON the open street, not from this Airtable.)"
           },
           "venue": "31st Ave Open Street, 31st Ave between 33rd & 35th St, Astoria"
         },
@@ -3129,7 +3130,7 @@
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-06-27; unverified"
+            "reason": "curate 2026-12-14: COULD NOT VERIFY from outside Instagram, `unverified` deliberately KEPT, and left as-is rather than deleted — every non-IG route is walled or nonexistent, so don't spend another pass on these URLs. Tried and recorded: www.nycgovparks.org/parks/two-coves-community-garden returns HTTP 403 (a bot wall — NOT worked around, per the house rule), greenthumb.nycgovparks.org/garden/?id=288 is a 301 onto that same blocked host so it was not followed, and both plausible own-domains fail DNS outright (twocovesgarden.org and www.twocovescommunitygarden.org, getaddrinfo ENOTFOUND — permanent, don't retry). The IG profile listing is login-walled and we don't work around that; note a specific IG PERMALINK can be read logged-out, so a future pass could settle this if it had a post URL, but the profile feed cannot supply one. So: no street address, no ZIP, no dated activity and no feed of any kind could be obtained — real/active/in-scope are all genuinely undecidable from here, which is why the flag stays up instead of the card being closed. A NYC GreenThumb garden is exactly the kind of source that would be worth wiring if a human can confirm it; see NEEDS A HUMAN (curate 2026-12-14)"
           },
           "members": "~1,350 followers"
         },
@@ -6890,6 +6891,96 @@
             "type": "manual",
             "reason": "curate 2026-12-13 VERIFIED real, active and in scope; flag cleared, but there is NOTHING machine-readable to wire — it stays `manual`. Fetched the live site: 'Record Room LIC', footer 'by Record Room Hospitality Group', 'At Record Room, music isn't just heard, it's felt', 'Located behind a hidden door, our intimate all-vinyl listening lounge offers a cozy, living room setting'. IN SCOPE on its own Contact block: '4709 Center Blvd / Long Island City, NY 11109' — a 11109 ZIP, and Long Island City NEW YORK, so not Astoria Oregon (no 97103 ZIP, no 503 number; the site prints no phone number at all). Active and trading, not a parked domain: it publishes current hours ('Monday: CLOSED', 'Tues-Wed: 6pm-12am', 'Thurs: 6pm-1am', 'Fri-Sat: 6pm-1am+', 'Sun: 6pm-12am', '(Note: Tuesday's are Reservation Only, No Walk-Ins)') and a live booking link to resy.com/cities/new-york-ny/venues/record-room, plus /drink, Visit, FAQ and Gallery pages. DEAD END for a fetcher, settled so nobody re-probes: probe_venues reports 'squarespace / manual / no machine-readable' with squarespace_events upcoming=0, and BOTH /events and /calendar return HTTP 404 — the paths do not exist. The site itself hands events off to social: 'Follow us on Instagram @recordroomlic to stay up to date on the latest events, guest DJs and daily vinyl vibes.' Its only outbound links are Instagram (instagram.com/recordroomlic and instagram.com/recordroom), Resy, Yelp, Facebook and Giphy — NO Eventbrite, ra.co, Dice, Posh, Partiful or ma.to organizer page to wire instead. Instagram is login-walled and we have no `instagram` fetch type (IG events arrive via the separate ig-parser roundup, not a per-source fetcher), so this is a directory card until the lounge posts a real calendar. Re-probe only if a /events path appears"
           }
+        },
+        {
+          "name": "Ritmos 60",
+          "venue": "Ritmos 60, 32-23 Steinway St, Astoria, NY 11103",
+          "url": "https://ritmos60.com/",
+          "platform": "web",
+          "description": "A Steinway Street Colombian bar and restaurant open Thursday to Sunday, with a different rhythm each night — accordion-led Festival Vallenato on Thursdays, Fiesta Colombiana on Fridays, Sábado de Parranda on Saturdays and Salsa y Más on Sundays.",
+          "tags": [
+            "salsa",
+            "latin dance",
+            "nightlife",
+            "colombian",
+            "steinway street",
+            "fever"
+          ],
+          "discovery": {
+            "found_via": "web search: allevents.in/astoria listings → Ritmos 60 Fever venue page (14 upcoming events, page verified)",
+            "found_on": "2026-12-14"
+          },
+          "last_activity": {
+            "date": "2026-12-14",
+            "summary": "Four weekly dance nights (Thu-Sun) published on the venue's own site and ticketed on Fever",
+            "where": "ritmos60.com",
+            "source_url": "https://ritmos60bar.manus.space/nights",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-14 VERIFIED real, active and in scope; flag cleared, and the four weekly nights are now captured as recurring rules in `manual_events` instead of a fetcher. IN SCOPE and Astoria QUEENS, not Oregon: the Fever venue page prints '32-23 Steinway St, Astoria, New York, 11103' and the venue's own site footers read '© 2026 Ritmos 60 · Astoria, Queens' and '32-23 Steinway St, Astoria' — no 97103 ZIP, no 503 number, no Clatsop marker anywhere. ACTIVE: the Fever venue page shows 'Showing 12 of 14' live listings dated from 13 Dec onward (Salsa Sundays, Festival de Vallenato, Sabado de Parranda, Parchados En Provenza, plus Christmas-week parties). OWN SITE FOUND: ritmos60.com 301s to ritmos60bar.manus.space, which renders a current, real venue site ('Sixty years of salsa. One dance floor.', 'A Steinway Street landmark since the 1960s', 'Thu–Sat 5 PM–4 AM · Sun 3 PM–2 AM · 21+') — not a parked domain or an unrelated business. Its /nights page is the authority for the weekly schedule and names all four nights with their days ('Festival Vallenato / Every Thursday / Doors at 5 PM', 'Parchados en Provenza / Every Friday', 'Sábado de Parranda / Every Saturday / Doors at 5 PM', 'Salsa y Más / Sunday'), which independently corroborate the Fever listings' weekdays (Vallenato Thu 17 Dec, Parchados Fri 18 Dec, Parranda Sat 19 Dec, Salsa Sundays Sun 13 Dec). DEAD END for a fetcher, settled so nobody re-probes: probe_venues reports 'manual / no machine-readable' for the Fever venue page AND for the individual Fever plan pages (/m/853164, /m/868042) — no Event JSON-LD, so `linkedjsonld` has nothing to harvest. A `rendered` block is no good either: Fever's venue cards (.fv-plan-card-v2) carry DATE RANGES, not dates — the date-range div reads '13 Dec - 27 Jun' or '17 Dec - 25 Mar' on the recurring parties — so a scraped 'date' would be a range string, not an occurrence. The venue's own site is a JS-rendered three-page brochure (/, /nights, /specials) with no /events, no .ics, no RSS, no Eventbrite/Dice/Posh/Partiful organizer page and no per-date listings at all. Re-probe only if a dated calendar or an Eventbrite organizer page appears"
+          }
+        },
+        {
+          "name": "Boske Astoria",
+          "venue": "Boske, 28-43 Steinway St, Astoria, NY 11103",
+          "url": "https://boskeastoria.com/comedy",
+          "platform": "web",
+          "description": "A Dominican-owned Latin restaurant and lounge on Steinway Street whose weekly Pa'lante Dinner & Comedy night puts NYC stand-ups on stage every Wednesday at 8 PM, with half-off specials beforehand and a DJ after.",
+          "tags": [
+            "comedy",
+            "stand-up",
+            "weekly",
+            "latin food",
+            "steinway street",
+            "fever"
+          ],
+          "discovery": {
+            "found_via": "web search: events.amny.com Astoria calendar → Boské Fever venue page (Dec 16–30 dates listed, page verified)",
+            "found_on": "2026-12-14"
+          },
+          "last_activity": {
+            "date": "2026-12-14",
+            "summary": "Weekly Pa'lante Dinner & Comedy published on the venue's own /comedy page and ticketed on Fever",
+            "where": "boskeastoria.com",
+            "source_url": "https://boskeastoria.com/comedy",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-14 VERIFIED real, active and in scope; flag cleared, and the weekly comedy night is now a recurring rule in `manual_events` instead of a fetcher. CARD RENAMED from the discovery name 'Boské — Pa'lante Stand-Up Comedy' to 'Boske Astoria' ON PURPOSE: the longislandcityqueens.com tribe aggregator already files this venue's events under exactly 'Boske Astoria' (it currently carries 'The Life Fridays at BOSKE Lounge', 28-43 Steinway St), so matching that spelling keeps ONE card for the venue instead of two — the Medusa Art Studios pattern, not the Fifth Hammer / Grove 34 split. IN SCOPE and Astoria QUEENS, not Oregon: the venue's own /comedy page prints 'Boske / 2843 Steinway St / Astoria, NY 11103' and the site footer '2843 STEINWAY ST. ASTORIA NY (929) 328-0010' — a 929 (NYC) number and an 11103 ZIP, no 97103/503/Clatsop marker. The Fever venue page agrees: '28-43 Steinway St, Astoria, New York, 11103' and 'a Dominican-owned Latin restaurant and lounge located on Steinway Street in Astoria, Queens'. ACTIVE: /comedy reads 'Every Wednesday · Astoria, Queens · Show at 8PM' with a full run of show ('5:00–7:00 PM: Half Off Specials', '7:00 PM: Live DJ Begins', '8:00 PM: The show starts', '9:30 PM: The night keeps going with the DJ') and a live ticket link, and Fever lists Pa'lante on 16, 23 and 30 Dec — all Wednesdays, corroborating the weekly rule. SOURCE OF TRUTH is the venue's own page, not Fever: house rule prefers the venue's own page over a ticketing aggregator, and /comedy is where the schedule is actually stated. DEAD END for a fetcher, settled so nobody re-probes: the Squarespace site has NO calendar — /calendar and /contact are both HTTP 404, /events is a single marketing page for 'Late Night Latin Party Fridays' with no dates on it, and there is no .ics, RSS or Squarespace events collection. Tickets go through the first-party white-label subdomain tickets.boskeastoria.com (/events/boske1/2500749/select-date), which is a date picker, not a feed. On the Fever side probe_venues reports 'manual / no machine-readable' and the venue cards carry DATE RANGES ('16 - 30 Dec'), not dates. Re-probe only if a dated calendar appears"
+          }
+        },
+        {
+          "name": "Art Barrio",
+          "venue": "Art Barrio, 23-05 29th St, Astoria, NY 11105",
+          "url": "https://www.artbarrio.com/",
+          "platform": "eventbrite",
+          "description": "A paint café and ceramics studio with a weekly drop-in schedule — all-ages ceramics studio sessions, JUST PAINT! for kids, and BYOB paint-and-sip and drink-and-draw nights, the ticketed ones listed on Eventbrite.",
+          "tags": [
+            "pottery",
+            "ceramics",
+            "paint and sip",
+            "drink and draw",
+            "workshops",
+            "eventbrite"
+          ],
+          "discovery": {
+            "found_via": "web search: Astoria pottery classes → Eventbrite listings at 34-14 Broadway → Art Barrio organizer page (note: the December dates currently shown are postponed or cancelled, so check that it's still active)",
+            "found_on": "2026-12-14"
+          },
+          "last_activity": {
+            "date": "2026-12-14",
+            "summary": "Live weekly class schedule on its own site; three ticketed Eventbrite dates for Dec 15-20",
+            "where": "artbarrio.com",
+            "source_url": "https://www.artbarrio.com/",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-14 VERIFIED real, active and in scope; flag cleared. A WORKING `eventbrite` FETCHER EXISTS AND WAS TESTED, BUT IS DELIBERATELY NOT WIRED — flip `{\"type\": \"eventbrite\", \"url\": \"https://www.eventbrite.com/o/12880955912\"}` back on as soon as the cancelled-event gap below is closed; it needs no new selectors. Astoria QUEENS, not Oregon: both addresses it publishes are 11105/11106, no 97103/503/Clatsop marker. ACTIVE, and this is the decisive evidence, since the Eventbrite page alone would read as dormant: artbarrio.com (Wix) renders a live, populated 'Class Schedule' booking widget — nine current sessions with instructors, durations, prices and remaining capacity ('Ceramics Studio – All Ages Welcome!', Tara Pizzi, 2 hr 30 min, $45, 25 spots left; 'JUST PAINT! (Kids 5-8 years)', Stephanie, 1 hr 30 min, $35; 'Paint and Sip! (BYOB)', Stephanie, 2 hr, $45) — so the studio is trading normally. That widget is Wix BOOKINGS, not Wix Events: no /event-details/ pages, so `wixevents` does not apply and the Eventbrite organizer is the only machine-readable channel. WHY IT IS HELD BACK: all three events on the organizer page are flagged Postponed ('Earth & Art: Hand-Built Pottery with Juniper Foster', Dec 15) or Cancelled ('Drink and Draw (BYOB)', Dec 17; 'Hands in Clay: A Pottery Workshop for Beginners', Dec 20), and nothing in this repo reads schema.org `eventStatus` — I wired the fetcher, deployed, and confirmed it published all three as live rows. Publishing a cancelled class is worse than carrying a directory card, so it was reverted; see NEEDS A HUMAN (curate 2026-12-14). TWO ADDRESSES, unresolved and NOT invented either way: the business's own site footer prints 'ART BARRIO / 23-05 29th St. / Long Island City, NY 11105' (its city label contradicts its own ZIP — 11105 is Astoria, not LIC), while every Eventbrite event's JSON-LD gives 'Art Barrio, 34-14 Broadway, astoria, NY 11106'. A move from Broadway to 29th St would explain BOTH the stale Eventbrite address and why all three of its listings are cancelled, but nothing fetched states a move, so `venue` follows the site (the org's own current statement) and this is flagged for the maintainer rather than guessed. Both ZIPs are in scope, so the fetcher's ZIP gate passes either way"
+          }
         }
       ]
     },
@@ -6977,7 +7068,7 @@
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-06-27; unverified"
+            "reason": "curate 2026-12-14: PROBABLY CLOSED but NOT confirmable, so `unverified` is kept and the card is deliberately NOT marked `status: closed` — this one needs a human, see NEEDS A HUMAN (curate 2026-12-14). The evidence that it may be gone: its own Linktree, linktr.ee/astoriafridge (HTTP 200, 'Astoriafridge Official: Instagram, Facebook | Linktree', 'Joined July 2020'), leads with a link literally titled 'Fridge Closure Statement'. That statement is the one document that would settle it and it CANNOT be read: docs.google.com/document/d/1OwXkZeibgTnXcGOjB9JJA32o9-w_yUakgls35090WvU returns HTTP 401 — permission-walled, not a transient error, so don't retry it. Everything else is a dead end too: astoriafridge.com fails DNS (getaddrinfo ENOTFOUND, permanent), the Linktree prints no street address, no ZIP and no dated activity, the IG profile feed is login-walled and we don't work around that, and the 'Map of NYC Community Fridges' link is a tinyurl 301 onto a Google My Maps EDIT url (google.com/maps/d/edit?mid=14NZxVR2sk5Y14eTYRXqUNvk4xAW_yZV8), which is almost certainly permission-walled as well and was not followed. Also worth recording: astoriamutualaid.com now 302s to astoriafoodpantry.com — i.e. the neighborhood's mutual-aid web presence has consolidated onto the Astoria Mutual Aid Network source we already carry, which is consistent with a fridge that wound down. A title is a hint, not a fact, so the card is left standing rather than closed on it. A human with access to that Google Doc (or to the @astoriafridge feed) can close this in one look; if it IS gone, set 'status': 'closed' with 'closed_on'"
           }
         },
         {
@@ -7108,7 +7199,8 @@
           },
           "fetch": {
             "type": "partiful",
-            "url": "https://partiful.com/u/SMjUHT8ojRtMWUy0gp3d"
+            "url": "https://partiful.com/u/SMjUHT8ojRtMWUy0gp3d",
+            "reason": "curate 2026-12-14 (unpinned triage, SETTLED — don't re-investigate these rows): Malikah's ten unpinned Partiful events are locationless BY DESIGN, not a capture miss, and no community `venue` is possible. Fetched four of them directly — /e/AfaiRPBDO6XHURpl6KjX ('Zumba Class for Women', Sun Jan 10 2027 10:00–11:00am), /e/ZIGufYIOtut3iCSZDFsp ('Muay Thai Class for Women', Tue Jan 12 5:30–6:30pm), /e/di1a8SpTWnLN35lyyoqO ('Yoga Class for Women', Thu Jan 14 5:30–6:30pm) and /e/vsbIBV79vlgaJbFkD7Y5 ('Malikah's Monthly Membership Meeting', Sun Jan 24 5:00–7:00pm), all HTTP 200 and readable logged-out — and EVERY ONE prints the same two-line location block: 'Astoria, NY' then 'RSVP for full location'. The venue is deliberately withheld until you RSVP (these are women-only classes, so that is a safety choice, not an oversight), and the bare 'Astoria, NY' is exactly the neighborhood centroid the geocoder refuses on purpose. Same shape as Mindful Astoria's 'Please RSVP for exact location' row. The org's own site cannot fill the gap either: malikah.org prints NO street address anywhere on its homepage (its only place reference is 'organize with Muslim women in Astoria, Queens') and /contact is HTTP 404 — don't re-fetch it. The card's 'on Steinway Street' description comes from the Halal Fridge, not from a class venue, so stamping a `venue` would put a wrong pin on ten events. Astoria QUEENS throughout, not Oregon: every reference reads 'Astoria, NY' or 'Astoria, Queens'; no 97103, no 503. Revisit only if Malikah starts publishing a public address; the classes recur weekly, so expect ~10 unpinned Malikah rows on every pass"
           }
         },
         {
@@ -7224,6 +7316,36 @@
           "fetch": {
             "type": "manual",
             "reason": "curate 2026-12-08: VERIFIED real, in scope and active, flag cleared — stays `manual`, nothing dated to scrape. ASTORIA QUEENS, not Oregon: contact page gives 'PO Box 3070 Astoria, New York 11103', no Oregon/503/97103 marker anywhere, and the one event it ever published was at 'Sweet Scene Astoria (35-13 34th Avenue)'. REAL: ProPublica Nonprofit Explorer has it as 'Astoria Cat Rescue Inc', EIN 47-2163466, 501(c)(3) 'Tax exemption issued: Nov. 2014', with an unbroken run of 990-N postcard filings for FY2014 through FY2024 (gross receipts under $50k, so no financials). ACTIVE: its single event page was edited 2026-12-01, one week before this pass (wp-sitemap-posts-buzz_event-1.xml lastmod 2026-12-01T04:07:39, matching wp-json's `modified`); the apply-to-volunteer form is live and complete; About says 'we feed over 150 furry friends every night' across '15 colonies'. NOTHING TO WIRE, and this is settled rather than merely unprobed: the site is WordPress on the 'Buzz to the Rescue' rescue template, whose events live in a custom `buzz_event` post type. `wp-json/wp/v2/buzz_event` returns 200 with exactly ONE entry — 'Astoria Cat Rescue Adoption Event', 'June 15, 2024 2:00 pm - 5:00 pm' at Sweet Scene Astoria — and that post type carries NO event-date field at all (meta is just `{give_campaign_id:0}`, no acf), so the only dates in the payload are WordPress publish/modify stamps, which are not event dates. A headless render of /event-calendar/ confirms the widget is live and current (it draws an 'December 2026' month heading and a 'Past Adoption Events' section) and that 'Upcoming' is genuinely EMPTY — 0 items, so there is no item selector to verify and a `rendered` block would be a permanently-0 row. The RSS feed is a red herring, NOT evidence of dormancy: /feed/ holds only the two WordPress placeholder posts ('Sample Post' 2023-09-25, 'Hello world!' 2017-11-16), i.e. the blog was never used. No iCal, Eventbrite, Luma, Meetup or Google Calendar link exists; tribe_rest and tribe_ical both HTTPError. They announce on Facebook/Instagram/TikTok instead. RE-CHECK: if a new adoption event appears, /wp-json/wp/v2/buzz_event will show it — but it will still need its date parsed out of the body prose, so a date-bearing page would be needed before this is wirable. Note their own site has a broken button: the homepage 'apply to Volunteer' link is the malformed 'https://astoriacatrescue.com/https://astoriacatrescue.com/apply-to-volunteer/-with-us/' — their bug, not ours; the working pages are /apply-to-volunteer/ and /volunteer-with-us/."
+          }
+        },
+        {
+          "name": "Hour Children Community Food Pantry",
+          "url": "https://hourchildren.org/our-food-pantry/",
+          "platform": "web",
+          "description": "A supermarket-style pantry run by Hour Children inside a gated lot on 11th St between 36th and 37th Aves, open Monday, Tuesday and Thursday with no means testing; it fed over 9,600 people last fiscal year and takes weekly volunteers and translators.",
+          "tags": [
+            "food pantry",
+            "volunteer",
+            "ravenswood",
+            "long island city",
+            "families"
+          ],
+          "cadence": "Weekly pantry",
+          "discovery": {
+            "found_via": "Queens CB1 community organizations page → web search: Hour Children food pantry volunteer (Idealist volunteer posting from April 2026)",
+            "found_on": "2026-12-14"
+          },
+          "last_activity": {
+            "date": "2026-12-14",
+            "summary": "Current holiday notice posted (donated items paused through Jan 7, 2027); weekly pantry distribution ongoing",
+            "where": "hourchildren.org",
+            "source_url": "https://hourchildren.org/our-food-pantry/",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "tribe",
+            "url": "https://hourchildren.org",
+            "reason": "curate 2026-12-14 VERIFIED real, active and in scope; flag cleared, UPGRADED manual → `tribe`, and the three weekly distributions are captured as recurring rules in `manual_events` (the Astoria Mutual Aid Network pattern). IN SCOPE and LONG ISLAND CITY NY, not Oregon: the site's 'Visit Us' block on every page gives '40-09 21ST Street, 4th Floor Long Island City, NY 11101' with phone 718-433-4724, the pantry page gives 718-482-8226, and the only Astoria mention is their Steinway Street thrift shop — no 97103 ZIP, no 503 number, no Clatsop marker. ACTIVE, with a dated 2026/27 notice rather than stale copy: the homepage currently reads 'Hour Children is not accepting donated items through January 7, 2027. Drop-offs resume January 8', and the pantry page states operations in the present tense ('Pantry distribution takes place during the following days and times', 'The pantry fed over 9,600 people last fiscal year'). Ignore the '© 2023' footer and the leftover COVID paragraph — they are not evidence of dormancy against a notice dated into 2027. WIRED AS `tribe` DELIBERATELY even though it publishes nothing today: probe_venues confirms the WordPress site runs The Events Calendar and that /wp-json/tribe/events/v1/events ANSWERS (events=0) rather than 401ing the way Greater Astoria Historical Society's does, so the REST path is usable and this source will go `ok` on its own the moment they post an event. Expect `empty` until then — the human calendar at /events/ reads '0 events found.' / 'There are no upcoming events.' and its newest listing is 'After Words: Exploring Motherhood, Justice & The Impact of Incarceration' (Jun 2026), with 2023 benefit concerts behind it. /events/?ical=1 was not relied on; the REST API is strictly better (the iCal export caps at 30). NO STREET ADDRESS FOR THE PANTRY EXISTS on the site and none was invented: the pantry page says only 'We are located inside a gated parking lot on 11th Street between 36th and 37th Avenues. Look for the green awning that says Hour Children.' The recurring rules therefore pin the stated corner, 11th St & 36th Ave, rather than guessing a house number; note the page's donation drop-off address '36-11 12th Street, Long Island City' is the MAIN OFFICE, not the pantry, and it already conflicts with the 40-09 21st Street main address on the contact page, so neither was used. Their own URL scheme is a trap for a future pass: /contact/, /locations/, /about/ and /our-programs/ are all HTTP 404 — the real contact page is /about-hour-children/contact-us/"
           }
         }
       ]
@@ -10311,6 +10433,118 @@
     }
   ],
   "manual_events": [
+    {
+      "title": "Festival Vallenato",
+      "time": "17:00",
+      "community": "Ritmos 60",
+      "category": "arts",
+      "url": "https://ritmos60bar.manus.space/nights",
+      "location": "Ritmos 60, 32-23 Steinway St, Astoria, NY 11103",
+      "source_url": "https://ritmos60bar.manus.space/nights",
+      "confidence": "high",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Thu"
+      }
+    },
+    {
+      "title": "Parchados en Provenza: Fiesta Colombiana",
+      "time": "17:00",
+      "community": "Ritmos 60",
+      "category": "arts",
+      "url": "https://ritmos60bar.manus.space/nights",
+      "location": "Ritmos 60, 32-23 Steinway St, Astoria, NY 11103",
+      "source_url": "https://ritmos60bar.manus.space/nights",
+      "confidence": "high",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Fri"
+      }
+    },
+    {
+      "title": "Sábado de Parranda",
+      "time": "17:00",
+      "community": "Ritmos 60",
+      "category": "arts",
+      "url": "https://ritmos60bar.manus.space/nights",
+      "location": "Ritmos 60, 32-23 Steinway St, Astoria, NY 11103",
+      "source_url": "https://ritmos60bar.manus.space/nights",
+      "confidence": "high",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Sat"
+      }
+    },
+    {
+      "title": "Salsa y Más",
+      "time": "15:00",
+      "community": "Ritmos 60",
+      "category": "arts",
+      "url": "https://ritmos60bar.manus.space/nights",
+      "location": "Ritmos 60, 32-23 Steinway St, Astoria, NY 11103",
+      "source_url": "https://ritmos60bar.manus.space/nights",
+      "confidence": "high",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Sun"
+      }
+    },
+    {
+      "title": "Pa'lante Dinner & Comedy",
+      "time": "20:00",
+      "community": "Boske Astoria",
+      "category": "arts",
+      "url": "https://boskeastoria.com/comedy",
+      "location": "Boske, 28-43 Steinway St, Astoria, NY 11103",
+      "source_url": "https://boskeastoria.com/comedy",
+      "confidence": "high",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Wed"
+      }
+    },
+    {
+      "title": "Community Food Pantry Distribution",
+      "time": "14:00",
+      "community": "Hour Children Community Food Pantry",
+      "category": "mutualaid",
+      "url": "https://hourchildren.org/our-food-pantry/",
+      "location": "11th St & 36th Ave, Long Island City, NY",
+      "source_url": "https://hourchildren.org/our-food-pantry/",
+      "confidence": "high",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Mon"
+      }
+    },
+    {
+      "title": "Community Food Pantry Distribution",
+      "time": "10:30",
+      "community": "Hour Children Community Food Pantry",
+      "category": "mutualaid",
+      "url": "https://hourchildren.org/our-food-pantry/",
+      "location": "11th St & 36th Ave, Long Island City, NY",
+      "source_url": "https://hourchildren.org/our-food-pantry/",
+      "confidence": "high",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Tue"
+      }
+    },
+    {
+      "title": "Community Food Pantry Distribution",
+      "time": "14:00",
+      "community": "Hour Children Community Food Pantry",
+      "category": "mutualaid",
+      "url": "https://hourchildren.org/our-food-pantry/",
+      "location": "11th St & 36th Ave, Long Island City, NY",
+      "source_url": "https://hourchildren.org/our-food-pantry/",
+      "confidence": "high",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Thu"
+      }
+    },
     {
       "title": "Mom's Tipsy Trivia: Holiday Movie Classics",
       "date": "2026-12-16",

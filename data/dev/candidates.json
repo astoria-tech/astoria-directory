@@ -415,5 +415,17 @@
       "Record Room LIC -> arts"
     ],
     "skipped": []
+  },
+  {
+    "ran_at": "2026-12-14T01:42:33",
+    "returned": 5,
+    "added": [
+      "Ritmos 60 -> arts",
+      "Boské — Pa'lante Stand-Up Comedy -> arts",
+      "Hour Children Community Food Pantry -> mutualaid",
+      "Art Barrio -> arts",
+      "Oazis — What's On in Astoria -> media"
+    ],
+    "skipped": []
   }
 ]
