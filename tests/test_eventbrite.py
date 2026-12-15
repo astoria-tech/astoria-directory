@@ -132,6 +132,29 @@ def main():
     failed += check("no-upcoming note says so (not 'layout may have changed')",
                     "no upcoming events" in (empty.note or ""))
 
+    # --- cancelled / postponed (2026-12-15): Eventbrite keeps the page up with a badge
+    # and says so only in JSON-LD eventStatus (value seen live on Mosaic of Ideas'
+    # cancelled "Candle Making": "https://schema.org/EventCancelled").
+    for status, label in (("https://schema.org/EventCancelled", "cancelled"),
+                          ("https:\\/\\/schema.org\\/EventCancelled", "cancelled (escaped)"),
+                          ("https://schema.org/EventPostponed", "postponed")):
+        class OffHttp(FakeHttp):
+            def get_text(self, url, accept=None, attempts=3, _s=status):
+                html = super().get_text(url, accept, attempts)
+                return html.replace('"eventStatus":"https://schema.org/EventScheduled"',
+                                    '"eventStatus":"%s"' % _s)
+        off = eventbrite.fetch(source, OffHttp())
+        failed += check(f"{label} event is dropped", not off.events)
+        failed += check(f"{label} event is counted in the note",
+                        "cancelled/postponed" in (off.note or ""))
+    class RescheduledHttp(FakeHttp):
+        def get_text(self, url, accept=None, attempts=3):
+            return super().get_text(url, accept, attempts).replace(
+                '"eventStatus":"https://schema.org/EventScheduled"',
+                '"eventStatus":"https://schema.org/EventRescheduled"')
+    failed += check("rescheduled event (new startDate) is kept",
+                    len(eventbrite.fetch(source, RescheduledHttp()).events) == 1)
+
     class ChangedLayoutHttp:
         def get_text(self, url, accept=None, attempts=3):
             return "<html>nothing recognizable</html>"

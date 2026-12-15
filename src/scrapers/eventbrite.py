@@ -21,6 +21,14 @@ night, as venue-local ISO), so a series publishes that one date instead; the
 series with no next session publishes nothing (counted in the note) rather than the
 stale first date.
 
+Cancelled / postponed events (2026-12-15): Eventbrite keeps a cancelled event's page
+up — and listed on the organizer page — with a "Cancelled" badge, and the JSON-LD
+says so in `eventStatus` ("https://schema.org/EventCancelled"; a postponed one is
+"…/EventPostponed", which schema.org defines as "no new date set", so its startDate
+is a date it won't happen on). Nothing read that field, so Mosaic of Ideas' cancelled
+"Candle Making" stayed on the calendar. Both statuses are now dropped and counted in
+the note. A rescheduled event (`EventRescheduled`) carries its NEW startDate and is kept.
+
 Config: {"type": "eventbrite", "url": "<organizer page url>",
          "zips"?: ["11101", ...]}  # zips overrides the default neighborhood set
 """
@@ -40,6 +48,9 @@ _ZIP_RE = re.compile(r"\b(\d{5})\b")
 _NO_UPCOMING_RE = re.compile(r'"upcomingEventsTotal"\s*:\s*0\b')
 _IS_SERIES_RE = re.compile(r'"isSeries"\s*:\s*true\b')
 # venue-local wall clock; the trailing UTC offset is ignored on purpose
+# schema.org eventStatus on the detail page's JSON-LD; slashes may be JSON-escaped
+_OFF_STATUS_RE = re.compile(
+    r'"eventStatus"\s*:\s*"(?:https?:\\?/\\?/schema\.org\\?/)?(EventCancelled|EventPostponed)"')
 _NEXT_SESSION_RE = re.compile(
     r'"nextAvailableSession"\s*:\s*"(\d{4}-\d{2}-\d{2})T(\d{2}:\d{2})')
 
@@ -80,11 +91,14 @@ def fetch(source, http):
         return FetchResult(note="no /e/ event links on the organizer page "
                            "(Eventbrite layout may have changed)")
 
-    events, seen_ev, dropped, ended = [], set(), 0, 0
+    events, seen_ev, dropped, ended, off = [], set(), 0, 0, 0
     for url in urls:
         try:
             detail = http.get_text(url)
         except Exception:  # noqa: BLE001 — one dead detail page shouldn't sink the run
+            continue
+        if _OFF_STATUS_RE.search(detail):
+            off += 1          # cancelled/postponed: the page stays up, the event doesn't
             continue
         session = _next_session(detail)
         for ev in jsonld.harvest(detail, source):
@@ -106,10 +120,14 @@ def fetch(source, http):
             ev["source_url"] = url
             events.append(ev)
 
-    ended_note = (f"{ended} recurring series with no upcoming session skipped"
-                  if ended else None)
+    notes = []
+    if ended:
+        notes.append(f"{ended} recurring series with no upcoming session skipped")
+    if off:
+        notes.append(f"{off} cancelled/postponed event(s) skipped")
+    ended_note = "; ".join(notes) or None
     if not events:
-        if ended and not dropped:
+        if (ended or off) and not dropped:
             return FetchResult(note=ended_note)
         return FetchResult(note=f"{len(urls)} events on the organizer page, none in "
                            f"Astoria/LIC/Sunnyside ({dropped} out-of-area dropped)"
