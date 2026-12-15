@@ -69,12 +69,49 @@ def tracked_names_and_urls(reg):
     return names, urls
 
 
+def _host(url):
+    host = urlparse((url or "").strip()).netloc.lower().split("@")[-1].split(":")[0]
+    return host[4:] if host.startswith("www.") else host
+
+
+def denied_by(reg, url):
+    """The `discovery_denylist` entry in sources.json that rejects `url`, else None.
+
+    A deleted find leaves no card behind, so name/url dedupe can't stop discovery
+    from re-proposing it — AllEvents' Astoria page was found, ruled out of scope and
+    deleted on 12-09, 12-10 and 12-11, then re-added on 12-15. Each entry is
+    `{host, allow_paths?, reason, denied_on}`: the host and every subdomain of it is
+    denied, except paths starting with one of `allow_paths` (allevents.in's
+    `/org/<slug>` organizer pages are legitimate per-community sources; only its
+    city listing pages were rejected). This lives in sources.json next to the
+    `"status": "closed"` tombstones, which do the same job for a single card."""
+    host = _host(url)
+    path = urlparse((url or "").strip()).path or "/"
+    for entry in reg.get("discovery_denylist", []):
+        h = (entry.get("host") or "").lower().removeprefix("www.")
+        if not h or not (host == h or host.endswith("." + h)):
+            continue
+        if any(path.startswith(a) for a in entry.get("allow_paths", [])):
+            continue
+        return entry
+    return None
+
+
 def build_prompt(reg):
     tracked = "\n".join(
         f"- {com['name']} — {com.get('url') or '(no url)'}"
         for cat in reg["categories"] for com in cat["communities"])
+    denied = "\n".join(
+        f"- {d['host']}" + (f" (except {', '.join(d['allow_paths'])} pages)"
+                           if d.get("allow_paths") else "")
+        + (f": {d['reason']}" if d.get("reason") else "")
+        for d in reg.get("discovery_denylist", []) if d.get("host"))
     with open(DISCOVER_PROMPT, encoding="utf-8") as fh:
-        return fh.read() + tracked + "\n"
+        prompt = fh.read() + tracked + "\n"
+    if denied:
+        prompt += ("\nALREADY REJECTED (reviewed and deleted; do not propose anything "
+                   "on these sites):\n" + denied + "\n")
+    return prompt
 
 
 # Discovery reads arbitrary web pages, so the model only ever gets the two web
@@ -223,6 +260,9 @@ def main():
         cat_id = c.get("category")
         if name_k in names or url_k in urls:
             skipped.append(f"{c['name']} (already tracked)")
+            continue
+        if denied_by(reg, c["url"]):
+            skipped.append(f"{c['name']} (denied host {_host(c['url'])}: previously deleted)")
             continue
         if cat_id not in VALID_CATEGORIES:
             skipped.append(f"{c['name']} (bad category {cat_id!r})")

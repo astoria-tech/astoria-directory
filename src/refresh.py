@@ -556,6 +556,7 @@ def main():
     # A live scrape is authoritative for its community: drop that community's
     # hand-curated events (they're the fallback for sources that DIDN'T scrape).
     # Remaining curated events go first so they win any dedupe ties.
+    artifact.pop("discovery_denylist", None)   # discover.py config, not served
     manual = [e for e in artifact.pop("manual_events", [])
               if e.get("community") not in scraped_communities
               and e.get("community") not in closed]

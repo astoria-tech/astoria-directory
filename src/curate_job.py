@@ -75,7 +75,11 @@ real org (or remove the url), and list it under NEEDS A HUMAN.
 - Do not run discovery yourself (it is not on your allow-list). The runner runs it \
 every night before you start and lists tonight's new finds at the end of this prompt; \
 verify those first. Many "Astoria" results online are Astoria, OREGON (97103, 503 \
-phone): delete such a find outright instead of keeping it. For any community marked \
+phone): delete such a find outright instead of keeping it. When you delete a find \
+because its whole SITE is wrong for us (a citywide aggregator, an out-of-scope listing \
+site), also add {"host": "<host>", "reason": "<one line>", "denied_on": "<today>"} to \
+the top-level "discovery_denylist" in sources.json (add "allow_paths" for paths on that \
+host that are fine) so discovery stops re-proposing it. For any community marked \
 "unverified": true, verify it (in scope, real, active) and either wire a proper fetcher and drop the flag, or set \
 "status": "closed" with "closed_on" if it is gone. Leave it if you cannot tell.
 - Skip the calendar-dupe-check LLM scan (the 05:00 dupe job runs it). DO rule on every \

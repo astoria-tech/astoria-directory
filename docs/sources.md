@@ -82,6 +82,11 @@ authoritative sources (a venue's own calendar) ahead of aggregators.
 | `status` | no | `"closed"` keeps the entry as a tombstone (so discovery will not re-suggest it) but drops it and its curated events from the site |
 | `closed_on` | no | Date it closed, for the record |
 
+A top-level `discovery_denylist` (`[{host, allow_paths?, reason, denied_on}]`) stops
+discovery re-proposing a whole site that was reviewed and rejected (a deleted find leaves
+no card behind for the name/url check to match). Subdomains are covered; paths under
+`allow_paths` are not denied.
+
 ## Fetch blocks
 
 Every community has a `fetch` block with a `type`. The type selects a module in
