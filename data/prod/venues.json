@@ -482,6 +482,13 @@
     "lat": null,
     "tried": "2026-10-08"
   },
+  "33-05 Broadway, Astoria, NY 11106": {
+    "lat": 40.761268,
+    "lng": -73.923414,
+    "source": "google",
+    "name": "33-05 Broadway, Astoria, NY 11106",
+    "verified": false
+  },
   "34 (Grove34), Astoria": {
     "lat": 40.761065,
     "lng": -73.922549,

@@ -427,5 +427,17 @@
       "Oazis — What's On in Astoria -> media"
     ],
     "skipped": []
+  },
+  {
+    "ran_at": "2026-12-15T01:41:02",
+    "returned": 5,
+    "added": [
+      "AllEvents — Astoria -> media",
+      "Astoria Queens (AstoriaQueens.com) -> media",
+      "Off the Track Astoria Runs -> sports",
+      "Team Wepa NYC -> sports",
+      "ANSOB Center for Refugees and Immigrants -> neighborhood"
+    ],
+    "skipped": []
   }
 ]

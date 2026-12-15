@@ -2126,6 +2126,67 @@
             "type": "manual",
             "reason": "curate 2026-12-06: VERIFIED real and in scope, flag cleared — stays `manual`, and the PodPlay calendar is a DEAD END; don't re-probe it. Both locations are in scope and are the only two it has: '5-25 46th Avenue, Long Island City, NY 11101' (4 indoor Laykold courts) and '52-37 2nd Street, Long Island City, NY 11101' (8 Pro Cushion courts, 6 indoor + 2 outdoor); the site names nothing in Manhattan or Brooklyn and calls them 'two homes in LIC'. The site links no iCal, RSS, Google Calendar, Eventbrite or JSON-LD — only gotham.podplay.app/community/events, which returns a 47-byte JS app shell to a plain fetch. I rendered it headless (render_probe) and it DOES populate 10 event cards, but it is still unwirable for two independent reasons: (1) every single card — all 8 open-play/clinic sessions and both featured multi-session leagues ('Rossetti Bros Chutes and Ladders League Season 18', 'Clinic Series - Path to Intermediate') — reads location 'New Haven', not LIC, so this PodPlay tenant serves another club's programming and a fetcher here would import out-of-area events; and (2) the cards carry no event DATE at all — only a time-of-day ('9:00 AM – 11:00 AM EST'), a skill band and a registration countdown ('Opens in 9d 10h'), so there is nothing for a `rendered` block to parse a date from. Its own programming is paid court-booking and clinics rather than community events anyway. A `venue` is set so the card geocodes to the 46th Ave site."
           }
+        },
+        {
+          "name": "Off the Track Astoria Runs",
+          "url": "https://www.instagram.com/offthetrack_astoria/",
+          "platform": "instagram",
+          "description": "A social run club offering weekly Thursday-evening runs around Astoria, with routes that support local businesses; the meeting point changes from week to week and is announced on Instagram.",
+          "tags": [
+            "running",
+            "run club",
+            "social",
+            "weekly",
+            "local business"
+          ],
+          "cadence": "Weekly · Thursdays 7:15pm",
+          "discovery": {
+            "found_via": "nycrunclubs.com/queens directory, then verified Instagram (posts through Dec 12, 2026)",
+            "found_on": "2026-12-15"
+          },
+          "last_activity": {
+            "date": "2026-12-12",
+            "summary": "Newest post in the logged-out profile grid (Nov 20 – Dec 12, 2026); bio advertises the \"OTTA Year End Run 12/17\"",
+            "where": "instagram.com/offthetrack_astoria",
+            "source_url": "https://nycrunclubs.com/clubs/off-the-track-astoria",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-15: VERIFIED real, active and in scope — flag cleared — but DELIBERATELY NOT published as a recurring rule, and there is nothing to wire. Active: 1,573 followers and posts dated Nov 20 – Dec 12 2026 in the logged-out profile HTML (the login wall was not worked around; only the public profile markup was read), bio \"OFFering social runs, TRACKing sMiles & supporting local biz Astoria Queens & beyond. OTTA Year End Run 12/17\". In scope: nycrunclubs.com/clubs/off-the-track-astoria (directory \"Updated November 2026\") files it as \"social runs around Astoria, Queens\", \"1 run a week\", Thursday 7:15 PM. NO FETCHER EXISTS: no own website, Strava club, Linktree, Meetup, Eventbrite, RunSignup or Luma page turned up — Instagram is the only channel, and there is no `instagram` fetch type to point at a primary handle. WHY NO `manual_events` RULE: the directory states the meeting point as literally \"Meeting point varies\" for every week, so a weekly row would publish a time with no place to go and would sit permanently unpinned on the map; and the 7:15 PM start comes only from that third-party directory, not from the club itself. The WEEKDAY is independently corroborated (the bio's own \"Year End Run 12/17\" falls on a Thursday), so the cadence is recorded on the card instead, where the reader is one click from the handle that announces each week's start. Add the rule only if the club publishes a fixed start point or its own calendar. The description's original discovery claim \"from a different Astoria spot each week\" was softened to match what the directory actually says, and \"Astoria Queens & beyond\" in its own bio means some runs may leave the neighborhood"
+          },
+          "members": "~1,570"
+        },
+        {
+          "name": "Team Wepa NYC",
+          "url": "https://www.instagram.com/team_wepa_nyc/",
+          "platform": "instagram",
+          "description": "A Queens run crew powered by lululemon whose weekly Tuesday 7 PM track session meets at the Astoria Park running track (warm-up mile at 6:50, then drills and a workout), and which fields the 5QUE and 10QUE races each fall.",
+          "venue": "Astoria Park Track, Astoria, NY 11102",
+          "tags": [
+            "running",
+            "run crew",
+            "track workouts",
+            "Astoria Park",
+            "races"
+          ],
+          "cadence": "Weekly · Tuesdays 7pm",
+          "discovery": {
+            "found_via": "nycrunclubs.com/queens directory, then verified Instagram (posts through Dec 14, 2026)",
+            "found_on": "2026-12-15"
+          },
+          "last_activity": {
+            "date": "2026-12-14",
+            "summary": "Newest post in the logged-out profile grid (Nov 29 – Dec 14, 2026); bio still advertises \"Tues: Astoria Park Track 7PM\"",
+            "where": "instagram.com/team_wepa_nyc",
+            "source_url": "https://nycrunclubs.com/clubs/team-wepa",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-15: VERIFIED real, active and anchored in scope; flag cleared; the weekly Tuesday track session is curated in `manual_events`. Active: 9,242 followers, posts dated Nov 29 – Dec 14 2026 in the logged-out profile HTML (login wall not worked around), bio \"QUEENS RUN CREW / We Do It for QUEENS / POWERED BY @lululemon / Tues: Astoria Park Track 7PM\". THE TUESDAY FIXTURE IS TRIPLE-CORROBORATED — its own bio, nycrunclubs.com/clubs/team-wepa (\"Tuesday Evening Run, 7:00 PM, Astoria Park Track, Astoria, Queens\", directory updated Nov 2026), and its own Heylo event page (heylo.com/invite/qxuhAONl, \"Astoria Park, 19th St, Astoria, NY\", \"Astoria Park Running Track / 6:50 PM Warm-Up Mile / 7:00 PM Drills/Workout\", referring to \"our weekly community runs\") — so the rule rests on the crew's own words, not just a directory. SCOPE CALL, MADE DELIBERATELY: the crew is Queens-wide and its SECOND weekly run, Thursday 7:00 PM, is at \"Austin's Ale House, Kew Gardens\" (11415), outside 11101-11106/11109 — that one is NOT curated and must not be added, so only the Astoria Park night can ever publish here. Kept for the same reason as Queensboro Dance Festival and Newtown Creek Alliance: a named, recurring, in-scope fixture that its own channel leads with. NOTHING TO WIRE: no own website; its Linktree (linktr.ee/teamwepanyc) holds only one-off pages — a past Heylo track event and the elitefeats race page — with no recurring calendar, no iCal/RSS, no Eventbrite or RunSignup organizer. Two discovery claims corrected against the sources: lululemon is \"POWERED BY\", not a sponsor, and the 5QUE & 10QUE (events.elitefeats.com/26teamwepa, \"October 18, 2026\", \"9AM Start\", \"Astoria Park, 19th St, Astoria, NY, 11105\") is \"Produced by Queens Distance Runners\" — a community we already track — so the race is NOT curated here: it is past, and when it returns it belongs to QDR's card. Astoria Park NY, not Astoria Oregon. Re-check if a Strava club page (named in the Linktree's About text, URL not published) or a real calendar appears"
+          },
+          "members": "~9,200"
         }
       ]
     },
@@ -3043,6 +3104,37 @@
             "reason": "curate 2026-12-03: VERIFIED real and in scope, flag cleared — but it stays `manual` and there is NOTHING to wire from here, so don't re-probe. Corroborated WITHOUT Instagram (login-walled; not worked around) from two local outlets: QNS 2025-11-18 'Shop Small Astoria returns for 11th annual holiday retail crawl' (founded 2015 by The Brass Owl's Nicole Panettieri; 'over 27 local businesses'; passports returned to The Brass Owl by Dec. 10; named participants include Pancakes Records 20-77 Steinway St., Whiskers 19-25 Ditmars Blvd., Gifted in Astoria 29-18 Ditmars Blvd., The Brass Owl 36-19 Ditmars Blvd., Silver Age Comics 22-55 31st St. and The Astoria Bookshop 36-19 30th St. — all 11102/11103/11105), and Give Me Astoria 2025-04-22 on its spring crawl. It has NO website and NO calendar of its own: the handle is the only channel, so the only way to publish its crawl dates is an ig-parser handle (see NEEDS A HUMAN, 2026-12-03). NOT CORROBORATED: the discovery note's 'Fall 2026 crawl runs Nov 27 to Dec 7' — those are the 2025 dates (Nov 28 – Dec 7); no 2026 article turned up, so the claim was dropped from the description rather than restated. The crawl is a multi-day, multi-shop passport affair, not a single dated happening, so even wired it may belong on the card rather than the calendar."
           },
           "members": "~10,400 followers"
+        },
+        {
+          "name": "ANSOB Center for Refugees and Immigrants",
+          "url": "https://www.ansob.org/event-list",
+          "platform": "wix",
+          "description": "A nonprofit on the 2nd floor at 28-19 Steinway Street (Astoria, NY 11103, 718-278-4303) offering free ESL classes, free citizenship classes and free immigration legal services on rolling enrollment, and welcoming volunteers.",
+          "venue": "28-19 Steinway St, Astoria, NY 11103",
+          "tags": [
+            "immigrants",
+            "refugees",
+            "ESL",
+            "citizenship",
+            "volunteer",
+            "legal services"
+          ],
+          "discovery": {
+            "found_via": "allevents.in/astoria listing (Ansob Center toy giveaway), then web search: Ansob Center for Refugees Astoria; site verified",
+            "found_on": "2026-12-15"
+          },
+          "last_activity": {
+            "date": "2026-11-22",
+            "summary": "Newest lastmod in the Wix event-pages sitemap; \"Upcoming Events\" lists free ESL / citizenship / immigration-legal services on \"Ongoing enrollment\"",
+            "where": "www.ansob.org",
+            "source_url": "https://www.ansob.org/event-list",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "wixevents",
+            "url": "https://www.ansob.org/event-list",
+            "reason": "curate 2026-12-15: VERIFIED real, active and in scope; flag cleared; UPGRADED manual → `wixevents`. IN SCOPE and ASTORIA NY, not Oregon: the site itself prints \"28-19 Steinway Street, 2nd Fl / Astoria, NY 11103 / (718) 278-4303 / info@Ansob.org\" — 11103 is inside 11101-11106/11109, and there is no 97103 ZIP or 503 number anywhere. ACTIVE: it is a Wix site whose sitemap lastmods run to 2026-11-22 (event pages), 2026-11-23 (pages) and 2026-11-11 (member profiles); homepage title \"The Ansob Center for Refugees and Immigrants | FREE CITIZENSHIP CLASSES\". WIRED DELIBERATELY EVEN THOUGH IT PUBLISHES NOTHING TODAY, the Hour Children pattern: the nav's Events link goes to /event-list, which is a real Wix Events widget, so this source will go `ok` on its own the moment they schedule a dated event. Expect `empty` until then — its single current listing, \"Free ESL Classes , Free Citizenship Classes and Free Immigration Legal Services\", carries the date \"Ongoing enrollment\" and the location \"New York\", i.e. Wix's `scheduleTbd`, which the fetcher's warmup path correctly skips rather than inventing a date; deployed and confirmed, the expected note is \"1 event-details pages but no schema.org Event JSON-LD parsed\" and NOTHING is published. The discovery note's AllEvents \"Ansob Center toy giveaway\" is NOT corroborated on the org's own site — no toy giveaway and no dated holiday event appears on any page served — so nothing was curated from it. URL traps for a future pass: the card's `url` is /event-list because https://ansob.org/events answers 403 to automated fetches (not worked around), /calendar, /news and /feed/ are all 404, and the only other channel is facebook.com/ANSOBCenter (login-walled); there is no Eventbrite or Instagram"
+          }
         }
       ]
     },
@@ -6499,30 +6591,31 @@
         {
           "name": "Barkada Social Club",
           "url": "https://barkadasocialclub.com/events",
-          "platform": "web",
-          "description": "A Filipino restaurant and bar on Broadway, named after the Tagalog word for a close circle of friends, with communal tables, karaoke on Thursdays and Saturdays, a Filipino karaoke social, drag brunches, and watch parties.",
+          "platform": "spothopper",
+          "description": "A Filipino restaurant and bar on Broadway, named after the Tagalog word for a close circle of friends, with communal tables, karaoke every Thursday and Saturday at 7pm, and all-day holiday parties.",
+          "venue": "33-05 Broadway, Astoria, NY 11106",
           "tags": [
             "filipino",
             "karaoke",
-            "drag brunch",
             "restaurant",
             "events calendar"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "Astoria Live newsletter (a Queer Bachata Social held there); events page checked, listing dates through Feb 2027. It runs on SpotHopper with no iCal feed, and its events are also listed at ma.to/venue/barkadasocialclub.",
             "found_on": "2026-11-22"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "date": "2026-12-15",
+            "summary": "Verified (curate 2026-12-15): the SpotHopper events API (spot_id 764809) publishes 31 records — karaoke every Thu + Sat 19:00 plus dated holiday parties through Mar 2027 — so the unverified flag is cleared",
             "where": "barkadasocialclub.com",
-            "source_url": "https://barkadasocialclub.com/events",
-            "confidence": "unknown"
+            "source_url": "https://www.spothopperapp.com/api/spots/764809/events",
+            "confidence": "high"
           },
           "fetch": {
-            "type": "manual",
-            "reason": "discovered 2026-11-22; unverified"
+            "type": "spothopper",
+            "spot_id": 764809,
+            "url": "https://barkadasocialclub.com/events",
+            "reason": "curate 2026-12-15: VERIFIED real, open and in scope; flag cleared; UPGRADED manual → `spothopper` (the Sac's Place / The Ditty pattern). The id was read off the venue's own pages (every `spot_id=764809` link — Jobs, reservations, catering, the NYE pop-up — plus the logo asset path static.spotapps.co/website_images/ab_websites/764809_website_v1/), then the API was confirmed to be THIS venue rather than another tenant's: https://www.spothopperapp.com/api/spots/764809/events answers HTTP 200 application/json with `linked.spots[0]` = `{\"id\":764809,\"name\":\"Barkada Social Club\",\"address\":\"33-05 Broadway\",\"city\":\"Astoria\",\"state\":\"NY\",\"zip\":\"11106\",\"phone_number\":\"(718) 255-6222\"}` and `meta.total_records` 31. Page 1 carries Karaoke Night 2026-12-17 19:00 (\"Every Thursday\"), Karaoke Night 2026-12-19 19:00 (\"Every Saturday\"), Christmas 2026-12-25 11:00, New Year's Eve 2026-12-31 11:00, Valentine's Day 2027-02-14, National Margarita Day 2027-02-22 and International Women's Day 2027-03-08 — every row dated, none null. 11106 is in scope; Astoria NY, not Oregon (NY state, 718 phone, lat/lng 40.761,-73.923). Dead ends recorded so no pass re-chases them: there is NO feed — /feed/ 404s, `?format=json` and `?format=rss` both return the ordinary HTML, /sitemap.xml lists only 11 page URLs — and no Eventbrite/Luma/Partiful/Dice organizer. The `venue` is set because the spothopper fetcher deliberately emits no location. The drag-brunch and watch-party claims in the old discovery description are NOT in the API payload, so they were dropped from the card"
           }
         },
         {
@@ -6558,7 +6651,8 @@
           "name": "2nd Chance Candles",
           "url": "https://2ndchancecandles.com",
           "platform": "web",
-          "description": "An Astoria candle-making studio that runs drop-in workshops, paint-and-sips, and slime sessions for kids, and hosts community gatherings such as the Queens Cook Club holiday potluck.",
+          "description": "A candle studio on 10th Street — \"made with love in Astoria\" — whose candle-making sessions are booked by appointment for groups of 2–20, seven days a week, 10am–10pm, at $59 per person.",
+          "venue": "36-01 10th St, Long Island City, NY 11106",
           "tags": [
             "workshops",
             "crafts",
@@ -6566,21 +6660,20 @@
             "family",
             "maker space"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "Astoria Live newsletter (Nov 2026 issues); site checked (GoDaddy builder with no event feed; event announcements go out on @2nd_chance_candles).",
             "found_on": "2026-11-22"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "date": "2026-11-10",
+            "summary": "Newest lastmod across its sitemaps; /candle-workshops is live and taking bookings by message",
             "where": "2ndchancecandles.com",
-            "source_url": "https://2ndchancecandles.com",
-            "confidence": "unknown"
+            "source_url": "https://2ndchancecandles.com/candle-workshops",
+            "confidence": "medium"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-11-22; unverified"
+            "reason": "curate 2026-12-15: VERIFIED real and in scope; flag cleared; stays `manual` because IT PUBLISHES NO DATED EVENTS AT ALL — this is a booking model, not a calendar, so don't re-probe. Its own /contact-us prints \"36-01 10th Street, Long Island City, NY 11106, United States\" (11106, in scope; the site brands itself \"MADE WITH LOVE IN ASTORIA\" while the address reads Long Island City — same neighborhood boundary, both in scope, no contradiction), and no 97103/503 Oregon marker appears. /candle-workshops states \"$59 per person · Approximately 2 hours · Minimum 2 guests\", \"appointments available seven days a week, from 10am-10pm\" and \"Send us your preferred date, time, and group size to reserve your experience\" — i.e. every session is privately arranged, so there is nothing public to publish. Platform is the GoDaddy Website Builder (images on wsimg.com), NOT Shopify/Squarespace/Wix: /pages/events, /collections/workshops and /blogs/news are all 404 and were only tried because the discovery note guessed Shopify. No Eventbrite or Luma; only Facebook, Instagram and TikTok. Two honest caveats: the footer still reads \"Copyright © 2024\" (the sitemap lastmods of 2026-11-10 are the better activity signal, hence confidence `medium`), and the discovery description's \"drop-in workshops, paint-and-sips, slime sessions for kids and the Queens Cook Club holiday potluck\" is NOT corroborated anywhere on the site, so it was replaced with what the site actually says. Re-check only if a dated workshop calendar or an Eventbrite organizer appears"
           },
           "members": "~6,500 Instagram followers"
         },
@@ -7639,21 +7732,20 @@
             "events calendar",
             "LIC"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "web search: Astoria Queens newsletter local news 2026; verified articles dated September 2026 and an events section",
             "found_on": "2026-09-23"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "date": "2026-12-12",
+            "summary": "Events calendar header reads \"Events Calendar for December 12, 2026\"; newest absolute article stamp is \"Nov 20\"",
             "where": "patch.com",
-            "source_url": "https://patch.com/new-york/astoria-long-island-city",
-            "confidence": "unknown"
+            "source_url": "https://patch.com/new-york/astoria-long-island-city/calendar",
+            "confidence": "medium"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-09-23; unverified"
+            "reason": "curate 2026-12-15: VERIFIED live and still publishing; flag cleared; stays `manual` on two independent grounds, so don't re-chase it. (1) NO FEED EXISTS: /new-york/astoria-long-island-city/rss is a PERMANENT 404, and https://patch.com/feeds/astoria-long-island-city answers 200 labelled application/rss+xml but its body is a 110-byte EMPTY <urlset> with no items — a sitemap stub, not a feed. (2) ITS CALENDAR IS MOSTLY NOT OURS: /calendar and /events return the same page, headed \"Events and Things to Do in Astoria-Long Island City, NY\", and of the 11 listings read on 2026-12-15, SEVEN were Manhattan venues (92NY \"1395 Lexington Ave\", Marble Collegiate Church \"1 W 29th St\", Jefferson Market Library \"425 6th Ave\"); only four were in scope, all of them Dec 31 New Year's Eve parties (Code Astoria \"20-30 Steinway St\" — a venue we already carry from its own Wix calendar — Suite 36 \"36-57 36th St\", Ravel Hotel \"8-08 Queens Plaza S\" and Partake NYC \"10-29 44th Rd\"). A `rendered` scrape would therefore import majority out-of-area rows and duplicate what we already hold, which is exactly the AllEvents failure mode. Its newest absolute article stamp is \"Nov 20\" (\"Woman Shoved Onto Subway Tracks In Queens\", which names only \"the N/W subway station in Queens\", so even the Astoria tagging is loose) — hence confidence `medium`. Astoria NY, not Oregon"
           }
         },
         {
@@ -7668,49 +7760,48 @@
             "LIC",
             "opinion"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "web search: Astoria Queens newsletter substack neighborhood 2026 (verified active; latest posts Sept 23, 2026)",
             "found_on": "2026-09-27"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "date": "2026-11-30",
+            "summary": "\"ASTORIA STREET SPECTATOR: The Mamdani Toilet Makes a Case for Subway Bathrooms\" (By BQE Admin / November 30, 2026) — newest item in the RSS feed",
             "where": "www.licjournal.com",
-            "source_url": "https://www.licjournal.com/",
-            "confidence": "unknown"
+            "source_url": "https://www.licjournal.com/feed/",
+            "confidence": "high"
           },
           "fetch": {
-            "type": "manual",
-            "reason": "discovered 2026-09-27; unverified"
+            "type": "rss",
+            "url": "https://www.licjournal.com/feed/",
+            "reason": "curate 2026-12-15: VERIFIED real, active and in scope; flag cleared; UPGRADED manual → `rss` as a FRESHNESS SIGNAL ONLY — it is a news feed, not an events feed, so it must never be expected to publish calendar rows. WordPress (feed generator wordpress.org/?v=7.1.5, Yoast sitemap); /feed/ and /rss return the identical 200 application/rss+xml document. Masthead reads \"Breaking News LIC & Astoria Queens\" with a Sunnyside dateline among recent stories, and the newest pubDate is \"Mon, 30 Nov 2026 03:27:28 +0000\" — about two weeks old, which is ordinary for this outlet; no Oregon marker. Don't re-probe for a calendar: /events contains only the line \"Fill the Form for Events, Advertisement or Business Listing\" and /calendar/ has no listings — both answer 200 with nothing dated. Two things a future pass should know: the feed lists the same Nov 30 article TWICE under two GUIDs (?p=7379 and ?p=7380), which is harmless for a freshness-only source but would need dedupe if it were ever read for events; and the site's \"featured local businesses\" block carries out-of-scope listings (Richmond Hill 11418, Rego Park 11374, Flushing 11367), which is another reason not to harvest it for events"
           }
         },
         {
           "name": "DoThis NYC — Astoria",
           "url": "https://dothisnyc.com/things-to-do-in-astoria-nyc/",
           "platform": "web",
-          "description": "A daily-updated Astoria guide that lists the next seven days of dated events, from trivia and Magic tournaments to live jazz, alongside venues that are worth a visit any day.",
+          "description": "A commercial citywide guide whose Astoria page is refreshed daily with a \"what's happening\" list for the coming week — largely weekly fixtures like trivia and live jazz — above an evergreen list of about 30 neighborhood venues.",
           "tags": [
             "aggregator",
             "events",
             "guide",
             "daily"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "web search: Astoria new venue events 2026; page showed 'updated today' with Oct 4–10, 2026 listings, and no feed or JSON-LD was visible",
             "found_on": "2026-10-04"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "date": "2026-12-15",
+            "summary": "Page prints \"Updated today · Tuesday, December 15\" with a dated Dec 15–21 list",
             "where": "dothisnyc.com",
             "source_url": "https://dothisnyc.com/things-to-do-in-astoria-nyc/",
-            "confidence": "unknown"
+            "confidence": "high"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-10-04; unverified"
+            "reason": "curate 2026-12-15: VERIFIED live and genuinely daily-updated (it prints \"Updated today · Tuesday, December 15\" with a dated \"Dec 15 – Dec 21\" list), but DELIBERATELY KEPT AS A READING CARD ONLY — do NOT wire it as an event source, for the same reasons AllEvents and Oazis were rejected. It is a commercial citywide guide, not a neighborhood org (\"The special events are sourced from the web and social media, then carefully curated\", a \"Become a member\" paywall pitch, \"© 2026 DoThis NYC\"); its Astoria page mixes in out-of-scope venues (\"Nocturna … Ridgewood · Queens\", \"Uplifted: BRIDGE All Day … Ridgewood · Queens\", two Urban Park Rangers hikes tagged only \"Queens\" with no neighborhood); most of its dated rows are weekly fixtures we already carry from the venue's own source; and the house rule prefers the venue's own page. No event feed exists either: /feed/ is a CITYWIDE BLOG feed (newest item \"Canal Street NYC: What to Buy in Chinatown…\", Sun 14 Dec 2026, items about Chinatown, Brooklyn and Flushing), and /sitemap.xml is a Rank Math index with no event entries. Astoria NY, not Oregon. Re-check nothing here"
           }
         },
         {
@@ -7770,6 +7861,32 @@
             "type": "manual",
             "reason": "curate 2026-12-10 VERIFIED real, active and in scope, flag cleared — but left `manual` ON PURPOSE: this is a CURATOR, not a host, and wiring it would re-list a source we already carry. Astoria QUEENS, not Oregon: every address on the board is New York ('35-11 35th Ave, Astoria, NY 11106', '29-19 24th Ave, Astoria, NY 11105', '27-35 Jackson Ave, Long Island City, NY'); no 97103/503/Clatsop marker. Active: 12 listings dated Dec 10–21 2026, a 'Load more events' control and an open submission form at /event-details-form/ ('Want to promote your LGBTQIA+ event? Complete the Event Details Form to post it on our site'); it describes itself as 'The go-to slay-all-day source for LGBTQIA+ community events and networking opportunities' and hosts nothing of its own. DECISIVE against wiring: 9 of the 12 listings are LGBT Network events at the Queens LGBT Center, 35-11 35th Ave — which we already publish from the Network's OWN calendar (the 'Queens LGBT Center (Q-Center)' source, lgbtnetwork.org/calendar/, ~19 events). Those copies would NOT fold automatically, because the two sets would sit under DIFFERENT communities (curator vs. venue), outside the venue-scoped dedupe — the same shape as the 2026-12-08 menorah dupe, nine times over. The house rule prefers the venue's own page over an aggregator or curator, so this stays a directory card. Of the 3 non-Network listings, one is out of scope (Mr. Nancy's 'Dykemas', 7-02 Seneca Ave, Ridgewood 11385) and two are in scope and NOT currently in our calendar — 'Astoria Trans Collective presents the 2026 Queer Holiday Market' at Bohemian Hall & Beer Garden, 29-19 24th Ave (Dec 12, 12–7 PM) and 'Breaking Bread: LIC LGBTQIA+ and Ally Dinners @ Jing Li', 27-35 Jackson Ave LIC (Dec 17, 6:30–8 PM). Astoria Trans Collective is the better target: it is an ORGANIZER we don't carry, so see NOTES/discovery rather than scraping this board. Feeds, settled so nobody re-probes: /events/?ical=1 returns HTTP 200 of normal HTML (no VCALENDAR/VEVENT), /feed/ is a valid WordPress 7.2 RSS channel with ZERO items, and /wp-json/tribe/events/v1/events is HTTP 404 — so despite Tribe-ish markup ('Find Events', 'Load more events', /event/<slug> detail URLs) there is no machine-readable export. It IS scrapable as `rendered` if the maintainer ever wants queer-events coverage from one place — each card carries a day/month block, an h3 title linking /event/<slug>/, a 'Dec 10, 2026 @ 05:30 PM – …' line and a venue line with a full street address — but that is a deliberate maintainer call about dupes, not a fix"
           }
+        },
+        {
+          "name": "Astoria Queens (AstoriaQueens.com)",
+          "url": "https://www.astoriaqueens.com/",
+          "platform": "web",
+          "description": "An early-stage neighborhood news site — \"a neighborhood project for people who care about Astoria\" — posting local news and weekend/holiday event roundups about Astoria Park, Ditmars, 31st Avenue, MoMI and Community Board 1.",
+          "tags": [
+            "news",
+            "local media",
+            "event roundups"
+          ],
+          "discovery": {
+            "found_via": "web search: Astoria newsletter substack events this week Astoria Queens (verified posts dated Dec 1–11, 2026)",
+            "found_on": "2026-12-15"
+          },
+          "last_activity": {
+            "date": "2026-12-11",
+            "summary": "\"Astoria Weekend Guide: Holiday Markets, MoMI and Sunny Skies (Dec. 12–13)\" — newest of 39 posts",
+            "where": "www.astoriaqueens.com",
+            "source_url": "https://www.astoriaqueens.com/news",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-15: VERIFIED real, active and about Astoria QUEENS NY (posts cover Astoria Park, Ditmars, 31st Ave, MoMI, Queens Community Board 1 — no 97103/503 Oregon marker anywhere); flag cleared. Stays `manual` because there is NOTHING machine-readable and no calendar at all — don't re-probe these: /feed/, /rss, /events and /calendar are all HTTP 404, and the ONLY machine-readable file is /sitemap.xml, which lists exactly 44 URLs (5 static pages + 39 news posts) and no event entries. The nav is only Home / News / Get updates, so its event coverage exists purely as prose news articles (\"Astoria Weekend Guide: Holiday Markets, MoMI and Sunny Skies (Dec. 12–13)\", Dec 11 2026; \"Astoria Holiday Events This Week: Parade, Tree Lighting and Block Party\", Dec 1 2026; \"Astoria Park Holiday Festival and Tree Lighting Set for Dec. 6\", Nov 23 2026) — roundups of what is on, not dated calendar rows a fetcher could parse. Not even an `rss` freshness signal is available. Two honest gaps: the site names no publisher or author on any page it serves, and its own signup box prints \"The signup form could not load. Please use the contact page\", so the newsletter tag was dropped. Many sitemap entries share a lastmod of 2026-10-16T17:47:05 (a bulk re-save, not publish dates); the newest lastmod is 2026-12-12. Re-check only if a /events page or a feed appears"
+          }
         }
       ]
     }
@@ -7794,6 +7911,19 @@
     "Ditmars Blvd Block Party": "Destination Ditmars"
   },
   "dupe_supersedes": [
+    {
+      "keep": {
+        "date": "2026-12-31",
+        "source_url": "codeastorianyc.com/event-details/new-years-eve-code",
+        "title_contains": "NYE 2027"
+      },
+      "defer": {
+        "date": "2026-12-31",
+        "source_url": "events.qns.com/event/code-astoria-new-years-eve-party-2027",
+        "title_contains": "New Year's Eve Party 2027"
+      },
+      "reason": "one-off (check-dupes/dedupe-report finding, ruled curate 2026-12-15): CONFIRMED the same single party, and the merge was landing the WRONG WAY ROUND. `dedupe_subset` (\"subset title, same venue+date+time (aggregator truncation)\") was dropping the VENUE'S OWN listing and keeping the QNS aggregator's copy, against the house rule that a venue's own page beats an aggregator — so readers were being sent to events.qns.com instead of the venue, and the lineup detail was lost. Both sides verified tonight: I rendered the venue's own Wix page headless (render_probe), which prints h1 \"NYE 2027 at CODE Astoria ft. Spinking & Pereira\", [data-hook=event-full-date] \"Dec 31, 2026, 9:00 PM – Jan 01, 2027, 8:00 AM\" and [data-hook=event-full-location] \"CODE Astoria, 20-30 Steinway St, Astoria, NY 11105, USA\"; events.qns.com/event/code-astoria-new-years-eve-party-2027/ (HTTP 200) reads \"CODE ASTORIA, 20-30 Steinway Street, Astoria, NY 11105\", \"Thursday, December 31st, 2026\", \"Party Starts: 9:00 PM to 8:00 AM\", headline \"NYE 2027 DJ SPINKING LIVE WITH DJ SELF AT CODE ASTORIA\", \"Tickets: $30\". Identical venue, date, 9 PM start, 8 AM end and headliner (DJ Spinking on both); no conflicting detail and no second show on either page. KEEPING THE VENUE'S OWN COPY: it is the authoritative publisher, the better reader link, and the only one naming both performers; the QNS page doesn't even link back to codeastorianyc.com (it points at zeventa.com / Gametightny.com). Both selectors are pinned by `source_url` rather than community, deliberately: venue_key folds \"CODE Astoria\" and the aggregator's \"Code Astoria\" to the SAME key (the Grove34 precedent above), so a community-only selector would match the keeper itself and the rule would never fire. Date-scoped one-off — a NYE party does not recur under this title — and apply_dupe_supersedes resurfaces the QNS copy on its own if the venue ever delists it. Not added to the review queue: it is ruled, not deferred"
+    },
     {
       "keep": {
         "date": "2026-12-12",
@@ -10722,6 +10852,20 @@
       "url": "https://thebonnie.com/",
       "location": "The Bonnie, 29-12 23rd Ave, Astoria, NY 11105",
       "source_url": "https://thebonnie.com/",
+      "confidence": "high",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Tue"
+      }
+    },
+    {
+      "title": "Team Wepa Track Tuesday",
+      "time": "19:00",
+      "community": "Team Wepa NYC",
+      "category": "sports",
+      "url": "https://www.instagram.com/team_wepa_nyc/",
+      "location": "Astoria Park Track, Astoria, NY 11102",
+      "source_url": "https://nycrunclubs.com/clubs/team-wepa",
       "confidence": "high",
       "recurring": {
         "freq": "weekly",
