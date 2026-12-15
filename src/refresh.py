@@ -505,9 +505,12 @@ def main():
             all_coms.append(com)
     results = fetch_all(all_coms, http)
 
-    for com in all_coms:
+    for rank, com in enumerate(all_coms):
         ftype = com.get("fetch", {}).get("type", "manual")
         result = results[id(com)]
+        # source order = authority (dedupe_subset's provenance tie-break); internal
+        for ev in result.events:
+            ev["_src_rank"] = rank
 
         # classify the outcome
         if ftype == "manual":
@@ -556,6 +559,8 @@ def main():
     manual = [e for e in artifact.pop("manual_events", [])
               if e.get("community") not in scraped_communities
               and e.get("community") not in closed]
+    for e in manual:
+        e["_src_rank"] = -1          # curated rows go first and win source-order ties
     dedup_report = []  # audit of every merge: {method, dropped, kept}
     superseded = apply_dupe_supersedes(manual + scraped, registry.get("dupe_supersedes", []), dedup_report)
     # a source's later same-night showings sit out the dedupe chain (see the docstring)

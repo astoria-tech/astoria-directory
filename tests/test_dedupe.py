@@ -205,6 +205,40 @@ tagline = [
 ]
 check("subtitles are NOT stripped by dedupe_subset", len(dedupe_subset(tagline)) == 2)
 
+# --- dedupe_subset provenance tie-break: source order beats title length ----------
+# 2026-12-15: CODE Astoria's own NYE page (earlier source) lost to events.qns.com's
+# copy because the aggregator's title was the fuller token set.
+def ranked(title, community, rank, url):
+    e = ev(title, community, "2026-12-31", "21:00")
+    e["_src_rank"], e["source_url"] = rank, url
+    return e
+venue_nye = ranked("NYE 2027 at CODE Astoria ft. Spinking & Pereira", "CODE Astoria", 226,
+                   "https://www.codeastorianyc.com/event-details/new-years-eve-code")
+qns_nye = ranked("Code Astoria New Year's Eve Party 2027", "Code Astoria", 267,
+                 "https://events.qns.com/event/code-astoria-new-years-eve-party-2027/")
+for order in ([venue_nye, qns_nye], [qns_nye, venue_nye]):
+    rep = []
+    out = dedupe_subset([dict(x) for x in order], rep)
+    check("provenance: same-slot subset copies collapse to 1", len(out) == 1)
+    check("provenance: the EARLIER source wins whichever title is fuller",
+          out[0]["source_url"].startswith("https://www.codeastorianyc.com"))
+    check("provenance: the merge is logged as a source-order call",
+          "earlier" in rep[0]["method"])
+# an aggregator copy with the LONGER title still loses to the venue's own, earlier one
+short_venue = [ranked("Summer Spin", "Museum of the Moving Image", 10, "https://movingimage.org/x"),
+               ranked("Summer Spin Series", "Museum of the Moving Image", 200, "https://events.qns.com/x")]
+check("provenance: earlier venue source kept over a fuller aggregator title",
+      dedupe_subset(short_venue)[0]["source_url"] == "https://movingimage.org/x")
+# SAME source (equal rank) or no rank at all: unchanged, the fuller title wins
+same_src = [ranked("WEDNESDAY Evening Run", "Astoria Runners", 5, "https://meetup.com/a"),
+            ranked("Special WEDNESDAY Evening Holiday Run", "Astoria Runners", 5, "https://meetup.com/a")]
+check("provenance: same-source copies still keep the fuller title",
+      dedupe_subset(same_src)[0]["title"] == "Special WEDNESDAY Evening Holiday Run")
+mixed = [dict(short_venue[0]), dict(short_venue[1])]
+del mixed[0]["_src_rank"]
+check("provenance: a missing rank falls back to the fuller title",
+      dedupe_subset(mixed)[0]["title"] == "Summer Spin Series")
+
 # --- dedupe_fuzzy: numeral/descriptor variance of the same event collapses --------
 # 'Part 2 Screening' vs 'Part II | 45th Anniversary' at SingleCut the same night.
 friday_fuzzy = [

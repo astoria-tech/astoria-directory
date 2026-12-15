@@ -52,7 +52,7 @@ dated events inside the 10-week window.
 | 2 | `dedupe` | Same venue, same date | Identical `event_key`: subtitle-stripped normalized title + date + `venue_key` | First copy |
 | 3 | `suppress_recurring_dups` | Same community | A dated event falls on a recurring rule's weekday, within an hour, sharing a significant title word | The rule |
 | 4 | `dedupe_title_date` | Any venue | Same normalized title (subtitle kept) and date | First copy |
-| 5 | `dedupe_subset` | Same venue, date, close time | One title's tokens are a subset of the other's | Fuller title |
+| 5 | `dedupe_subset` | Same venue, date, close time | One title's tokens are a subset of the other's | Earlier source (sources.json order) when the copies come from different sources; otherwise the fuller title |
 | 6 | `dedupe_fuzzy` | Same venue, date, close time | At least 3 shared tokens and the smaller title at least 60% contained | Fuller title |
 | 7 | `dedupe_primary` | Any venue, same date | Subtitle-stripped titles have identical token sets of at least 3 tokens, and across venues both start times are present and within 60 minutes; or, at the same exact minute, one full title's tokens are a subset of the other's with at least 4 in the smaller | Fuller title |
 | 8 | `dedupe_same_source` | Same venue, date, time | Same social permalink (Instagram post, Facebook event) | Fuller title |

@@ -715,6 +715,15 @@ def split_second_showings(events):
     return main, extras
 
 
+def _ranks_differ(a, b):
+    """True when both events carry a source rank (`_src_rank`, the position of the
+    source in sources.json order, curated `manual_events` at -1; stamped by
+    refresh.py, stripped before the artifact is written) and the ranks differ —
+    i.e. the two copies came from different sources and source order can decide."""
+    ra, rb = a.get("_src_rank"), b.get("_src_rank")
+    return isinstance(ra, int) and isinstance(rb, int) and ra != rb
+
+
 def dedupe_subset(events, report=None):
     """Venue-scoped subset-title collapse. Within the SAME geo-normalized venue, date,
     and a close time, drop an event whose significant title tokens are a subset of
@@ -740,7 +749,16 @@ def dedupe_subset(events, report=None):
     share no subset relation ({worship, service} vs {lessons, carols, service}), so the
     token check alone misses it; gated on the EXACT normalized phrase 'worship service'
     (not a prefix/substring) so a real event merely mentioning it in a longer name is
-    untouched. The specific card always wins, regardless of token count."""
+    untouched. The specific card always wins, regardless of token count.
+
+    **Provenance tie-break (2026-12-15).** When the two copies come from DIFFERENT
+    sources (both carry a `_src_rank` and the ranks differ), the earlier source wins
+    regardless of which title is fuller — the same source-ORDER authority rule
+    `dedupe_title_date` applies, so a venue's own listing beats an aggregator's copy
+    that happens to have the longer title (CODE Astoria's own NYE page lost to
+    events.qns.com's copy on 2026-12-15 and needed a hand-written `dupe_supersedes`).
+    Copies from the same source, or without a rank (direct callers, carried-forward
+    events), still keep the fuller title."""
     def toks(ev):
         return significant_tokens(strip_venue_suffix(ev.get("title"), ev.get("community")))
 
@@ -764,6 +782,12 @@ def dedupe_subset(events, report=None):
         if is_placeholder(e) != is_placeholder(hit):
             method = "generic 'Worship Service' placeholder vs specific same-slot service"
             e_fuller = is_placeholder(hit)           # the specific card always wins
+        elif _ranks_differ(e, hit):
+            # Provenance beats title length across sources: the venue's own listing
+            # wins even when an aggregator's copy carries the longer title.
+            method = ("subset title, same venue+date+time — kept the earlier "
+                      "(more authoritative) source")
+            e_fuller = e["_src_rank"] < hit["_src_rank"]
         else:
             method = "subset title, same venue+date+time (aggregator truncation)"
             e_fuller = et > toks(hit)
