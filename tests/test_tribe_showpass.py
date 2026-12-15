@@ -1,10 +1,12 @@
 """Offline tests for the tribe (WordPress Events Calendar REST) and showpass fetchers.
 Run: .venv/bin/python tests/test_tribe_showpass.py
 """
+import json
 import os
 import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src"))
+from scrapers import tribe
 from scrapers.showpass import events_from_results
 from scrapers.tribe import events_from_payload
 
@@ -42,6 +44,30 @@ arcade = next(e for e in evs if "Arcade" in e["title"])
 check("all-day event has no time; nbsp normalized; empty venue list tolerated",
       arcade["time"] is None and arcade["title"] == "Arcade Science"
       and arcade["community"] == "Long Island City Partnership")
+
+# per_page is per-source config (LICP's 50-event pages flapped on a read timeout)
+class PagingHttp:
+    def __init__(self, total):
+        self.urls, self.total = [], total
+
+    def get_text(self, url, accept=None, attempts=3):
+        self.urls.append(url)
+        pp = int(url.split("per_page=")[1].split("&")[0])
+        page = int(url.split("&page=")[1].split("&")[0])
+        pages = -(-self.total // pp)
+        n = max(0, min(pp, self.total - (page - 1) * pp))
+        return json.dumps({"total_pages": pages, "events": [
+            {"title": f"E{page}-{i}", "start_date": "2026-12-20 19:00:00",
+             "end_date": "2026-12-20 21:00:00", "url": f"https://x/e{page}{i}/"}
+            for i in range(n)]})
+h = PagingHttp(43)
+r = tribe.fetch({"name": "LICP", "fetch": {"type": "tribe", "url": "https://x", "per_page": 20}}, h)
+check("per_page config is sent and pages through all events",
+      all("per_page=20&" in u for u in h.urls) and len(h.urls) == 3 and len(r.events) == 43)
+h = PagingHttp(43)
+tribe.fetch({"name": "MoMI", "fetch": {"type": "tribe", "url": "https://x"}}, h)
+check("no per_page -> the default PER_PAGE, one request",
+      len(h.urls) == 1 and f"per_page={tribe.PER_PAGE}&" in h.urls[0])
 
 sp = events_from_results({"name": "Chocolate Factory Theater", "url": "https://c/"}, [
     {"name": "Liz Santoro + Pierre Godard", "starts_on": "2026-10-15T23:00:00Z",

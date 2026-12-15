@@ -11,7 +11,13 @@ Config:
   {"type": "tribe", "url": "https://movingimage.org",          # site root
    "attribute_venue": false,   # true = an aggregator: community = the event's venue
    "exclude_venues": [...],    # case-insensitive substrings of venue names to drop
-   "exclude_titles": [...]}    # case-insensitive substrings of titles to drop
+   "exclude_titles": [...],    # case-insensitive substrings of titles to drop
+   "per_page": 20}             # optional; default PER_PAGE
+
+`per_page` (2026-12-15) exists for one slow origin: the LIC Partnership ships ~5 KB per
+event, so a 50-event page was ~160-220 KB and intermittently overran the 15s read
+timeout (ok one night, ReadTimeout the next). Smaller pages mean more, cheaper
+requests; MAX_PAGES still bounds it (6 x 20 = 120 events). Other sources keep 50.
 
 With `attribute_venue` the event is filed under its real host (as the iCal
 `aggregator` fetcher does), so the venue-scoped dedupe passes can fold it onto that
@@ -72,11 +78,12 @@ def events_from_payload(source, items):
 
 def fetch(source, http):
     base = source["fetch"]["url"].rstrip("/")
+    per_page = int(source["fetch"].get("per_page") or PER_PAGE)
     today = datetime.date.today()
     end = today + datetime.timedelta(days=WINDOW_DAYS)
     items = []
     for page in range(1, MAX_PAGES + 1):
-        url = (f"{base}/wp-json/tribe/events/v1/events?per_page={PER_PAGE}&page={page}"
+        url = (f"{base}/wp-json/tribe/events/v1/events?per_page={per_page}&page={page}"
                f"&start_date={today.isoformat()}&end_date={end.isoformat()}")
         data = json.loads(http.get_text(url, accept="application/json"))
         items.extend(data.get("events") or [])
