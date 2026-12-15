@@ -381,6 +381,9 @@ no email. Test fixtures saved from other sites get any key-shaped string redacte
       per-source with `fetch.zips`), **fail-closed** on an unparseable location. A
       text match on "Astoria" would miss them (Eventbrite writes "Queens, NY 11105").
       Config `{url, zips?}`; test: `make test-eventbrite` (offline fixtures).
+      **Cancelled/postponed events are dropped** (2026-12-15): Eventbrite keeps the page
+      and the organizer listing up with a badge, and only JSON-LD `eventStatus`
+      (`https://schema.org/EventCancelled` / `EventPostponed`) says so. Counted in the note.
       `bookmanager` — for **Bookmanager** indie-bookstore sites (Astoria Bookshop),
       whose /events SPA has no feed or JSON-LD and no per-event anchors. Reads the
       platform's public JSON API over plain HTTP (no render) so each occurrence
@@ -668,7 +671,11 @@ times within an hour + shared significant title token — e.g. an IG "Trivia Tue
 the venue's weekly rule); `dedupe_title_date` collapses same-title+date aggregator copies
 across venues; `dedupe_subset` collapses a **subset-title** copy within the same
 venue+date+time (an aggregator's truncated "Summer Spin" onto MoMI's own "Summer Spin
-Series"), keeping the fuller title; `dedupe_fuzzy` (the Phase-2 pass) collapses the same
+Series"), keeping the fuller title — **except across sources, where source order wins**
+(2026-12-15): refresh.py stamps each event with an internal `_src_rank` (its source's
+position in sources.json, curated `manual_events` at -1), and when the two copies carry
+different ranks the earlier one is kept even if its title is shorter. CODE Astoria's own
+NYE page lost to events.qns.com's longer-titled copy until then; `dedupe_fuzzy` (the Phase-2 pass) collapses the same
 event surfaced under **numeral/descriptor-variant** captions — "Friday the 13th Part 2
 Screening" vs "…Part II | 45th Anniversary" at the same venue+date+time — when the
 significant title tokens overlap strongly (**≥3 shared AND the smaller title ≥60%
@@ -907,7 +914,14 @@ call: curate should both find and verify, every night; tune down later if usage 
 it).** Every night `src/curate_job.py` runs
 `discover.py` against `data/dev` with `ASTORIA_NO_AUTOCOMMIT=1` before the agent starts,
 prints a `DISCOVER:` line, and hands the agent the new finds to verify first (and to
-delete any Astoria, Oregon hits). `CURATE_DISCOVER=never` skips it; `DISCOVER_WEEKDAY`
+delete any Astoria, Oregon hits).
+**`discovery_denylist`** (top-level in sources.json, 2026-12-15): a deleted find leaves no
+card, so name/url dedupe can't stop it coming back — AllEvents' Astoria page was deleted
+three nights running and re-found a fourth. Entries are `{host, allow_paths?, reason,
+denied_on}`; `discover.py` skips any find on that host or a subdomain (except paths under
+`allow_paths` — allevents.in keeps `/org/` organizer pages) and lists them in the prompt.
+The curate agent is told to add an entry when it deletes a find for its whole site.
+refresh.py pops the key so it isn't served. Test `make test-discover`. `CURATE_DISCOVER=never` skips it; `DISCOVER_WEEKDAY`
 in curate_job.py can restrict it to one weekday.
 The finds then ride the same gate + promote + commit as the rest of the pass; a rollback
 drops them. The old `astoria-calendar-dev-discover.{service,timer}` files are kept but
