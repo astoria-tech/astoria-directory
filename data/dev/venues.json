@@ -4736,6 +4736,13 @@
     "name": "Porta 23, Astoria",
     "verified": false
   },
+  "Powerhouse Gym LIC, 30-30 Northern Boulevard, Long Island City, NY, 11101": {
+    "lat": 40.751005,
+    "lng": -73.933594,
+    "source": "google",
+    "name": "Powerhouse Gym LIC, 30-30 Northern Boulevard, Long Island City, NY, 11101",
+    "verified": false
+  },
   "Private back room, Astoria": {
     "lat": null,
     "tried": "2026-11-04"
