@@ -10322,6 +10322,19 @@
         "title_contains": "Batman Returns"
       },
       "reason": "one-off: another Zero Vision Cinema touring screening (see the Dec 12 'December to Dismember' and Dec 14 'Silent Night' entries above for the standing explanation) — zerovisioncinema.com/events lists 'Batman Returns (1992)' at 20:00 on 12/18, while a Medusa Art Studios Instagram post files the same screening under the host venue ('Physical Media Friday: Batman Returns (Free Screening)', instagram.com/p/Dg3yc_YILu7/), same date and exact start minute. Titles share only 'batman'+'returns', below the cross-venue floors, and the community fields never match (organizer vs. host venue), so no deterministic pass can bridge it. Keep the organizer's own events-page listing over the venue repost. Found via dupe-scan (LLM) 2026-12-13."
+    },
+    {
+      "keep": {
+        "date": "2026-12-16",
+        "community": "Medusa Art Studios & Events",
+        "title_contains": "Greater Astoria Historical Society Annual Holiday Party"
+      },
+      "defer": {
+        "date": "2026-12-16",
+        "community": "Medusa Art Studios and Events Bar / Cafe",
+        "title_contains": "Historian Society Christmas Party"
+      },
+      "reason": "one-off: the Greater Astoria Historical Society's 2026-12-16 19:00 holiday party at Medusa, listed twice — once via a dedicated event post naming the organization in full ('Greater Astoria Historical Society Annual Holiday Party', instagram.com/p/Dg_JoiZkdOw/) and once inside Medusa's own bundled calendar-digest post ('Historian Society Christmas Party', instagram.com/p/Dg_EAAeBmqP/). Titles share no significant tokens once stopwords drop, so no deterministic pass bridges them. Keep the dedicated, fuller-named post over the venue's digest repost (matches the established Medusa dedicated-promo-vs-digest pattern above). Found via dupe-scan (LLM) 2026-12-16."
     }
   ],
   "location_overrides": [

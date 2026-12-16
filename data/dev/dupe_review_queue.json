@@ -1410,5 +1410,27 @@
     "deferred_on": "2026-12-12",
     "ruled_on": "2026-12-12",
     "ruling": "NOT a duplicate — matinee + evening showtimes of one showcase, matching 3AM Theatre's established multi-showtime pattern. No fix applied."
+  },
+  {
+    "date": "2026-12-31",
+    "members": [
+      {
+        "title": "New Years Eve with Saske Live!",
+        "community": "Melrose Ballroom",
+        "time": "22:00",
+        "url": "https://www.melroseballroom.com/events/new-years-eve-with-saske-live",
+        "source_url": "https://www.melroseballroom.com/events/new-years-eve-with-saske-live"
+      },
+      {
+        "title": "FUNK IT NEW YEARS EVE",
+        "community": "Melrose Ballroom",
+        "time": "22:00",
+        "url": "https://www.melroseballroom.com/events/funk-it-new-years-eve",
+        "source_url": "https://www.melroseballroom.com/events/funk-it-new-years-eve"
+      }
+    ],
+    "reason": "check-dupes (deterministic) flags this pair: same venue (Melrose Ballroom) + exact 22:00 start, shares a run-together 'New Year's Eve' name match, below the auto-merge floor. dupe-scan (LLM), run the same pass, did NOT include this pair among its confident groups.",
+    "why_deferred": "Uncertain — same venue and exact start time, but each has its own distinct page directly on melroseballroom.com (not a repost of one listing via two sources), which is the pattern this venue uses for genuinely separate, independently ticketed nights rather than one event duplicated. Could be two different NYE offerings (a live-music room vs a DJ/funk party) the ballroom runs concurrently, or one party double-posted under two promotional names. Not fetched in this run (no WebFetch access) to compare full details/ticket tiers on each page. Needs a human, or a future pass with fetch access, to check both pages before merging or superseding either way.",
+    "deferred_on": "2026-12-16"
   }
 ]
