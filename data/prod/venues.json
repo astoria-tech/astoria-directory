@@ -2426,6 +2426,13 @@
     "name": "Ebb & Bloom, Astoria",
     "verified": false
   },
+  "Egypt Astoria, Egypt Astoria 30-91 Steinway St, Astoria, NY, 11103": {
+    "lat": 40.761558,
+    "lng": -73.916532,
+    "source": "google",
+    "name": "Egypt Astoria, Egypt Astoria 30-91 Steinway St, Astoria, NY, 11103",
+    "verified": false
+  },
   "El Búho Mezcal (and participating locations: Mayahuel, de Mole, Ay Guey), Astoria": {
     "lat": 40.762692,
     "lng": -73.912846,
@@ -3339,6 +3346,13 @@
   "Langston Hughes Community Library & Cultural Center, 100-01 Northern Blvd, Corona": {
     "lat": null,
     "tried": "2026-10-14"
+  },
+  "Lately Bar, 23-08 44th Drive, Long Island City, NY, 11101": {
+    "lat": 40.747323,
+    "lng": -73.94473,
+    "source": "google",
+    "name": "Lately Bar, 23-08 44th Drive, Long Island City, NY, 11101",
+    "verified": false
   },
   "Lately Cafe LIC, Long Island City": {
     "lat": 40.747323,
@@ -4920,6 +4934,13 @@
     "name": "Queens Landing Boathouse & Environmental Center, 57-28 2nd St & Borden Ave, long island city, New York, 11101",
     "verified": false
   },
+  "Queens Landing Boathouse and Environmental Center, 56-27 2nd St, Unit 105, Long Island City, NY 11101, Long Island City": {
+    "lat": 40.738774,
+    "lng": -73.960572,
+    "source": "google",
+    "name": "Queens Landing Boathouse and Environmental Center, 56-27 2nd St, Unit 105, Long Island City, NY 11101, Long Island City",
+    "verified": false
+  },
   "Queens Museum, Queens": {
     "lat": null,
     "tried": "2026-12-12"
@@ -5516,6 +5537,13 @@
     "lng": -73.944417,
     "source": "google",
     "name": "Skyline Tower 3rd Floor Lounge, 3 Court Square, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "Smiling Hogshead Ranch 25-30 Skillman Ave, Long Island City, NY 11101, United States": {
+    "lat": 40.743006,
+    "lng": -73.943284,
+    "source": "google",
+    "name": "Smiling Hogshead Ranch 25-30 Skillman Ave, Long Island City, NY 11101, United States",
     "verified": false
   },
   "Snowdonia, 34-55 32nd St": {
@@ -6948,6 +6976,13 @@
   "Virtual, Zoom, Long Island City, New York, 11101": {
     "lat": null,
     "tried": "2026-12-04"
+  },
+  "Vybz Astoria, 2826 Steinway St, Astoria, NY, 11103": {
+    "lat": 40.76494,
+    "lng": -73.914527,
+    "source": "google",
+    "name": "Vybz Astoria, 2826 Steinway St, Astoria, NY, 11103",
+    "verified": false
   },
   "WEN in NY, 13-11 Jackson avenue, Long Island city, Ny, 11101": {
     "lat": 40.744441,
