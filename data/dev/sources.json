@@ -1043,21 +1043,24 @@
             "mutual aid",
             "music"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "web search: Astoria LGBTQ social group 2026; events page is a Squarespace events collection (try ?format=json)",
             "found_on": "2026-10-04"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "date": "2026-04-26",
+            "summary": "Site live (HTTP 200, 'Come Hang Out! — Dave's Lesbian Bar'); newest of 18 listings in the Squarespace collection is \"Dave's Lesbian Bar's 5th Annual Battle of the Bands\", Sunday April 26 2026, 1:00-8:00 PM at Bohemian Hall & Beer Garden. Nothing dated after it; collection reports upcoming=0",
             "where": "www.daveslesbianbar.com",
             "source_url": "https://www.daveslesbianbar.com/come-hang-out",
-            "confidence": "unknown"
+            "confidence": "high"
           },
           "fetch": {
-            "type": "manual",
-            "reason": "curate 2026-11-29 checked, STILL unverified: real, and its home venue is in area (Bohemian Hall, 29-19 24th Ave, Astoria NY 11105), but the newest listing is the '5th Annual Battle of the Bands' of Sun Apr 26 2026 — already past — and the Squarespace events collection reports upcoming=0. It also runs pop-ups in Brooklyn, Hell's Kitchen and Forest Hills, so it isn't Astoria-only. If it posts again, wire `squarespace` (the collection does expose per-event ?format=ical)"
+            "type": "squarespace",
+            "url": "https://www.daveslesbianbar.com/come-hang-out",
+            "filter": {
+              "contains": "queens"
+            },
+            "reason": "curate 2026-12-16: VERIFIED real and in scope; flag cleared; UPGRADED manual → `squarespace`, acting on the previous pass's own instruction ('If it posts again, wire `squarespace`') the Hour Children / ANSOB way — wire it NOW so it self-heals, rather than leaving a manual card that needs a human the next time they post. REAL AND IN SCOPE: /come-hang-out is HTTP 200 and the collection's in-area venues are all inside 11101-11106 — Bohemian Hall & Beer Garden '29-19 24th Ave, Astoria, NY 11105', Queen's Room '3602 DITMARS BOULEVARD QUEENS, NY 11105', Pig Beach '35-37 36th Street Queens, NY, 11106', and 'Astoria Park — Dive Pool Amphitheater … Queens, NY, 11105'. ASTORIA NY, NOT OREGON: no 97103 ZIP and no 503 number appears anywhere; every address is NY. EXPECT `empty` FOR NOW, and do not read that as a break: the newest of its 18 listings is the '5th Annual Battle of the Bands' of Sun Apr 26 2026 and the collection reports upcoming=0, so it publishes nothing today — this is a sparse pop-up programmer, not a weekly venue. Note for whoever reads the next `empty`: they ran a 'Queer Holiday Makers Market' at Bohemian Hall in Dec 2024 AND Dec 2025 but have NOT posted a 2026 one, so if spring 2027 also passes with no Battle of the Bands, treat the project as dormant and consider `status: closed`. WHY THE FILTER, and how to loosen it: this org is NOT Astoria-only — of the 18 listings, 6 are out of neighborhood (Parkside Lounge '317 E Houston St' and Bareburger '366 W 46th St, New York, NY 10036' in Manhattan; Boyfriend Co-Op '1157 Myrtle Avenue Brooklyn, NY, 11206', Fini's Pizza '620 ATLANTIC AVENUE BROOKLYN, 11217' and Xanadu Roller Arts '262 Starr St Brooklyn, NY 11237'; and Forest Hills Stadium '1 Tennis Pl Forest Hills, NY 11375', which is Queens borough but outside our ZIPs). The `squarespace` fetcher has no city gate — `exclude_cities` is ig-only — so the one config lever is its `filter.contains`, which matches title + the location JSON. 'queens' separates the 18 historical listings CLEANLY and that is measured, not guessed: every in-scope venue string contains 'Queens' (incl. the bare 'Queens, NY United States' listings), and not one of the six out-of-scope strings does. THE RISK, stated plainly because the filter is UNTESTABLE while upcoming=0: a future in-scope event whose location Squarespace records as only 'Astoria, NY' with no 'Queens' would be silently dropped. If a known event fails to appear, that is the first thing to check — widen or remove `filter` and gate by hand instead. Per-event ?format=ical links exist but there is NO collection-level iCal or RSS, so `ical` is not an upgrade; ticketing is givebutter (givebutter.com/davesbattle, givebutter.com/DAVESNYE), and the single eventbrite.com link is a dead 2022 one, so there is no organizer page to wire either"
           }
         },
         {
@@ -2695,21 +2698,20 @@
             "legal aid",
             "nonprofit"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "web search: Queens Community Board 1 community-based organizations list; verified live Wix site with an Astoria 11106 address and current office hours",
             "found_on": "2026-09-06"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "date": "2026-12-16",
+            "summary": "Site live (HTTP 200, 'CIANA | Immigration Services | Astoria NYC') with a current-year campaign page, 'Giving Tuesday 2026' (/giving-tuesday-2026), and office hours 'Mon - Fri 10am - 6pm'. No dated event listings — this org publishes services, not a calendar",
             "where": "www.cianainc.org",
             "source_url": "https://www.cianainc.org/",
-            "confidence": "unknown"
+            "confidence": "high"
           },
           "fetch": {
             "type": "manual",
-            "reason": "curate 2026-11-29 checked, STILL unverified: real and in area — HQ '36-12 34th Avenue, 2nd Floor, Astoria, NY 11106' — but the only event reference on the Wix site is an UNDATED banner ('See you on September 15!'), no 2026 date appears anywhere, and there is no events page linked at all. Can't confirm it is currently running programming"
+            "reason": "curate 2026-12-16: VERIFIED real, active and in scope; flag cleared after 3 months — the 2026-11-29 note withheld it for lack of a 2026 date, and there now IS one. IN SCOPE and ASTORIA NY, not Oregon: the site prints '36-12 34th Avenue, 2nd Floor', 'Astoria, NY 11106' and '(718) 545-4040' — 11106 is inside 11101-11106/11109, and no 97103 ZIP or 503 number appears anywhere. ACTIVE: the Support Us menu carries a 'Giving Tuesday 2026' page at /giving-tuesday-2026, which is the CURRENT campaign year (Giving Tuesday 2026 was 2026-12-01), plus live office hours 'Mon - Fri 10am - 6pm' and a working PayPal fundraiser (paypal.com/fundraiser/charity/1465449). HELD AT `manual` DELIBERATELY, and this is settled unless the nav changes — there is nothing to wire: I read the whole navigation and there is NO /events, /calendar or /news path at all (the nav is /about, /contact-us, /programs-services, /resources, /read-our-blog, /support-us, /join-our-team and their sub-items), no iCal link, no Eventbrite, no lu.ma, and `probe_venues` confirms platform=wix with jsonld_events=0 and ical_link=false. The ONE machine-readable thing on the site is Wix's blog RSS (probe: rss=True), which carries news posts and not events; per the house rule against wiring a fetcher that returns nothing, it was NOT wired as a freshness-only `signal`. This is a services agency (legal help, ESL and civics classes, afterschool, resource distributions) whose programming is enrolment-based rather than event-based, so a directory card is the honest representation. Re-probe only if an /events path appears in the nav"
           }
         },
         {
@@ -3046,7 +3048,7 @@
           },
           "fetch": {
             "type": "manual",
-            "reason": "curate 2026-11-30 checked, STILL unverified: real and in scope — /pages/about gives the pickup as 'Steinway Reformed Church at 4101 Ditmars Blvd at the corner of Ditmars and 41st streets' and a '(June-November)' season — but the page carries NO current year: its newest date is 2021 ('From 2015 to 2021 Hellgate was graciously hosted by Astoria First Presbyterian Church') and there is no 2026/2027 schedule or signup on it. A CSA between seasons (it is now December) looks identical to a dormant one from this page, so neither cleared nor closed"
+            "reason": "curate 2026-11-30 checked, STILL unverified: real and in scope — /pages/about gives the pickup as 'Steinway Reformed Church at 4101 Ditmars Blvd at the corner of Ditmars and 41st streets' and a '(June-November)' season — but the page carries NO current year: its newest date is 2021 ('From 2015 to 2021 Hellgate was graciously hosted by Astoria First Presbyterian Church') and there is no 2026/2027 schedule or signup on it. A CSA between seasons (it is now December) looks identical to a dormant one from this page, so neither cleared nor closed. || curate 2026-12-16: COULD NOT RE-CHECK — the host stopped answering entirely tonight. Both /pages/about and the site root time out with no HTTP status at all; `probe_venues` returns 'unreachable (ReadTimeout)' from this machine and an independent fetch from a different network reported 'No data for 30s. The site or this network isn't answering' on a retry too. This is a TIMEOUT, not a 403/429 and not a bot wall, so nothing was worked around and the card is untouched apart from this note. Do NOT read the timeout as the group folding — the host was answering normally on 11-30, and a seasonal farm-share site going quiet mid-December is unremarkable. Flag stays; re-check in spring, when a live 2027 season would settle it one way or the other."
           }
         },
         {
@@ -3135,6 +3137,34 @@
             "type": "wixevents",
             "url": "https://www.ansob.org/event-list",
             "reason": "curate 2026-12-15: VERIFIED real, active and in scope; flag cleared; UPGRADED manual → `wixevents`. IN SCOPE and ASTORIA NY, not Oregon: the site itself prints \"28-19 Steinway Street, 2nd Fl / Astoria, NY 11103 / (718) 278-4303 / info@Ansob.org\" — 11103 is inside 11101-11106/11109, and there is no 97103 ZIP or 503 number anywhere. ACTIVE: it is a Wix site whose sitemap lastmods run to 2026-11-22 (event pages), 2026-11-23 (pages) and 2026-11-11 (member profiles); homepage title \"The Ansob Center for Refugees and Immigrants | FREE CITIZENSHIP CLASSES\". WIRED DELIBERATELY EVEN THOUGH IT PUBLISHES NOTHING TODAY, the Hour Children pattern: the nav's Events link goes to /event-list, which is a real Wix Events widget, so this source will go `ok` on its own the moment they schedule a dated event. Expect `empty` until then — its single current listing, \"Free ESL Classes , Free Citizenship Classes and Free Immigration Legal Services\", carries the date \"Ongoing enrollment\" and the location \"New York\", i.e. Wix's `scheduleTbd`, which the fetcher's warmup path correctly skips rather than inventing a date; deployed and confirmed, the expected note is \"1 event-details pages but no schema.org Event JSON-LD parsed\" and NOTHING is published. The discovery note's AllEvents \"Ansob Center toy giveaway\" is NOT corroborated on the org's own site — no toy giveaway and no dated holiday event appears on any page served — so nothing was curated from it. URL traps for a future pass: the card's `url` is /event-list because https://ansob.org/events answers 403 to automated fetches (not worked around), /calendar, /news and /feed/ are all 404, and the only other channel is facebook.com/ANSOBCenter (login-walled); there is no Eventbrite or Instagram"
+          }
+        },
+        {
+          "name": "Long Island City/Astoria Lions Club",
+          "url": "https://e-clubhouse.org/sites/licastoria/",
+          "platform": "web",
+          "description": "Chartered in 1921, this western Queens service club meets the second Tuesday of each month at 7:30 p.m. at the New York Irish Center (10-40 Jackson Ave, LIC) and has run a yearly Thanksgiving food drive for more than a decade.",
+          "tags": [
+            "service club",
+            "volunteering",
+            "civic",
+            "food drive",
+            "monthly meeting"
+          ],
+          "discovery": {
+            "found_via": "web search: Astoria Queens Lions Club OR Rotary Club meetings; confirmed with QNS coverage from September 2024",
+            "found_on": "2026-12-16"
+          },
+          "last_activity": {
+            "date": "2026-12-16",
+            "summary": "Site live and current: officer roster headed \"Lions Year 2026-2027 / July 1, 2026 – June 30, 2027\", footer \"©2026 This site is the property of Long Island City/Astoria Lions Club\", home page \"Proudly Serving Our Community for 105 Years\"",
+            "where": "e-clubhouse.org/sites/licastoria/",
+            "source_url": "https://e-clubhouse.org/sites/licastoria/",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-16: VERIFIED real, active and in scope; flag cleared; held at `manual` because THERE IS NOTHING MACHINE-READABLE TO WIRE, and its one standing meeting is carried as a `manual_events` rule instead. IN SCOPE and ASTORIA NY, not Oregon: the site prints \"Serving the communities of Long Island City, Astoria, and Hunters Point\", \"Queens, New York - United States\", \"District 20-K1\", and its meeting venue is the New York Irish Center in LIC (11101, a venue we already carry); no 97103 ZIP, no 503 number, no Clatsop marker anywhere. ACTIVE: the officer page is headed \"Lions Year 2026-2027 / July 1, 2026 – June 30, 2027\" — the CURRENT Lions year, not a stale one — and names President Howard Brickman, Secretary Lawrence Mirro, Treasurer Denis Venturino, Membership Chair Brent O'leary, Administrator PVDG Pablo Romano; contact.php gives licalionsclub@gmail.com and (917) 972-5587; the footer reads ©2026 and the home page \"Chartered September 22, 1921\" / \"Proudly Serving Our Community for 105 Years\". MEETING, quoted from the home page and repeated on every subpage: \"When: 2nd Tuesday @ 7:30pm\" / \"Where: New York Irish Center 1040 Jackson Avenue Long Island City, NY\" (the site writes the address unhyphenated; the real one is 10-40 Jackson Ave, LIC 11101 — I used the hyphenated form already in our geocode cache for the rule's location). FETCH TRAPS so nobody re-probes: e-clubhouse.org is Lions Clubs International's hosted-site platform, and this club's build has no event data at all — /calendar.php is HTTP 200 but renders page chrome plus a bare \"Calendar\" heading with zero listings, /news.php is a permanent HTTP 404, and there is no .ics, RSS, Eventbrite or club-specific Facebook/Instagram (the only social links in the footer are Lions Clubs International's own corporate accounts). So there is no feed to upgrade to, now or later, unless the club moves off the platform — re-probe only if `url` changes host."
           }
         }
       ]
@@ -4358,7 +4388,7 @@
           },
           "last_activity": {
             "date": "2026-12-16",
-            "summary": "Open and trading, with a live ticket store: 'Mom's Tipsy Trivia: Holiday Movie Classics', '12/16 07:00 PM', filed under the heading 'All Tipsy Trivia- Astoria' ('Join Us for a Tipsy Trivia featuring all the Holiday Classics including Elf & Home Alone!'). Astoria hours run 9 AM-10 PM Mon-Thu/Sun and 9 AM-11 PM Fri-Sat",
+            "summary": "Restaurant open and trading, but the shared ticket store now carries NOTHING for the Astoria room: its three remaining cards are 'Y2K FRIDAYS AT MOM'S!' 10/16 8 PM, 'Y2K FRIDAYS AT MOM'S!' 12/18 8 PM (both Hell's Kitchen) and 'Drag Race Trivia - Mom's Midtown' 01/19 7 PM, and the category filter now offers only 'All' and \"Tipsy Trivia- Hell's Kitchen\" — the 'Tipsy Trivia- Astoria' category is gone",
             "where": "www.eatatmomsnyc.com",
             "source_url": "https://www.eatatmomsnyc.com/store/events/",
             "confidence": "high"
@@ -4366,7 +4396,7 @@
           "venue": "Mom's Kitchen & Bar, 33-01 31st Ave, Astoria, NY 11106",
           "fetch": {
             "type": "manual",
-            "reason": "curate 2026-12-12: VERIFIED real, in scope and trading after 5 months as `unverified` — flag cleared, url repointed to the ticket store, and the one live dated night curated as a one-off (see manual_events). REAL AND IN SCOPE: location page titled 'Astoria | Hours + Location | Mom's Kitchen & Bar | American Restaurant in NYC', '33-01 31st Ave., Queens, NY 11106' (ZIP 11106), phone (718) 267-0142. DESCRIPTION CORRECTED: the discovery text claimed 'ticketed pop-ups sold through its own Eventbrite organizer page' — there is NO Eventbrite link anywhere on the site and no organizer page; tickets are sold on the site's own BentoBox store at /store/events/. It also claimed 'weekend drag brunch' and 'monthly themed trivia': no drag brunch appears anywhere, and trivia is not stated to be monthly — the store shows individual dated Tipsy Trivia nights. Both claims pulled. WHY NOT WIRED, don't re-probe the same way: /store/events/ renders, but its two cards expose no usable DOM — probe_venues says 'custom/unknown — manual / no machine-readable', '.store-item' matches 0 nodes, '[class*=event]' matches only <html> and <body> (via the body class 'store-events-index-template'), there is no <time>, no '.date' and no per-event link, and BOTH the title and the date string sit in bare heading tags, so a `rendered` block has no item container to key on. Second and harder blocker: the store is SHARED by the whole group — the page's own keywords read 'Brunch Restaurant, Midtown Restaurant, Hell's Kitchen Bar, Astoria, Milkshakes' and its social links are the Midtown handle @momsmidtown — so even a working rendered block would pull Hell's Kitchen and Midtown events with no way to filter to Astoria. The ONLY location marker is a heading like 'Tipsy Trivia- Astoria' beside the card. Curate dated one-offs by hand from that heading instead. NOT CURATED as a weekly rule: 'Y2K FRIDAYS AT MOM'S!' reads 'Kick back at Mom's every Friday as we blast the hottest Y2K jams and vibes all night long!', which sounds weekly, but its only listing is dated '10/16 08:00 PM' (past) and carries no Astoria marker — it may well be the Midtown room, so no rule was written off it"
+            "reason": "curate 2026-12-12: VERIFIED real, in scope and trading after 5 months as `unverified` — flag cleared, url repointed to the ticket store, and the one live dated night curated as a one-off (see manual_events). REAL AND IN SCOPE: location page titled 'Astoria | Hours + Location | Mom's Kitchen & Bar | American Restaurant in NYC', '33-01 31st Ave., Queens, NY 11106' (ZIP 11106), phone (718) 267-0142. DESCRIPTION CORRECTED: the discovery text claimed 'ticketed pop-ups sold through its own Eventbrite organizer page' — there is NO Eventbrite link anywhere on the site and no organizer page; tickets are sold on the site's own BentoBox store at /store/events/. It also claimed 'weekend drag brunch' and 'monthly themed trivia': no drag brunch appears anywhere, and trivia is not stated to be monthly — the store shows individual dated Tipsy Trivia nights. Both claims pulled. WHY NOT WIRED, don't re-probe the same way: /store/events/ renders, but its two cards expose no usable DOM — probe_venues says 'custom/unknown — manual / no machine-readable', '.store-item' matches 0 nodes, '[class*=event]' matches only <html> and <body> (via the body class 'store-events-index-template'), there is no <time>, no '.date' and no per-event link, and BOTH the title and the date string sit in bare heading tags, so a `rendered` block has no item container to key on. Second and harder blocker: the store is SHARED by the whole group — the page's own keywords read 'Brunch Restaurant, Midtown Restaurant, Hell's Kitchen Bar, Astoria, Milkshakes' and its social links are the Midtown handle @momsmidtown — so even a working rendered block would pull Hell's Kitchen and Midtown events with no way to filter to Astoria. The ONLY location marker is a heading like 'Tipsy Trivia- Astoria' beside the card. Curate dated one-offs by hand from that heading instead. NOT CURATED as a weekly rule: 'Y2K FRIDAYS AT MOM'S!' reads 'Kick back at Mom's every Friday as we blast the hottest Y2K jams and vibes all night long!', which sounds weekly, but its only listing is dated '10/16 08:00 PM' (past) and carries no Astoria marker — it may well be the Midtown room, so no rule was written off it. || curate 2026-12-16 UPDATE — the Astoria one-off was REMOVED, and Y2K is now settled as OUT OF SCOPE for good. (a) DELETED the manual_events one-off 'Mom's Tipsy Trivia: Holiday Movie Classics' (2026-12-16 19:00). check-links flagged its url `unconfirmed`, and rather than wave that through as the documented JS-rendering case I rendered the store: it now holds exactly THREE cards — 'Y2K FRIDAYS AT MOM'S!' 10/16 8 PM, 'Y2K FRIDAYS AT MOM'S!' 12/18 8 PM and 'Drag Race Trivia - Mom's Midtown' 01/19 7 PM (that last one labelled \"Tipsy Trivia- Hell's Kitchen\") — and the Holiday Movie Classics card is gone, with the 'Tipsy Trivia- Astoria' option gone from the category filter too, which now lists only 'All' and \"Tipsy Trivia- Hell's Kitchen\". DECISIVE that this is a delisting and not a same-day ticket cutoff: this store RETAINS past cards — the 10/16 Y2K card is still published two months after its date — so a card that disappears was unpublished on purpose. We would have sent readers to a store page with no such event on the night itself (the DiWine failure mode), so the row came out. (b) Y2K FRIDAYS IS HELL'S KITCHEN, NOT ASTORIA — never curate it: the detail page /store/event/y2k-fridays-at-moms-4/ prints 'December 18 2026 | 8:00 PM - 11:00 PM', the address '701 9th Ave., New York, NY 10019', and the copy \"Y2K Fridays at Mom's in Hell's Kitchen!\" / 'Perfect Pre-Game Spot in Hell's Kitchen'. 10019 is Manhattan. The earlier pass's suspicion is now confirmed evidence. (c) So the store currently has ZERO in-scope content and the Astoria room has no listed programming at all; leave this card `manual` and re-check only whether a 'Tipsy Trivia- Astoria' category reappears in the filter — that dropdown is the cheapest in-scope signal on the whole site."
           }
         },
         {
@@ -4678,9 +4708,9 @@
         },
         {
           "name": "Hellenic Cultural Center (Thespis Theater)",
-          "url": "https://www.tdf.org/theaters/1600/hellenic-cultural-center/",
+          "url": "https://www.hellenicculturalcenter.org/",
           "platform": "web",
-          "description": "Astoria cultural center on Newtown Ave (est. 1985) — its 172-seat Thespis Theater and black-box studio host plays, film festivals, concerts, and acting/dance classes.",
+          "description": "Archdiocesan Hellenic Cultural Center on Crescent Street (est. 1985) — its Thespis Theater and black-box studio host plays, film festivals, concerts, and acting/dance classes, and a St. Kosmas chapel sits on the ground floor.",
           "tags": [
             "greek",
             "theater",
@@ -4694,14 +4724,14 @@
           },
           "last_activity": {
             "date": null,
-            "summary": "Discovered via curate; card added",
-            "where": "tdf.org",
-            "source_url": "https://www.tdf.org/theaters/1600/hellenic-cultural-center/",
+            "summary": "The ORG is confirmed and its own site is back (see fetch.reason), but activity is still unconfirmable: news.html is headed 'Upcoming News & Events' and carries one live reservation link yet NOT ONE DATE, and its past-shows list is titles only",
+            "where": "www.hellenicculturalcenter.org",
+            "source_url": "https://www.hellenicculturalcenter.org/",
             "confidence": "unknown"
           },
           "fetch": {
             "type": "manual",
-            "reason": "curate 2026-11-28: thespistheater.com was taken over by a slot-gambling spam site (its /feed/ serves the spam page). No official site found; card points at the TDF venue listing. Never re-add thespistheater.com."
+            "reason": "curate 2026-11-28: thespistheater.com was taken over by a slot-gambling spam site (its /feed/ serves the spam page). No official site found; card points at the TDF venue listing. Never re-add thespistheater.com. || curate 2026-12-16 UPDATE — URL REPOINTED off the third-party directory onto the ORG'S OWN SITE, which I fetched and verified: https://www.hellenicculturalcenter.org/ is HTTP 200 and is unambiguously this organization — it leads 'Archdiocesan Hellenic Cultural Center' and states 'The Hellenic Cultural Center (HCC), was established in 1985, in its current location, in Astoria , New York , through the efforts, dedication and commitment of members of the Greek American Community and the spiritual guidance and leadership of Archbishop Iakovos', and describes the ground-floor chapel 'dedicated to St. Kosmas' where 'Divine Liturgy is celebrated on most Wednesdays'. NOT parked, NOT for sale, NOT spam, NOT gambling — nothing like thespistheater.com. IN SCOPE and ASTORIA NY, not Oregon: it prints '27-09 Crescent Street, Astoria, NY 11102-3142', 'Phone: 718.626.5111', 'Fax: 718.626.1398'; 11102 is inside 11101-11106/11109 and there is no 97103 ZIP or 503 number. This also CORRECTS the card: the old description said 'on Newtown Ave', which came from TDF's subway directions ('Turn left onto Newtown Avenue. Walk to Crescent Street') and not from an address — the venue is on CRESCENT STREET, and the description has been fixed. How this was reached, so nobody repeats it: TDF's listing (the previous url) names the official site as www.hellenic.goarch.org, which is DEAD — DNS 'getaddrinfo ENOTFOUND', and `probe_venues` gets a ConnectionError — and hellenicculturalcenter.org only turned up because TDF prints info@hellenicculturalcenter.org as the contact email. `unverified` DELIBERATELY KEPT, because the url fix is not an activity proof: news.html (HTTP 200) is headed 'Upcoming News & Events' and shows ONE featured Greek folk-tales production with a working 'CLICK HERE FOR RESERVATION' link to retiedredthread.brownpapertickets.com — but it gives NO DATE for it, no date for anything, and its past list ('Pippin', 'A Christmas Carol', 'MY FAIR LADY[Pygmalion]', 'OPA! THE MUSICAL', 'ANTIGONE by Plato School', …) is titles only; the only year visible anywhere is '2011' inside the image filename my_fair_lady_2011.jpg. So I cannot say it is currently programming, and I did not guess. NOTHING TO WIRE: hand-built HTML ('website by NEOWEB'), flat .html pages (index/purpose/chapel/history/what_can_you_do/news/contact), no /events or /calendar path, no iCal, no RSS, no Eventbrite, no JSON-LD, and `probe_venues` returns 'custom/unknown — manual / no machine-readable'. The one real lead for a future pass is the Brown Paper Tickets producer page, which WOULD carry dates."
           }
         },
         {
@@ -5001,7 +5031,7 @@
           },
           "fetch": {
             "type": "manual",
-            "reason": "curate 2026-12-09 checked, STILL unverified — the whole site is a client-rendered shell with no readable content, and that is now established rather than assumed, so DON'T repeat these four dead ends: (1) a plain fetch of /events returns HTTP 200 with 37 characters, the title 'Events | The Bier & Cheese Collective' and no body; (2) the homepage returns HTTP 200 with 92 characters, just the title 'Craft Beer, Cheeses, Charcuterie, & Specialty Groceries | NYC | The Bier & Cheese Collective' — no address, no hours, no links, so no about/contact page can even be discovered from it; (3) rendering /events headless does NOT help, unlike Icon or Sacred Space — `main` comes back as the empty string and the page has ZERO h1 and ZERO h2 elements, so there is no item selector to anchor a `rendered` fetch block on; (4) probe_venues finds no iCal, RSS, JSON-LD, Eventbrite, Luma or Meetup channel. It is not a bot wall (no 403/429) and not a dead domain, so it was left alone as-is. ALSO CORRECTED TONIGHT: this card's description used to assert 'weekly Thursday trivia' as fact — that claim appears on NO page I could fetch, so it was softened out rather than curated into a recurring rule. Do not add a Thursday rule on the strength of the old wording. Verifying this one needs a human in a browser (or its Instagram), not another fetch"
+            "reason": "curate 2026-12-09 checked, STILL unverified — the whole site is a client-rendered shell with no readable content, and that is now established rather than assumed, so DON'T repeat these four dead ends: (1) a plain fetch of /events returns HTTP 200 with 37 characters, the title 'Events | The Bier & Cheese Collective' and no body; (2) the homepage returns HTTP 200 with 92 characters, just the title 'Craft Beer, Cheeses, Charcuterie, & Specialty Groceries | NYC | The Bier & Cheese Collective' — no address, no hours, no links, so no about/contact page can even be discovered from it; (3) rendering /events headless does NOT help, unlike Icon or Sacred Space — `main` comes back as the empty string and the page has ZERO h1 and ZERO h2 elements, so there is no item selector to anchor a `rendered` fetch block on; (4) probe_venues finds no iCal, RSS, JSON-LD, Eventbrite, Luma or Meetup channel. It is not a bot wall (no 403/429) and not a dead domain, so it was left alone as-is. ALSO CORRECTED TONIGHT: this card's description used to assert 'weekly Thursday trivia' as fact — that claim appears on NO page I could fetch, so it was softened out rather than curated into a recurring rule. Do not add a Thursday rule on the strength of the old wording. Verifying this one needs a human in a browser (or its Instagram), not another fetch. || curate 2026-12-16 UPDATE — I got FURTHER than 12-09 did, and the conclusion sharpens from 'unreadable' to 'readable and genuinely empty'. Dead end (3) above is now superseded: rendering /events with a `body` wait DOES return a full DOM. The platform is SQUARE ONLINE / Weebly 'maker' (Vue build, `📚19-10-…` hashed classes, `data-block-purpose` attributes, `--maker-color-*` CSS variables). The events page holds exactly one content block, `data-block-purpose=\"featured-events@^1.0.0\"`, whose inner `layout=\"featured-events-grid\"` div renders COMPLETELY EMPTY — so the shop has an Events page with NO events posted on it right now, which is why no selector found anything on 12-09. The rendered footer gives the nav — Welcome, Events, Our Blog, About Us, Gift card, Contact Us, Order Online — plus Email/Facebook/Instagram/X/Yelp links and the copyright line '© The Bier & Cheese Collective 2024'. STILL `unverified`, and here is the honest reason: /contact-us renders only a form ('Contact Us' / 'Reach out to us and let us know if there is anything we can do for you') with no address, and /about-us renders with no text component at all, so the site STILL prints no street address anywhere — I could not confirm the shop is in 11101-11106/11109 from its own pages, and the 2024 copyright is a staleness hint but not proof either way. A FUTURE PASS CAN WIRE IT CHEAPLY once events reappear: `rendered` with wait_for `[data-block-purpose^=featured-events]` and an item selector under `[layout=featured-events-grid]` — but DO NOT wire it while the grid is empty, and do not add a trivia rule."
           }
         },
         {
@@ -5433,7 +5463,7 @@
           },
           "fetch": {
             "type": "manual",
-            "reason": "curate 2026-12-09 checked, STILL unverified — real and in scope, but I could not establish it is still ACTIVE, so per house rule the flag stays. In scope: its own application-policies page says 'Our 2025 holiday market season will once be at QED' and names 'the inside restaurant area of Katch' — both Astoria venues we already carry, so its markets happen in-neighborhood rather than borough-wide, despite the 'makers from the borough' blurb. Real: the Squarespace site answers 200, /shop sells a 'Queens Craft Brigade Glow in the Dark Enamel Pin' at $10. The problem is staleness: the NEWEST date anywhere on the fetchable site is that 2025 holiday season, a full year old, and there is no 2026 market announced. Dead ends, don't repeat them: /events returns HTTP 404 (the probe's 'squarespace_events upcoming=0' signal comes off the homepage collection, not a real calendar page); the site links no iCal/Eventbrite/Luma/Meetup; and the homepage itself says 'For the latest information, follow us on Instagram', which is login-walled. Cross-checked the deployed calendar too: no Queens Craft Brigade market appears in Q.E.D.'s 93 published events, so nothing contradicts the dormancy reading either way. Worth knowing: if it does run again at QED or Katch, those venues' own feeds would carry it, which is the right way round — so leave this as a directory card and re-check only if Instagram shows a 2027 season"
+            "reason": "curate 2026-12-09 checked, STILL unverified — real and in scope, but I could not establish it is still ACTIVE, so per house rule the flag stays. In scope: its own application-policies page says 'Our 2025 holiday market season will once be at QED' and names 'the inside restaurant area of Katch' — both Astoria venues we already carry, so its markets happen in-neighborhood rather than borough-wide, despite the 'makers from the borough' blurb. Real: the Squarespace site answers 200, /shop sells a 'Queens Craft Brigade Glow in the Dark Enamel Pin' at $10. The problem is staleness: the NEWEST date anywhere on the fetchable site is that 2025 holiday season, a full year old, and there is no 2026 market announced. Dead ends, don't repeat them: /events returns HTTP 404 (the probe's 'squarespace_events upcoming=0' signal comes off the homepage collection, not a real calendar page); the site links no iCal/Eventbrite/Luma/Meetup; and the homepage itself says 'For the latest information, follow us on Instagram', which is login-walled. Cross-checked the deployed calendar too: no Queens Craft Brigade market appears in Q.E.D.'s 93 published events, so nothing contradicts the dormancy reading either way. Worth knowing: if it does run again at QED or Katch, those venues' own feeds would carry it, which is the right way round — so leave this as a directory card and re-check only if Instagram shows a 2027 season. || curate 2026-12-16: RE-CHECKED, nothing has changed — the homepage is still HTTP 200 and still prints no address, no phone, no venue and NOT ONE DATE (its only event text remains the generic blurb 'Queens Craft Brigade brings together the best makers from the borough to create highly curated events featuring artwork, food, jewelry, fashion, crafts, and more'), the nav is still only Home / Shop / Application & Policies with no events path, there is still no iCal/RSS/Eventbrite/Luma, and probe_venues on /events still errors. One new detail worth recording: the homepage's Squarespace newsletter block is still showing unconfigured template text ('This newsletter signup form needs a storage option. Edit the block and enter a storage location via the Storage tab'), which is a mild extra staleness hint but no kind of proof. Flag stays; do not re-fetch this site before 2027 — check Instagram or the QED/Katch feeds instead."
           }
         },
         {
@@ -10571,9 +10601,29 @@
       ],
       "reason": "citywide aggregator: its Astoria listing pages mix in Harlem, Brooklyn, Bronx and New Jersey venues, and everything in scope we already carry from the primary source. Deleted by curate 2026-12-09, 12-10 and 12-11, re-found 12-15. Organizer pages (/org/...) stay allowed: Astoria Music Collective's feed is one.",
       "denied_on": "2026-12-15"
+    },
+    {
+      "host": "transalt.org",
+      "reason": "citywide advocacy org (Transportation Alternatives, office 111 John Street, Manhattan), and its Queens chapter is borough-wide by its own description — /queens says the Queens Activist Committee works 'across Western and Central Queens' and its only in-person meeting is 'Every fourth Tuesday of the month at 6:30 p.m.' at '34th Avenue Open Streets between 34th Avenue and 93rd Street', i.e. Jackson Heights 11372, outside 11101-11106/11109. Its campaign list spans Forest Hills, Ridgewood, Corona, Merrick Blvd and LaGuardia CC. No iCal/RSS/Eventbrite anywhere; RSVPs go to mobilize.us/transalt, which serves an empty JS shell to fetchers. Find deleted by curate 2026-12-16.",
+      "denied_on": "2026-12-16"
     }
   ],
   "manual_events": [
+    {
+      "title": "Lions Club Monthly Meeting",
+      "time": "19:30",
+      "community": "Long Island City/Astoria Lions Club",
+      "category": "neighborhood",
+      "url": "https://e-clubhouse.org/sites/licastoria/",
+      "location": "New York Irish Center, 10-40 Jackson Ave, Long Island City, NY 11101",
+      "source_url": "https://e-clubhouse.org/sites/licastoria/",
+      "confidence": "high",
+      "recurring": {
+        "freq": "monthly",
+        "byday": "Tue",
+        "nth": 2
+      }
+    },
     {
       "title": "Festival Vallenato",
       "time": "17:00",
@@ -10685,17 +10735,6 @@
         "freq": "weekly",
         "byday": "Thu"
       }
-    },
-    {
-      "title": "Mom's Tipsy Trivia: Holiday Movie Classics",
-      "date": "2026-12-16",
-      "time": "19:00",
-      "community": "Mom's Kitchen & Bar (Astoria)",
-      "category": "meetups",
-      "url": "https://www.eatatmomsnyc.com/store/events/",
-      "location": "Mom's Kitchen & Bar, 33-01 31st Ave, Astoria, NY 11106",
-      "source_url": "https://www.eatatmomsnyc.com/store/events/",
-      "confidence": "high"
     },
     {
       "title": "Karaoke at Pig Beach BBQ",

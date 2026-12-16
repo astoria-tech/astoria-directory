@@ -439,5 +439,14 @@
       "ANSOB Center for Refugees and Immigrants -> neighborhood"
     ],
     "skipped": []
+  },
+  {
+    "ran_at": "2026-12-16T01:37:22",
+    "returned": 2,
+    "added": [
+      "Transportation Alternatives — Queens Activist Committee -> neighborhood",
+      "Long Island City/Astoria Lions Club -> neighborhood"
+    ],
+    "skipped": []
   }
 ]
