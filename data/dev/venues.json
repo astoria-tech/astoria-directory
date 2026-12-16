@@ -591,7 +591,7 @@
   },
   "55th and 7th Ave. N Train, 7th Ave, New York, NY, USA": {
     "lat": null,
-    "tried": "2026-12-02"
+    "tried": "2026-12-16"
   },
   "5th St & 46th Rd, Long Island City, NY 11101": {
     "lat": 40.746638,
@@ -3744,6 +3744,13 @@
     "name": "Medusa Art Studios & Events, 18-14 Astoria Blvd, Astoria",
     "verified": false
   },
+  "Medusa Art Studios & Events, 18-14 Astoria Boulevard, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.92679,
+    "source": "google",
+    "name": "Medusa Art Studios & Events, 18-14 Astoria Boulevard, Astoria",
+    "verified": false
+  },
   "Medusa Art Studios & Events, Astoria": {
     "lat": 40.772122,
     "lng": -73.926759,
@@ -3791,6 +3798,13 @@
     "lng": -73.926759,
     "source": "google",
     "name": "Medusa Art Studios and Events (Bar | Cafe), 1814 Astoria Blvd, Astoria",
+    "verified": false
+  },
+  "Medusa Art Studios and Events Bar / Cafe, 1814 Astoria Blvd, Astoria": {
+    "lat": 40.772122,
+    "lng": -73.92679,
+    "source": "google",
+    "name": "Medusa Art Studios and Events Bar / Cafe, 1814 Astoria Blvd, Astoria",
     "verified": false
   },
   "Medusa Art Studios and Events Bar | Cafe, 1814 Astoria Blvd, Astoria": {
