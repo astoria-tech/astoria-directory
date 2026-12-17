@@ -2364,7 +2364,7 @@
           "fetch": {
             "type": "squarespace",
             "url": "https://www.centralastoria.org/events-directory",
-            "reason": "curate 2026-12-09: this source has shown as `empty` on every recent pass with no triage note, so here is one. The empty is GENUINE and the fetcher is fine — the Squarespace events collection answers with upcoming=0 against past=30, and that count comes from the collection JSON itself, which is authoritative about what the org has posted rather than a selector guess. The pattern fits the org: Central Astoria LDC is a seasonal programmer (summer concerts, movies and festivals in Astoria Park, plus the December tree lighting), so its directory legitimately empties out between seasons. Its most recent in-scope event, the 2026-12-06 Astoria Park Holiday Festival and Tree Lighting, is now PAST — corroborated inside this repo by the Raising Astoria card, whose note records that group re-listing the CALDC tree lighting as its own meetup on that date. Expect `empty` until the next season posts; it will go `ok` on its own. Don't re-probe or change the fetcher. UPDATE curate 2026-12-11: it did exactly that — the source is `ok` again with 1 event, 'Strolling Mariachi Band on 36th Avenue', Saturday December 19 2026, 12:00–4:00 PM (the Google-Calendar export on the page encodes 20261219T170000Z/20261219T210000Z). No fetcher change was needed; the prediction above held. That row is UNPINNED and stays unpinned ON PURPOSE — don't re-investigate it: the event page prints a title, a date, a time and the two calendar-export links and NOTHING else. There is no Location/venue field, no address, no cross street, no block range and no description text at all; I rendered the page and its only image is the site wordmark (CentralAstoria_Wordmark_White.png), so there is no flyer to read a route off. The site footer's '25-69 38th Street Astoria, NY 11103' is the org's office, printed on every page, not where a strolling band plays. The title's 'on 36th Avenue' is a merchant CORRIDOR, not a point — and the org's own 2025 analogue ('Strolling performance by Academia De Mariachi Nuevo Amanecer', 2025-12-20) also published no location, so this is how it posts strolling events, not a capture miss. A corridor centroid is exactly the fallback the geocoder rejects, so inventing '36th Avenue, Astoria' would be a guess. Note for a future pass: this calendar DOES print real locations when there is a fixed venue ('30-31 Steinway Street Queens, NY, 11103' for the Cultural Fest, '32nd Street between Newtown Avenue & 30th Avenue' for Spring Fling, 'Astoria Park Great lawn' for the tree lighting), so a `location_override` per event is the right tool for those, and the squarespace fetcher already carries them through"
+            "reason": "curate 2026-12-09: this source has shown as `empty` on every recent pass with no triage note, so here is one. The empty is GENUINE and the fetcher is fine — the Squarespace events collection answers with upcoming=0 against past=30, and that count comes from the collection JSON itself, which is authoritative about what the org has posted rather than a selector guess. The pattern fits the org: Central Astoria LDC is a seasonal programmer (summer concerts, movies and festivals in Astoria Park, plus the December tree lighting), so its directory legitimately empties out between seasons. Its most recent in-scope event, the 2026-12-06 Astoria Park Holiday Festival and Tree Lighting, is now PAST — corroborated inside this repo by the Raising Astoria card, whose note records that group re-listing the CALDC tree lighting as its own meetup on that date. Expect `empty` until the next season posts; it will go `ok` on its own. Don't re-probe or change the fetcher. UPDATE curate 2026-12-11: it did exactly that — the source is `ok` again with 1 event, 'Strolling Mariachi Band on 36th Avenue', Saturday December 19 2026, 12:00–4:00 PM (the Google-Calendar export on the page encodes 20261219T170000Z/20261219T210000Z). No fetcher change was needed; the prediction above held. That row is UNPINNED and stays unpinned ON PURPOSE — don't re-investigate it: the event page prints a title, a date, a time and the two calendar-export links and NOTHING else. There is no Location/venue field, no address, no cross street, no block range and no description text at all; I rendered the page and its only image is the site wordmark (CentralAstoria_Wordmark_White.png), so there is no flyer to read a route off. The site footer's '25-69 38th Street Astoria, NY 11103' is the org's office, printed on every page, not where a strolling band plays. The title's 'on 36th Avenue' is a merchant CORRIDOR, not a point — and the org's own 2025 analogue ('Strolling performance by Academia De Mariachi Nuevo Amanecer', 2025-12-20) also published no location, so this is how it posts strolling events, not a capture miss. A corridor centroid is exactly the fallback the geocoder rejects, so inventing '36th Avenue, Astoria' would be a guess. Note for a future pass: this calendar DOES print real locations when there is a fixed venue ('30-31 Steinway Street Queens, NY, 11103' for the Cultural Fest, '32nd Street between Newtown Avenue & 30th Avenue' for Spring Fling, 'Astoria Park Great lawn' for the tree lighting), so a `location_override` per event is the right tool for those, and the squarespace fetcher already carries them through. UPDATE curate 2026-12-17: re-checked the Mariachi row and the ruling above STANDS — still no Location field, no address, no cross street and no description in the page text — but one detail above has gone stale and is corrected here so nobody trusts it: the page NOW carries a flyer image, 'Mariachi Flyer 36th Ave.png', where on 12-11 the only image was the site wordmark. The page text still gives no route, so if that flyer names a start point or block range it is readable only by eye — a human glance at that one image is the only thing that could pin this row, and it is not worth chasing for a four-hour strolling performance. Left unpinned"
           }
         },
         {
@@ -7138,7 +7138,7 @@
           },
           "fetch": {
             "type": "manual",
-            "reason": "weekly pantry distribution captured as recurring rules"
+            "reason": "curate 2026-12-17: weekly programs captured as recurring rules in `manual_events`, and THE TIMES WERE CORRECTED THIS PASS — read this before touching them again. The old rules (Mon 07:00, Wed 11:30, Sat 08:00, all titled 'Food Pantry Distribution') had been read off the site's 'Open Donation Hours' block, which is DROP-OFF time, not distribution time: that block says 'Monday 7AM - 11AM, 6PM - 8PM / Tuesday 3PM - 4PM, 5:30PM - 7:30PM / Wednesday 11:30AM - 2:30PM, 4:30PM - 6:30PM / Thursday 4PM - 9PM / Saturday 8AM - 1:30PM' and is captioned 'Food and clothes are not distributed every day. Check our Get Help page for those specific hours' plus 'Donate food, reusable bags, menstrual pads, diapers, baby food, and pet food any time we're open!'. The real public-facing hours are on /get-help.html under 'Get Help & Shop for Free' / 'At 25-82 Steinway St': FOOD PANTRY (groceries) 'Mondays 8am-10:30am', 'Tuesdays 6:30pm- 7:30pm', 'Saturdays 1pm-2pm'; FREE STORE (clothing) 'Wednesdays 11:30am-2:30pm & 4:30-6:30pm' '(closed 1st Wednesday of each month)'; ROLLING LIBRARY (books) 'Mondays 6pm-8pm'; DIAPER DISTRIBUTIONS '2nd Monday of each month' 'Starting at 8am until we run out'. So Monday moved 07:00→08:00, Saturday 08:00→13:00, the Wednesday row was retitled to the Free Store it actually is (its 11:30 start was already right), and the missing Tuesday 18:30 pantry was added. Deliberately NOT modelled: the Free Store's second Wednesday window (16:30-18:30) and its '1st Wednesday closed' exception, and the Tuesday 'closed last Tuesday of every month' exception — the recurring-rule engine has no exception syntax, so one row per day is published rather than inventing one. Book hours live on The Rolling Library's own card, not here. Stays `manual`: nothing machine-readable exists — this is a Weebly site whose /events.html links only three undated subpages (Community Meetings, Game Night at the Pantry, Rent or Borrow Our Space) with no calendar embed, and the only third-party links are Instagram, Facebook, Givebutter and Bonfire. The NYCHA pop-ups it lists under 'Around The City' (Astoria Houses Tue 11:30am-1:30pm, Queensbridge Houses Sat 12pm-1pm) are other orgs' distributions and were left out. Also recorded: astoriamutualaid.com 302s here."
           }
         },
         {
@@ -7471,6 +7471,38 @@
             "url": "https://hourchildren.org",
             "reason": "curate 2026-12-14 VERIFIED real, active and in scope; flag cleared, UPGRADED manual → `tribe`, and the three weekly distributions are captured as recurring rules in `manual_events` (the Astoria Mutual Aid Network pattern). IN SCOPE and LONG ISLAND CITY NY, not Oregon: the site's 'Visit Us' block on every page gives '40-09 21ST Street, 4th Floor Long Island City, NY 11101' with phone 718-433-4724, the pantry page gives 718-482-8226, and the only Astoria mention is their Steinway Street thrift shop — no 97103 ZIP, no 503 number, no Clatsop marker. ACTIVE, with a dated 2026/27 notice rather than stale copy: the homepage currently reads 'Hour Children is not accepting donated items through January 7, 2027. Drop-offs resume January 8', and the pantry page states operations in the present tense ('Pantry distribution takes place during the following days and times', 'The pantry fed over 9,600 people last fiscal year'). Ignore the '© 2023' footer and the leftover COVID paragraph — they are not evidence of dormancy against a notice dated into 2027. WIRED AS `tribe` DELIBERATELY even though it publishes nothing today: probe_venues confirms the WordPress site runs The Events Calendar and that /wp-json/tribe/events/v1/events ANSWERS (events=0) rather than 401ing the way Greater Astoria Historical Society's does, so the REST path is usable and this source will go `ok` on its own the moment they post an event. Expect `empty` until then — the human calendar at /events/ reads '0 events found.' / 'There are no upcoming events.' and its newest listing is 'After Words: Exploring Motherhood, Justice & The Impact of Incarceration' (Jun 2026), with 2023 benefit concerts behind it. /events/?ical=1 was not relied on; the REST API is strictly better (the iCal export caps at 30). NO STREET ADDRESS FOR THE PANTRY EXISTS on the site and none was invented: the pantry page says only 'We are located inside a gated parking lot on 11th Street between 36th and 37th Avenues. Look for the green awning that says Hour Children.' The recurring rules therefore pin the stated corner, 11th St & 36th Ave, rather than guessing a house number; note the page's donation drop-off address '36-11 12th Street, Long Island City' is the MAIN OFFICE, not the pantry, and it already conflicts with the 40-09 21st Street main address on the contact page, so neither was used. Their own URL scheme is a trap for a future pass: /contact/, /locations/, /about/ and /our-programs/ are all HTTP 404 — the real contact page is /about-hour-children/contact-us/"
           }
+        },
+        {
+          "name": "The Rolling Library",
+          "url": "https://www.astoriafoodpantry.com/rolling-library.html",
+          "platform": "web",
+          "description": "A volunteer-run free-book project that keeps a full free library in the front room of the Astoria Food Pantry (25-82 Steinway St), open for browsing every Monday 6–8pm — all books are free to keep — and runs pop-up book fairs around the city.",
+          "tags": [
+            "free books",
+            "mutual aid",
+            "literacy",
+            "book fairs",
+            "Steinway Street",
+            "volunteer"
+          ],
+          "cadence": "Weekly browsing hours",
+          "discovery": {
+            "found_via": "Queens Community Board 1 community-based organizations page; Instagram checked: active, latest post Dec 7, 2026",
+            "found_on": "2026-12-17"
+          },
+          "last_activity": {
+            "date": "2026-12-07",
+            "summary": "Instagram post (newest of a regular May–Dec 2026 run); weekly Monday 6–8pm browsing hours stated on the host venue's own site",
+            "where": "astoriafoodpantry.com",
+            "source_url": "https://www.astoriafoodpantry.com/rolling-library.html",
+            "confidence": "high"
+          },
+          "venue": "Astoria Food Pantry, 25-82 Steinway St, Astoria, NY 11103",
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-17 VERIFIED real, active and in scope; flag cleared, and the weekly browsing hours are curated as a recurring rule in `manual_events`. NOT taken on the Instagram account's word — the HOST VENUE'S OWN SITE attests it, which also settles the location the IG bio leaves vague: astoriafoodpantry.com/rolling-library.html reads 'The Rolling Library offers free books through a full library in the front room of Astoria Food Pantry' and 'Our book browsing hours are Monday nights from 6PM to 8PM and we also do pop-up events around New York City. All of the books are free to keep—no need to return them!', and that site's /get-help.html lists 'ROLLING LIBRARY (books): Mondays 6pm-8pm' alongside the pantry's own programs, under the heading 'At 25-82 Steinway St'. IN SCOPE, Astoria QUEENS NY 11103, not Astoria OREGON: the address block on every page of that site is '25-82 Steinway Street, Astoria, NY 11103' — a venue we already carry and geocode (it is the Astoria Mutual Aid Network source, and three other communities meet there) — with no 97103 ZIP and no 503 number anywhere. ACTIVE: the logged-out IG profile (7,797 followers, 'joined in October 2020') shows a steady run of posts dated Dec 7, Nov 11, Oct 23, Oct 8, Sep 10, Aug 31, Aug 4, Jul 13, Jul 6, Jun 24, Jun 16 and May 26 2026; its own Linktree (HTTP 200) independently repeats 'open browsing hours mondays 6-8pm at astoria food pantry! DM us to donate books'. STAYS `manual` — don't re-probe these: therollinglibrary.org fails DNS (getaddrinfo ENOTFOUND, permanent), the host site is Weebly with no calendar embed and no iCal/RSS anywhere, and the Linktree's eight links are all shops, wishlists or donations (Bonfire merch ×3, Givebutter, two book-fair wishlists at astoriabookshop.com and bookshop.org, a MailerLite signup, and the pantry) — not one calendar. DELIBERATELY NOT CURATED: its queer book club, which its own page advertises with a stale date and no cadence ('Our current book for November is Middle Spoon by Alejandro Varela. Our next meeting is Sunday, December 6th at 3pm at Astoria Food Pantry' — no year printed, and Dec 6 was a Sunday in 2026, so that meeting has passed); the club signs up through a MailerLite form rather than publishing dates, so there is no rule to write. The pop-up book fairs are explicitly 'around New York City' and undated, so they are out too. Re-check the book club only if a dated series appears."
+          },
+          "members": "~7,800"
         }
       ]
     },
@@ -7942,6 +7974,19 @@
     "Ditmars Blvd Block Party": "Destination Ditmars"
   },
   "dupe_supersedes": [
+    {
+      "keep": {
+        "date": "2026-12-11",
+        "source_url": "instagram.com/p/DgWesCKm8cR",
+        "title_contains": "Movie Night Pyjama Party"
+      },
+      "defer": {
+        "date": "2026-12-11",
+        "source_url": "instagram.com/p/DgqAE-7u5P6",
+        "title_contains": "A Holiday"
+      },
+      "reason": "one-off (dupe-queue entry of 2026-12-12, ruled curate 2026-12-17): CONFIRMED the same happening — an announcement post and its own countdown reminder, not two movie nights. The 12-12 pass deferred this for want of the captions; I fetched both permalinks logged-out (HTTP 200, no wall worked around). DECISIVE: both posts come from the SAME account, @astoria_lesbian_book_club, tagging @medusaartstudios — not from Medusa, and not from two different organizers, which rules out the \"two groups each booked a room\" reading. instagram.com/p/DgWesCKm8cR is the announcement, posted Nov 29: 'we're making the holidays EXTRA GAY with a movie night + pyjama party on dec 11.' / 'join us for lez holiday movies all night, hot chocolate bar, cozy vibes, maybe some mistletoe' / 'RSVP in bio!!'. instagram.com/p/DgqAE-7u5P6 is the reminder, posted Dec 7: 'counting down to Friday with A Holiday \"I Do\"' / 'join for a full night of movies, holiday mingling, hot chocolate, dykes, etc' / 'see youuuu!!' — and Dec 11 2026 WAS a Friday, so 'Friday' and 'dec 11' are the same night. Same host, same venue, same 18:00 start and identical 23:15 end, same hot-chocolate/holiday/queer framing; 'A Holiday \"I Do\"' is the film billed for the night the earlier post announced, which is why the two scraped titles share only the generic 'movie'/'medusa' tokens and fell below dedupe_fuzzy's floor. KEEPING THE ANNOUNCEMENT (DgWesCKm8cR): it is the actual listing — it states the calendar date explicitly and carries the RSVP — whereas the other only says 'Friday' and would leave a reader without a date. Date-scoped one-off; apply_dupe_supersedes resurfaces the reminder on its own if the announcement ever disappears. Neither post is Medusa's own, so there is no venue-vs-curator authority question here: both sides are the same curator."
+    },
     {
       "keep": {
         "date": "2026-12-31",
@@ -11335,12 +11380,12 @@
     },
     {
       "title": "Food Pantry Distribution",
-      "time": "07:00",
+      "time": "08:00",
       "community": "Astoria Mutual Aid Network",
       "category": "mutualaid",
-      "url": "https://www.astoriafoodpantry.com/",
+      "url": "https://www.astoriafoodpantry.com/get-help.html",
       "location": "25-82 Steinway St",
-      "source_url": "https://www.astoriafoodpantry.com/",
+      "source_url": "https://www.astoriafoodpantry.com/get-help.html",
       "confidence": "high",
       "recurring": {
         "freq": "weekly",
@@ -11349,12 +11394,26 @@
     },
     {
       "title": "Food Pantry Distribution",
+      "time": "18:30",
+      "community": "Astoria Mutual Aid Network",
+      "category": "mutualaid",
+      "url": "https://www.astoriafoodpantry.com/get-help.html",
+      "location": "25-82 Steinway St",
+      "source_url": "https://www.astoriafoodpantry.com/get-help.html",
+      "confidence": "high",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Tue"
+      }
+    },
+    {
+      "title": "Free Store — Free Clothing",
       "time": "11:30",
       "community": "Astoria Mutual Aid Network",
       "category": "mutualaid",
-      "url": "https://www.astoriafoodpantry.com/",
+      "url": "https://www.astoriafoodpantry.com/get-help.html",
       "location": "25-82 Steinway St",
-      "source_url": "https://www.astoriafoodpantry.com/",
+      "source_url": "https://www.astoriafoodpantry.com/get-help.html",
       "confidence": "high",
       "recurring": {
         "freq": "weekly",
@@ -11363,16 +11422,45 @@
     },
     {
       "title": "Food Pantry Distribution",
-      "time": "08:00",
+      "time": "13:00",
       "community": "Astoria Mutual Aid Network",
       "category": "mutualaid",
-      "url": "https://www.astoriafoodpantry.com/",
+      "url": "https://www.astoriafoodpantry.com/get-help.html",
       "location": "25-82 Steinway St",
-      "source_url": "https://www.astoriafoodpantry.com/",
+      "source_url": "https://www.astoriafoodpantry.com/get-help.html",
       "confidence": "high",
       "recurring": {
         "freq": "weekly",
         "byday": "Sat"
+      }
+    },
+    {
+      "title": "Rolling Library — Free Book Browsing Hours",
+      "time": "18:00",
+      "community": "The Rolling Library",
+      "category": "mutualaid",
+      "url": "https://www.astoriafoodpantry.com/rolling-library.html",
+      "location": "Astoria Food Pantry, 25-82 Steinway St, Astoria, NY 11103",
+      "source_url": "https://www.astoriafoodpantry.com/rolling-library.html",
+      "confidence": "high",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Mon"
+      }
+    },
+    {
+      "title": "Diaper Distribution",
+      "time": "08:00",
+      "community": "Astoria Mutual Aid Network",
+      "category": "mutualaid",
+      "url": "https://www.astoriafoodpantry.com/get-help.html",
+      "location": "25-82 Steinway St",
+      "source_url": "https://www.astoriafoodpantry.com/get-help.html",
+      "confidence": "high",
+      "recurring": {
+        "freq": "monthly",
+        "byday": "Mon",
+        "nth": 2
       }
     },
     {

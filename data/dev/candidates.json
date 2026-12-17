@@ -448,5 +448,14 @@
       "Long Island City/Astoria Lions Club -> neighborhood"
     ],
     "skipped": []
+  },
+  {
+    "ran_at": "2026-12-17T01:44:15",
+    "returned": 2,
+    "added": [
+      "The Rolling Library -> mutualaid",
+      "Astoria Storefronts -> media"
+    ],
+    "skipped": []
   }
 ]
