@@ -4397,7 +4397,7 @@
   },
   "Old Astoria Neighborhood Association (OANA)": {
     "lat": null,
-    "tried": "2026-12-03"
+    "tried": "2026-12-17"
   },
   "Oldie Goodie Bar, Taipei": {
     "lat": 40.763869,
@@ -4932,6 +4932,13 @@
     "lng": -73.960572,
     "source": "google",
     "name": "Queens Landing Boathouse & Environmental Center, 57-28 2nd St & Borden Ave, long island city, New York, 11101",
+    "verified": false
+  },
+  "Queens Landing Boathouse and Environmental Center, 56-27 2nd St, Unit 105, Long Island City, NY 11101, Long Island City": {
+    "lat": 40.738774,
+    "lng": -73.960572,
+    "source": "google",
+    "name": "Queens Landing Boathouse and Environmental Center, 56-27 2nd St, Unit 105, Long Island City, NY 11101, Long Island City",
     "verified": false
   },
   "Queens Museum, Queens": {
