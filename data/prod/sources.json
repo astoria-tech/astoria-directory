@@ -10380,6 +10380,19 @@
         "title_contains": "Historian Society Christmas Party"
       },
       "reason": "one-off: the Greater Astoria Historical Society's 2026-12-16 19:00 holiday party at Medusa, listed twice — once via a dedicated event post naming the organization in full ('Greater Astoria Historical Society Annual Holiday Party', instagram.com/p/Dg_JoiZkdOw/) and once inside Medusa's own bundled calendar-digest post ('Historian Society Christmas Party', instagram.com/p/Dg_EAAeBmqP/). Titles share no significant tokens once stopwords drop, so no deterministic pass bridges them. Keep the dedicated, fuller-named post over the venue's digest repost (matches the established Medusa dedicated-promo-vs-digest pattern above). Found via dupe-scan (LLM) 2026-12-16."
+    },
+    {
+      "keep": {
+        "date": "2027-02-18",
+        "community": "New York Irish Center",
+        "title_contains": "2027 Mid-Winter Children's Festival"
+      },
+      "defer": {
+        "date": "2027-02-19",
+        "community": "New York Irish Center",
+        "title_contains": "2027 Mid-Winter Children's Festival"
+      },
+      "reason": "one-off: the SAME newyorkirishcenter.org event page scraped twice under two rows — both read 'at 10:00, same title, same venue, but the second row's own URL path still reads '/events/2027/2/18/...-s8yfn' (Feb 18, matching the first row), even though its scraped `date` field says 2027-02-19. There is no second festival day advertised anywhere on the site; the '-s8yfn' suffix is a Squarespace auto-slug, not a second listing, and the off-by-one date is a scrape artifact of reading that duplicate slug. Keep the row whose date matches its own URL (2/18); not generalized into a keying rule because a URL-prefix + adjacent-date merge would risk folding a GENUINE multi-day festival (several Astoria venues run same-title weekend events across consecutive days) into one. Found via dupe-scan (LLM) 2026-12-17."
     }
   ],
   "location_overrides": [
