@@ -9875,6 +9875,19 @@
     },
     {
       "keep": {
+        "date": "2026-12-18",
+        "community": "Sweet Avenue NYC",
+        "title_contains": "Paul & Daly"
+      },
+      "defer": {
+        "date": "2026-12-18",
+        "community": "Sweet Avenue Bottle Shop",
+        "title_contains": "Paul"
+      },
+      "reason": "one-off (nightly dupe-scan LLM, curate 2026-12-18): same venue (Sweet Avenue, listed as 'Sweet Avenue NYC' vs 'Sweet Avenue Bottle Shop') and same 20:00 start on the same date for the same performer duo, extracted with a one-letter spelling slip ('Paul & Aly' vs 'Paul & Daly') — the same shape as the two Sweet Avenue entries above. Keep the venue's own account's post ('Paul & Daly at Sweet Avenue'); defer the other account's copy ('Paul & Aly'). Not generalizable per the dupe-scan report (not every Sweet Avenue Bottle Shop post duplicates a Sweet Avenue NYC one), so a one-off rather than a standing rule."
+    },
+    {
+      "keep": {
         "date": "2026-11-15",
         "community": "Greats of Craft LIC",
         "title_contains": "Crafts & Drafts"
