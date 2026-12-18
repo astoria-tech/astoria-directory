@@ -3287,6 +3287,13 @@
     "name": "Koukla Espresso Bar, 30-09 35th Ave., Astoria",
     "verified": false
   },
+  "Koukla Espresso Bar, 35th Ave, Astoria": {
+    "lat": 40.758478,
+    "lng": -73.928836,
+    "source": "google",
+    "name": "Koukla Espresso Bar, 35th Ave, Astoria",
+    "verified": false
+  },
   "Koukla Espresso Bar, Astoria": {
     "lat": 40.758478,
     "lng": -73.928836,
