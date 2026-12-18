@@ -350,15 +350,16 @@
             "found_on": "2026-06-27"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "date": "2025-10-29",
+            "summary": "DORMANT (curate 2026-12-18): the group's newest past event is 'Books & Brews: \"Rebecca\"', 'Wed, Oct 29, 2025 · 6:30 PM EDT' — 14 months ago. Only 5 past events all told, 128 members, 4.8 from 18 ratings; the page is readable (HTTP 200, not blocked).",
             "where": "www.meetup.com",
             "source_url": "https://www.meetup.com/astoria-books-and-brews/",
-            "confidence": "unknown"
+            "confidence": "high"
           },
           "fetch": {
             "type": "meetup",
-            "url": "https://www.meetup.com/astoria-books-and-brews/"
+            "url": "https://www.meetup.com/astoria-books-and-brews/",
+            "reason": "curate 2026-12-18: went `ok` -> `empty` in the last day and this is GENUINE, not a parser break — the group has simply stopped meeting. Checked the group page rather than trusting the feed: HTTP 200, not bot-walled, 128 members, '5' past events, and the newest is 'Wed, Oct 29, 2025 · 6:30 PM EDT'. So the iCal reporting 'no upcoming events scheduled' matches the page. Meetup renders its Upcoming block client-side, so a static fetch of a group page can never show upcoming events — the iCal is the authoritative reading for this source type and it is working. Expect `empty` indefinitely; the fetcher is correct and self-heals if the club restarts. A DELETE CANDIDATE if it is still silent in spring 2027, but it costs only one `empty` row and the host venue (Bohemian Hall) is scraped separately, so it was left in place rather than closed on one pass's evidence."
           },
           "members": "~123"
         },
@@ -377,15 +378,16 @@
             "found_on": "2026-06-27"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "date": "2026-12-15",
+            "summary": "ACTIVE (curate 2026-12-18): newest past event 'Weekday Board Games at QED Astoria!', 'Tue, Dec 15 · 6:30 PM EST' — three days ago; 384 members, 4.9 from 67 ratings, 59 past events.",
             "where": "www.meetup.com",
             "source_url": "https://www.meetup.com/astoria-board-game-club/",
-            "confidence": "unknown"
+            "confidence": "high"
           },
           "fetch": {
             "type": "meetup",
-            "url": "https://www.meetup.com/astoria-board-game-club/"
+            "url": "https://www.meetup.com/astoria-board-game-club/",
+            "reason": "curate 2026-12-18: went `ok` -> `empty` in the last day and this is GENUINE — a holiday gap, not a parser break. Verified against the group page rather than the feed alone: HTTP 200, not bot-walled, 384 members, 4.9/67, 59 past events, newest 'Weekday Board Games at QED Astoria!' on 'Tue, Dec 15 · 6:30 PM EST'. The club is plainly running; it just has nothing booked past Christmas yet. Meetup renders its Upcoming block client-side, so a static group-page fetch can never list upcoming events — the iCal is the authoritative reading for this source type, and 'no upcoming events scheduled' on a feed that parses is the documented genuine-empty signal. DON'T wire a weekly manual rule to paper over it: the club plays at Q.E.D., whose own FullCalendar we scrape and which already carries a 'Q.E.D. Board Game Club' recurring rule, so a hand-added row here would double-list. Re-check in January; expect it to return to `ok` on its own."
           },
           "venue": "Q.E.D., 27-16 23rd Avenue, Astoria, NY 11105",
           "members": "~320"
@@ -511,15 +513,16 @@
             "found_on": "2026-07-12"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "date": "2019-09-07",
+            "summary": "DEFUNCT (curate 2026-12-18): 1,630 members and 312 past events, but the newest past event on the group page is 'Fishing and Drinks: Gantry Park Pier', 'Sat, Sep 7, 2019 · 4:00 PM EDT' — over seven years ago. Every past event shown is from 2019.",
             "where": "www.meetup.com",
             "source_url": "https://www.meetup.com/the-astoria-meetup-group/",
-            "confidence": "unknown"
+            "confidence": "high"
           },
           "fetch": {
             "type": "meetup",
-            "url": "https://www.meetup.com/the-astoria-meetup-group/"
+            "url": "https://www.meetup.com/the-astoria-meetup-group/",
+            "reason": "curate 2026-12-18: reads `empty` and that is GENUINE — the group is defunct, not mis-parsed. Checked the page rather than the feed alone: HTTP 200, not bot-walled, 1,630 members, 312 past events, and the newest past event listed is 'Fishing and Drinks: Gantry Park Pier' on 'Sat, Sep 7, 2019 · 4:00 PM EDT'; the whole visible past list is 2019. A big membership with a seven-year-dead calendar is an abandoned group, not a seasonal gap. The fetcher is correct, so there is nothing to fix in config — this one is a DELETE DECISION for the maintainer, raised under NEEDS A HUMAN on 2026-12-18 rather than closed unilaterally (the card carries no `unverified` flag, so the nightly pass's confirm-or-close remit doesn't cover it). Don't re-probe before that is settled."
           }
         },
         {
@@ -722,15 +725,16 @@
             "found_on": "2026-08-17"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Weekly meetings via Meetup",
+            "date": "2026-12-17",
+            "summary": "ACTIVE (curate 2026-12-18): newest past event 'Astoria NY Toastmasters Meeting 12/17/26', 'Thu, Dec 17 · 7:00 PM EST' — yesterday, and the 3rd Thursday, matching the curated cadence; 225 members, 4.8 from 19 ratings, 37 past events.",
             "where": "meetup.com",
             "source_url": "https://www.meetup.com/astoria-toastmasters-meetup-group/",
-            "confidence": "medium"
+            "confidence": "high"
           },
           "fetch": {
             "type": "meetup",
-            "url": "https://www.meetup.com/astoria-toastmasters-meetup-group/"
+            "url": "https://www.meetup.com/astoria-toastmasters-meetup-group/",
+            "reason": "curate 2026-12-18: went `ok` -> `empty` in the last day and this is GENUINE, with the club's own explanation on the page. Verified against the group page: HTTP 200, not bot-walled, 225 members, 37 past events, newest 'Astoria NY Toastmasters Meeting 12/17/26' on 'Thu, Dec 17 · 7:00 PM EST' — i.e. it met yesterday, on the 3rd Thursday, exactly the curated cadence. The About text explains the empty feed outright: 'We meet on the 1st, 3rd and 5th Thursdays of each month from 7-8 pm' and 'want to RSVP for a future date not yet listed here? Email us directly' — the club posts each Meetup event only shortly beforehand, so the iCal is routinely bare between meetings. NOT wired as a `manual_events` rule on purpose: the `meetup` fetcher here WORKS and only lags, so a standing 1st/3rd/5th-Thursday rule would double-list every meeting the feed does publish, unlike the Lions Club case where no feed exists at all. Expect it to flap between `ok` and `empty` all year; that is the source's nature, not rot."
           },
           "venue": "Mokafe Astoria, 25-73 Steinway St, Astoria, NY 11103"
         },
@@ -1202,15 +1206,16 @@
             "found_on": "2026-10-18"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Meetup iCal wired",
+            "date": "2026-12-17",
+            "summary": "ACTIVE (curate 2026-12-18): newest past event 'SpeakIt Language Exchange: Meet friends, practice, and share a language!', 'Thu, Dec 17 · 6:30 PM EST' — yesterday; 1,729 members, 4.8 from 159 ratings, 68 past events, group location 'Astoria, NY, US'.",
             "where": "meetup.com",
             "source_url": "https://www.meetup.com/speakit-nyc/events/",
-            "confidence": "unknown"
+            "confidence": "high"
           },
           "fetch": {
             "type": "meetup",
-            "url": "https://www.meetup.com/speakit-nyc/"
+            "url": "https://www.meetup.com/speakit-nyc/",
+            "reason": "curate 2026-12-18: reads `empty` and this is GENUINE — it ran its December session yesterday and has not posted January yet. Verified against the group page: HTTP 200, not bot-walled, 1,729 members, 4.8/159, 68 past events, group location 'Astoria, NY, US', newest past event 'SpeakIt Language Exchange: Meet friends, practice, and share a language!' on 'Thu, Dec 17 · 6:30 PM EST'. A monthly group will read `empty` for most of any given month once its session has passed; that is the cadence, not rot. Meetup renders Upcoming client-side, so the iCal is the authoritative reading and it parses fine."
           },
           "members": "~1,666",
           "cadence": "Monthly (Thu 6:30 PM)",
@@ -1598,6 +1603,34 @@
           "fetch": {
             "type": "manual",
             "reason": "curate 2026-12-10 VERIFIED real, active and in scope, flag cleared, 2 weekly rules + 1 dated one-off curated. Astoria QUEENS, not Oregon: the Astoria class page prints '📍Astoria 3319 Crescent St, Astoria, NY 11106' and 'Cathy's Dance Studio Inc 3319 Crescent St, Astoria, NY 11106' (the homepage writes the same address hyphenated, '33-19 Crescent St'), phone (347) 389-4277; no 97103/503/Clatsop marker anywhere. The company's own studio, 47-10 32nd Pl 2nd Fl, Long Island City, NY 11101, is also in scope; its THIRD location, 97-12 Roosevelt Ave, is Corona 11368 and is OUT of scope, so nothing from there may be curated. Active: 'Copyright ⓒ 2026 Cucala Dance Company LLC', site contentModifiedOn ~2026-12-07, bookings live on PunchPass (app.punchpass.com/org/16201/classes). Stays `manual` and DON'T re-probe the platform: probe_venues reports 'manual / no machine-readable' with squarespace_events upcoming=0, and /events is a Squarespace BLOG collection (blog-masonry, 58 items) whose per-item dates live only in body prose ('📅 Friday, November 13, 2026') — the dates beside the titles in the listing are POST dates, not event dates, so a squarespace/jsonld fetcher would read 0 events or wrong ones. What the site does state cleanly is its weekly grid, so the two Astoria Saturday classes are curated as manual_events ('Every Saturday, 4- 6 PM' on the Astoria page; the homepage grid splits it as '4 PM Beginner Salsa Shines @Astoria' and '5 PM Beginner Salsa Partnerwork @Astoria'). Only the Saturday rows are tagged @Astoria — every other weekday row in that grid is unlabelled or @Cucala/@LICSB, so no weekday rule may be inferred for the other locations. The one upcoming dated event, the 2026-12-19 Winter Ball, is curated as a dated manual_event pinned at LPAC (its page says the showcase is 'at the LaGuardia Performing Arts Center Theater(Little Theater), located directly across the street from the Cucala Dance Studio'; LPAC's street address is not printed on the page, so the location string reuses the one already in the geocode cache). NEXT PASS: the /events blog is the only place one-off balls and socials are announced — re-read it for the next dated item (Summer Ball etc.); the $55/$65 Winter Ball tiers printed on that page are already expired, $75 at the door is the live one"
+          }
+        },
+        {
+          "name": "Astoria School of Plant Wisdom",
+          "url": "https://luma.com/astoria",
+          "platform": "web",
+          "description": "A neighbor-run herbalism group that holds free and donation-based workshops in and around Astoria, including seed exchanges, seed-starting, and salve and tincture making, often at the Astoria Food Pantry at 25-82 Steinway St.",
+          "tags": [
+            "herbalism",
+            "gardening",
+            "seed exchange",
+            "workshops",
+            "luma"
+          ],
+          "discovery": {
+            "found_via": "web search: luma.com Astoria Queens calendar community; confirmed 11103 address on event page luma.com/35vpnp49",
+            "found_on": "2026-12-18"
+          },
+          "last_activity": {
+            "date": "2026-11-16",
+            "summary": "Verified (curate 2026-12-18): real and in scope — lu.ma calendar titled 'Astoria School of Plant Wisdom · Events Calendar', run by @dirtmagic_medicinals ('seb', 'community herbalism and education', 761 followers, bio links lu.ma/astoria); its most recent corroborated session is the 2026-11-16 workshop at The Collaboratory. No upcoming event published.",
+            "where": "luma.com",
+            "source_url": "https://luma.com/astoria",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-18: VERIFIED real and in scope, flag cleared, stays `manual` deliberately, and NO event was added. REAL: luma.com/astoria renders the title 'Astoria School of Plant Wisdom · Events Calendar' with the heading 'Astoria School of Plant Wisdom', and its only linked channel is instagram.com/dirtmagic_medicinals — display name 'seb', bio 'working with plants towards healing, beauty, and liberation / community herbalism and education / hire me to teach about…', 761 followers, link 'lu.ma/astoria and 2 more'. IN SCOPE, Astoria QUEENS not Oregon: the one readable event page (luma.com/35vpnp49, 'Seed Exchange + Seed Starting Workshop') prints the venue as 'Astoria Food Pantry', '25-82 Steinway St, Astoria, NY 11103, USA', 'Queens County, New York', map pin 40.7660749/-73.9135123 — 11103 is inside 11101-11106/11109, and no 97103 ZIP, 503 number or Clatsop marker appears on either page. ACTIVE, and this rests on our own data rather than the IG grid alone: the logged-out grid's newest post is dated 2026-10-02 (and the Sep/Oct items are reshares from @nyrp and @qnscollaborative, not its own), but this repo already carries a `dupe_supersedes` rule written by the 2026-11-14 dupe scan for an 'Astoria School of Plant Wisdom Workshop' at 18:30 on 11/16 at The Collaboratory — an independently-recorded session seven weeks ago. The seed-exchange page also describes a standing annual series: 'The seedlings will be given out at our 3rd annual seedling exchange in April or May (date tbd)', so expect the next dated item in early spring. NOTHING TO CURATE TODAY: that event page is marked 'Past Event' and prints no date at all (only 'From 4pm-5:30 (loosely)'), so there is no dated one-off to add and no weekly grid to turn into a rule. NOT WIREABLE, don't retry these — same wall as Astoria Philosophy and Repair Café QNS: Luma serves a calendar's event list from a private API, so api.lu.ma/ics/get?entity=calendar&id=astoria is 404 and &id=cal-astoria is 404 (the slug is not the calendar id), and a headless render of luma.com/astoria yields 14 links, every one chrome (#main-content, /, /discover, /signin) with no event cards and no `cal-` id anywhere in the DOM. The moment a `cal-` id surfaces, wire `ical` on https://api.lu.ma/ics/get?entity=calendar&id=cal-<id>, exactly as The Collaboratory and Astoria Game Developers are wired. WORTH KNOWING: this group's workshops mostly happen at two venues we already scrape or carry — The Collaboratory (whose lu.ma iCal we do fetch, which is how the 11/16 session reached us) and the Astoria Food Pantry (Astoria Mutual Aid Network) — so its programming is not invisible to the calendar even while this card stays manual, and a hand-added row here risks the cross-community dupe shape. NEXT PASS: re-read luma.com/astoria in March/April for the 3rd annual seedling exchange"
           }
         }
       ]
@@ -2190,6 +2223,33 @@
             "reason": "curate 2026-12-15: VERIFIED real, active and anchored in scope; flag cleared; the weekly Tuesday track session is curated in `manual_events`. Active: 9,242 followers, posts dated Nov 29 – Dec 14 2026 in the logged-out profile HTML (login wall not worked around), bio \"QUEENS RUN CREW / We Do It for QUEENS / POWERED BY @lululemon / Tues: Astoria Park Track 7PM\". THE TUESDAY FIXTURE IS TRIPLE-CORROBORATED — its own bio, nycrunclubs.com/clubs/team-wepa (\"Tuesday Evening Run, 7:00 PM, Astoria Park Track, Astoria, Queens\", directory updated Nov 2026), and its own Heylo event page (heylo.com/invite/qxuhAONl, \"Astoria Park, 19th St, Astoria, NY\", \"Astoria Park Running Track / 6:50 PM Warm-Up Mile / 7:00 PM Drills/Workout\", referring to \"our weekly community runs\") — so the rule rests on the crew's own words, not just a directory. SCOPE CALL, MADE DELIBERATELY: the crew is Queens-wide and its SECOND weekly run, Thursday 7:00 PM, is at \"Austin's Ale House, Kew Gardens\" (11415), outside 11101-11106/11109 — that one is NOT curated and must not be added, so only the Astoria Park night can ever publish here. Kept for the same reason as Queensboro Dance Festival and Newtown Creek Alliance: a named, recurring, in-scope fixture that its own channel leads with. NOTHING TO WIRE: no own website; its Linktree (linktr.ee/teamwepanyc) holds only one-off pages — a past Heylo track event and the elitefeats race page — with no recurring calendar, no iCal/RSS, no Eventbrite or RunSignup organizer. Two discovery claims corrected against the sources: lululemon is \"POWERED BY\", not a sponsor, and the 5QUE & 10QUE (events.elitefeats.com/26teamwepa, \"October 18, 2026\", \"9AM Start\", \"Astoria Park, 19th St, Astoria, NY, 11105\") is \"Produced by Queens Distance Runners\" — a community we already track — so the race is NOT curated here: it is past, and when it returns it belongs to QDR's card. Astoria Park NY, not Astoria Oregon. Re-check if a Strava club page (named in the Linktree's About text, URL not published) or a real calendar appears"
           },
           "members": "~9,200"
+        },
+        {
+          "name": "NYC Footy — Astoria & LIC",
+          "url": "https://www.nycfooty.com/astoria-lic",
+          "platform": "web",
+          "description": "A co-ed recreational soccer league for all skill levels, with seasonal play on the Astoria Park turf by the water and on the rooftop and indoor fields at the Soccer Post center in Astoria.",
+          "tags": [
+            "soccer",
+            "co-ed",
+            "adult league",
+            "Astoria Park"
+          ],
+          "discovery": {
+            "found_via": "QNS March 2026 guide to western Queens adult sports leagues → nycfooty.com Astoria/LIC page (©2026, winter registration open)",
+            "found_on": "2026-12-18"
+          },
+          "last_activity": {
+            "date": "2026-12-06",
+            "summary": "Verified (curate 2026-12-18): real and operating in scope — two LIVE Astoria Park divisions on leagueapps, '2027 Winter | Sundays | Astoria (Astoria Park) | 7v7 Coed | P3/P4' (Date Started 2026-12-06) and the Wednesday P4 division (Date Started 2026-12-02); Astoria Park registration page reads 'Open Registration'. Publishes no dated public games.",
+            "where": "www.nycfooty.com",
+            "source_url": "https://nycfooty.leagueapps.com/leagues?locationId=124480&state=LIVE",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-18: VERIFIED real, active and anchored in scope; flag cleared; held at `manual` as a directory card on the exact precedent of 'NYC Soccer — Astoria Park', the other citywide operator we carry pointed at its own Astoria neighborhood page. REAL AND ACTIVE: footer '©2026 The Footy League | All Rights Reserved.', banner 'Limited Spots Left for Winter. See Final Winter Availability →', and the leagueapps location filter for 'Astoria Park (AST)' returns two divisions marked Live — '2027 Winter | Sundays | Astoria (Astoria Park) | 7v7 Coed | P3/P4', Date Started 2026-12-06, and the Wednesday P4 division, Date Started 2026-12-02 (the listing is internally inconsistent, titling them '2027 Winter' while the season field says 'Winter 2026'); /register-for-astoria-park reads 'Open Registration'. IN SCOPE and Astoria QUEENS, not Oregon: /astoria-lic is headed 'Play Soccer in Astoria/LIC (Long Island City)' and names Astoria Park ('turf field located right on the water in Queens'), 'Gantry Park (Queens West Field)' ('in Long Island City'), Murray Playground, Socceroof LIC and 'Soccer Post Soccer Center (Formerly Upper 90 Soccer Center)' ('A premier location in Astoria'); leagueapps carries the venue codes 'Astoria Park (AST)', 'Astoria Upper 90 Indoor (U90-I)', 'Astoria Upper 90 Rooftop (U90-R)' and 'Gantry Plaza State Park Sports Field (QWST)'. No 97103 ZIP or 503 number anywhere. SCOPE CALL, MADE DELIBERATELY: the parent is multi-city, not merely borough-wide — the nav spans Bronx, Brooklyn, Manhattan, Queens and Westchester, the venue list includes 'Chelsea Piers Manhattan (CPMA)', 'Brooklyn Bridge Park Pier 5 (BBP)' and 'SoFive Meadowlands (NJ-SFJ)', and the company also runs NJ Footy and MIA Footy. It is kept only because /astoria-lic is a real neighborhood division page with named in-scope fields, the same shape as nycsoccer.com/hoods/astoria. NOTHING MAY BE CURATED FROM THE OTHER NEIGHBORHOODS. NOTHING TO WIRE, and here is every path I checked so nobody re-probes: (1) nycfooty.leagueapps.com/leagues/<id>/schedule returns HTTP 200 but ships the filter UI with no game rows in static HTML — the grid is client-side, and the page offers no .ics, iCal or RSS; (2) /all-current-leagues is HTTP 200 with the headings 'CURRENT ACTIVE LEAGUES' and 'SCHEDULES & STANDINGS' and nothing under them (client-side embed); (3) /calendar is not a game calendar at all — it lists holidays ('Christmas through New Year's'), tournament windows ('The Governors Cup: Takes place the 1st weekend in June') and registration windows ('Winter: Season Registration: Opens Early November - Closes Mid January'); (4) /upcoming-events IS a real Squarespace events collection, static-rendered, with per-item 'Google Calendar' and 'ICS' links of the form /upcoming-events/YYYY/M/D/slug?format=ical — and it was NOT wired on purpose, twice over: every one of its ~20 items is PAST (newest 'Saturday, August 29, 2026', Fuchs Fest in Warwick NY; oldest July 2025), so a `squarespace` fetcher reads upcoming=0 today, and the collection is CITYWIDE one-off tournaments (McCarren Park, American Dream NJ, 'Socceroof' at '28 Liberty Street' — Manhattan, not the LIC site the neighborhood page advertises) while `squarespace` takes no fail-closed `scope` gate, only `fetch.filter.contains`, so wiring it would risk publishing Brooklyn and New Jersey tournaments on an Astoria calendar. Only two of its past items touch our ZIPs at all: 'Soccer Post Soccer Center' at '34-22 Steinway Street' (Copa Old Parr II, Mar 8 2025). DISTINCT from the three soccer sources we already carry — 'NYC Soccer — Astoria Park' is nycsoccer.com (Fun Times Soccer NYC, a different operator), 'Astoria Park Recreational Soccer League' is Rodrigo Cortez's Friday-night Meetup league, and Sporting Astoria is a Cosmopolitan-League men's club — so no dupe risk. NEXT PASS: re-read /upcoming-events for an in-scope dated tournament at Soccer Post (34-22 Steinway St) or Astoria Park; if that collection ever carries in-scope upcoming items it becomes wireable the moment `squarespace` gains a `scope` gate, and a one-off can be hand-curated before then"
+          }
         }
       ]
     },
@@ -2364,7 +2424,7 @@
           "fetch": {
             "type": "squarespace",
             "url": "https://www.centralastoria.org/events-directory",
-            "reason": "curate 2026-12-09: this source has shown as `empty` on every recent pass with no triage note, so here is one. The empty is GENUINE and the fetcher is fine — the Squarespace events collection answers with upcoming=0 against past=30, and that count comes from the collection JSON itself, which is authoritative about what the org has posted rather than a selector guess. The pattern fits the org: Central Astoria LDC is a seasonal programmer (summer concerts, movies and festivals in Astoria Park, plus the December tree lighting), so its directory legitimately empties out between seasons. Its most recent in-scope event, the 2026-12-06 Astoria Park Holiday Festival and Tree Lighting, is now PAST — corroborated inside this repo by the Raising Astoria card, whose note records that group re-listing the CALDC tree lighting as its own meetup on that date. Expect `empty` until the next season posts; it will go `ok` on its own. Don't re-probe or change the fetcher. UPDATE curate 2026-12-11: it did exactly that — the source is `ok` again with 1 event, 'Strolling Mariachi Band on 36th Avenue', Saturday December 19 2026, 12:00–4:00 PM (the Google-Calendar export on the page encodes 20261219T170000Z/20261219T210000Z). No fetcher change was needed; the prediction above held. That row is UNPINNED and stays unpinned ON PURPOSE — don't re-investigate it: the event page prints a title, a date, a time and the two calendar-export links and NOTHING else. There is no Location/venue field, no address, no cross street, no block range and no description text at all; I rendered the page and its only image is the site wordmark (CentralAstoria_Wordmark_White.png), so there is no flyer to read a route off. The site footer's '25-69 38th Street Astoria, NY 11103' is the org's office, printed on every page, not where a strolling band plays. The title's 'on 36th Avenue' is a merchant CORRIDOR, not a point — and the org's own 2025 analogue ('Strolling performance by Academia De Mariachi Nuevo Amanecer', 2025-12-20) also published no location, so this is how it posts strolling events, not a capture miss. A corridor centroid is exactly the fallback the geocoder rejects, so inventing '36th Avenue, Astoria' would be a guess. Note for a future pass: this calendar DOES print real locations when there is a fixed venue ('30-31 Steinway Street Queens, NY, 11103' for the Cultural Fest, '32nd Street between Newtown Avenue & 30th Avenue' for Spring Fling, 'Astoria Park Great lawn' for the tree lighting), so a `location_override` per event is the right tool for those, and the squarespace fetcher already carries them through. UPDATE curate 2026-12-17: re-checked the Mariachi row and the ruling above STANDS — still no Location field, no address, no cross street and no description in the page text — but one detail above has gone stale and is corrected here so nobody trusts it: the page NOW carries a flyer image, 'Mariachi Flyer 36th Ave.png', where on 12-11 the only image was the site wordmark. The page text still gives no route, so if that flyer names a start point or block range it is readable only by eye — a human glance at that one image is the only thing that could pin this row, and it is not worth chasing for a four-hour strolling performance. Left unpinned"
+            "reason": "curate 2026-12-09: this source has shown as `empty` on every recent pass with no triage note, so here is one. The empty is GENUINE and the fetcher is fine — the Squarespace events collection answers with upcoming=0 against past=30, and that count comes from the collection JSON itself, which is authoritative about what the org has posted rather than a selector guess. The pattern fits the org: Central Astoria LDC is a seasonal programmer (summer concerts, movies and festivals in Astoria Park, plus the December tree lighting), so its directory legitimately empties out between seasons. Its most recent in-scope event, the 2026-12-06 Astoria Park Holiday Festival and Tree Lighting, is now PAST — corroborated inside this repo by the Raising Astoria card, whose note records that group re-listing the CALDC tree lighting as its own meetup on that date. Expect `empty` until the next season posts; it will go `ok` on its own. Don't re-probe or change the fetcher. UPDATE curate 2026-12-11: it did exactly that — the source is `ok` again with 1 event, 'Strolling Mariachi Band on 36th Avenue', Saturday December 19 2026, 12:00–4:00 PM (the Google-Calendar export on the page encodes 20261219T170000Z/20261219T210000Z). No fetcher change was needed; the prediction above held. That row is UNPINNED and stays unpinned ON PURPOSE — don't re-investigate it: the event page prints a title, a date, a time and the two calendar-export links and NOTHING else. There is no Location/venue field, no address, no cross street, no block range and no description text at all; I rendered the page and its only image is the site wordmark (CentralAstoria_Wordmark_White.png), so there is no flyer to read a route off. The site footer's '25-69 38th Street Astoria, NY 11103' is the org's office, printed on every page, not where a strolling band plays. The title's 'on 36th Avenue' is a merchant CORRIDOR, not a point — and the org's own 2025 analogue ('Strolling performance by Academia De Mariachi Nuevo Amanecer', 2025-12-20) also published no location, so this is how it posts strolling events, not a capture miss. A corridor centroid is exactly the fallback the geocoder rejects, so inventing '36th Avenue, Astoria' would be a guess. Note for a future pass: this calendar DOES print real locations when there is a fixed venue ('30-31 Steinway Street Queens, NY, 11103' for the Cultural Fest, '32nd Street between Newtown Avenue & 30th Avenue' for Spring Fling, 'Astoria Park Great lawn' for the tree lighting), so a `location_override` per event is the right tool for those, and the squarespace fetcher already carries them through. UPDATE curate 2026-12-17: re-checked the Mariachi row and the ruling above STANDS — still no Location field, no address, no cross street and no description in the page text — but one detail above has gone stale and is corrected here so nobody trusts it: the page NOW carries a flyer image, 'Mariachi Flyer 36th Ave.png', where on 12-11 the only image was the site wordmark. The page text still gives no route, so if that flyer names a start point or block range it is readable only by eye — a human glance at that one image is the only thing that could pin this row, and it is not worth chasing for a four-hour strolling performance. Left unpinned. UPDATE curate 2026-12-18: both of this source's unpinned rows re-fetched and both rulings STAND — nothing to change, and here is the one new detail so the next pass starts from it rather than re-fetching. Mariachi (12-19, 'Saturday, December 19, 2026' / '12:00 PM 4:00 PM'): unchanged, still no Location field, address, cross street or body text, flyer still 'Mariachi Flyer 36th Ave.png'. Caroling (12-21, 'Monday, December 21, 2026' / '4:00 PM 7:00 PM'): also title-and-date only with no address, cross street, meeting point or description — but its flyer is named 'Christmas Matters Holiday Carolers Broadway.jpg', which the 12-11/12-17 notes did not record. 'Broadway' is a second CORRIDOR hint, the same shape as '36th Ave', and a corridor is precisely the centroid fallback the geocoder rejects, so it changes nothing: still not pinnable from page text, still only an eyeball-the-flyer job. Both of this org's strolling/roving December rows therefore stay unpinned by the same settled reasoning — a venue-less roving performance along a merchant strip. STOP RE-FETCHING THESE TWO; they pass out of the window after 12-21"
           }
         },
         {
@@ -2642,11 +2702,11 @@
             "found_on": "2026-08-30"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "date": "2026-12-17",
+            "summary": "Active (curate 2026-12-18): the ?ical=1 feed is `ok` with 12 published events, and the newest site post is 'Find Your People' dated December 17, 2026, announcing a 2027-01-25 Zoom gathering.",
             "where": "astoriacenter.org",
-            "source_url": "https://astoriacenter.org/",
-            "confidence": "unknown"
+            "source_url": "https://astoriacenter.org/news/2026/find-your-people-at-aci-jan-2027/",
+            "confidence": "high"
           },
           "fetch": {
             "type": "ical",
@@ -2654,7 +2714,7 @@
             "exclude_titles": [
               "hebrew school"
             ],
-            "reason": "curate 2026-11-14: the site's Events Calendar exposes ?ical=1 at the root (the /events/ path serves HTML); every VEVENT is at the center. Hebrew School sessions are enrolled classes, so they are excluded"
+            "reason": "curate 2026-11-14: the site's Events Calendar exposes ?ical=1 at the root (the /events/ path serves HTML); every VEVENT is at the center. Hebrew School sessions are enrolled classes, so they are excluded. UPDATE curate 2026-12-18: the premise 'every VEVENT is at the center' no longer holds — this calendar now also carries ONLINE events, and the first one is correctly unpinned. 'Find Your People' (2027-01-25) scrapes with location 'Zoom', and its page confirms that is right rather than a capture miss: under 'When & where' the only location is 'Zoom', the Google-Calendar export encodes `location=Zoom`, and the body reads 'join us for this 90-minute Zoom gathering' and 'on January 25th, 2027, from 8:00-9:30 pm ET on Zoom' ('Monday, January 25, 2027 · 8:00 PM – 9:30 PM ET'; post dated December 17, 2026). It stays UNPINNED ON PURPOSE — don't re-investigate, and specifically do NOT 'fix' it with a `location_override` onto the building: the card's `venue` default only stamps events that scraped with NO location, so a feed that says 'Zoom' is already being handled correctly, and the 27-35 Crescent St address is the org's office, not where this gathering happens. Pinning a Zoom call at the synagogue would tell a reader to walk there. If a future pass sees more virtual rows from this feed and wants them off the map entirely rather than merely unpinned, `exclude_titles` is the wrong tool (the titles are not distinctive) — leave them unpinned"
           },
           "venue": "Astoria Center of Israel, 27-35 Crescent St, Astoria, NY 11102"
         },

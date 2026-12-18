@@ -457,5 +457,14 @@
       "Astoria Storefronts -> media"
     ],
     "skipped": []
+  },
+  {
+    "ran_at": "2026-12-18T01:40:00",
+    "returned": 2,
+    "added": [
+      "Astoria School of Plant Wisdom -> meetups",
+      "NYC Footy — Astoria & LIC -> sports"
+    ],
+    "skipped": []
   }
 ]
