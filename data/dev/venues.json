@@ -1793,6 +1793,13 @@
     "lat": null,
     "tried": "2026-09-01"
   },
+  "Chinese Theatre Works, 3718 Northern Blvd #109, Long Island City, NY, 11101": {
+    "lat": 40.751924,
+    "lng": -73.925419,
+    "source": "google",
+    "name": "Chinese Theatre Works, 3718 Northern Blvd #109, Long Island City, NY, 11101",
+    "verified": false
+  },
   "Chocolate Factory Theater, Long Island City": {
     "lat": 40.755172,
     "lng": -73.937245,
