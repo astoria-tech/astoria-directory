@@ -16,6 +16,7 @@ combined.
 - The generic fetchers: `ical`, `meetup`, `jsonld`, `linkedjsonld`,
   `squarespace`, `wixevents`, `fullcalendar`, `rendered`, `eventbrite`,
   `bookmanager`, `spothopper`, `aggregator`, `rss`, `reddit`, `framer`,
+  `eventcalendarapp`, `wixbookings`, `sqsproducts`, `shopify`, `tildastore`,
   `manual`. Their geographic gates need your values (below).
 - The dedupe passes, supersede rules and audits.
 - The page generator, feeds and server, apart from names and URLs.

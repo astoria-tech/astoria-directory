@@ -1,0 +1,607 @@
+{
+ "services": [
+  {
+   "name": "Third Saturday Figure Drawing",
+   "type": "CLASS",
+   "hidden": false,
+   "mainSlug": {
+    "name": "third-saturday-figure-drawing-1",
+    "custom": false,
+    "createdDate": "2026-07-02T03:23:03.169Z"
+   },
+   "schedule": {
+    "id": "e57709fa-6e33-4a75-b420-70539932f062"
+   }
+  },
+  {
+   "name": "Sunday Drawing & Painting Course",
+   "type": "COURSE",
+   "hidden": true,
+   "mainSlug": {
+    "name": "sunday-drawing-painting-course",
+    "custom": false,
+    "createdDate": "2025-10-03T21:41:03.597Z"
+   },
+   "schedule": {
+    "id": "e9574041-29f4-46ac-964f-92a49fc0f1d8"
+   }
+  },
+  {
+   "name": "December Figure Drawing",
+   "type": "COURSE",
+   "hidden": true,
+   "mainSlug": {
+    "name": "december-figure-drawing",
+    "custom": false,
+    "createdDate": "2024-12-18T20:23:20.121Z"
+   },
+   "schedule": {
+    "id": "de10c4e0-7d6b-4e31-8ca0-703dd9752231"
+   }
+  },
+  {
+   "name": "Intro to Watercolor: Winterscapes",
+   "type": "COURSE",
+   "hidden": true,
+   "mainSlug": {
+    "name": "intro-to-watercolor-winterscapes",
+    "custom": false,
+    "createdDate": "2024-11-19T03:26:53.997Z"
+   },
+   "schedule": {
+    "id": "e200b258-2e20-40c5-9b98-d88d6ffb9fb0"
+   }
+  },
+  {
+   "name": "Monthly Artist Meetup",
+   "type": "COURSE",
+   "hidden": true,
+   "mainSlug": {
+    "name": "monthly-artist-meetup-1",
+    "custom": false,
+    "createdDate": "2024-11-22T18:12:06.699Z"
+   },
+   "schedule": {
+    "id": "44bb9fb4-551c-4285-a145-26e6b48cd37a"
+   }
+  },
+  {
+   "name": "Intro to Watercolor: Animals and Pets",
+   "type": "COURSE",
+   "hidden": false,
+   "mainSlug": {
+    "name": "intro-to-watercolor-animals-and-pets",
+    "custom": false,
+    "createdDate": "2026-01-06T22:36:41.782Z"
+   },
+   "schedule": {
+    "id": "1d6526ce-f318-40ec-ae83-717ff3b0160c"
+   }
+  },
+  {
+   "name": "Color Theory & Intro to Acrylic Painting",
+   "type": "COURSE",
+   "hidden": true,
+   "mainSlug": {
+    "name": "color-theory-intro-to-acrylic-painting",
+    "custom": false,
+    "createdDate": "2024-07-22T22:31:09.140Z"
+   },
+   "schedule": {
+    "id": "e2231b6d-30bc-41c1-aa1b-865b3b3edefc"
+   }
+  },
+  {
+   "name": "oOil Pastels Workshop",
+   "type": "COURSE",
+   "hidden": false,
+   "mainSlug": {
+    "name": "ooil-pastels-workshop",
+    "custom": false,
+    "createdDate": "2026-05-24T20:26:35.222Z"
+   },
+   "schedule": {
+    "id": "cd1302c1-4885-4d66-b21e-ccef1dbdb8f5"
+   }
+  },
+  {
+   "name": "Intro to Watercolor: At the Table",
+   "type": "COURSE",
+   "hidden": true,
+   "mainSlug": {
+    "name": "intro-to-watercolor-at-the-table",
+    "custom": false,
+    "createdDate": "2024-10-29T18:00:06.185Z"
+   },
+   "schedule": {
+    "id": "4cd9dda6-d29c-4366-8618-fe7ceb52f647"
+   }
+  },
+  {
+   "name": "Intro to Acrylics",
+   "type": "CLASS",
+   "hidden": false,
+   "mainSlug": {
+    "name": "intro-to-acrylics",
+    "custom": false,
+    "createdDate": "2026-02-16T17:53:08.392Z"
+   },
+   "schedule": {
+    "id": "8ce347bb-5480-4dab-8b4d-f58e5ccdfe4a"
+   }
+  },
+  {
+   "name": "Artist Talk: Tina Glavan & Masha Volkova",
+   "type": "COURSE",
+   "hidden": true,
+   "mainSlug": {
+    "name": "artist-talk-tina-glavan-masha-volkova",
+    "custom": false,
+    "createdDate": "2025-08-07T01:11:14.599Z"
+   },
+   "schedule": {
+    "id": "dd13ae4a-f1c4-40fe-b866-415570a755ea"
+   }
+  },
+  {
+   "name": "Intro to Watercolor: Botanicals",
+   "type": "CLASS",
+   "hidden": false,
+   "mainSlug": {
+    "name": "intro-to-watercolor-botanicals",
+    "custom": false,
+    "createdDate": "2026-02-26T20:35:17.900Z"
+   },
+   "schedule": {
+    "id": "5da7a152-b855-4728-be90-bc1a4e9096ab"
+   }
+  },
+  {
+   "name": "Block Printed Greeting Cards",
+   "type": "CLASS",
+   "hidden": false,
+   "mainSlug": {
+    "name": "block-printed-greeting-cards",
+    "custom": false,
+    "createdDate": "2025-11-18T19:47:59.649Z"
+   },
+   "schedule": {
+    "id": "3eb2fe5e-a92a-4452-9f6c-8f0a8bed167b"
+   }
+  },
+  {
+   "name": "Free Watercolor Demo + Paint-Along",
+   "type": "CLASS",
+   "hidden": true,
+   "mainSlug": {
+    "name": "free-watercolor-demo-paint-along",
+    "custom": false,
+    "createdDate": "2025-06-19T18:33:22.664Z"
+   },
+   "schedule": {
+    "id": "aefcb90d-7c37-4018-8636-60ae395a3684"
+   }
+  },
+  {
+   "name": "DIY Screen Printing w/ Natalia Slattery",
+   "type": "CLASS",
+   "hidden": false,
+   "mainSlug": {
+    "name": "diy-screen-printing-w-natalia-slattery",
+    "custom": false,
+    "createdDate": "2025-02-01T03:17:20.656Z"
+   },
+   "schedule": {
+    "id": "c83b55c9-4655-4a21-8024-d9ac98553949"
+   }
+  },
+  {
+   "name": "Henna by Hanna",
+   "type": "CLASS",
+   "hidden": true,
+   "mainSlug": {
+    "name": "henna-by-hanna",
+    "custom": false,
+    "createdDate": "2024-02-21T00:55:41.066Z"
+   },
+   "schedule": {
+    "id": "52998e69-43a7-4599-84cd-34ad68419255"
+   }
+  },
+  {
+   "name": "Painting with Acrylics: 4-week Introductory Course",
+   "type": "COURSE",
+   "hidden": false,
+   "mainSlug": {
+    "name": "painting-with-acrylics-4-week-introductory-course",
+    "custom": false,
+    "createdDate": "2026-10-16T18:54:51.711Z"
+   },
+   "schedule": {
+    "id": "abadb2ee-a4b1-4d17-ab29-c6055f1ffa38"
+   }
+  },
+  {
+   "name": "Comics Workshop w/ Shawn Cheng",
+   "type": "CLASS",
+   "hidden": false,
+   "mainSlug": {
+    "name": "comics-workshop-w-shawn-cheng",
+    "custom": false,
+    "createdDate": "2025-04-01T00:14:57.496Z"
+   },
+   "schedule": {
+    "id": "46996f98-cb95-49ae-94c0-5a63154367a0"
+   }
+  },
+  {
+   "name": "Oil Painting: Mediterranean Still Lifes",
+   "type": "COURSE",
+   "hidden": false,
+   "mainSlug": {
+    "name": "oil-painting-mediterranean-still-lifes",
+    "custom": false,
+    "createdDate": "2026-08-30T21:04:26.141Z"
+   },
+   "schedule": {
+    "id": "aa70661a-b552-4962-838e-e272e49b4ec7"
+   }
+  },
+  {
+   "name": "Drawing for Kids",
+   "type": "CLASS",
+   "hidden": false,
+   "mainSlug": {
+    "name": "drawing-for-kids-1",
+    "custom": false,
+    "createdDate": "2026-01-07T16:07:41.129Z"
+   },
+   "schedule": {
+    "id": "7a736564-fa2e-4e19-97ee-e95ff0137dfe"
+   }
+  },
+  {
+   "name": "Free Talk: Painting Time",
+   "type": "CLASS",
+   "hidden": true,
+   "mainSlug": {
+    "name": "free-talk-painting-time",
+    "custom": false,
+    "createdDate": "2025-02-01T02:30:18.859Z"
+   },
+   "schedule": {
+    "id": "e84a2ed5-7d9f-436e-bb90-2f77fc3c5d47"
+   }
+  },
+  {
+   "name": "Intro to Acrylic Painting Workshop",
+   "type": "COURSE",
+   "hidden": false,
+   "mainSlug": {
+    "name": "intro-to-acrylic-painting-workshop",
+    "custom": false,
+    "createdDate": "2025-08-07T00:26:25.028Z"
+   },
+   "schedule": {
+    "id": "dea1591a-0df2-4258-b878-34571dc9d7b4"
+   }
+  },
+  {
+   "name": "Evening Figure Drawing",
+   "type": "CLASS",
+   "hidden": true,
+   "mainSlug": {
+    "name": "evening-figure-drawing",
+    "custom": false,
+    "createdDate": "2025-01-02T02:17:48.382Z"
+   },
+   "schedule": {
+    "id": "df69a078-9e38-430e-b44e-758c213761eb"
+   }
+  },
+  {
+   "name": "6-Week Intro to Watercolor",
+   "type": "COURSE",
+   "hidden": true,
+   "mainSlug": {
+    "name": "6-week-intro-to-watercolor",
+    "custom": false,
+    "createdDate": "2025-08-06T22:23:24.207Z"
+   },
+   "schedule": {
+    "id": "dade4c76-617b-403b-8f87-02406dc78fff"
+   }
+  },
+  {
+   "name": "Intro to Watercolor w/ Natalia Slattery",
+   "type": "CLASS",
+   "hidden": false,
+   "mainSlug": {
+    "name": "intro-to-watercolor-w-natalia-slattery-1",
+    "custom": false,
+    "createdDate": "2026-05-24T20:15:54.530Z"
+   },
+   "schedule": {
+    "id": "2a805197-8f9e-4a36-8374-6b6f9f953a7b"
+   }
+  },
+  {
+   "name": "Intro to Watercolor: Landscapes",
+   "type": "COURSE",
+   "hidden": false,
+   "mainSlug": {
+    "name": "intro-to-watercolor-landscapes-2",
+    "custom": false,
+    "createdDate": "2026-11-04T04:21:00.909Z"
+   },
+   "schedule": {
+    "id": "cf987b31-1e59-4057-960f-37b35fde3dd2"
+   }
+  },
+  {
+   "name": "Oil Pastels Workshop w/ Laura Kandle",
+   "type": "COURSE",
+   "hidden": false,
+   "mainSlug": {
+    "name": "oil-pastels-workshop-w-laura-kandle-1",
+    "custom": false,
+    "createdDate": "2026-05-24T20:29:25.462Z"
+   },
+   "schedule": {
+    "id": "3019f1ad-45c5-4a50-bfcf-a27fb9e049e0"
+   }
+  },
+  {
+   "name": "Drawing for the Stage",
+   "type": "APPOINTMENT",
+   "hidden": false,
+   "mainSlug": {
+    "name": "drawing-for-the-stage",
+    "custom": false,
+    "createdDate": "2026-10-07T16:03:49.438Z"
+   },
+   "schedule": {
+    "id": "d144a214-1b62-473d-87e7-d9757b47067c"
+   }
+  },
+  {
+   "name": "Intro to Watercolor: Autumn Landscapes O",
+   "type": "COURSE",
+   "hidden": true,
+   "mainSlug": {
+    "name": "intro-to-watercolor-autumn-landscapes-o",
+    "custom": false,
+    "createdDate": "2025-11-06T20:06:41.038Z"
+   },
+   "schedule": {
+    "id": "a0d60e0d-ab12-4865-9e5c-fe6395f32fce"
+   }
+  },
+  {
+   "name": "Long Pose Figure Drawing",
+   "type": "CLASS",
+   "hidden": false,
+   "mainSlug": {
+    "name": "long-pose-figure-drawing",
+    "custom": false,
+    "createdDate": "2026-05-04T19:33:08.124Z"
+   },
+   "schedule": {
+    "id": "1888f15e-1933-4751-a7fd-e2c211426dc2"
+   }
+  },
+  {
+   "name": "OIntro to Watercolor w/ Natalia Slattery",
+   "type": "CLASS",
+   "hidden": true,
+   "mainSlug": {
+    "name": "ointro-to-watercolor-w-natalia-slattery",
+    "custom": false,
+    "createdDate": "2026-05-24T20:21:18.290Z"
+   },
+   "schedule": {
+    "id": "be6da485-1075-4d7c-bedc-6418478b92b9"
+   }
+  },
+  {
+   "name": "Relief Block Printing Workshop",
+   "type": "CLASS",
+   "hidden": false,
+   "mainSlug": {
+    "name": "relief-block-printing-workshop",
+    "custom": false,
+    "createdDate": "2026-09-26T21:14:09.329Z"
+   },
+   "schedule": {
+    "id": "86493d5f-0fca-4277-92fa-e16ccfdc9659"
+   }
+  },
+  {
+   "name": "Drawing 101 w/ Shawn Cheng",
+   "type": "CLASS",
+   "hidden": false,
+   "mainSlug": {
+    "name": "drawing-101-w-shawn-cheng",
+    "custom": false,
+    "createdDate": "2025-02-01T03:13:56.170Z"
+   },
+   "schedule": {
+    "id": "bd317923-b050-4f31-a2e6-a646a7e7100c"
+   }
+  },
+  {
+   "name": "6-Week Intro Watercolor",
+   "type": "COURSE",
+   "hidden": false,
+   "mainSlug": {
+    "name": "6-week-intro-watercolor-1",
+    "custom": false,
+    "createdDate": "2026-08-31T19:06:27.293Z"
+   },
+   "schedule": {
+    "id": "85e90eaf-7298-4f55-8ca3-f42a4baa69e3"
+   }
+  },
+  {
+   "name": "Third Thursday Artist Meetup",
+   "type": "CLASS",
+   "hidden": false,
+   "mainSlug": {
+    "name": "third-thursday-artist-meetup",
+    "custom": false,
+    "createdDate": "2025-01-16T19:54:17.136Z"
+   },
+   "schedule": {
+    "id": "b42d3565-247e-4c7d-bf63-bf493a655547"
+   }
+  },
+  {
+   "name": "Relief Printmaking w/ Natalia Slattery",
+   "type": "CLASS",
+   "hidden": false,
+   "mainSlug": {
+    "name": "relief-printmaking-w-natalia-slattery",
+    "custom": false,
+    "createdDate": "2025-05-03T16:07:28.409Z"
+   },
+   "schedule": {
+    "id": "3394b004-2641-440c-8680-c75738cb67fd"
+   }
+  },
+  {
+   "name": "Drawing for Kids (Ages 8-14)",
+   "type": "CLASS",
+   "hidden": true,
+   "mainSlug": {
+    "name": "drawing-for-kids-ages-8-14",
+    "custom": false,
+    "createdDate": "2025-07-09T20:21:03.855Z"
+   },
+   "schedule": {
+    "id": "021e1e38-b2db-44fd-a49f-c68b7496778c"
+   }
+  },
+  {
+   "name": "Intro to Watercolor: Spooky Season",
+   "type": "COURSE",
+   "hidden": true,
+   "mainSlug": {
+    "name": "intro-to-watercolor-spooky-season-1",
+    "custom": false,
+    "createdDate": "2024-09-20T21:47:06.448Z"
+   },
+   "schedule": {
+    "id": "586a7cc8-035b-46f7-bb5a-bc4f2a3f5b1f"
+   }
+  },
+  {
+   "name": "Intro to Watercolor: Painting the Sky",
+   "type": "CLASS",
+   "hidden": false,
+   "mainSlug": {
+    "name": "intro-to-watercolor-painting-the-sky",
+    "custom": false,
+    "createdDate": "2026-04-23T18:59:41.487Z"
+   },
+   "schedule": {
+    "id": "ad3c7f6f-7c94-4ca6-b9b8-6ec85cf0173e"
+   }
+  },
+  {
+   "name": "Intro to Watercolor: Autumn Landscapes",
+   "type": "CLASS",
+   "hidden": false,
+   "mainSlug": {
+    "name": "intro-to-watercolor-autumn-landscapes-2",
+    "custom": false,
+    "createdDate": "2025-11-06T20:10:59.573Z"
+   },
+   "schedule": {
+    "id": "3dad02f0-16b8-4e4c-9b69-dcd7179ee7a5"
+   }
+  },
+  {
+   "name": "Acrylic Painting: Floral Impressions",
+   "type": "CLASS",
+   "hidden": false,
+   "mainSlug": {
+    "name": "acrylic-painting-floral-impressions",
+    "custom": false,
+    "createdDate": "2026-07-02T03:05:49.780Z"
+   },
+   "schedule": {
+    "id": "55d68306-6d3a-436a-a4c8-27f570f48e02"
+   }
+  },
+  {
+   "name": "Intro to Watercolor: Animals and Pets",
+   "type": "CLASS",
+   "hidden": false,
+   "mainSlug": {
+    "name": "intro-to-watercolor-animals-and-pets-1",
+    "custom": false,
+    "createdDate": "2026-03-28T18:44:58.976Z"
+   },
+   "schedule": {
+    "id": "9f37423e-7d10-46be-a43d-a17c45681661"
+   }
+  },
+  {
+   "name": "Intro to Watercolor: Painting Snow",
+   "type": "CLASS",
+   "hidden": true,
+   "mainSlug": {
+    "name": "intro-to-watercolor-painting-snow",
+    "custom": false,
+    "createdDate": "2025-11-18T20:08:17.197Z"
+   },
+   "schedule": {
+    "id": "74a96aa7-2671-4d5b-a7f7-2e01d91a9cb1"
+   }
+  },
+  {
+   "name": "Oil Pastel Workshop w/ Laura Kandle",
+   "type": "COURSE",
+   "hidden": false,
+   "mainSlug": {
+    "name": "oil-pastel-workshop-w-laura-kandle",
+    "custom": false,
+    "createdDate": "2026-09-01T16:30:13.103Z"
+   },
+   "schedule": {
+    "id": "8a375d6c-de81-44fa-a6a5-a168352e8e1d"
+   }
+  },
+  {
+   "name": "Paint Your Own Wooden Ornament",
+   "type": "CLASS",
+   "hidden": false,
+   "mainSlug": {
+    "name": "paint-your-own-wooden-ornament",
+    "custom": false,
+    "createdDate": "2026-12-06T19:08:13.701Z"
+   },
+   "schedule": {
+    "id": "36ac6e23-f2e2-4e6c-ac77-6409bcbe36d1"
+   }
+  },
+  {
+   "name": "Wednesday Night Yoga",
+   "type": "CLASS",
+   "hidden": true,
+   "mainSlug": {
+    "name": "wednesday-night-yoga",
+    "custom": false,
+    "createdDate": "2024-03-10T21:03:42.477Z"
+   },
+   "schedule": {
+    "id": "8afe5398-6aaf-4a42-aada-8977b56a0bd1"
+   }
+  }
+ ],
+ "pagingMetadata": {
+  "count": 46,
+  "total": 46,
+  "hasNext": false
+ }
+}

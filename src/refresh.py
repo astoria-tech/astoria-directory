@@ -85,7 +85,9 @@ EVENT_FETCHER_TYPES = {"jsonld", "ical", "meetup", "squarespace", "aggregator",
                        "nycparks", "framer", "fullcalendar", "socrates", "rendered",
                        "ig-events", "wixevents", "spothopper", "nyccb",
                        "bookmanager", "linkedjsonld", "eventbrite", "queenslibrary", "tribe",
-                       "showpass", "airtable", "partiful", "momaps1", "sculpturecenter"}
+                       "showpass", "airtable", "partiful", "momaps1", "sculpturecenter",
+                       "eventcalendarapp", "wixbookings", "sqsproducts", "shopify",
+                       "tildastore", "curiousastoria"}
 # fetchers that only ever produce a freshness signal (never calendar events), so
 # an empty result is expected, not a parser problem.
 SIGNAL_ONLY_FETCHER_TYPES = {"rss", "reddit"}
@@ -97,7 +99,7 @@ SIGNAL_ONLY_FETCHER_TYPES = {"rss", "reddit"}
 FETCH_WORKERS = 6      # concurrent fetches across distinct hosts
 HEADLESS_LIMIT = 2     # concurrent headless Chromium renders (memory bound)
 HEADLESS_FETCHER_TYPES = {"socrates", "fullcalendar", "rendered", "wixevents",
-                          "queenslibrary"}
+                          "queenslibrary", "tildastore", "shopify"}
 
 # Hard wall-clock ceiling for the whole fetch phase. A normal parallel run is
 # ~50-70s; this is well under systemd's TimeoutStartSec=600, so even if a source
@@ -255,12 +257,17 @@ def write_landing_pages(artifact, today):
 def ig_curators(registry):
     """Curator IG handles declared on the ig-events source (fetch.curators) — accounts
     that re-post other people's events, so their copy loses to the host group's own."""
+    out = []
     for cat in registry.get("categories", []):
         for com in cat.get("communities", []):
             f = com.get("fetch") or {}
             if f.get("type") == "ig-events":
-                return f.get("curators") or []
-    return []
+                out += f.get("curators") or []
+            elif f.get("type") == "curiousastoria":
+                # a website curator: its fetcher stamps the same provenance key, so the
+                # curator passes treat its picks like a roundup account's re-posts
+                out.append("curiousastoria")
+    return out
 
 
 def resolve_locations(events, registry):

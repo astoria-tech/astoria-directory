@@ -111,6 +111,11 @@ it finds something.
 | `aggregator` | A neighborhood-wide iCal calendar listing many venues | `url`, `scope?` (same as `jsonld`). Each event is attributed to the venue in its `LOCATION`. |
 | `nycparks` | The NYC Parks events RSS | `url`. Filtered to parks in scope (list in `nycparks.py`). |
 | `nyccb` | An NYC community board calendar page on nyc.gov | `url`, `venue` (the full-board meeting room) |
+| `eventcalendarapp` | The page embeds an Event Calendar App widget (`window.eventCalId`, `data-widgetuuid`). Reads its public JSON API. | `url`, `calendar_id`, `widget`, `home?` (a location substring meaning "our own room": blanked so the `venue` pins it) |
+| `wixbookings` | A Wix site selling classes as Bookings services (`/service-page/<slug>`), no Wix Events app. Reads the site's own visitor APIs. | `url` (site root), `types?` (default `["CLASS"]`; courses and appointments stay out) |
+| `sqsproducts` | A Squarespace STORE whose workshop products carry one variant per session date ("Sat 12/19/26 12:00pm-5:00pm"), or a dated line in the description | `url`, `exclude_titles?` |
+| `shopify` | A Shopify collection of event products with the date typed into the title or description. Falls back to headless Chromium when the store refuses plain HTTP (429). | `url` (the collection), `exclude_titles?` |
+| `curiousastoria` | The Curious Astoria guide's "More this month" cards. A curator: each pick is attributed to its host venue and links to the host's page. | `url`, `categories?` (e.g. `["make"]`), `category?` |
 | `ig-events` | Events extracted from Instagram by a separate ig-parser service | `url` (that service's `/api/upcoming`), `curators?`, `exclude?` |
 | `rss` | A blog or news feed. Freshness signal only, no events. | `url` |
 | `reddit` | A subreddit. Freshness signal only, rate-limit aware. | `sub` |
@@ -125,8 +130,17 @@ limited to two at a time, so use them only when no feed or API exists.
 | `rendered` | Any JS-rendered event list. Configured with CSS selectors. | See below |
 | `fullcalendar` | The page uses the FullCalendar widget | `url` |
 | `wixevents` | A Wix Events list (`/event-list`). Renders the list, then reads each detail page's JSON-LD. | `url` |
+| `tildastore` | A Tilda store page selling classes with a "Date" option. Only timed options become events; self-guided drop-ins are skipped. | `url`, `exclude_titles?` |
 | `socrates` | Socrates Sculpture Park's program list (site-specific) | `url`, `english_only?` |
 | `framer` | A Framer or similar no-code page with "Month Day, time" stamps. Plain HTTP, not headless, but brittle. | `url` |
+
+### Two channels for one venue: `also`
+
+Any fetch block may carry `"also": [{...another fetch block...}]` for a venue that
+sells through two channels with partial overlap (Mosaic of Ideas: its own Tilda class
+page plus an Eventbrite organizer page). Each extra block runs as if it were the
+source's own fetch, and an extra event is dropped when the primary already has one on
+the same date at the same start minute, or with the same normalized title.
 
 ### `manual`
 

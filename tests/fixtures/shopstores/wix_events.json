@@ -1,0 +1,61 @@
+{
+ "events": [
+  {
+   "title": "Third Saturday Figure Drawing",
+   "scheduleId": "e57709fa-6e33-4a75-b420-70539932f062",
+   "status": "CONFIRMED",
+   "start": {
+    "localDate": "2026-12-19T11:00:00",
+    "timeZone": "America/New_York",
+    "utcDate": "2026-12-19T16:00:00Z"
+   },
+   "end": {
+    "localDate": "2026-12-19T13:00:00",
+    "timeZone": "America/New_York",
+    "utcDate": "2026-12-19T18:00:00Z"
+   }
+  },
+  {
+   "title": "Paint Your Own Wooden Ornament",
+   "scheduleId": "36ac6e23-f2e2-4e6c-ac77-6409bcbe36d1",
+   "status": "CONFIRMED",
+   "start": {
+    "localDate": "2026-12-20T12:00:00",
+    "timeZone": "America/New_York",
+    "utcDate": "2026-12-20T17:00:00Z"
+   },
+   "end": {
+    "localDate": "2026-12-20T14:00:00",
+    "timeZone": "America/New_York",
+    "utcDate": "2026-12-20T19:00:00Z"
+   }
+  },
+  {
+   "title": "Sunday Drawing & Painting Course",
+   "scheduleId": "e9574041-29f4-46ac-964f-92a49fc0f1d8",
+   "status": "CONFIRMED",
+   "start": {
+    "localDate": "2026-12-27T10:00:00"
+   },
+   "end": {
+    "localDate": "2026-12-27T13:00:00"
+   }
+  },
+  {
+   "title": "Paint Your Own Wooden Ornament",
+   "scheduleId": "36ac6e23-f2e2-4e6c-ac77-6409bcbe36d1",
+   "status": "CANCELLED",
+   "start": {
+    "localDate": "2026-12-27T12:00:00"
+   },
+   "end": {
+    "localDate": "2026-12-27T14:00:00"
+   }
+  }
+ ],
+ "pagingMetadata": {
+  "count": 2,
+  "cursors": {},
+  "hasNext": false
+ }
+}

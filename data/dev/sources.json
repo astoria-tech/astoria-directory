@@ -3841,8 +3841,9 @@
           },
           "venue": "2702 Ditmars Blvd, Astoria, NY",
           "fetch": {
-            "type": "manual",
-            "reason": "curate 2026-12-01 VERIFIED real, active and in scope, flag cleared: the contact block reads '2702 Ditmars Boulevard, Astoria, NY, USA' with info@astoriaart.com, the homepage carries a dated upcoming session ('Saturday, December 19 at 11 am - 1 pm', Third Saturday Figure Drawing, $15) and an exhibition dated 'On View November 7th - 29th, 2026'. (No ZIP is published anywhere on the site, so the `venue` is deliberately ZIP-less rather than guessed.) Stays `manual`: this Wix site has NO Wix Events app — its listings are `/service-page/<slug>` booking pages, so there is no list->detail path for the wixevents fetcher and no feed. The two recurring public sessions it states in prose are curated as manual_events instead ('This meeting will be held every Third Thursday of the month at 6 pm' and the third-Saturday figure drawing). Left out on purpose: the $300 three-evening Portrait Oil Painting Class (an enrolled course, 12/14-16) and the finished 4-week acrylics course"
+            "type": "wixbookings",
+            "url": "https://www.astoriaart.com/",
+            "reason": "2026-12-19 (Suggest a source form: 'calendar has some of their events but is missing craft ones like the Dec 20 wooden ornament workshop'): manual -> wixbookings. The site is Wix with no Wix Events app; its classes are Wix Bookings services at /service-page/<slug>, and the site's own visitor APIs (access-tokens -> bookings/v2/services/query -> calendar/v3/events/query) list every bookable session with venue-local times. Wiring it turns every scheduled class into an event (first run: Third Saturday Figure Drawing 12/19 and Paint Your Own Wooden Ornament 12/20). Only visible CLASS services are published: COURSE services (multi-evening enrolments like the $300 portrait oil class) stay out, as before. While the scrape returns events it supersedes the two curated recurring rows below (Third Thursday meetup, Third Saturday figure drawing); when the venue has nothing scheduled the scrape comes back empty and those rows return on their own. Earlier note: curate 2026-12-01 VERIFIED real, active and in scope, flag cleared: the contact block reads '2702 Ditmars Boulevard, Astoria, NY, USA' with info@astoriaart.com, the homepage carries a dated upcoming session ('Saturday, December 19 at 11 am - 1 pm', Third Saturday Figure Drawing, $15) and an exhibition dated 'On View November 7th - 29th, 2026'. (No ZIP is published anywhere on the site, so the `venue` is deliberately ZIP-less rather than guessed.) Stays `manual`: this Wix site has NO Wix Events app — its listings are `/service-page/<slug>` booking pages, so there is no list->detail path for the wixevents fetcher and no feed. The two recurring public sessions it states in prose are curated as manual_events instead ('This meeting will be held every Third Thursday of the month at 6 pm' and the third-Saturday figure drawing). Left out on purpose: the $300 three-evening Portrait Oil Painting Class (an enrolled course, 12/14-16) and the finished 4-week acrylics course"
           }
         },
         {
@@ -5903,9 +5904,11 @@
             "confidence": "medium"
           },
           "fetch": {
-            "type": "manual",
-            "reason": "Shopify collection /collections/upcoming-events/products.json had 1 past item with the date in its title (checked 2026-10-06); too sparse and unstructured to wire"
-          }
+            "type": "shopify",
+            "url": "https://www.chateaulewoof.com/collections/upcoming-events",
+            "reason": "2026-12-19 (Suggest a source form, example: Paint Your Pet, Sat Dec 19, 5pm): manual -> shopify. Events are products in the Shopify 'Upcoming Events' collection with the date typed into the title and description; /collections/upcoming-events/products.json returns them and the shopify fetcher reads each date (description first). The store answers non-browser clients with HTTP 429 'local_rate_limited' from the very first request, so the fetcher falls back to loading that JSON in headless Chromium. Past products are left in the collection (Shop Small, Grinch photos) and are dropped by date. Address 31-01 Vernon Blvd, Astoria 11106 is from the Curious Astoria listing of the same event. The collection is thin (usually 0-2 upcoming), which is the venue's real cadence, not a parser fault."
+          },
+          "venue": "Château le Woof, 31-01 Vernon Blvd, Astoria, NY 11106"
         },
         {
           "name": "No Borders Collective",
@@ -6797,7 +6800,7 @@
           },
           "fetch": {
             "type": "manual",
-            "reason": "curate 2026-12-15: VERIFIED real and in scope; flag cleared; stays `manual` because IT PUBLISHES NO DATED EVENTS AT ALL — this is a booking model, not a calendar, so don't re-probe. Its own /contact-us prints \"36-01 10th Street, Long Island City, NY 11106, United States\" (11106, in scope; the site brands itself \"MADE WITH LOVE IN ASTORIA\" while the address reads Long Island City — same neighborhood boundary, both in scope, no contradiction), and no 97103/503 Oregon marker appears. /candle-workshops states \"$59 per person · Approximately 2 hours · Minimum 2 guests\", \"appointments available seven days a week, from 10am-10pm\" and \"Send us your preferred date, time, and group size to reserve your experience\" — i.e. every session is privately arranged, so there is nothing public to publish. Platform is the GoDaddy Website Builder (images on wsimg.com), NOT Shopify/Squarespace/Wix: /pages/events, /collections/workshops and /blogs/news are all 404 and were only tried because the discovery note guessed Shopify. No Eventbrite or Luma; only Facebook, Instagram and TikTok. Two honest caveats: the footer still reads \"Copyright © 2024\" (the sitemap lastmods of 2026-11-10 are the better activity signal, hence confidence `medium`), and the discovery description's \"drop-in workshops, paint-and-sips, slime sessions for kids and the Queens Cook Club holiday potluck\" is NOT corroborated anywhere on the site, so it was replaced with what the site actually says. Re-check only if a dated workshop calendar or an Eventbrite organizer appears"
+            "reason": "curate 2026-12-15: VERIFIED real and in scope; flag cleared; stays `manual` because IT PUBLISHES NO DATED EVENTS AT ALL — this is a booking model, not a calendar, so don't re-probe. Its own /contact-us prints \"36-01 10th Street, Long Island City, NY 11106, United States\" (11106, in scope; the site brands itself \"MADE WITH LOVE IN ASTORIA\" while the address reads Long Island City — same neighborhood boundary, both in scope, no contradiction), and no 97103/503 Oregon marker appears. /candle-workshops states \"$59 per person · Approximately 2 hours · Minimum 2 guests\", \"appointments available seven days a week, from 10am-10pm\" and \"Send us your preferred date, time, and group size to reserve your experience\" — i.e. every session is privately arranged, so there is nothing public to publish. Platform is the GoDaddy Website Builder (images on wsimg.com), NOT Shopify/Squarespace/Wix: /pages/events, /collections/workshops and /blogs/news are all 404 and were only tried because the discovery note guessed Shopify. No Eventbrite or Luma; only Facebook, Instagram and TikTok. Two honest caveats: the footer still reads \"Copyright © 2024\" (the sitemap lastmods of 2026-11-10 are the better activity signal, hence confidence `medium`), and the discovery description's \"drop-in workshops, paint-and-sips, slime sessions for kids and the Queens Cook Club holiday potluck\" is NOT corroborated anywhere on the site, so it was replaced with what the site actually says. Re-check only if a dated workshop calendar or an Eventbrite organizer appears | 2026-12-19 (Suggest a source form, via the Curious Astoria submission): still no public dated events on its site, Curious Astoria's Make list or ClassBento (classbento.com/2nd-chance-candles lists the class with no session dates). Its event announcements go to Instagram, so @2nd_chance_candles was added to ig-parser's handles.txt; anything it posts with a date reaches the calendar through the ig-events source, attributed to this venue."
           },
           "members": "~6,500 Instagram followers"
         },
@@ -6960,7 +6963,7 @@
           "name": "Mosaic of Ideas",
           "venue": "31-89 Crescent St, Astoria, NY 11106",
           "url": "http://www.mosaicofideas.com",
-          "platform": "eventbrite",
+          "platform": "web",
           "description": "A small craft studio on the corner of Broadway and Crescent St in Astoria running beginner-friendly workshops — paint & sip, soap making, candle making, macrame and junk journaling — most weekends, plus private parties and laser engraving.",
           "tags": [
             "crafts",
@@ -6982,9 +6985,15 @@
             "confidence": "high"
           },
           "fetch": {
-            "type": "eventbrite",
-            "url": "https://www.eventbrite.com/o/mosaic-of-ideas-121313132908",
-            "reason": "curate 2026-12-07: VERIFIED real and in scope, flag cleared, manual -> eventbrite. Its OWN site (mosaicofideas.com, which discovery missed) prints the address twice — '3189 Crescent Street / Astoria, NY 11106 / Corner of Broadway and Crescent' — so `url` was repointed off the Eventbrite organizer page onto the studio's own site, and the ZIP is confirmed 11106, in scope. (Both the site and Eventbrite write the house number unhyphenated as '3189'; the `venue` uses the standard Queens form '31-89' that Eventbrite's own event cards show, which is what the geocoder wants.) The Eventbrite organizer page is the live calendar and carries 8 dated upcoming events — Dec 10 soap making, Dec 11 Paint & Sip: Nature Landscapes, Dec 12 + Dec 19 Weekend Soap Making, Dec 13 Candle Making (marked Cancelled), Dec 17 + Jan 7 Junk Journal with Summer, Dec 20 Candle Making — so it goes `ok` rather than staying manual. Organizer id 121313132908; the slug form of the URL is what resolves (bare /o/<digits> untested). NOTE for a future pass: the studio ALSO sells through Luma (lu.ma/mosaic-of-ideas) and its own /class-tickets page, and some homepage classes link individual Eventbrite event pages; if Eventbrite listings thin out, Luma is the fallback channel. No iCal or RSS anywhere on the site. Hours are 'Weekends: Saturday & Sunday, 1-7 pm; Weekdays: by appointment only', phone (347) 990-0161"
+            "type": "tildastore",
+            "url": "https://www.mosaicofideas.com/class-tickets",
+            "also": [
+              {
+                "type": "eventbrite",
+                "url": "https://www.eventbrite.com/o/mosaic-of-ideas-121313132908"
+              }
+            ],
+            "reason": "2026-12-19 (Suggest a source form): eventbrite -> tildastore + also eventbrite. The studio's own /class-tickets page (a Tilda store, rendered headless) lists more dated instructor-led classes than Eventbrite does (first run: Paint and Sip on Jan 8/15/22/29, Candle Making Dec 27, One Grape at a Time Jan 7, Junk Journal Jan 7 and 14, none of which were on Eventbrite), while Eventbrite carries a couple the site doesn't (Collage Pigeons Jan 3, the Feb 5 Paint & Sip, the self-guided weekend soap session). So both are read; an Eventbrite copy at the same date + start minute as a site class is dropped. Self-guided drop-in products (every weekend, no fixed time, or described as 'self-guided') are studio hours, not events, and are skipped. Previous wiring note (curate 2026-12-07): verified real, 31-89 Crescent St, Astoria 11106; Luma (lu.ma/mosaic-of-ideas) is a third channel if these thin out."
           }
         },
         {
@@ -7237,6 +7246,76 @@
             "reason": "curate 2026-12-19: VERIFIED real, active and in scope; flag cleared; UPGRADED manual → `rendered` with selectors tested live via render_probe.py. IN SCOPE and ASTORIA NY, not Oregon: /contacto.php prints \"37-09 31 Avenue\" / \"Astoria, NY, 11103\" with phones \"718 932 1114\" and \"718 932 1115\" and info@casagaliciany.com — 11103 is inside 11101-11106/11109, and there is no 97103 ZIP, no 503 number and no Clatsop marker on any page fetched. REAL ORG, NOT A PARKED/SPAM DOMAIN: Galician- and Spanish-language content throughout, a \"Comunidad Gallega de Nueva York\" footer, an arte-y-folclore classes page and facebook.com/casa.galicia. ACTIVE: the events page carries two UPCOMING fiestas — \"Fiesta Fin de Año 2026\" (12/31/2026, \"Jueves 31 de diciembre 2026, de 8PM a 4AM\") and \"Fiesta Infantil Reyes Magos\" (01/03/2027, \"A las 3 pm\") — and the home page shows a \"Junta General Ordinaria\" on \"Viernes, 18 de diciembre\" and \"Elecciones Casa Galicia 2026\" on \"Domingo, 13 de diciembre\", i.e. club business THIS WEEK, not a 2020 archive (the 2020 dates on the site are in its photo gallery only). THE MARKUP, so nobody re-derives it: this is an Adobe Muse export (auto-generated `temp_no_id` / `data-orig-id` chrome, text injected into placeholder spans), which is why probe_venues.py calls it \"custom/unknown, manual\" and finds no feed — there is NO iCal, RSS, JSON-LD, Eventbrite or ticket link anywhere. But the events list itself is a clean server-rendered island inside `div.contenido`: `ul.evul > li.evli`, with `h2` for the title, `li.fecha` for a US-format date (\"12/31/2026\"), `li.hora` for the clock (\"A las 8pm\") and `a.sabermas2` for the per-event detail link (eventos-fiestas-detalles.php?notID=408), which `clean_url` keeps the query string on. Muse renders several responsive breakpoint copies of the page chrome, so the duplication worry is real — but it was MEASURED, not assumed: `ul.evul li.evli` matches EXACTLY 2 items on the rendered page, because `div.contenido` is a single `shared_content` node. The Spanish prose date in the sibling `<p>` is deliberately NOT used; `li.fecha` is the machine field and parses unambiguously. ONE KNOWN GAP, not a break: the home page's \"Senior Day\" (\"Jueves 17 de diciembre 2026\", notID=407) is a noticias item and never reaches ul.evul, so recurring senior days will not publish from this fetcher — if the maintainer wants them, noticias.php needs its own block. Re-probe only if the Muse template is replaced."
           },
           "venue": "Casa Galicia, 37-09 31st Ave, Astoria, NY 11103"
+        },
+        {
+          "name": "Astor Apiaries",
+          "url": "https://astorapiaries.com/pages/events",
+          "platform": "web",
+          "description": "An Astoria beekeeping company whose shop, The Honey House on 23rd Avenue, runs honey tastings, beeswax candle and lip-balm workshops, open houses and beginner beekeeping courses.",
+          "venue": "The Honey House, 33-22 23rd Ave, Astoria, NY 11105",
+          "tags": [
+            "beekeeping",
+            "honey",
+            "workshops",
+            "classes",
+            "crafts"
+          ],
+          "discovery": {
+            "found_via": "\"Suggest a source\" form, 2026-12-19 (venue, classes/workshops): astorapiaries.com/pages/events",
+            "found_on": "2026-12-19"
+          },
+          "last_activity": {
+            "date": null,
+            "summary": "Wired 2026-12-19",
+            "where": "astorapiaries.com",
+            "source_url": "https://astorapiaries.com/pages/events",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "eventcalendarapp",
+            "url": "https://astorapiaries.com/pages/events",
+            "calendar_id": 14892,
+            "widget": "486d5581-e7e9-4ca8-b736-be74472ca41e",
+            "home": "Honey House",
+            "exclude_titles": [
+              "Beekeeping Course",
+              "Beekeeping Academy"
+            ],
+            "reason": "2026-12-19 (Suggest a source form): the events page embeds an Event Calendar App widget (window.eventCalId=14892, data-widgetuuid 486d5581-…), whose public JSON API api.eventcalendarapp.com/events?id=…&widgetUuid=… lists every event with venue-local times and a link to the shop's own product page. First run: 7 listed, 5 published (Honey Tasting 12/21, Winter Lip Balm 12/22, Honey Open House 1/5, Beeswax Luminary 1/9, Dipped Candle 1/16). Events at 'The Honey House at Astor Apiaries' are pinned by `venue` (33-22 23rd Ave, Astoria 11105, per QNS/Astoria Post/Time Out). Left out by exclude_titles: the $195 4-class Beginners Beekeeping Course and the season-long Urban Beekeeping Academy (20+ sessions, mostly at Sky Farm LIC, 37-18 Northern Blvd). Both are enrolled programs listed under their first session (both 1/24 9-11am, which the LLM dupe scan flagged as one event twice); the calendar leaves enrolled courses out everywhere else too."
+          }
+        },
+        {
+          "name": "Home Ec NYC",
+          "url": "https://www.homeecnyc.com/workshopsevents",
+          "platform": "web",
+          "description": "A sewing studio in Long Island City teaching beginner sewing, alterations, embroidery, patternmaking and upcycling workshops, plus open BYOP work sessions.",
+          "venue": "Home Ec NYC, 44-02 23rd St #315, Long Island City, NY 11101",
+          "tags": [
+            "sewing",
+            "workshops",
+            "classes",
+            "crafts",
+            "embroidery"
+          ],
+          "discovery": {
+            "found_via": "\"Suggest a source\" form, 2026-12-19 (venue): homeecnyc.com/workshopsevents/p/embroidery-101-nbzpg; also listed by Curious Astoria's Make picks",
+            "found_on": "2026-12-19"
+          },
+          "last_activity": {
+            "date": null,
+            "summary": "Wired 2026-12-19",
+            "where": "www.homeecnyc.com",
+            "source_url": "https://www.homeecnyc.com/workshopsevents",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "sqsproducts",
+            "url": "https://www.homeecnyc.com/workshopsevents",
+            "exclude_titles": [
+              "gift card"
+            ],
+            "reason": "2026-12-19 (Suggest a source form): Squarespace store, not an events collection. Each workshop is a product; its sessions are variants under a 'Date'/'Dates' option ('Sat 12/19/26 12:00pm-5:00pm', 'Wed 12/16 6:30pm-9:30pm'), or for a one-session product a '🗓️ Sunday, December 20th 3:30pm-6:30pm' line in the description. ?format=json returns all of it; sqsproducts publishes one event per future session. The studio prints '44-02 23rd st #315, Long Island City, NY 11101' (ZIP 11101, in scope) and 'BY APPOINTMENT ONLY' for walk-ins. The store keeps sold-out past variants in the list; year-less dates are weekday-checked so they are never pushed into next year. Many classes are offered 'regularly' with new dates added as they sell, so expect counts of 2-10."
+          }
         }
       ]
     },
@@ -8024,8 +8103,13 @@
             "confidence": "high"
           },
           "fetch": {
-            "type": "manual",
-            "reason": "curate 2026-12-04: verified, flag cleared, left manual ON PURPOSE — this is a CURATOR, not a host. Every listing on /, /more-this-month.html and /guides/* is someone else's event, with the card's 'Event details →' pointing back at the venue's own page (destinationditmars.org, movingimage.org, noguchi.org, homeecnyc.com — all venues we already carry), and the site hosts nothing of its own. It IS scrapable (dated cards with a day/time line, plus per-card Google-Calendar template links carrying date+time+location in the query string; no JSON-LD, no iCal/RSS linked), so wiring a `rendered` fetcher is easy if the maintainer ever wants aggregator coverage — but it would re-list events we already have from the primary source, which is the exact shape this calendar's dupe rules exist to undo (and the house rule prefers the venue's own page over an aggregator or curator). Kept as a directory card instead. Useful as a CROSS-CHECK for curate passes: tonight it confirmed Sac's Place has nothing booked and that neither the Dec 14 IG book club nor the @fitfamilianyc Zumba class appears anywhere outside Instagram. Note its scope is a little wider than ours (it lists LIC addresses too), so any future fetcher needs the usual zip scope gate"
+            "type": "curiousastoria",
+            "url": "https://curiousastoria.com/more-this-month",
+            "categories": [
+              "make"
+            ],
+            "category": "arts",
+            "reason": "2026-12-19 (Suggest a source form: 'all Make events'): manual -> curiousastoria, a CURATOR feed scoped to the Make category. Reversal of the 2026-12-04 call to leave it manual, at the maintainer's request. Wired the way ig-events and aggregator are: each pick is attributed to its HOST venue, links to the host's own page (the card's 'Event details' link) and carries a full address from the card's Google Calendar link, so cross-source dedupe folds every pick a host publishes itself into the host's own copy, and only the gap-fillers survive (first run: AlterWork Studios' Round Robin Portrait Drawing, The Collaboratory's vision-board collage club, and any Make pick whose host has no feed). Make is client-side filtering on the site; all ~70 cards are in the static HTML. Earlier verification (2026-12-04): real, Astoria NY, run by a resident named Colleen."
           }
         },
         {
@@ -8104,7 +8188,10 @@
     "Medusa Art Studios and Events": "Medusa Art Studios",
     "Medusa Art Studios & Events Bar/Cafe": "Medusa Art Studios",
     "Ditmars Blvd (between 31st & 37th)": "Destination Ditmars",
-    "Ditmars Blvd Block Party": "Destination Ditmars"
+    "Ditmars Blvd Block Party": "Destination Ditmars",
+    "The Honey House at Astor Apiaries": "Astor Apiaries",
+    "The Honey House": "Astor Apiaries",
+    "Chateau Le Woof": "Château le Woof"
   },
   "dupe_supersedes": [
     {

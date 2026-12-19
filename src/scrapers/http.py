@@ -78,6 +78,22 @@ class Http:
         import json
         return json.loads(self.get_text(url, accept="application/json"))
 
+    def post_body_json(self, url, body, headers=None, attempts=3):
+        """POST `body` as a JSON document (what Wix's site APIs expect) and return
+        the parsed JSON reply. Never cached; retries like get_text; raises on error."""
+        last_exc = None
+        for attempt in range(attempts):
+            try:
+                resp = self.session.post(url, json=body, timeout=self.timeout,
+                                         headers={"Accept": "application/json",
+                                                  **(headers or {})})
+                resp.raise_for_status()
+                return resp.json()
+            except (requests.RequestException, ValueError) as exc:
+                last_exc = exc
+                time.sleep(1.5 * (attempt + 1))
+        raise last_exc
+
     def post_json(self, url, fields, headers=None, attempts=3):
         """POST `fields` as multipart/form-data (what browser SPAs like Bookmanager
         send) and return the parsed JSON body. Never cached: POST APIs tend to be

@@ -1,0 +1,86 @@
+{
+ "pages": {
+  "current": 1,
+  "total": 1
+ },
+ "events": [
+  {
+   "summary": "Beginners Beekeeping Course (4 classes)",
+   "timezoneStart": "2027-01-24T09:00:00",
+   "timezoneEnd": "2027-01-24T11:00:00",
+   "isAllDayEvent": false,
+   "location": {
+    "description": "The Honey House at Astor Apiaries"
+   },
+   "url": "https://astorapiaries.com/products/beginners-beekeeping-course-2027",
+   "id": 8734303
+  },
+  {
+   "summary": "2027 Urban Beekeeping Academy",
+   "timezoneStart": "2027-01-24T09:00:00",
+   "timezoneEnd": "2027-01-24T11:00:00",
+   "isAllDayEvent": false,
+   "location": {
+    "description": "Sky Farm LIC"
+   },
+   "url": "https://astorapiariesnyc.eventcalendarapp.com/2026-urban-beekeeping-academy-1",
+   "id": 8734490
+  },
+  {
+   "summary": "Honey Tasting Class - 12/21/2026",
+   "timezoneStart": "2026-12-21T19:15:00",
+   "timezoneEnd": "2026-12-21T20:30:00",
+   "isAllDayEvent": false,
+   "location": {
+    "description": "The Honey House at Astor Apiaries"
+   },
+   "url": "https://astorapiaries.com/products/honey-tasting-class-2192041",
+   "id": 8735708
+  },
+  {
+   "summary": "Winter Lip Balm Making Workshop",
+   "timezoneStart": "2026-12-22T19:15:00",
+   "timezoneEnd": "2026-12-22T20:30:00",
+   "isAllDayEvent": false,
+   "location": {
+    "description": "The Honey House at Astor Apiaries"
+   },
+   "url": "https://astorapiaries.com/products/winter-lip-balm-making-workshop-1",
+   "id": 8739637
+  },
+  {
+   "summary": "The Honey (Open) House",
+   "timezoneStart": "2027-01-05T16:00:00",
+   "timezoneEnd": "2027-01-05T20:00:00",
+   "isAllDayEvent": false,
+   "location": {
+    "description": "The Honey House at Astor Apiaries"
+   },
+   "url": "https://astorapiariesnyc.eventcalendarapp.com/the-honey-open-house",
+   "id": 8735653
+  },
+  {
+   "summary": "Beeswax Luminary Making Workshop - 1/9/27",
+   "timezoneStart": "2027-01-09T14:00:00",
+   "timezoneEnd": "2027-01-09T16:00:00",
+   "isAllDayEvent": false,
+   "location": {
+    "description": "The Honey House at Astor Apiaries"
+   },
+   "url": "https://astorapiaries.com/products/beeswax-luminary-making-workshop-4",
+   "id": 8806337
+  },
+  {
+   "summary": "Dipped Beeswax Candle Making Workshop",
+   "timezoneStart": "2027-01-16T14:00:00",
+   "timezoneEnd": "2027-01-16T16:00:00",
+   "isAllDayEvent": false,
+   "location": {
+    "description": "The Honey House at Astor Apiaries"
+   },
+   "url": "https://astorapiaries.com/products/dipped-beeswax-candle-making-workshop-2152028",
+   "id": 8806362
+  }
+ ],
+ "errors": []
+}

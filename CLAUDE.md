@@ -456,6 +456,35 @@ no email. Test fixtures saved from other sites get any key-shaped string redacte
       robots.txt bars the calendar's `?day=`/`?month=` views). SculptureCenter: the
       Upcoming grid -> each event page; off-site (often Manhattan) programs kept only
       inside the neighborhood ZIPs. Both pin via the community `venue`.
+    - **Shop- and widget-based class fetchers (2026-12-19, from six "Suggest a source"
+      forms):** `eventcalendarapp` (Astor Apiaries — the Event Calendar App widget's
+      public JSON API), `wixbookings` (Astoria Art Center — a Wix site with Bookings
+      services but no Wix Events app: visitor token from `/_api/v1/access-tokens`, then
+      `bookings/v2/services/query` + `calendar/v3/events/query`; CLASS services only, so
+      enrolled COURSEs stay out as before), `sqsproducts` (Home Ec NYC — a Squarespace
+      STORE, sessions are product variants), `shopify` (Château le Woof — event
+      products; the store 429s plain HTTP from the first request, so it falls back to
+      headless Chromium) and `tildastore` (Mosaic of Ideas' own class page). All five
+      read shop-typed dates through `scrapers/sessions.find_sessions`, whose one job
+      beyond parsing is the YEAR-LESS date: a store keeps last month's sold-out
+      "Wed 11/4" variant, and naive inference publishes it as 2027-11-04. It resolves to
+      the nearest year and rejects a date whose stated weekday doesn't match. Tests:
+      `tests/test_shopstores.py`.
+    - **`fetch.also` (2026-12-19)** runs extra fetch blocks for one community and folds
+      their events in, dropping an extra copy at the same date + start minute or the same
+      normalized title. Mosaic of Ideas is `tildastore` + `also: eventbrite`: the studio's
+      own page had 8 dated classes Eventbrite didn't, Eventbrite 3 the page didn't.
+      Self-guided drop-in products (every weekend, no fixed time, or "self-guided" in
+      the description) are studio hours and are skipped.
+    - **Curious Astoria is wired as a curator (2026-12-19), reversing the 2026-12-04
+      `manual` call at Peter's request** (a form asked for all its "Make" picks).
+      `curiousastoria` attributes each pick to its host venue, links the host's page,
+      takes a full address from the card's Google Calendar link and stamps
+      `_ig_source="curiousastoria"`; `refresh.ig_curators` lists that name, so
+      `prefer_primary_over_curator` drops a pick the host lists itself under another
+      title at the same venue + minute. First run: 14 Make picks, 13 folded into the
+      hosts' own copies, 1 survived (AlterWork Studios' portrait drawing, a venue we
+      don't otherwise carry). That ratio is the point: it fills gaps, nothing more.
     - **QED (`fullcalendar`) links keep `?event=<local ISO>`** — Evey sells a recurring show
       from one product page; the bare page is undated. Date/time come from that stamp.
     - **Queens Public Library is `manual` (2026-11-28):** its WAF resets our identifying UA
