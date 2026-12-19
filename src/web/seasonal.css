@@ -6,9 +6,13 @@
 
 /* The art's winter-only groups are hidden year-round. */
 .masthead-art .art-snow,
-.masthead-art .art-lights { display: none; }
+.masthead-art .art-lights,
+.masthead-art .art-xmas,
+.page-snow { display: none; }
 html.winter .masthead-art .art-snow,
-html.winter .masthead-art .art-lights { display: inline; }
+html.winter .masthead-art .art-lights,
+html.winter .masthead-art .art-xmas { display: inline; }
+html.winter .page-snow { display: block; }
 
 html.winter {
   --frost: #eef4f8;
@@ -52,7 +56,14 @@ html.winter .masthead-art .lr { fill: var(--berry); }
 html.winter .masthead-art .lg { fill: #3f8a63; }
 html.winter .masthead-art .ly { fill: var(--gold); }
 
-/* Light snowfall, masthead only. Two layers of soft blue-gray flakes (white
+/* The Christmas tree beside Astoria Park's trees. */
+html.winter .masthead-art .xt-tier { fill: #2e7d5b; opacity: 0.82; }
+html.winter .masthead-art .xt-trunk { fill: #7a5a3a; opacity: 0.7; }
+html.winter .masthead-art .xt-snow { fill: none; stroke: #fff; stroke-width: 1.6; stroke-linecap: round; }
+html.winter .masthead-art .xt-star { fill: var(--gold); }
+html.winter .masthead-art .art-xmas circle { opacity: 1; }
+
+/* Snowfall in the masthead. Two layers of soft blue-gray flakes (white
    would vanish against the pale sky) drift down slowly. Off for anyone who
    asked for reduced motion; they get the still flakes instead. */
 html.winter .snowfall {
@@ -65,29 +76,54 @@ html.winter .snowfall::after {
 }
 html.winter .snowfall::before {
   background-image:
-    radial-gradient(circle at 20px 30px, #b6cad9 1.6px, transparent 2.2px),
-    radial-gradient(circle at 110px 90px, #c4d5e1 1.2px, transparent 1.8px),
-    radial-gradient(circle at 170px 20px, #b6cad9 1.4px, transparent 2px),
-    radial-gradient(circle at 60px 150px, #c4d5e1 1.8px, transparent 2.4px),
-    radial-gradient(circle at 150px 170px, #b6cad9 1.1px, transparent 1.7px);
+    radial-gradient(circle at 20px 30px, #a9bfd0 2.2px, transparent 2.9px),
+    radial-gradient(circle at 110px 90px, #b6cad9 1.6px, transparent 2.3px),
+    radial-gradient(circle at 170px 20px, #a9bfd0 1.9px, transparent 2.6px),
+    radial-gradient(circle at 60px 150px, #b6cad9 2.4px, transparent 3.1px),
+    radial-gradient(circle at 150px 170px, #a9bfd0 1.5px, transparent 2.1px),
+    radial-gradient(circle at 90px 40px, #b6cad9 1.3px, transparent 1.9px),
+    radial-gradient(circle at 185px 120px, #a9bfd0 2px, transparent 2.7px),
+    radial-gradient(circle at 35px 105px, #b6cad9 1.4px, transparent 2px);
   background-size: 200px 200px;
-  opacity: 0.75;
+  opacity: 0.85;
   animation: snow-fall 26s linear infinite;
 }
 html.winter .snowfall::after {
   background-image:
-    radial-gradient(circle at 40px 60px, #cbd9e4 1px, transparent 1.5px),
-    radial-gradient(circle at 95px 10px, #cbd9e4 0.9px, transparent 1.4px),
-    radial-gradient(circle at 130px 120px, #cbd9e4 1.1px, transparent 1.6px);
+    radial-gradient(circle at 40px 60px, #c2d3df 1.2px, transparent 1.7px),
+    radial-gradient(circle at 95px 10px, #c2d3df 1.1px, transparent 1.6px),
+    radial-gradient(circle at 130px 120px, #c2d3df 1.3px, transparent 1.8px),
+    radial-gradient(circle at 15px 125px, #c2d3df 1px, transparent 1.5px),
+    radial-gradient(circle at 75px 95px, #c2d3df 1.2px, transparent 1.7px);
   background-size: 140px 140px;
   opacity: 0.7;
   animation: snow-fall-far 40s linear infinite;
 }
+/* A sparse, slow snowfall over the whole page, fixed to the viewport and above
+   the content but click-through. Kept faint and thin so it never sits on top
+   of a word long enough to get in the way of reading. */
+html.winter .page-snow {
+  position: fixed; inset: 0; z-index: 900; pointer-events: none; overflow: hidden;
+}
+html.winter .page-snow::before {
+  content: ""; position: absolute; left: 0; right: 0; top: -320px; height: calc(100% + 320px);
+  background-image:
+    radial-gradient(circle at 40px 50px, #9fb6c8 1.8px, transparent 2.5px),
+    radial-gradient(circle at 210px 140px, #aec2d2 1.4px, transparent 2px),
+    radial-gradient(circle at 120px 250px, #9fb6c8 2px, transparent 2.7px),
+    radial-gradient(circle at 280px 30px, #aec2d2 1.3px, transparent 1.9px),
+    radial-gradient(circle at 300px 220px, #9fb6c8 1.6px, transparent 2.2px);
+  background-size: 320px 320px;
+  opacity: 0.5;
+  animation: snow-fall-page 34s linear infinite;
+}
+@keyframes snow-fall-page { from { transform: translate(0, 0); } to { transform: translate(-30px, 320px); } }
 @keyframes snow-fall { from { transform: translate(0, 0); } to { transform: translate(-40px, 200px); } }
 @keyframes snow-fall-far { from { transform: translate(0, 0); } to { transform: translate(20px, 140px); } }
 @media (prefers-reduced-motion: reduce) {
   html.winter .snowfall::before,
-  html.winter .snowfall::after { animation: none; }
+  html.winter .snowfall::after,
+  html.winter .page-snow::before { animation: none; }
 }
 @media (max-width: 720px) {
   /* The skyline is a faint backdrop on phones already; keep the snow as quiet. */

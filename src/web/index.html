@@ -47,9 +47,10 @@
   <link rel="stylesheet" href="style.css?v=20261011a" />
   <!-- Seasonal layer. Everything in it is scoped to html.winter, so dropping the
        class above (or this link) returns the site to its year-round look. -->
-  <link rel="stylesheet" href="seasonal.css?v=20261219a" />
+  <link rel="stylesheet" href="seasonal.css?v=20261219b" />
 </head>
 <body>
+  <div class="page-snow" aria-hidden="true"></div>
   <header class="masthead">
     <!-- Local scene: a muted sunrise over the East River, the Hell Gate Bridge,
          and Astoria Park's trees — a soft neighborhood illustration in the header. -->
@@ -80,7 +81,20 @@
         <path d="M24.5 114.5 A11 11 0 0 1 43.5 114.5 q-3 2.5 -5.5 0.8 q-3 2.4 -6 0.2 q-3 2.2 -7.5 -1z"/>
         <path d="M49 109 A13 13 0 0 1 71 109 q-3.5 3 -6.5 1 q-3.5 2.6 -7 0.3 q-3.5 2.4 -8.5 -1.3z"/>
         <path d="M76.5 121 A9 9 0 0 1 91.5 121 q-2.5 2 -4.5 0.6 q-2.5 2 -5 0.2 q-2.5 1.8 -6 -0.8z"/>
-        <path class="art-bank" d="M12 153 Q36 143 62 146 Q90 144 112 153"/>
+        <path class="art-bank" d="M12 153 Q36 143 62 146 Q100 142 146 153"/>
+      </g>
+      <g class="art-xmas">
+        <rect class="xt-trunk" x="115" y="137" width="6" height="13" rx="1"/>
+        <path class="xt-tier" d="M118 113 L97 139 L139 139 Z"/>
+        <path class="xt-tier" d="M118 102 L101 125 L135 125 Z"/>
+        <path class="xt-tier" d="M118 92 L105 111 L131 111 Z"/>
+        <path class="xt-snow" d="M97.5 138.5 q3.5 -2.5 7 0 q3.5 -2.5 7 0 q3.5 -2.5 7 0 q3.5 -2.5 7 0 q3.5 -2.5 7 0 q3.5 -2.5 6.5 0"/>
+        <path class="xt-snow" d="M101.5 124.5 q2.8 -2.2 5.6 0 q2.8 -2.2 5.6 0 q2.8 -2.2 5.6 0 q2.8 -2.2 5.6 0 q2.8 -2.2 5.6 0 q2.8 -2.2 5.6 0"/>
+        <path class="xt-snow" d="M105.5 110.5 q3.2 -2 6.4 0 q3.2 -2 6.4 0 q3.2 -2 6.4 0 q3.2 -2 6.4 0"/>
+        <circle class="lr" cx="112" cy="117" r="1.7"/><circle class="ly" cx="124" cy="120" r="1.7"/>
+        <circle class="ly" cx="109" cy="132" r="1.7"/><circle class="lr" cx="121" cy="131" r="1.7"/>
+        <circle class="lr" cx="131" cy="134" r="1.7"/><circle class="ly" cx="117" cy="104" r="1.5"/>
+        <path class="xt-star" d="M118 84.5 l1.6 3.6 3.9 .3 -3 2.5 .9 3.8 -3.4 -2.1 -3.4 2.1 .9 -3.8 -3 -2.5 3.9 -.3z"/>
       </g>
       <g class="art-lights">
         <path class="art-wire" d="M165 128 C 230 49, 380 49, 445 128"/>

@@ -527,10 +527,12 @@ no email. Test fixtures saved from other sites get any key-shaped string redacte
   was the earlier fix for stale CSS; the `?v=` scheme supersedes it and restores
   edge caching.) Currently `?v=20261011a`.
   **Seasonal layer (winter, added 2026-12-19, dev only until Peter promotes it):**
-  `src/web/seasonal.css` (`?v=20261219a`, its own token) holds every seasonal rule,
+  `src/web/seasonal.css` (`?v=20261219b`, its own token) holds every seasonal rule,
   each scoped to `html.winter`; `index.html` sets `class="winter"` on `<html>` and
   carries two winter-only SVG groups in the masthead art (`.art-snow` caps on the
-  trees + a snow bank, `.art-lights` along the bridge arch) plus a `.snowfall` div.
+  trees + a snow bank, `.art-lights` along the bridge arch, `.art-xmas` a small
+  Christmas tree with a star) plus a masthead `.snowfall` div and a page-wide
+  `.page-snow` overlay (fixed, `z-index: 900`, `pointer-events: none`, faint).
   Those are `display: none` without the class, so **turning winter off = drop the
   class** (or the `<link>`); nothing in `style.css` or `app.js` changed. Touches:
   frosty page/masthead wash, a strand of tiny lights under the top rule, paler low
