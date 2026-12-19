@@ -526,6 +526,17 @@ no email. Test fixtures saved from other sites get any key-shaped string redacte
   `src/web/`), so a single bump serves BOTH envs. (Sending `no-cache` on the assets
   was the earlier fix for stale CSS; the `?v=` scheme supersedes it and restores
   edge caching.) Currently `?v=20261011a`.
+  **Seasonal layer (winter, added 2026-12-19, dev only until Peter promotes it):**
+  `src/web/seasonal.css` (`?v=20261219a`, its own token) holds every seasonal rule,
+  each scoped to `html.winter`; `index.html` sets `class="winter"` on `<html>` and
+  carries two winter-only SVG groups in the masthead art (`.art-snow` caps on the
+  trees + a snow bank, `.art-lights` along the bridge arch) plus a `.snowfall` div.
+  Those are `display: none` without the class, so **turning winter off = drop the
+  class** (or the `<link>`); nothing in `style.css` or `app.js` changed. Touches:
+  frosty page/masthead wash, a strand of tiny lights under the top rule, paler low
+  sun, CSS-only snowfall in the masthead (stilled under `prefers-reduced-motion`),
+  a holly ring on today's date in the month grid, a frosted footer edge. The
+  category palette is untouched.
   **Category-chip clamp gotcha:** `.chips` shows ONE row until the `+` expands it,
   and its `max-height` is written as `calc(0.82rem * 1.5 + 14px + 4px)` — the chip's
   own box math (font-size × the inherited `line-height: 1.5`, + 12px padding + 2px

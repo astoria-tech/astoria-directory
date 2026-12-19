@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="winter">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -45,6 +45,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css?v=1.9.4" />
   <link rel="stylesheet" href="style.css?v=20261011a" />
+  <!-- Seasonal layer. Everything in it is scoped to html.winter, so dropping the
+       class above (or this link) returns the site to its year-round look. -->
+  <link rel="stylesheet" href="seasonal.css?v=20261219a" />
 </head>
 <body>
   <header class="masthead">
@@ -71,7 +74,26 @@
         <path d="M120 150 q22 -7 44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0"/>
         <path d="M150 161 q22 -6 44 0 t44 0 t44 0 t44 0 t44 0 t44 0"/>
       </g>
+      <!-- Winter only (hidden unless html.winter): snow on the trees and the bank,
+           and a string of holiday lights hung along the bridge's arch. -->
+      <g class="art-snow">
+        <path d="M24.5 114.5 A11 11 0 0 1 43.5 114.5 q-3 2.5 -5.5 0.8 q-3 2.4 -6 0.2 q-3 2.2 -7.5 -1z"/>
+        <path d="M49 109 A13 13 0 0 1 71 109 q-3.5 3 -6.5 1 q-3.5 2.6 -7 0.3 q-3.5 2.4 -8.5 -1.3z"/>
+        <path d="M76.5 121 A9 9 0 0 1 91.5 121 q-2.5 2 -4.5 0.6 q-2.5 2 -5 0.2 q-2.5 1.8 -6 -0.8z"/>
+        <path class="art-bank" d="M12 153 Q36 143 62 146 Q90 144 112 153"/>
+      </g>
+      <g class="art-lights">
+        <path class="art-wire" d="M165 128 C 230 49, 380 49, 445 128"/>
+        <circle class="lg" cx="180" cy="115" r="2.1"/><circle class="ly" cx="198" cy="101" r="2.1"/>
+        <circle class="lr" cx="217" cy="90" r="2.1"/><circle class="lg" cx="238" cy="81" r="2.1"/>
+        <circle class="ly" cx="259" cy="75" r="2.1"/><circle class="lr" cx="282" cy="71" r="2.1"/>
+        <circle class="lg" cx="305" cy="70" r="2.1"/><circle class="ly" cx="328" cy="71" r="2.1"/>
+        <circle class="lr" cx="351" cy="75" r="2.1"/><circle class="lg" cx="372" cy="81" r="2.1"/>
+        <circle class="ly" cx="393" cy="90" r="2.1"/><circle class="lr" cx="412" cy="101" r="2.1"/>
+        <circle class="lg" cx="430" cy="115" r="2.1"/>
+      </g>
     </svg>
+    <div class="snowfall" aria-hidden="true"></div>
     <div class="wrap">
       <!-- The copy button lives INSIDE the h1 but is absolutely positioned, so it
            floats just past the last word without taking part in layout — the title
