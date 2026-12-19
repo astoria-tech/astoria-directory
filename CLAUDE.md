@@ -526,7 +526,7 @@ no email. Test fixtures saved from other sites get any key-shaped string redacte
   `src/web/`), so a single bump serves BOTH envs. (Sending `no-cache` on the assets
   was the earlier fix for stale CSS; the `?v=` scheme supersedes it and restores
   edge caching.) Currently `?v=20261011a`.
-  **Seasonal layer (winter, added 2026-12-19, dev only until Peter promotes it):**
+  **Seasonal layer (winter, added 2026-12-19, live on dev + prod the same day):**
   `src/web/seasonal.css` (`?v=20261219b`, its own token) holds every seasonal rule,
   each scoped to `html.winter`; `index.html` sets `class="winter"` on `<html>` and
   carries two winter-only SVG groups in the masthead art (`.art-snow` caps on the
