@@ -628,7 +628,7 @@
           },
           "fetch": {
             "type": "manual",
-            "reason": "curate 2026-11-29 checked, STILL unverified: the group is real (49 members, 'Astoria, NY, US') but it is a PRIVATE Meetup group — event locations are 'visible to members' only — with nothing upcoming and one past event, 'Stitch & Chill - Astoria Park', Sun May 3. A `meetup` fetcher would get nothing usable. Don't re-probe; re-check only if it goes public or posts again"
+            "reason": "curate 2026-11-29 checked, STILL unverified: the group is real (49 members, 'Astoria, NY, US') but it is a PRIVATE Meetup group — event locations are 'visible to members' only — with nothing upcoming and one past event, 'Stitch & Chill - Astoria Park', Sun May 3. A `meetup` fetcher would get nothing usable. Don't re-probe; re-check only if it goes public or posts again. | curate 2026-12-19: the 11-29 ruling STANDS and the one thing it left as inference is now PROVEN, so nobody need test it again — the group iCal that the `meetup` fetcher would build, https://www.meetup.com/astoria-stitch-circle/events/ical/, answers HTTP 403 (private group; NOT worked around, no UA spoofing, no retry). The group page itself is still HTTP 200 and unchanged: 49 members, 'Private group', organizer 'Alexus', 'Astoria, NY, US', ONE past event ('Stitch & Chill - Astoria Park', 'Sun, May 3 · 11:00 AM EDT', 9 attendees, 'Location visible to members'), nothing upcoming, and /events/ reports a count of 0 logged-out. IN SCOPE and ASTORIA NY, not Oregon: the page's own location link is /find/us--ny--astoria/ and the event stamp is EDT, so no 97103/503 reading is possible. STAYS `unverified` DELIBERATELY rather than cleared or closed: real and in scope is settled, but ACTIVITY cannot be determined from outside a private group — a single event seven months ago is not evidence of life and not evidence of death — and even if it is running, its venues are member-only, so there is nothing publishable here. This is a 'leave it' card, not a decision for the maintainer."
           },
           "members": "~43"
         },
@@ -3226,6 +3226,38 @@
             "type": "manual",
             "reason": "curate 2026-12-16: VERIFIED real, active and in scope; flag cleared; held at `manual` because THERE IS NOTHING MACHINE-READABLE TO WIRE, and its one standing meeting is carried as a `manual_events` rule instead. IN SCOPE and ASTORIA NY, not Oregon: the site prints \"Serving the communities of Long Island City, Astoria, and Hunters Point\", \"Queens, New York - United States\", \"District 20-K1\", and its meeting venue is the New York Irish Center in LIC (11101, a venue we already carry); no 97103 ZIP, no 503 number, no Clatsop marker anywhere. ACTIVE: the officer page is headed \"Lions Year 2026-2027 / July 1, 2026 – June 30, 2027\" — the CURRENT Lions year, not a stale one — and names President Howard Brickman, Secretary Lawrence Mirro, Treasurer Denis Venturino, Membership Chair Brent O'leary, Administrator PVDG Pablo Romano; contact.php gives licalionsclub@gmail.com and (917) 972-5587; the footer reads ©2026 and the home page \"Chartered September 22, 1921\" / \"Proudly Serving Our Community for 105 Years\". MEETING, quoted from the home page and repeated on every subpage: \"When: 2nd Tuesday @ 7:30pm\" / \"Where: New York Irish Center 1040 Jackson Avenue Long Island City, NY\" (the site writes the address unhyphenated; the real one is 10-40 Jackson Ave, LIC 11101 — I used the hyphenated form already in our geocode cache for the rule's location). FETCH TRAPS so nobody re-probes: e-clubhouse.org is Lions Clubs International's hosted-site platform, and this club's build has no event data at all — /calendar.php is HTTP 200 but renders page chrome plus a bare \"Calendar\" heading with zero listings, /news.php is a permanent HTTP 404, and there is no .ics, RSS, Eventbrite or club-specific Facebook/Instagram (the only social links in the footer are Lions Clubs International's own corporate accounts). So there is no feed to upgrade to, now or later, unless the club moves off the platform — re-probe only if `url` changes host."
           }
+        },
+        {
+          "name": "Ashreynu",
+          "url": "https://www.ashreynu.org/events",
+          "platform": "web",
+          "description": "Ashreynu is a pluralistic, musical Jewish community at 31-21 31st St in Astoria (11103) that combines a synagogue with an arts and culture studio, and it hosts Shabbat gatherings, holiday celebrations and arts events that are open to neighbors.",
+          "tags": [
+            "jewish",
+            "community",
+            "music",
+            "arts",
+            "holidays",
+            "family",
+            "squarespace"
+          ],
+          "discovery": {
+            "found_via": "Astoria Live newsletter (Dec 15-21 issue) listed Ashreynu's Chanukah Gelt Together & Mini Arts Market; then web search 'Ashreynu Astoria'. Verified the site loads and is on Squarespace: /events?format=json returns JSON, but the collection has 0 upcoming items right now. Ticketed events also appear on Tribester and TicketTailor (tickettailor.com/events/ashreynu is also empty right now). A November 1, 2026 Bukharian Ikat arts festival was listed at an older address, 21-14 30th Ave.",
+            "found_on": "2026-12-19"
+          },
+          "last_activity": {
+            "date": "2026-11-25",
+            "summary": "Weekly Dear Torah parashah posts running through Vayeitzei; team page refreshed 2026-12-09",
+            "where": "www.ashreynu.org",
+            "source_url": "https://www.ashreynu.org/sitemap.xml",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "squarespace",
+            "url": "https://www.ashreynu.org/events",
+            "reason": "curate 2026-12-19: VERIFIED real, active and in scope; flag cleared; UPGRADED manual → `squarespace` the Hour Children / ANSOB way — wired NOW so it self-heals the moment they post a dated event, rather than leaving a manual card that needs a human each time. IN SCOPE and ASTORIA NY, not Oregon: the footer of every page prints \"ASHREYNU / 31-21 31st St / Astoria, NY 11103\" (11103 is inside 11101-11106/11109) and the home page calls itself \"A creative kehilah (Jewish community) in Astoria, Queens\"; no 97103 ZIP, no 503 number, no Clatsop marker anywhere on the five pages fetched. ACTIVE — and this is the decisive evidence, since /events alone reads dormant: sitemap.xml lastmods run to 2026-12-09 (/ashreynu-team and /ashreynu-team/rabbi-jonathan-pearl) and 2026-12-02 (/arts-workshops, /arts-workshops/ikat-festival), and the /dear-torah-prompts collection is a WEEKLY parashah series whose entries march straight through the autumn cycle in order — bereisheet and noach (lastmod 2026-10-30), vayeira, chayei-sarah, toldot and vayeitzei (2026-11-25). A dormant site does not publish the Torah portion every week. Founding Rabbi Jonathan Pearl is named on /about, donations run through ashreynu.raiselysite.com and a /join page exists. WHY `squarespace` AND NOT `manual`: probe_venues.py classifies the site `squarespace` with signal `squarespace_events=upcoming=0`, i.e. /events IS a real Squarespace Events collection (collection.title \"Events\", collection.itemCount 0) and not a plain text page — the endpoint answers, there is simply nothing in it today. EXPECT `empty` UNTIL THEY POST, and do not read that as a break: /events renders only nav + footer, /events?format=json returns `itemCount: 0` with mainContent an empty `sqs-layout … empty` div and the string \"There are no upcoming events at this time.\", and tickettailor.com/events/ashreynu — a LIVE account, titled \"Buy tickets – Ashreynu\" with the org's own blurb — currently reads \"No events currently listed.\" The discovery note's Chanukah Gelt Together & Mini Arts Market is NOT corroborated on the org's own site (no dated listing on any page served), so nothing was curated from it. URL TRAPS so nobody re-probes: /calendar is HTTP 404, and /events-calendar — which the HOME PAGE ITSELF links as \"Upcoming Events\" — is ALSO HTTP 404, i.e. the site's own nav link is broken and is not an alternative collection; there is no collection-level .ics or RSS (the \"iCal\":\"ICS\" string in the JSON is a Squarespace UI label, not a feed), and no Eventbrite organizer. Ticket Tailor is the only other channel and it has no per-event feed. Re-probe only if `url` changes."
+          },
+          "venue": "Ashreynu, 31-21 31st St, Astoria, NY 11103"
         }
       ]
     },
@@ -4763,7 +4795,8 @@
           },
           "fetch": {
             "type": "squarespace",
-            "url": "https://www.melroseballroom.com/events"
+            "url": "https://www.melroseballroom.com/events",
+            "reason": "curate 2026-12-19 (check-dupes triage, SETTLED — don't re-rule this): `make check-dupes` flags 'New Years Eve with Saske Live!' vs 'FUNK IT NEW YEARS EVE' as a suspected duplicate (2026-12-31, 'same venue + exact time, shares run-together name match'). They are GENUINELY DISTINCT and both stay — I fetched both of the venue's own event pages (HTTP 200) and this building runs TWO SEPARATE ROOMS on the same night: /events/new-years-eve-with-saske-live says 'Melrose Ballroom – Astoria, NY' and sells a named live act (SASKE) through Eventbrite, while /events/funk-it-new-years-eve says 'Melrose Penthouse – Astoria, NY' and reads 'Ring in 2027 Brazilian-style at Melrose Penthouse' with unnamed Brazilian DJs, an open bar 10-11 PM, a dress code and VIP bottle service. Both are 10:00 PM-6:00 AM at 36-08 33rd Street, 11106, which is exactly why the checker pairs them: identical venue label, identical start, and 'New Years Eve' in both titles. A `dupe_supersedes` here would HIDE one of two real parties. GENERAL RULE for this source, worth more than the one ruling: Melrose is a MULTI-ROOM venue (Ballroom + Penthouse) that double-books big nights, so expect same-venue/same-time check-dupes pairs from it on every holiday — read the room name on each event page before merging anything."
           }
         },
         {
@@ -7165,6 +7198,45 @@
             "type": "manual",
             "reason": "curate 2026-12-14 VERIFIED real, active and in scope; flag cleared. A WORKING `eventbrite` FETCHER EXISTS AND WAS TESTED, BUT IS DELIBERATELY NOT WIRED — flip `{\"type\": \"eventbrite\", \"url\": \"https://www.eventbrite.com/o/12880955912\"}` back on as soon as the cancelled-event gap below is closed; it needs no new selectors. Astoria QUEENS, not Oregon: both addresses it publishes are 11105/11106, no 97103/503/Clatsop marker. ACTIVE, and this is the decisive evidence, since the Eventbrite page alone would read as dormant: artbarrio.com (Wix) renders a live, populated 'Class Schedule' booking widget — nine current sessions with instructors, durations, prices and remaining capacity ('Ceramics Studio – All Ages Welcome!', Tara Pizzi, 2 hr 30 min, $45, 25 spots left; 'JUST PAINT! (Kids 5-8 years)', Stephanie, 1 hr 30 min, $35; 'Paint and Sip! (BYOB)', Stephanie, 2 hr, $45) — so the studio is trading normally. That widget is Wix BOOKINGS, not Wix Events: no /event-details/ pages, so `wixevents` does not apply and the Eventbrite organizer is the only machine-readable channel. WHY IT IS HELD BACK: all three events on the organizer page are flagged Postponed ('Earth & Art: Hand-Built Pottery with Juniper Foster', Dec 15) or Cancelled ('Drink and Draw (BYOB)', Dec 17; 'Hands in Clay: A Pottery Workshop for Beginners', Dec 20), and nothing in this repo reads schema.org `eventStatus` — I wired the fetcher, deployed, and confirmed it published all three as live rows. Publishing a cancelled class is worse than carrying a directory card, so it was reverted; see NEEDS A HUMAN (curate 2026-12-14). TWO ADDRESSES, unresolved and NOT invented either way: the business's own site footer prints 'ART BARRIO / 23-05 29th St. / Long Island City, NY 11105' (its city label contradicts its own ZIP — 11105 is Astoria, not LIC), while every Eventbrite event's JSON-LD gives 'Art Barrio, 34-14 Broadway, astoria, NY 11106'. A move from Broadway to 29th St would explain BOTH the stale Eventbrite address and why all three of its listings are cancelled, but nothing fetched states a move, so `venue` follows the site (the org's own current statement) and this is flagged for the maintainer rather than guessed. Both ZIPs are in scope, so the fetcher's ZIP gate passes either way"
           }
+        },
+        {
+          "name": "Casa Galicia de Nueva York",
+          "url": "https://casagaliciany.com/eventos-fiestas.php",
+          "platform": "web",
+          "description": "Casa Galicia is a Galician community club on 31st Avenue in Astoria, founded in 1940, that keeps Galician culture alive through folk dance and art classes, a members' restaurant, senior days, a children's Three Kings party and big holiday fiestas.",
+          "tags": [
+            "galician",
+            "spanish",
+            "folklore",
+            "dance",
+            "cultural club",
+            "family",
+            "seniors"
+          ],
+          "discovery": {
+            "found_via": "web search: Astoria social clubs, which surfaced Casa Galicia on Yelp. Forgotten NY places it on 31st Ave between 37th and 38th St, at 37-09 31st Ave. Verified the site loads and shows a 718 phone number (718-932-1114). Its events page lists the Fiesta Fin de Año on Dec 31, 2026 and the Fiesta Infantil Reyes Magos on Jan 3, 2027, and the homepage also shows a Dec 17 Senior Day and a Dec 18 general meeting. It is a custom PHP site with no iCal feed.",
+            "found_on": "2026-12-19"
+          },
+          "last_activity": {
+            "date": "2026-12-18",
+            "summary": "Junta General Ordinaria (Dec 18); Fiesta Fin de Año 2026 and Fiesta Infantil Reyes Magos both posted and upcoming",
+            "where": "casagaliciany.com",
+            "source_url": "https://casagaliciany.com/eventos-fiestas.php",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "rendered",
+            "url": "https://casagaliciany.com/eventos-fiestas.php",
+            "item": "ul.evul li.evli",
+            "title": "h2",
+            "date": "li.fecha",
+            "time": "li.hora",
+            "link": "a.sabermas2",
+            "wait_for": "ul.evul li.evli",
+            "min_count": 1,
+            "reason": "curate 2026-12-19: VERIFIED real, active and in scope; flag cleared; UPGRADED manual → `rendered` with selectors tested live via render_probe.py. IN SCOPE and ASTORIA NY, not Oregon: /contacto.php prints \"37-09 31 Avenue\" / \"Astoria, NY, 11103\" with phones \"718 932 1114\" and \"718 932 1115\" and info@casagaliciany.com — 11103 is inside 11101-11106/11109, and there is no 97103 ZIP, no 503 number and no Clatsop marker on any page fetched. REAL ORG, NOT A PARKED/SPAM DOMAIN: Galician- and Spanish-language content throughout, a \"Comunidad Gallega de Nueva York\" footer, an arte-y-folclore classes page and facebook.com/casa.galicia. ACTIVE: the events page carries two UPCOMING fiestas — \"Fiesta Fin de Año 2026\" (12/31/2026, \"Jueves 31 de diciembre 2026, de 8PM a 4AM\") and \"Fiesta Infantil Reyes Magos\" (01/03/2027, \"A las 3 pm\") — and the home page shows a \"Junta General Ordinaria\" on \"Viernes, 18 de diciembre\" and \"Elecciones Casa Galicia 2026\" on \"Domingo, 13 de diciembre\", i.e. club business THIS WEEK, not a 2020 archive (the 2020 dates on the site are in its photo gallery only). THE MARKUP, so nobody re-derives it: this is an Adobe Muse export (auto-generated `temp_no_id` / `data-orig-id` chrome, text injected into placeholder spans), which is why probe_venues.py calls it \"custom/unknown, manual\" and finds no feed — there is NO iCal, RSS, JSON-LD, Eventbrite or ticket link anywhere. But the events list itself is a clean server-rendered island inside `div.contenido`: `ul.evul > li.evli`, with `h2` for the title, `li.fecha` for a US-format date (\"12/31/2026\"), `li.hora` for the clock (\"A las 8pm\") and `a.sabermas2` for the per-event detail link (eventos-fiestas-detalles.php?notID=408), which `clean_url` keeps the query string on. Muse renders several responsive breakpoint copies of the page chrome, so the duplication worry is real — but it was MEASURED, not assumed: `ul.evul li.evli` matches EXACTLY 2 items on the rendered page, because `div.contenido` is a single `shared_content` node. The Spanish prose date in the sibling `<p>` is deliberately NOT used; `li.fecha` is the machine field and parses unambiguously. ONE KNOWN GAP, not a break: the home page's \"Senior Day\" (\"Jueves 17 de diciembre 2026\", notID=407) is a noticias item and never reaches ul.evul, so recurring senior days will not publish from this fetcher — if the maintainer wants them, noticias.php needs its own block. Re-probe only if the Muse template is replaced."
+          },
+          "venue": "Casa Galicia, 37-09 31st Ave, Astoria, NY 11103"
         }
       ]
     },
@@ -7414,7 +7486,7 @@
           },
           "fetch": {
             "type": "manual",
-            "reason": "curate 2026-12-02: checked, still `unverified`, and here is why — don't re-probe the same three URLs. The host profile is REAL: it renders the name \"Repair Cafe QNS\", handle @RepairCafeQNS, the bio \"Queens-based community-powered initiative where neighbors come to repair, reuse, & learn\", \"Joined August 2026\", \"5 Hosted\", \"2 Attended\" and a link to instagram.com/repaircafeqns. What could NOT be established is SCOPE: the profile publishes no event titles, dates or venues, so there is no evidence any session happens in Astoria/LIC/Sunnyside rather than elsewhere in Queens, and \"QNS\" is borough-wide branding. Tried and failed: api.lu.ma/ics/get?entity=user&id=RepairCafeQNS → 404; luma.com/repaircafeqns → 404; luma.com/user/RepairCafeQNS/events → 200 but the same 649-char profile shell. Rendered headless too: the DOM yields 8 links, all chrome (/, /discover, /signin), and no event cards — Luma loads a host's event list from its private API. The discovery note's claim of sessions co-hosted at The Collaboratory in LIC is NOT corroborated: we already carry The Collaboratory's own iCal (231 events parsed) and it contains no Repair Café event, so that clause was dropped from the description. Wire this the moment a Luma CALENDAR id surfaces — then `ical` on https://api.lu.ma/ics/get?entity=calendar&id=cal-<id>, exactly as Astoria Game Developers is wired. A user/host profile has no such feed."
+            "reason": "curate 2026-12-02: checked, still `unverified`, and here is why — don't re-probe the same three URLs. The host profile is REAL: it renders the name \"Repair Cafe QNS\", handle @RepairCafeQNS, the bio \"Queens-based community-powered initiative where neighbors come to repair, reuse, & learn\", \"Joined August 2026\", \"5 Hosted\", \"2 Attended\" and a link to instagram.com/repaircafeqns. What could NOT be established is SCOPE: the profile publishes no event titles, dates or venues, so there is no evidence any session happens in Astoria/LIC/Sunnyside rather than elsewhere in Queens, and \"QNS\" is borough-wide branding. Tried and failed: api.lu.ma/ics/get?entity=user&id=RepairCafeQNS → 404; luma.com/repaircafeqns → 404; luma.com/user/RepairCafeQNS/events → 200 but the same 649-char profile shell. Rendered headless too: the DOM yields 8 links, all chrome (/, /discover, /signin), and no event cards — Luma loads a host's event list from its private API. The discovery note's claim of sessions co-hosted at The Collaboratory in LIC is NOT corroborated: we already carry The Collaboratory's own iCal (231 events parsed) and it contains no Repair Café event, so that clause was dropped from the description. Wire this the moment a Luma CALENDAR id surfaces — then `ical` on https://api.lu.ma/ics/get?entity=calendar&id=cal-<id>, exactly as Astoria Game Developers is wired. A user/host profile has no such feed. | curate 2026-12-19: re-read the profile only (no re-probing of the four dead URLs above) and the 12-02 ruling STANDS — still `unverified`, still `manual`, still blocked on SCOPE and not on effort. One datum has moved and is worth recording because it is the only life signal this source emits: the counter now reads \"6 Hosted\" where 12-02 recorded \"5 Hosted\", so they ran another session in the intervening two and a half weeks and the initiative is plainly alive. It still publishes no event title, date or venue anywhere on the profile, so there is STILL no evidence any session lands in 11101-11106/11109 rather than elsewhere in Queens — alive but unplaceable. Don't re-probe; just re-read the Hosted counter next pass."
           }
         },
         {
@@ -7750,21 +7822,21 @@
             "zines",
             "events roundup"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "web search: Astoria neighborhood Substack newsletter",
             "found_on": "2026-07-12"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "date": "2026-12-11",
+            "summary": "\"astoria zine club dispatch no. 74\" — the weekly roundup is running on schedule",
             "where": "astoriazineclub.substack.com",
-            "source_url": "https://astoriazineclub.substack.com/",
-            "confidence": "unknown"
+            "source_url": "https://astoriazineclub.substack.com/feed",
+            "confidence": "high"
           },
           "fetch": {
-            "type": "manual",
-            "reason": "discovered 2026-07-12; unverified"
+            "type": "rss",
+            "url": "https://astoriazineclub.substack.com/feed",
+            "reason": "curate 2026-12-19: VERIFIED real, active and in scope; flag cleared (it had sat `unverified` with a bare 'discovered 2026-07-12' note since July, never triaged); UPGRADED manual → `rss` as a FRESHNESS/signal source alongside the other four neighborhood feeds (Astoria Post, Give Me Astoria, LIC Journal, Astoria Feminist Book Group). IN SCOPE and QUEENS NY, not Oregon: the dispatch calls itself \"one convenient location for the happenings this week in Astoria!\", the sign-off reads \"curated, written, and sent by me, a human lesbian in Queens!\", the subscribe widget says \"made with love in queens, ny!\", and the venues it rounds up are ours — Medusa, Bohemian, Astoria Art Center, Cafe Dahlia, Astoria Park, The Ditty, Malikah Center, The Rolling Library, 31st Ave Open Streets. No 97103 ZIP, no 503 number, no Clatsop marker. ACTIVE, decisively: the feed is HTTP 200 and the dispatch ships WEEKLY on Fridays — no. 74 (Fri, 11 Dec 2026), no. 73 (Fri, 04 Dec 2026), no. 72 (Fri, 20 Nov 2026), no. 71 (Fri, 13 Nov 2026), no. 70 (Fri, 06 Nov 2026) — i.e. a post eight days ago and 74 issues deep. WHY `rss` AND NOT AN EVENT FETCHER, so nobody tries to upgrade this: it DOES carry dated events (\"Astoria Food Pantry's Annual Toy Drive (drop off by December 12th)\", \"Astoria Lesbian Book Club (meeting December 18th)\"), but they live as PROSE inside each issue, grouped under weekday headings and linking out to individual Instagram posts — there is no events page, no calendar, no per-event URL and nothing structured to parse, so `rss` for freshness is the ceiling here and this source will sit under `signal`, which is correct and not a break. The site page itself is a subscribe wall listing no posts; always read /feed, not /. WORTH KNOWING: this is a CURATOR, so what it covers mostly reaches the calendar already through the host venues and the Instagram path — treat it as corroboration, and expect its picks to turn up in dupe checks against venue copies."
           }
         },
         {
@@ -7820,29 +7892,30 @@
           "name": "Stories from 1110x",
           "url": "https://stories1110x.substack.com/",
           "platform": "web",
-          "description": "A community blog and newsletter run by three neighborhood residents telling stories from Astoria, Long Island City, and Sunnyside, still publishing into 2026.",
+          "description": "A community blog telling stories from Astoria, Long Island City and Sunnyside. Dormant — its newest post is from April 2024, and it never carried event listings.",
           "tags": [
             "blog",
             "newsletter",
             "local-stories",
             "substack"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "web search: Astoria Queens neighborhood blog newsletter substack 2026",
             "found_on": "2026-07-26"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "date": "2024-04-01",
+            "summary": "\"Community composting: Fighting city greenwashing, one scrap at a time\" — the newest post in the feed, 32 months old",
             "where": "stories1110x.substack.com",
-            "source_url": "https://stories1110x.substack.com/",
-            "confidence": "unknown"
+            "source_url": "https://stories1110x.substack.com/feed",
+            "confidence": "high"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-07-26; unverified"
-          }
+            "reason": "curate 2026-12-19: CLOSED. It had sat `unverified` with a bare 'discovered 2026-07-26' note since July, never triaged; verified tonight and the verdict is dormant, so the flag is resolved by closing rather than clearing. REAL and IN SCOPE, that part checks out: both the site and /feed are HTTP 200 (not blocked) and the publication's own tagline is \"A blog about Astoria, LIC and Sunnyside in Queens, NY\" — Queens NEW YORK, with no 97103 ZIP, no 503 number and no Clatsop marker anywhere. NOT ACTIVE, which is the whole decision: the RSS feed's newest item is \"Community composting: Fighting city greenwashing, one scrap at a time\", pubDate Mon, 01 Apr 2024 20:00:24 GMT — THIRTY-TWO MONTHS before tonight — and the items behind it run backwards through 2023 (\"The dispute over Astoria and Long Island City's border, settled\", 29 Nov 2023; \"How Astoria's one and only bookstore came to be\", 12 Oct 2023; \"The outdoor book swap that began with a reality TV show\", 11 Sep 2023; \"How the 31st ave open street reimagines Astoria's public spaces\", 01 Jul 2023). Ignore the feed's lastBuildDate of 19 Dec 2026 — Substack regenerates that on every request and it is NOT a post date; reading it as one is how a dead feed looks alive. The old description's \"still publishing into 2026\" was simply wrong and is corrected above. SECOND REASON, independent of dormancy: it was never an event source at all — the feed carries feature articles only, with no dated events, no calendar, no events page and nothing structured, so even a revival would make it an `rss` freshness signal at best, not a calendar. Closed rather than left `unverified`: a 32-month silence on a feed that answers HTTP 200 is a determinate reading, not an 'cannot tell'. Reopen only if a post dated after 2026 appears."
+          },
+          "status": "closed",
+          "closed_on": "2026-12-19"
         },
         {
           "name": "Astoria-Long Island City Patch",

@@ -1698,6 +1698,13 @@
     "name": "Cannelle, 5-11 47th Ave, Long Island City, NY 11101",
     "verified": false
   },
+  "Casa Galicia de Nueva York": {
+    "lat": 40.762057,
+    "lng": -73.918267,
+    "source": "google",
+    "name": "Casa Galicia de Nueva York",
+    "verified": false
+  },
   "Cathedral of Saint Markella, 22-68 26th Street, Astoria": {
     "lat": 40.77694,
     "lng": -73.915601,

@@ -466,5 +466,14 @@
       "NYC Footy — Astoria & LIC -> sports"
     ],
     "skipped": []
+  },
+  {
+    "ran_at": "2026-12-19T01:47:26",
+    "returned": 2,
+    "added": [
+      "Ashreynu -> neighborhood",
+      "Casa Galicia de Nueva York -> arts"
+    ],
+    "skipped": []
   }
 ]
