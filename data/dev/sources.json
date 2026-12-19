@@ -8109,6 +8109,19 @@
   "dupe_supersedes": [
     {
       "keep": {
+        "date": "2026-12-20",
+        "source_url": "instagram.com/p/Dg7rkt0JQGR",
+        "title_contains": "Derry Rovers"
+      },
+      "defer": {
+        "date": "2026-12-20",
+        "source_url": "instagram.com/p/DhG7uCckcxG",
+        "title_contains": "Derry Rovers"
+      },
+      "reason": "one-off (dupe-scan 2026-12-19, ruled unattended curate pass 2026-12-19): CONFIRMED the same friendly match — NY International FC vs. Derry Rovers, 2026-12-20 12:00, at the same field under two venue-name spellings ('Con Edison Field' vs 'Con Edison Soccer Field'). DECISIVE on which copy is the aggregator: instagram.com/p/DhG7uCckcxG is reused verbatim as `source_url` for dozens of UNRELATED events across 2026-12-19/20 in this same scrape (a weekend-roundup post bundling many different venues and happenings), so it is a curator repost, not a dedicated listing. instagram.com/p/Dg7rkt0JQGR is a standalone post about only this match. KEEPING THE DEDICATED POST as the closer stand-in for the official listing and deferring the roundup copy; both selectors are pinned by `source_url` + `title_contains` (not `community`, which differs only by a 'Field'/'Soccer Field' spelling the venue-scoped passes don't fold) and scoped to this one event's title so the rule can't touch any other item the roundup post covers. Date-scoped one-off; apply_dupe_supersedes resurfaces the roundup copy on its own if the dedicated post is ever taken down."
+    },
+    {
+      "keep": {
         "date": "2026-12-11",
         "source_url": "instagram.com/p/DgWesCKm8cR",
         "title_contains": "Movie Night Pyjama Party"
