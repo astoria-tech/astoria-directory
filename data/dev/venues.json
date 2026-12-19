@@ -125,6 +125,13 @@
     "name": "2nd Chance Candles, 36-01 10th St, Queens",
     "verified": false
   },
+  "2nd Chance Candles, 36-01 10th Street, Long Island City": {
+    "lat": 40.761166,
+    "lng": -73.940666,
+    "source": "google",
+    "name": "2nd Chance Candles, 36-01 10th Street, Long Island City",
+    "verified": false
+  },
   "2nd Chance Candles, Astoria": {
     "lat": 40.761166,
     "lng": -73.940666,
@@ -538,6 +545,10 @@
     "source": "google",
     "name": "3636 Studio, 3601 36th Avenue, Astoria, NY, 11106, United States",
     "verified": false
+  },
+  "36th Avenue, Astoria": {
+    "lat": null,
+    "tried": "2026-12-19"
   },
   "37 St btw 34 & 35 Aves, 37 St btw 34 & 35 Aves, Astoria": {
     "lat": null,
@@ -6202,6 +6213,10 @@
     "source": "google",
     "name": "The Collaboratory, 21-07 41st Ave, Long Island City",
     "verified": false
+  },
+  "The DEN": {
+    "lat": null,
+    "tried": "2026-12-19"
   },
   "The Ditty": {
     "lat": 40.774833,
