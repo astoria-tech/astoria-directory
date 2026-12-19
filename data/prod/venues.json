@@ -189,6 +189,13 @@
     "name": "31-89 Crescent St, 31-89 Crescent Street, Queens, NY 11106, Queens",
     "verified": false
   },
+  "31-89 Crescent St, Astoria, NY 11106": {
+    "lat": 40.76353,
+    "lng": -73.928165,
+    "source": "google",
+    "name": "31-89 Crescent St, Astoria, NY 11106",
+    "verified": false
+  },
   "31st Ave & 34th St, 31st Ave & 34th St, Astoria": {
     "lat": 40.763212,
     "lng": -73.9211,
@@ -711,6 +718,13 @@
     "lng": -73.940816,
     "source": "google",
     "name": "AlterWork Studios, Astoria",
+    "verified": false
+  },
+  "AlterWork Studios, Astoria, NY": {
+    "lat": 40.754356,
+    "lng": -73.940816,
+    "source": "google",
+    "name": "AlterWork Studios, Astoria, NY",
     "verified": false
   },
   "Alterwork Studios, 40-20 22nd St, Long Island City, NY 11101": {
@@ -1847,6 +1861,13 @@
     "lng": -73.92573,
     "source": "google",
     "name": "Church of the Redeemer, Astoria",
+    "verified": false
+  },
+  "Château le Woof, 31-01 Vernon Blvd, Astoria, NY 11106": {
+    "lat": 40.76912,
+    "lng": -73.935204,
+    "source": "google",
+    "name": "Château le Woof, 31-01 Vernon Blvd, Astoria, NY 11106",
     "verified": false
   },
   "Château le Woof, 3101 Vernon Blvd, Astoria, NY, 11106, United States": {
@@ -3007,6 +3028,13 @@
     "lng": -73.922435,
     "source": "google",
     "name": "Hei Tiki & Sushi Bar, 34-20 Broadway, Astoria, NY 11106",
+    "verified": false
+  },
+  "Home Ec NYC, 44-02 23rd St #315, Long Island City, NY 11101": {
+    "lat": 40.749095,
+    "lng": -73.944709,
+    "source": "google",
+    "name": "Home Ec NYC, 44-02 23rd St #315, Long Island City, NY 11101",
     "verified": false
   },
   "Home Ec NYC, Astoria": {
@@ -4192,6 +4220,13 @@
     "lng": -73.928165,
     "source": "google",
     "name": "Mosaic of Ideas, 31-89 Crescent Street, Astoria, NY 11106, Astoria",
+    "verified": false
+  },
+  "Mosaic of Ideas, 31-89 Crescent Street, Astoria, NY, 11106": {
+    "lat": 40.76353,
+    "lng": -73.928165,
+    "source": "google",
+    "name": "Mosaic of Ideas, 31-89 Crescent Street, Astoria, NY, 11106",
     "verified": false
   },
   "Mosaic of Ideas, 31-89 Crescent Street, Queens, NY 11106, Queens": {
@@ -5588,6 +5623,13 @@
     "name": "Sky Farm LIC by Variety Boys and Girls Club of Queens, Long Island City",
     "verified": false
   },
+  "Sky Farm LIC, 37-18 Northern Blvd, Long Island City, NY 11101": {
+    "lat": 40.751924,
+    "lng": -73.925419,
+    "source": "google",
+    "name": "Sky Farm LIC, 37-18 Northern Blvd, Long Island City, NY 11101",
+    "verified": false
+  },
   "Sky Farm LIC, Long Island City": {
     "lat": 40.75195,
     "lng": -73.925414,
@@ -6453,6 +6495,13 @@
     "lng": -73.911287,
     "source": "google",
     "name": "The Honey House at Astor Apiaries, Astoria",
+    "verified": false
+  },
+  "The Honey House, 33-22 23rd Ave, Astoria, NY 11105": {
+    "lat": 40.773002,
+    "lng": -73.911408,
+    "source": "google",
+    "name": "The Honey House, 33-22 23rd Ave, Astoria, NY 11105",
     "verified": false
   },
   "The Irish Rover, Astoria": {
