@@ -1768,6 +1768,13 @@
     "name": "Charybdis Playground, Shore Blvd, Astoria, NY 11102, USA",
     "verified": false
   },
+  "Chateau Le Woof, 31-01 Vernon Blvd, Astoria": {
+    "lat": 40.76912,
+    "lng": -73.935204,
+    "source": "google",
+    "name": "Chateau Le Woof, 31-01 Vernon Blvd, Astoria",
+    "verified": false
+  },
   "Chateau Le Woof, Astoria": {
     "lat": 40.769032,
     "lng": -73.935646,
@@ -1924,6 +1931,13 @@
     "lng": -73.904734,
     "source": "google",
     "name": "Con Edison Field, 33-01 20th Avenue, Astoria",
+    "verified": false
+  },
+  "Con Edison Soccer Field, Astoria": {
+    "lat": 40.779703,
+    "lng": -73.906674,
+    "source": "google",
+    "name": "Con Edison Soccer Field, Astoria",
     "verified": false
   },
   "Connected Chef Community Fresh Market, Astoria": {
@@ -3146,6 +3160,13 @@
     "name": "JCC- CHABAD LIC, 12-01 Jackson Avenue, Long Island City, New York, 11101",
     "verified": false
   },
+  "Jack Jones, Astoria": {
+    "lat": 40.773387,
+    "lng": -73.906582,
+    "source": "google",
+    "name": "Jack Jones, Astoria",
+    "verified": false
+  },
   "Jackson Hewitt Tax Service, 28-17 Steinway Street, Astoria": {
     "lat": 40.764877,
     "lng": -73.913848,
@@ -4019,6 +4040,13 @@
     "lng": -73.919472,
     "source": "google",
     "name": "Millie's Coffee Co, Astoria",
+    "verified": false
+  },
+  "Millie's Coffee Co., 25-83 31st St, Astoria": {
+    "lat": 40.768381,
+    "lng": -73.919472,
+    "source": "google",
+    "name": "Millie's Coffee Co., 25-83 31st St, Astoria",
     "verified": false
   },
   "Millie's Coffee Co., Astoria": {
