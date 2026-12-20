@@ -1436,5 +1436,27 @@
     "deferred_on": "2026-12-16",
     "ruled_on": "2026-12-17",
     "ruling": "NOT a duplicate — two separate parties in two rooms of one building, settled by fetching both pages (HTTP 200, server-rendered, nothing JS-empty). Different rooms: the Saske page's body reads '📍 Melrose Ballroom – Astoria, NY' while FUNK IT's reads 'at Melrose Penthouse' / '📍 Melrose Penthouse – Astoria, NY' (its generic location line still says 'Melrose Ballroom', an internal inconsistency on the venue's own template, but its body names the Penthouse twice). Different lineups: 'SASKE LIVE' vs unnamed 'Brazilian DJs'. Different ticketing: Saske links out to Eventbrite (eventbrite.com/e/new-years-eve-with-saske-live-tickets-2004071303216), FUNK IT names no platform. FUNK IT alone carries '🥂 Open Bar: 10:00 PM – 11:00 PM', '🤍 Dress Code: White attire encouraged' and 'VIP Tables & Bottle Service Available'. Decisive on top of that: each page lists the OTHER as its own prev/next event (Saske's next = FUNK IT; FUNK IT's previous = Saske), i.e. the venue's own calendar treats them as two consecutive listings, and FUNK IT's next is 'PENTHOUSE PROJECT VOL. 2' on Jan 15 — the Penthouse series it belongs to. Shared date, 22:00–06:00 window and street address (36-08 33rd Street, Queens, NY 11106) are the building, not the event. Both kept, no supersede, no fix. Confirms the 2026-12-16 pass's read of this venue's multi-room pattern; don't re-litigate."
+  },
+  {
+    "date": "2026-12-20",
+    "members": [
+      {
+        "title": "Walk with @walkingqueensastoria",
+        "community": "Wolfhound",
+        "time": "10:00",
+        "url": "https://www.instagram.com/p/DhG7uCckcxG/",
+        "source_url": "https://www.instagram.com/p/DhG7uCckcxG/"
+      },
+      {
+        "title": "Hang with Santa",
+        "community": "Jack Jones",
+        "time": "14:00",
+        "url": "https://www.instagram.com/p/DhG7uCckcxG/",
+        "source_url": "https://www.instagram.com/p/DhG7uCckcxG/"
+      }
+    ],
+    "reason": "dupe-scan (LLM) flags this pair: both rows carry the identical source Instagram post URL (instagram.com/p/DhG7uCckcxG/), which is its own signal for a duplicate extraction.",
+    "why_deferred": "Uncertain which way this cuts. The two rows share nothing else — different titles, different communities/venues (Wolfhound vs Jack Jones), different times (10:00 vs 14:00) — which is NOT the shape of a duplicate (same event, two labels); it looks more like one Instagram post (a multi-item roundup, or a carousel with two flyers) that genuinely names two separate happenings, each correctly attributed to its own venue by the parser. But it could also be an extraction bug that mismatched a title/venue pairing from a multi-image post. Not resolved here (no logged-out fetch of the permalink run this pass) — a human, or a future pass with fetch access, should read the actual post caption/images before ruling either way.",
+    "deferred_on": "2026-12-20"
   }
 ]

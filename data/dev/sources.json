@@ -10652,6 +10652,32 @@
         "title_contains": "2027 Mid-Winter Children's Festival"
       },
       "reason": "one-off: the SAME newyorkirishcenter.org event page scraped twice under two rows — both read 'at 10:00, same title, same venue, but the second row's own URL path still reads '/events/2027/2/18/...-s8yfn' (Feb 18, matching the first row), even though its scraped `date` field says 2027-02-19. There is no second festival day advertised anywhere on the site; the '-s8yfn' suffix is a Squarespace auto-slug, not a second listing, and the off-by-one date is a scrape artifact of reading that duplicate slug. Keep the row whose date matches its own URL (2/18); not generalized into a keying rule because a URL-prefix + adjacent-date merge would risk folding a GENUINE multi-day festival (several Astoria venues run same-title weekend events across consecutive days) into one. Found via dupe-scan (LLM) 2026-12-17."
+    },
+    {
+      "keep": {
+        "date": "2026-12-20",
+        "community": "SingleCut Beersmiths",
+        "title_contains": "Holiday Market"
+      },
+      "defer": {
+        "date": "2026-12-20",
+        "community": "SingleCut Tap Room QNS",
+        "title_contains": "Holiday"
+      },
+      "reason": "one-off: SingleCut's 2026-12-20 13:00 holiday market, listed twice — once on the declared source's own account (@singlecutqns, community 'SingleCut Beersmiths', 'SingleCut's Annual Holiday Market') and once under an ig-parser scrape that came back with the inconsistent spelling 'SingleCut Tap Room QNS' ('SingleCut Christmas Holiday Craft Market'), same address (19-33 37th St) and start time. Titles share only {holiday, market} once normalized (the possessive 's' and 'Christmas'/'Annual'/'Craft' don't match), under the dedupe_fuzzy >=3-shared floor, so no deterministic pass bridges them even if the venue spelling were aliased. Keep the declared source's copy. Found via dupe-scan (LLM) 2026-12-20."
+    },
+    {
+      "keep": {
+        "date": "2026-12-21",
+        "community": "The DEN",
+        "title_contains": "Dread Ball"
+      },
+      "defer": {
+        "date": "2026-12-21",
+        "community": "Medusa Art Studios",
+        "title_contains": "Dreadball"
+      },
+      "reason": "one-off: 2026-12-20's curate pass already pinned 'The Dread Ball: Yuletide Revels' (community 'The DEN', @dragoneventsnyc) to Medusa Art Studios' address off the organiser's own Eventbrite page (links.fans/dragoneventsnyc -> eventbrite.com/e/the-dread-ball-yuletide-revels-tickets-2004464348826, which prints the Medusa address) — the authoritative listing, same pattern as the Zero Vision Cinema / host-venue entries above (organiser's own listing beats the host venue's repost). Medusa's own Instagram post of the same night ('LARP: The Dreadball: Yuletide Revels') is the venue's repost; titles share only {yuletide, revels} once normalized ('Dreadball' run together vs 'Dread Ball' spaced splits the rest), under the dedupe_fuzzy >=3-shared floor. Keep the organiser's listing. Found via dupe-scan (LLM) 2026-12-20."
     }
   ],
   "location_overrides": [
