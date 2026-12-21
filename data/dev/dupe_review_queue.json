@@ -1458,5 +1458,29 @@
     "reason": "dupe-scan (LLM) flags this pair: both rows carry the identical source Instagram post URL (instagram.com/p/DhG7uCckcxG/), which is its own signal for a duplicate extraction.",
     "why_deferred": "Uncertain which way this cuts. The two rows share nothing else — different titles, different communities/venues (Wolfhound vs Jack Jones), different times (10:00 vs 14:00) — which is NOT the shape of a duplicate (same event, two labels); it looks more like one Instagram post (a multi-item roundup, or a carousel with two flyers) that genuinely names two separate happenings, each correctly attributed to its own venue by the parser. But it could also be an extraction bug that mismatched a title/venue pairing from a multi-image post. Not resolved here (no logged-out fetch of the permalink run this pass) — a human, or a future pass with fetch access, should read the actual post caption/images before ruling either way.",
     "deferred_on": "2026-12-20"
+  },
+  {
+    "date": "2026-12-31",
+    "members": [
+      {
+        "title": "AGENDA QUEENS NEW YEARS EVE PARTY 2027",
+        "community": "Agenda",
+        "time": "21:00",
+        "url": "https://events.qns.com/event/agenda-queens-new-years-eve-party-2027/",
+        "source_url": "https://events.qns.com/event/agenda-queens-new-years-eve-party-2027/"
+      },
+      {
+        "title": "Game On 2027 New Year's Eve Party",
+        "community": "Medusa Art Studios and Events Bar / Cafe",
+        "time": "21:00",
+        "url": "https://www.instagram.com/p/Dg_EAAeBmqP/",
+        "source_url": "https://www.instagram.com/p/Dg_EAAeBmqP/"
+      }
+    ],
+    "reason": "check-dupes (deterministic) flagged '60% title overlap (2027, party, years), different venue' — two 2026-12-31 21:00 New Year's Eve parties. dupe-scan (LLM), run the same pass, did NOT include this pair among its confident groups (0 groups returned).",
+    "why_deferred": "NOT a duplicate — DO NOT merge or supersede, and don't re-litigate this cluster. The title overlap is only the generic tokens {2027, party, years}; the distinguishing words are the two venue names. Agenda carries its own street address, 28-18 31st St, Astoria, NY 11102 (lat 40.768160, lng -73.920574) — the same address already settled as a distinct venue in the 2026-12-02 Code Astoria/Agenda ruling in this queue — while Medusa Art Studios is at 18-14 Astoria Blvd, about three-quarters of a mile away. Two nightclubs each throwing their own 9 PM NYE party is the expected pattern here, same as the standing Troublesome Trivia and Code Astoria/Agenda entries above.",
+    "deferred_on": "2026-12-21",
+    "ruled_on": "2026-12-21",
+    "ruling": "NOT a duplicate — different venues with different published addresses (Agenda vs. Medusa Art Studios). No fix applied."
   }
 ]
