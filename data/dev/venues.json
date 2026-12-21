@@ -2866,6 +2866,13 @@
     "name": "Green Space, 37-24 24th St, Long Island City, New York, 11101",
     "verified": false
   },
+  "Green apple delight Astoria": {
+    "lat": 40.769005,
+    "lng": -73.924983,
+    "source": "google",
+    "name": "Green apple delight Astoria",
+    "verified": false
+  },
   "Greenspace Studio, 37-24 24th St, Suite 211, Long Island City, NY, 11101": {
     "lat": 40.756627,
     "lng": -73.936487,
@@ -5962,6 +5969,13 @@
     "lng": -73.916784,
     "source": "google",
     "name": "Sunshine Cafe, Astoria",
+    "verified": false
+  },
+  "Sunswick 35/35, Astoria": {
+    "lat": 40.756569,
+    "lng": -73.925539,
+    "source": "google",
+    "name": "Sunswick 35/35, Astoria",
     "verified": false
   },
   "Sunswick, Astoria": {
