@@ -8197,6 +8197,19 @@
   "dupe_supersedes": [
     {
       "keep": {
+        "date": "2026-12-22",
+        "source_url": "instagram.com/p/DhNfbJIEh-X",
+        "title_contains": "21st Birthday Celebration"
+      },
+      "defer": {
+        "date": "2026-12-22",
+        "source_url": "instagram.com/p/DhG7uCckcxG",
+        "title_contains": "21st birthday"
+      },
+      "reason": "one-off (dupe-scan 2026-12-22): CONFIRMED same happening — 'Sunswick 35/35 21st Birthday Celebration' (community 'Sunswick 35/35', @20:00) and 'Sunswick's 21st birthday' (community 'Sunswick', @20:00) are the same party under two name spellings. KEEPING THE VENUE'S OWN POST: instagram.com/p/DhNfbJIEh-X/ is a standalone post about only this party (it appears nowhere else in this file), filed under the bar's own community card ('Sunswick 35/35'). DEFERRING THE CURATOR COPY: instagram.com/p/DhG7uCckcxG is the same @weheartastoria weekend-roundup post already documented elsewhere in this file (Strolling Mariachi Band, Derry Rovers, and the Wolfhound/Jack Jones pair in the review queue) as reused verbatim as `source_url` for dozens of unrelated events this same week — a curator repost, not a dedicated listing. Pinned by `source_url` + `title_contains` on both sides (not `community`, which differs only by the '35/35' suffix) and scoped to this one event's title so the rule can't touch any other item that roundup post covers. Date-scoped one-off; apply_dupe_supersedes resurfaces the roundup copy on its own if the dedicated post is ever taken down."
+    },
+    {
+      "keep": {
         "date": "2026-12-19",
         "community": "Central Astoria LDC",
         "title_contains": "Strolling Mariachi Band"
@@ -10484,9 +10497,9 @@
         "community": "Astoria Trash Club"
       },
       "defer": {
-        "source_url": "instagram.com/p/DgYHZiUuZUf"
+        "title_contains": "Astoria Trash Club"
       },
-      "reason": "standing (date-paired): Astoria Trash Club's own Google Calendar feed lists each week's cleanup under its own community, one event per host venue ('<Venue> - clean up'), while a single IG swipe post announcing its whole upcoming schedule gets extracted once per venue+date under that venue's own community ('Astoria Trash Club Pickup at <Venue>') — confirmed identical date+time across 4 weeks (VIVA 12-06, Café Dahlia 12-13, Green Apple Delight 12-20, Pita Hot 12-27). Different communities each week, so no venue-scoped pass catches it. Keep the club's own calendar listing (the official source); drop the venue-repost copy. Date-paired, so a stop only the IG post names (not yet on the club's calendar) still shows. Found via dupe-scan (LLM) 2026-12-01."
+      "reason": "standing (date-paired): Astoria Trash Club's own Google Calendar feed lists each week's cleanup under its own community, one event per host venue ('<Venue> - clean up'), while a repost (an IG swipe post or a single-event flyer) announcing the same cleanup gets extracted under that venue's own community, naming the club in its title ('Astoria Trash Club Pickup at <Venue>', 'Astoria Trash Club Final Clean-Up of 2026', ...) — confirmed identical date+time across 5 weeks (VIVA 12-06, Café Dahlia 12-13, Green Apple Delight 12-20, Pita Hot 12-27 via instagram.com/p/DgYHZiUuZUf, Pita Hot 12-27 again via a second repost instagram.com/p/DhNiRwTlqaL). Different communities each week, so no venue-scoped pass catches it. RE-KEYED 2026-12-22 from a pinned `source_url` to `title_contains`: IG permalinks churn week to week (a fresh swipe post each time), so pinning to one post's URL only caught that one week and needed a new entry every time a new post appeared (dupe-scan still flagged 12-27 under the new DhNiRwTlqaL post with the old rule in place) — keying on the club's name in the title is stable across reposts and still can't touch the keeper itself (the club's own listing is titled '<Venue> - clean up', never containing 'Astoria Trash Club'). Keep the club's own calendar listing (the official source); drop the repost copy. Date-paired, so a week only the repost names (not yet on the club's calendar) still shows. Found via dupe-scan (LLM) 2026-12-01, re-tripped 2026-12-22."
     },
     {
       "keep": {
