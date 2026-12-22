@@ -393,6 +393,28 @@
           "members": "~320"
         },
         {
+          "name": "Dragon Events NYC",
+          "url": "https://www.eventbrite.com/o/dragon-events-nyc-121079444460",
+          "platform": "eventbrite",
+          "description": "Dungeons & Dragons nights and themed LARP balls, including a Thursday D&D night at Medusa Art Studios on Astoria Blvd. Runs events in Manhattan too; only the Astoria / LIC / Sunnyside ones are listed here.",
+          "tags": [
+            "tabletop",
+            "dungeons & dragons",
+            "LARP",
+            "games",
+            "in-person"
+          ],
+          "discovery": {
+            "found_via": "curate 2026-12-22 lead (Eventbrite listings at Medusa Art Studios: 'Thursday Night Dungeons & Dragons', 'The Dread Ball: Yuletide Revels'); added by Peter via ops triage",
+            "found_on": "2026-12-22"
+          },
+          "fetch": {
+            "type": "eventbrite",
+            "url": "https://www.eventbrite.com/o/dragon-events-nyc-121079444460",
+            "reason": "added 2026-12-22: the default neighborhood ZIP gate is the scope gate, since the same organizer runs a Tuesday night at Bareburger Hell's Kitchen (dropped as out of area). As of 2026-12-22 the organizer page lists only that Manhattan night, the Medusa Thursday D&D is EventPostponed with no next session and the Dread Ball has passed, so 0 events is expected until it schedules new Astoria dates."
+          }
+        },
+        {
           "name": "Wula Drum",
           "url": "https://wuladrum.com/",
           "platform": "web",
@@ -522,8 +544,10 @@
           "fetch": {
             "type": "meetup",
             "url": "https://www.meetup.com/the-astoria-meetup-group/",
-            "reason": "curate 2026-12-18: reads `empty` and that is GENUINE — the group is defunct, not mis-parsed. Checked the page rather than the feed alone: HTTP 200, not bot-walled, 1,630 members, 312 past events, and the newest past event listed is 'Fishing and Drinks: Gantry Park Pier' on 'Sat, Sep 7, 2019 · 4:00 PM EDT'; the whole visible past list is 2019. A big membership with a seven-year-dead calendar is an abandoned group, not a seasonal gap. The fetcher is correct, so there is nothing to fix in config — this one is a DELETE DECISION for the maintainer, raised under NEEDS A HUMAN on 2026-12-18 rather than closed unilaterally (the card carries no `unverified` flag, so the nightly pass's confirm-or-close remit doesn't cover it). Don't re-probe before that is settled."
-          }
+            "reason": "Peter decided 2026-12-22 (ops triage): dead: the group's last event was 2019-09-07 (1,630 members, no activity since). Closed rather than deleted so discovery does not re-suggest this meetup.com page."
+          },
+          "status": "closed",
+          "closed_on": "2026-12-22"
         },
         {
           "name": "Raising Astoria",
@@ -1829,33 +1853,6 @@
           }
         },
         {
-          "name": "Ditmars Dashers",
-          "url": "https://www.nyrr.org/getinvolved/club/ditmars-dashers",
-          "platform": "web",
-          "description": "A New York Road Runners-affiliated running club founded in Astoria's Ditmars area to get new runners moving together.",
-          "tags": [
-            "running",
-            "fitness",
-            "run club"
-          ],
-          "unverified": true,
-          "discovery": {
-            "found_via": "web search: Ditmars Dashers Astoria running club",
-            "found_on": "2026-07-19"
-          },
-          "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
-            "where": "www.nyrr.org",
-            "source_url": "https://www.nyrr.org/getinvolved/club/ditmars-dashers",
-            "confidence": "unknown"
-          },
-          "fetch": {
-            "type": "manual",
-            "reason": "curate 2026-12-12: checked, STILL `unverified` — the club page is behind a queue wall this pass does not work around. www.nyrr.org/getinvolved/club/ditmars-dashers answers 302 Found and redirects to virtualcorral.nyrr.org, NYRR's virtual waiting-room ('NYRR Queue'), not the club page, so no club name, description, member count, contact, website, social link, activity date or group-run schedule could be read. The redirect was not followed and no headers were changed. Nothing is published from this card, so the wall costs us nothing. Re-check when nyrr.org is not queueing; if the queue is permanent, the club needs a non-NYRR URL (its own site or Strava) before this can be verified at all"
-          }
-        },
-        {
           "name": "Lone Wolf Track Club",
           "url": "https://www.instagram.com/lonewolftc/",
           "platform": "instagram",
@@ -2569,34 +2566,6 @@
           },
           "venue": "31-18 31st Street, Astoria, NY 11106",
           "members": "~1,185"
-        },
-        {
-          "name": "Projekt NYC",
-          "url": "https://www.projektnyc.org/",
-          "platform": "web",
-          "description": "An Astoria-based youth nonprofit that runs community-service and leadership programs for local teens, including Astoria Park beautification days and a kids' spring run club.",
-          "tags": [
-            "youth",
-            "nonprofit",
-            "volunteering",
-            "civic"
-          ],
-          "unverified": true,
-          "discovery": {
-            "found_via": "web search: Astoria Queens run club social club 2026 new",
-            "found_on": "2026-07-19"
-          },
-          "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
-            "where": "www.projektnyc.org",
-            "source_url": "https://www.projektnyc.org/",
-            "confidence": "unknown"
-          },
-          "fetch": {
-            "type": "manual",
-            "reason": "curate 2026-11-29 checked, STILL unverified on SCOPE, not on reality: it is a real, active 501(c)(3) (news posts dated Nov 2026; 'Teen Voices from the 5 Boros Volume 2' with a Dec 11 2026 deadline) and says it is 'based in Astoria, NY', but it publishes no street address and its programs are explicitly citywide ('5 Boros'). Borough-wide/citywide orgs are out of scope for this calendar — a human should decide whether to keep the card || curate 2026-12-20: RE-CHECKED and the 11-29 reading STANDS unchanged, with two dead ends recorded so nobody repeats them. (1) A plain HTTP fetch is useless on this site — it is Wix and every page answers HTTP 200 with the <title> and NO body text (/, /news, /about, /who-we-are, /contact all behaved that way), so I rendered it headless instead: the homepage body reads 'Projekt NYC is a 501(c)(3) nonprofit organization based in Astoria, NY, dedicated to empowering NYC middle and high school students…', impact counters (3,000+ Students Impacted, 50+ Community Projects Completed), a teen-intern call, a newsletter block, 'info@ProjektNYC.org' and the footer '© 2025 by Projekt NYC. Powered and secured by Wix'. Still NO street address, NOT ONE DATE, and the citywide framing is in the org's own first sentence. (2) There is no events path at all: /programs and /get-involved are HTTP 404 and /events is a SOFT 404 — it answers 200 with the site's own \"There's Nothing Here...\" page — so the nav is Home / Who We Are / Gallery / Contests / Contact / Donate with no calendar, and there is no iCal, RSS, Google Calendar embed or Eventbrite/Luma/Meetup organizer anywhere; the only outbound links are a Google Form volunteer sign-up, Givebutter, a Bonfire store and social. So the scope question CANNOT be settled from the site — it publishes no events to locate — and this stays a keep-or-drop judgement for a human rather than a thing another pass can research. Don't re-fetch or re-render this site; if it is ever revisited, the Google Form or Instagram is the only place a dated project would show"
-          }
         },
         {
           "name": "Astoria Homeowners, Tenants & Business Civic Association",
@@ -3331,7 +3300,6 @@
             "volunteer",
             "composting"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "web search: Astoria beautification volunteer garden group",
             "found_on": "2026-06-27"
@@ -3345,9 +3313,10 @@
           },
           "fetch": {
             "type": "manual",
-            "reason": "curate 2026-12-14: COULD NOT VERIFY from outside Instagram, `unverified` deliberately KEPT, and left as-is rather than deleted — every non-IG route is walled or nonexistent, so don't spend another pass on these URLs. Tried and recorded: www.nycgovparks.org/parks/two-coves-community-garden returns HTTP 403 (a bot wall — NOT worked around, per the house rule), greenthumb.nycgovparks.org/garden/?id=288 is a 301 onto that same blocked host so it was not followed, and both plausible own-domains fail DNS outright (twocovesgarden.org and www.twocovescommunitygarden.org, getaddrinfo ENOTFOUND — permanent, don't retry). The IG profile listing is login-walled and we don't work around that; note a specific IG PERMALINK can be read logged-out, so a future pass could settle this if it had a post URL, but the profile feed cannot supply one. So: no street address, no ZIP, no dated activity and no feed of any kind could be obtained — real/active/in-scope are all genuinely undecidable from here, which is why the flag stays up instead of the card being closed. A NYC GreenThumb garden is exactly the kind of source that would be worth wiring if a human can confirm it; see NEEDS A HUMAN (curate 2026-12-14)"
+            "reason": "Peter decided 2026-12-22 (ops triage): verified: a long-running city-registered GreenThumb garden at 11-01 30th Ave (QNS 2010/2018, Patch). Kept open; closing needs positive evidence."
           },
-          "members": "~1,350 followers"
+          "members": "~1,350 followers",
+          "venue": "Two Coves Community Garden, 11-01 30th Ave, Astoria, NY 11102"
         },
         {
           "name": "NYC Parks — Astoria & LIC",
@@ -3989,34 +3958,6 @@
           }
         },
         {
-          "name": "Astoria Performing Arts Center (APAC)",
-          "url": "https://www.facebook.com/APACNY/",
-          "platform": "facebook",
-          "description": "A nonprofit community theater company staging affordable plays and musicals plus free youth and senior arts programs for Queens, recently mounting productions through mid-2026 at its Long Island City stage.",
-          "tags": [
-            "theater",
-            "nonprofit",
-            "performances",
-            "education"
-          ],
-          "unverified": true,
-          "discovery": {
-            "found_via": "web search: Astoria Performing Arts Center 2026 season",
-            "found_on": "2026-06-27"
-          },
-          "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
-            "where": "www.facebook.com",
-            "source_url": "https://www.facebook.com/APACNY/",
-            "confidence": "unknown"
-          },
-          "fetch": {
-            "type": "manual",
-            "reason": "curate 2026-12-11: STILL `unverified`, and now with a hard warning attached — DO NOT point this card at apacny.org. That domain (APAC's historic address) has been taken over and now serves an unrelated gambling-affiliate site: /, /events/, /season/, /shows/ and /tickets/ all return HTTP 200 of the same sportsbook-review page, footed '© 2026 New York Sports Betting. All rights reserved.' with a 'UPDATED: 8TH OF DECEMBER 2026' banner, 1-800-GAMBLER / 1-877-8-HOPENY helplines and affiliate links out to sportsbooks. No theater content, no address, no Event JSON-LD, no feed. Other candidate domains are dead or parked: astoriaperformingartscenter.org, apac-ny.org and astoriaperformingarts.org all fail DNS (getaddrinfo ENOTFOUND), and apacny.com 302s to a hugedomains.com for-sale profile. So the card's only surviving channel is the login-walled facebook.com/APACNY/ page, which was NOT opened or worked around. That leaves the verify/close call unmakeable from here — it needs either Facebook or a web search, and WebSearch has been denied to this runner three nights running. See NEEDS A HUMAN 2026-12-11: either confirm APAC's current home from the Facebook page's own website field, or close the card with closed_on. Don't burn another pass re-probing the domains above"
-          }
-        },
-        {
           "name": "Our House Queens",
           "url": "https://www.ourhousequeens.com/",
           "platform": "web",
@@ -4360,7 +4301,7 @@
         },
         {
           "name": "Katch Astoria",
-          "url": "https://www.katchastoria.com/",
+          "url": "https://www.eventbrite.com/o/katch-astoria-6016159373",
           "platform": "web",
           "description": "A family-owned Astoria gastropub and event space with a steady calendar of trivia nights, bottomless brunch, themed parties, and live performances by local artists (tickets via Eventbrite).",
           "tags": [
@@ -4368,7 +4309,6 @@
             "trivia",
             "live music"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "web search: Astoria live music venue events calendar",
             "found_on": "2026-07-12"
@@ -4382,8 +4322,9 @@
           },
           "fetch": {
             "type": "manual",
-            "reason": "curate 2026-12-09 checked, STILL unverified — and deliberately so: katchastoria.com answers HTTP 403 Forbidden to every automated fetch (both the probe and a plain page fetch). That is a bot wall on a live host, NOT a dead domain, so per house policy it was LEFT ALONE — no user-agent spoofing, no retry with different headers. So nothing on its own site could be read tonight: no address, no hours, no calendar. One piece of INDEPENDENT corroboration did turn up while verifying another card: Queens Craft Brigade's application-policies page names 'the inside restaurant area of Katch' as a holiday-market venue, so the place is real and does host third-party events. The card's claim that tickets run via Eventbrite is therefore the most promising route to wiring it, but finding that organizer page needs a web search, which was not available to this pass. NEXT PASS: look for a Katch Astoria Eventbrite organizer URL and wire `eventbrite` — do not re-fetch the 403 site expecting a different answer"
-          }
+            "reason": "Peter decided 2026-12-22 (ops triage): verified real and active: its own site 403s our fetcher, but it runs an Eventbrite organizer page (url) and lists on Fever/Vivid Seats. Address 31-19 Newtown Ave 11102. Still manual: wiring `eventbrite` is a later, tested step (watch for cancelled events)."
+          },
+          "venue": "Katch Astoria, 31-19 Newtown Ave, Astoria, NY 11102"
         },
         {
           "name": "Arcadia Bar & Kitchen",
@@ -4515,8 +4456,10 @@
           },
           "fetch": {
             "type": "manual",
-            "reason": "curate 2026-12-12: DOMAIN LOST TO GAMBLING SPAM — `url` REMOVED rather than repointed, because there is no page I could fetch and verify as the real bar. sunswick3535.com now answers 301 Moved Permanently to morethanmusicllc.com, which serves an Indonesian online-slots affiliate page titled 'AKUNJP: Link Situs Slot777 Online Agen Slot88 Gacor Hari Ini Gampang Menang x5000', self-described as 'dikenal sebagai link situs slot777 online' and footed '© Copyright 2015 - 2026 AKUNJP | DEEP SEEK'. It mentions no bar, no restaurant, no Astoria and no Sunswick, and has no address. sunswick3535.com/events 301s to the same place. The old description's claim of 'an events page carrying recurring bar programming like trivia' therefore rests on a page that no longer exists, so it has been pulled: DO NOT curate a trivia night here off that sentence. Stays `unverified` and NOT marked closed, because a hijacked domain is not proof a bar shut — only Instagram/Facebook remain and this pass does not open login walls, so whether Sunswick 35/35 is still trading is a call for a human (flagged in the pass summary). DO NOT re-fetch sunswick3535.com or morethanmusicllc.com; the redirect is permanent and the destination is spam"
-          }
+            "reason": "Peter decided 2026-12-22 (ops triage): own website was hijacked by slots spam, but the bar looks open (OpenTable listing live; directories say new owners late 2025). URL now OpenTable, address 35-02 35th St 11106. Still unverified until someone confirms it is serving."
+          },
+          "url": "https://www.opentable.com/r/sunswick-35-35-astoria",
+          "venue": "Sunswick 35/35, 35-02 35th St, Astoria, NY 11106"
         },
         {
           "name": "Sala Astoria",
@@ -4825,7 +4768,7 @@
           },
           "fetch": {
             "type": "manual",
-            "reason": "curate 2026-11-28: thespistheater.com was taken over by a slot-gambling spam site (its /feed/ serves the spam page). No official site found; card points at the TDF venue listing. Never re-add thespistheater.com. || curate 2026-12-16 UPDATE — URL REPOINTED off the third-party directory onto the ORG'S OWN SITE, which I fetched and verified: https://www.hellenicculturalcenter.org/ is HTTP 200 and is unambiguously this organization — it leads 'Archdiocesan Hellenic Cultural Center' and states 'The Hellenic Cultural Center (HCC), was established in 1985, in its current location, in Astoria , New York , through the efforts, dedication and commitment of members of the Greek American Community and the spiritual guidance and leadership of Archbishop Iakovos', and describes the ground-floor chapel 'dedicated to St. Kosmas' where 'Divine Liturgy is celebrated on most Wednesdays'. NOT parked, NOT for sale, NOT spam, NOT gambling — nothing like thespistheater.com. IN SCOPE and ASTORIA NY, not Oregon: it prints '27-09 Crescent Street, Astoria, NY 11102-3142', 'Phone: 718.626.5111', 'Fax: 718.626.1398'; 11102 is inside 11101-11106/11109 and there is no 97103 ZIP or 503 number. This also CORRECTS the card: the old description said 'on Newtown Ave', which came from TDF's subway directions ('Turn left onto Newtown Avenue. Walk to Crescent Street') and not from an address — the venue is on CRESCENT STREET, and the description has been fixed. How this was reached, so nobody repeats it: TDF's listing (the previous url) names the official site as www.hellenic.goarch.org, which is DEAD — DNS 'getaddrinfo ENOTFOUND', and `probe_venues` gets a ConnectionError — and hellenicculturalcenter.org only turned up because TDF prints info@hellenicculturalcenter.org as the contact email. `unverified` DELIBERATELY KEPT, because the url fix is not an activity proof: news.html (HTTP 200) is headed 'Upcoming News & Events' and shows ONE featured Greek folk-tales production with a working 'CLICK HERE FOR RESERVATION' link to retiedredthread.brownpapertickets.com — but it gives NO DATE for it, no date for anything, and its past list ('Pippin', 'A Christmas Carol', 'MY FAIR LADY[Pygmalion]', 'OPA! THE MUSICAL', 'ANTIGONE by Plato School', …) is titles only; the only year visible anywhere is '2011' inside the image filename my_fair_lady_2011.jpg. So I cannot say it is currently programming, and I did not guess. NOTHING TO WIRE: hand-built HTML ('website by NEOWEB'), flat .html pages (index/purpose/chapel/history/what_can_you_do/news/contact), no /events or /calendar path, no iCal, no RSS, no Eventbrite, no JSON-LD, and `probe_venues` returns 'custom/unknown — manual / no machine-readable'. The one real lead for a future pass is the Brown Paper Tickets producer page, which WOULD carry dates."
+            "reason": "curate 2026-11-28: thespistheater.com was taken over by a slot-gambling spam site (its /feed/ serves the spam page). No official site found; card points at the TDF venue listing. Never re-add thespistheater.com. || curate 2026-12-16 UPDATE — URL REPOINTED off the third-party directory onto the ORG'S OWN SITE, which I fetched and verified: https://www.hellenicculturalcenter.org/ is HTTP 200 and is unambiguously this organization — it leads 'Archdiocesan Hellenic Cultural Center' and states 'The Hellenic Cultural Center (HCC), was established in 1985, in its current location, in Astoria , New York , through the efforts, dedication and commitment of members of the Greek American Community and the spiritual guidance and leadership of Archbishop Iakovos', and describes the ground-floor chapel 'dedicated to St. Kosmas' where 'Divine Liturgy is celebrated on most Wednesdays'. NOT parked, NOT for sale, NOT spam, NOT gambling — nothing like thespistheater.com. IN SCOPE and ASTORIA NY, not Oregon: it prints '27-09 Crescent Street, Astoria, NY 11102-3142', 'Phone: 718.626.5111', 'Fax: 718.626.1398'; 11102 is inside 11101-11106/11109 and there is no 97103 ZIP or 503 number. This also CORRECTS the card: the old description said 'on Newtown Ave', which came from TDF's subway directions ('Turn left onto Newtown Avenue. Walk to Crescent Street') and not from an address — the venue is on CRESCENT STREET, and the description has been fixed. How this was reached, so nobody repeats it: TDF's listing (the previous url) names the official site as www.hellenic.goarch.org, which is DEAD — DNS 'getaddrinfo ENOTFOUND', and `probe_venues` gets a ConnectionError — and hellenicculturalcenter.org only turned up because TDF prints info@hellenicculturalcenter.org as the contact email. `unverified` DELIBERATELY KEPT, because the url fix is not an activity proof: news.html (HTTP 200) is headed 'Upcoming News & Events' and shows ONE featured Greek folk-tales production with a working 'CLICK HERE FOR RESERVATION' link to retiedredthread.brownpapertickets.com — but it gives NO DATE for it, no date for anything, and its past list ('Pippin', 'A Christmas Carol', 'MY FAIR LADY[Pygmalion]', 'OPA! THE MUSICAL', 'ANTIGONE by Plato School', …) is titles only; the only year visible anywhere is '2011' inside the image filename my_fair_lady_2011.jpg. So I cannot say it is currently programming, and I did not guess. NOTHING TO WIRE: hand-built HTML ('website by NEOWEB'), flat .html pages (index/purpose/chapel/history/what_can_you_do/news/contact), no /events or /calendar path, no iCal, no RSS, no Eventbrite, no JSON-LD, and `probe_venues` returns 'custom/unknown — manual / no machine-readable'. The one real lead for a future pass is the Brown Paper Tickets producer page, which WOULD carry dates. | 2026-12-22: Peter decided to keep as a directory card as is (real venue, 27-09 Crescent St 11102; no dated calendar). Not a carry-forward item; only a phone call (718-626-5111) would tell more."
           }
         },
         {
@@ -5300,34 +5243,6 @@
             "type": "spothopper",
             "spot_id": 11875,
             "url": "https://thedittybar.com/astoria-the-ditty-monthly-events"
-          }
-        },
-        {
-          "name": "Kaufman Arts District",
-          "url": "https://www.facebook.com/KaufmanArtsDistrict/",
-          "platform": "facebook",
-          "description": "The organization behind Astoria's 24-block Kaufman Arts District, which programs neighborhood arts events and the annual free Backlot Festival; its Facebook page is the live channel.",
-          "tags": [
-            "arts district",
-            "festival",
-            "public art",
-            "neighborhood"
-          ],
-          "unverified": true,
-          "discovery": {
-            "found_via": "web search: Kaufman Arts District Astoria Backlot Festival 2026",
-            "found_on": "2026-08-23"
-          },
-          "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
-            "where": "www.facebook.com",
-            "source_url": "https://www.facebook.com/KaufmanArtsDistrict/",
-            "confidence": "unknown"
-          },
-          "fetch": {
-            "type": "manual",
-            "reason": "curate 2026-12-11: STILL `unverified`, with a hard warning attached — DO NOT point this card at kaufmanartsdistrict.org. Both kaufmanartsdistrict.org and www.kaufmanartsdistrict.org return HTTP 200 of an Indonesian online-gambling spam page titled 'Bakso108 Situs Game Online: Komunitas, Pengalaman, dan Hiburan Digital Masa Kini', pitching 'Slot Online, Tembak Ikan, Live Casino, Sportsbook, hingga Togel' with a 'DAFTAR BAKSO108 SEKARANG!' call to action and a 'Copyright 2026 BAKSO108' line, on a reused news template; it even claims its own domain is 'baru didaftarkan (domain age 2 minggu)'. Not parked, not for sale — hijacked/re-registered. Nothing on it mentions the district, Kaufman Astoria Studios or the Backlot Festival, and it has no address, no events and no feed. kaufmanartsdistrict.com and www.kaufmanartsdistrict.nyc both fail DNS (getaddrinfo ENOTFOUND). kaufmanastoria.com is live but is the STUDIO, a different entity — 'A World-Class Destination for Film & TV Production in New York', footer 'KAUFMAN ASTORIA STUDIOS | 34-12 36th STREET | 718-392-5600', nav of Stages & Offices / At Kaufman / Our Legacy / News / About Us, no dated events and no arts-district or Backlot section in that nav. So the district's only surviving channel is the login-walled facebook.com/KaufmanArtsDistrict/ page, which was NOT opened or worked around, and the verify/close call cannot be made from here (WebSearch denied to this runner three nights running). See NEEDS A HUMAN 2026-12-11. Don't re-probe the domains above"
           }
         },
         {
@@ -7205,7 +7120,7 @@
           },
           "fetch": {
             "type": "manual",
-            "reason": "curate 2026-12-14 VERIFIED real, active and in scope; flag cleared. A WORKING `eventbrite` FETCHER EXISTS AND WAS TESTED, BUT IS DELIBERATELY NOT WIRED — flip `{\"type\": \"eventbrite\", \"url\": \"https://www.eventbrite.com/o/12880955912\"}` back on as soon as the cancelled-event gap below is closed; it needs no new selectors. Astoria QUEENS, not Oregon: both addresses it publishes are 11105/11106, no 97103/503/Clatsop marker. ACTIVE, and this is the decisive evidence, since the Eventbrite page alone would read as dormant: artbarrio.com (Wix) renders a live, populated 'Class Schedule' booking widget — nine current sessions with instructors, durations, prices and remaining capacity ('Ceramics Studio – All Ages Welcome!', Tara Pizzi, 2 hr 30 min, $45, 25 spots left; 'JUST PAINT! (Kids 5-8 years)', Stephanie, 1 hr 30 min, $35; 'Paint and Sip! (BYOB)', Stephanie, 2 hr, $45) — so the studio is trading normally. That widget is Wix BOOKINGS, not Wix Events: no /event-details/ pages, so `wixevents` does not apply and the Eventbrite organizer is the only machine-readable channel. WHY IT IS HELD BACK: all three events on the organizer page are flagged Postponed ('Earth & Art: Hand-Built Pottery with Juniper Foster', Dec 15) or Cancelled ('Drink and Draw (BYOB)', Dec 17; 'Hands in Clay: A Pottery Workshop for Beginners', Dec 20), and nothing in this repo reads schema.org `eventStatus` — I wired the fetcher, deployed, and confirmed it published all three as live rows. Publishing a cancelled class is worse than carrying a directory card, so it was reverted; see NEEDS A HUMAN (curate 2026-12-14). TWO ADDRESSES, unresolved and NOT invented either way: the business's own site footer prints 'ART BARRIO / 23-05 29th St. / Long Island City, NY 11105' (its city label contradicts its own ZIP — 11105 is Astoria, not LIC), while every Eventbrite event's JSON-LD gives 'Art Barrio, 34-14 Broadway, astoria, NY 11106'. A move from Broadway to 29th St would explain BOTH the stale Eventbrite address and why all three of its listings are cancelled, but nothing fetched states a move, so `venue` follows the site (the org's own current statement) and this is flagged for the maintainer rather than guessed. Both ZIPs are in scope, so the fetcher's ZIP gate passes either way"
+            "reason": "curate 2026-12-14 VERIFIED real, active and in scope; flag cleared. A WORKING `eventbrite` FETCHER EXISTS AND WAS TESTED, BUT IS DELIBERATELY NOT WIRED — flip `{\"type\": \"eventbrite\", \"url\": \"https://www.eventbrite.com/o/12880955912\"}` back on as soon as the cancelled-event gap below is closed; it needs no new selectors. Astoria QUEENS, not Oregon: both addresses it publishes are 11105/11106, no 97103/503/Clatsop marker. ACTIVE, and this is the decisive evidence, since the Eventbrite page alone would read as dormant: artbarrio.com (Wix) renders a live, populated 'Class Schedule' booking widget — nine current sessions with instructors, durations, prices and remaining capacity ('Ceramics Studio – All Ages Welcome!', Tara Pizzi, 2 hr 30 min, $45, 25 spots left; 'JUST PAINT! (Kids 5-8 years)', Stephanie, 1 hr 30 min, $35; 'Paint and Sip! (BYOB)', Stephanie, 2 hr, $45) — so the studio is trading normally. That widget is Wix BOOKINGS, not Wix Events: no /event-details/ pages, so `wixevents` does not apply and the Eventbrite organizer is the only machine-readable channel. WHY IT IS HELD BACK: all three events on the organizer page are flagged Postponed ('Earth & Art: Hand-Built Pottery with Juniper Foster', Dec 15) or Cancelled ('Drink and Draw (BYOB)', Dec 17; 'Hands in Clay: A Pottery Workshop for Beginners', Dec 20), and nothing in this repo reads schema.org `eventStatus` — I wired the fetcher, deployed, and confirmed it published all three as live rows. Publishing a cancelled class is worse than carrying a directory card, so it was reverted; see NEEDS A HUMAN (curate 2026-12-14). TWO ADDRESSES, unresolved and NOT invented either way: the business's own site footer prints 'ART BARRIO / 23-05 29th St. / Long Island City, NY 11105' (its city label contradicts its own ZIP — 11105 is Astoria, not LIC), while every Eventbrite event's JSON-LD gives 'Art Barrio, 34-14 Broadway, astoria, NY 11106'. A move from Broadway to 29th St would explain BOTH the stale Eventbrite address and why all three of its listings are cancelled, but nothing fetched states a move, so `venue` follows the site (the org's own current statement) and this is flagged for the maintainer rather than guessed. Both ZIPs are in scope, so the fetcher's ZIP gate passes either way | 2026-12-22: ADDRESS SETTLED: artbarrio.com prints '23-05 29th St, Astoria, NY 11105' throughout and its footer says Astoria. The 34-14 Broadway address appears only on old Eventbrite listings and is stale. Do not re-raise."
           }
         },
         {
@@ -7389,7 +7304,6 @@
             "free food",
             "volunteer"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "web search: Astoria community fridge instagram",
             "found_on": "2026-06-27"
@@ -7403,8 +7317,10 @@
           },
           "fetch": {
             "type": "manual",
-            "reason": "curate 2026-12-14: PROBABLY CLOSED but NOT confirmable, so `unverified` is kept and the card is deliberately NOT marked `status: closed` — this one needs a human, see NEEDS A HUMAN (curate 2026-12-14). The evidence that it may be gone: its own Linktree, linktr.ee/astoriafridge (HTTP 200, 'Astoriafridge Official: Instagram, Facebook | Linktree', 'Joined July 2020'), leads with a link literally titled 'Fridge Closure Statement'. That statement is the one document that would settle it and it CANNOT be read: docs.google.com/document/d/1OwXkZeibgTnXcGOjB9JJA32o9-w_yUakgls35090WvU returns HTTP 401 — permission-walled, not a transient error, so don't retry it. Everything else is a dead end too: astoriafridge.com fails DNS (getaddrinfo ENOTFOUND, permanent), the Linktree prints no street address, no ZIP and no dated activity, the IG profile feed is login-walled and we don't work around that, and the 'Map of NYC Community Fridges' link is a tinyurl 301 onto a Google My Maps EDIT url (google.com/maps/d/edit?mid=14NZxVR2sk5Y14eTYRXqUNvk4xAW_yZV8), which is almost certainly permission-walled as well and was not followed. Also worth recording: astoriamutualaid.com now 302s to astoriafoodpantry.com — i.e. the neighborhood's mutual-aid web presence has consolidated onto the Astoria Mutual Aid Network source we already carry, which is consistent with a fridge that wound down. A title is a hint, not a fact, so the card is left standing rather than closed on it. A human with access to that Google Doc (or to the @astoriafridge feed) can close this in one look; if it IS gone, set 'status': 'closed' with 'closed_on'"
-          }
+            "reason": "Peter decided 2026-12-22 (ops triage): closed: its own Linktree leads with a 'Fridge Closure Statement' link; no sign of operation found 2026-12-22."
+          },
+          "status": "closed",
+          "closed_on": "2026-12-22"
         },
         {
           "name": "Buy Nothing Astoria (Northwest)",
@@ -10995,6 +10911,21 @@
       "host": "transalt.org",
       "reason": "citywide advocacy org (Transportation Alternatives, office 111 John Street, Manhattan), and its Queens chapter is borough-wide by its own description — /queens says the Queens Activist Committee works 'across Western and Central Queens' and its only in-person meeting is 'Every fourth Tuesday of the month at 6:30 p.m.' at '34th Avenue Open Streets between 34th Avenue and 93rd Street', i.e. Jackson Heights 11372, outside 11101-11106/11109. Its campaign list spans Forest Hills, Ridgewood, Corona, Merrick Blvd and LaGuardia CC. No iCal/RSS/Eventbrite anywhere; RSVPs go to mobilize.us/transalt, which serves an empty JS shell to fetchers. Find deleted by curate 2026-12-16.",
       "denied_on": "2026-12-16"
+    },
+    {
+      "host": "projektnyc.org",
+      "reason": "citywide nonprofit by its own first sentence, no address, no dated events. Card removed by Peter 2026-12-22 (ops triage).",
+      "denied_on": "2026-12-22"
+    },
+    {
+      "host": "apacny.org",
+      "reason": "domain now serves a sports-betting spam site; APAC shows no 2026 production and its stage (LIC) was renamed Court Square Theater. Card removed by Peter 2026-12-22 (ops triage).",
+      "denied_on": "2026-12-22"
+    },
+    {
+      "host": "kaufmanartsdistrict.org",
+      "reason": "domain now serves gambling spam; no sign of the district as an org since about 2020; its events reach us via MoMI and the venues' own cards. Card removed by Peter 2026-12-22 (ops triage).",
+      "denied_on": "2026-12-22"
     }
   ],
   "manual_events": [
