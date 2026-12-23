@@ -487,5 +487,20 @@
     "returned": 0,
     "added": [],
     "skipped": []
+  },
+  {
+    "ran_at": "2026-12-23T01:42:51",
+    "returned": 8,
+    "added": [
+      "Astoria Happy Hour Group -> meetups",
+      "Reading Rhythms Queens -> meetups",
+      "LaGuardia Performing Arts Center (LPAC) -> arts",
+      "Court Square Theater -> arts",
+      "The Greats of Craft (LIC) -> arts",
+      "MODEGA -> arts",
+      "Agenda -> arts",
+      "Free Store Astoria -> mutualaid"
+    ],
+    "skipped": []
   }
 ]

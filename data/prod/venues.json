@@ -13,6 +13,13 @@
     "name": "10st Between 44th Ave and 44th Rd, 9-03 44th Rd, Long Island City, Long Island City, NY, 11101",
     "verified": false
   },
+  "11-05 44th Ave, Long Island City, NY 11101": {
+    "lat": 40.750032,
+    "lng": -73.948824,
+    "source": "google",
+    "name": "11-05 44th Ave, Long Island City, NY 11101",
+    "verified": false
+  },
   "11th St & 36th Ave, Long Island City, NY": {
     "lat": 40.761105,
     "lng": -73.939987,
@@ -701,6 +708,27 @@
     "lng": -73.927472,
     "source": "google",
     "name": "Advance Masonic Temple, 21-14 30th Ave, Queens, NY, 11102, United States",
+    "verified": false
+  },
+  "Agenda Astoria, 28-18 31st St, Astoria, NY 11102, New York": {
+    "lat": 40.76816,
+    "lng": -73.920574,
+    "source": "google",
+    "name": "Agenda Astoria, 28-18 31st St, Astoria, NY 11102, New York",
+    "verified": false
+  },
+  "Agenda Astoria, 28-18 31st Street, Astoria, NY 11102, New York": {
+    "lat": 40.76816,
+    "lng": -73.920574,
+    "source": "google",
+    "name": "Agenda Astoria, 28-18 31st Street, Astoria, NY 11102, New York",
+    "verified": false
+  },
+  "Agenda Nightclub, 28-18 31st St, Astoria, NY, New York": {
+    "lat": 40.76816,
+    "lng": -73.920574,
+    "source": "google",
+    "name": "Agenda Nightclub, 28-18 31st St, Astoria, NY, New York",
     "verified": false
   },
   "Agenda, 28-18 31st St, Astoria, NY 11102, 28-18 31st St, Astoria, NY, 11102, United States": {
@@ -2785,11 +2813,25 @@
     "name": "Greats of Craft LIC Warehouse, 10-15 43rd Ave, Long Island City, NY, 11101",
     "verified": false
   },
+  "Greats of Craft LIC, 10-15 43rd Ave, Long Island City": {
+    "lat": 40.752139,
+    "lng": -73.948072,
+    "source": "google",
+    "name": "Greats of Craft LIC, 10-15 43rd Ave, Long Island City",
+    "verified": false
+  },
   "Greats of Craft LIC, 10-15 43rd Ave, Long iSland City, NY, 11101": {
     "lat": 40.752139,
     "lng": -73.948072,
     "source": "google",
     "name": "Greats of Craft LIC, 10-15 43rd Ave, Long iSland City, NY, 11101",
+    "verified": false
+  },
+  "Greats of Craft Midtown, 983 1st Ave, Midtown East, New York": {
+    "lat": 40.756373,
+    "lng": -73.964666,
+    "source": "google",
+    "name": "Greats of Craft Midtown, 983 1st Ave, Midtown East, New York",
     "verified": false
   },
   "Greats of Craft – LIC Warehouse, 10-15 43rd Ave, Long Island City": {
@@ -3419,6 +3461,13 @@
     "lng": -73.92468,
     "source": "google",
     "name": "LGBT Network Queens LGBT Center, 35-11 35th Ave",
+    "verified": false
+  },
+  "LIC Warehouse, New York": {
+    "lat": 40.752139,
+    "lng": -73.948072,
+    "source": "google",
+    "name": "LIC Warehouse, New York",
     "verified": false
   },
   "LM Cafe, Astoria": {
@@ -4106,6 +4155,13 @@
     "name": "Millie's Coffee Co, 25-83 31st St, Astoria, NY 11102",
     "verified": false
   },
+  "Millie's Coffee Co, 25-83 31st Street, New York City": {
+    "lat": 40.768381,
+    "lng": -73.919472,
+    "source": "google",
+    "name": "Millie's Coffee Co, 25-83 31st Street, New York City",
+    "verified": false
+  },
   "Millie's Coffee Co, 25-83 31st, Astoria": {
     "lat": 40.768381,
     "lng": -73.919472,
@@ -4312,6 +4368,13 @@
     "lng": -73.948733,
     "source": "google",
     "name": "Movement LIC, 11-11 44th Dr, Long Island City, NY 11101",
+    "verified": false
+  },
+  "Mover’s Bodega, New York": {
+    "lat": 40.769027,
+    "lng": -73.925505,
+    "source": "google",
+    "name": "Mover’s Bodega, New York",
     "verified": false
   },
   "Murphy's Bar Astoria, 45-01 23rd Ave, Astoria": {
