@@ -1160,23 +1160,22 @@
             "market",
             "seasonal events"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "web search: Give Me Astoria fall guide (Oct 2026) and Patch listing for the 4th Annual Mystic Mega Market",
             "found_on": "2026-10-06"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "date": "2026-12-07",
+            "summary": "Verified (curate 2026-12-24): real and active — logged-out Instagram served the profile 'Astoria Mystic Circle 🔮', bio '✨Sharing multicultural, ✨mystical knowledge about tarot, ✨astrology, ✨and the natural world.✨', 2,431 followers and post thumbnails through December 7 2026. In scope by its own programming: the Mystic Mega Market runs on the 31st Ave Open Street (4th edition Oct 4 2026, per Patch and Give Me Astoria). No Oregon marker anywhere",
             "where": "www.instagram.com",
             "source_url": "https://www.instagram.com/astoriamysticcircle/",
-            "confidence": "unknown"
+            "confidence": "high"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-10-06; unverified"
+            "reason": "curate 2026-12-24: verified real + active + in scope, so the unverified flag is cleared, but there is nothing to wire — Instagram is its only channel and the logged-out profile serves NO bio link at all (highlights only), so there is no website, ticketing page or form behind it. Captions are not served logged out, so a market date will have to arrive via the 31st Ave Open Street Airtable or a media source we already fetch rather than from this profile"
           },
-          "members": "~2,350 Instagram followers"
+          "members": "~2,431 Instagram followers"
         },
         {
           "name": "Queens Board Gamers Group — Astoria",
@@ -1463,21 +1462,20 @@
             "sapphic",
             "monthly"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "web search: Astoria Lesbian Book Club (Astoria Live book-clubs guide and the Reading the City substack); also registered with Astoria Bookshop's book-club program",
             "found_on": "2026-11-08"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
-            "where": "www.instagram.com",
-            "source_url": "https://www.instagram.com/astoria_lesbian_book_club/",
-            "confidence": "unknown"
+            "date": "2026-12-14",
+            "summary": "Verified (curate 2026-12-24): real, active and in scope — IG bio \"Don't have to be a lesbian, but DO have to read lesbian books! Currently Reading: How Far The Light Reaches\" (1,073 followers, newest post 2026-12-14), and its own carrd (astorialesbianbookclub.carrd.co) is headed 'astoria lesbian book club' with the tagline 'queer book club reading lesbian books in astoria, queens' — Queens NY, no Oregon marker. The carrd currently reads 'we'll be back in 2027! … more info on our IG', so it is on a holiday pause, not gone",
+            "where": "astorialesbianbookclub.carrd.co",
+            "source_url": "https://astorialesbianbookclub.carrd.co",
+            "confidence": "high"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-11-08; unverified"
+            "reason": "curate 2026-12-24: verified real + active + in scope, so the unverified flag is cleared, but nothing is wireable TODAY — the carrd is a link page with no dates of its own, and each meeting is announced as a one-off PARTIFUL INVITE (its two links are partiful.com/e/he9BJhSOAkQf4kMqcGQx, a book-club meeting, and partiful.com/e/NQXSmBDoJGY0eL68TfpQ, the Dec 11 holiday movie party) plus an Instagram post. There is no Partiful HOST PROFILE (partiful.com/u/…) linked anywhere, which is what partiful.py needs — it harvests a host's published list, not a bare invite. Recheck the carrd when the club returns in 2027: if a /u/ profile appears, wire `partiful` and the neighborhood gate handles scope"
           }
         },
         {
@@ -1491,22 +1489,24 @@
             "dance class",
             "monthly"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "web search: Astoria social dance weekly 2026; SalsaVida listing (salsavida.com/event/new-york/new-york-city/paraiso-tu-noche-de-salsa/) shows the next event as Fri Nov 20 2026 at 41-01 Broadway",
             "found_on": "2026-11-15"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
-            "where": "www.instagram.com",
-            "source_url": "https://www.instagram.com/paraisosocialnyc/",
-            "confidence": "unknown"
+            "date": "2027-01-15",
+            "summary": "Verified (curate 2026-12-24): real, active and in scope — IG bio '💃🏻Salsa Social: 3 DJs, Awesome dancers, 🏤 Historic Venue!! 🗓 Next social➡ Friday January 15th 📍Astoria Queens' (900 followers, newest post 2026-12-22), and its Ticket Tailor box office lists 'Paraiso - Tu Noche de Salsa', 'Fri Jan 15, 2027 8:00 PM - 2:00 AM', location 'Centro Espanol de Queens, 11103' — ZIP 11103, the same 41-01 Broadway hall we already carry as its own community",
+            "where": "www.tickettailor.com",
+            "source_url": "https://www.tickettailor.com/events/paraisosocialnyc",
+            "confidence": "high"
           },
           "fetch": {
-            "type": "manual",
-            "reason": "discovered 2026-11-15; unverified"
-          }
+            "type": "linkedjsonld",
+            "url": "https://www.tickettailor.com/events/paraisosocialnyc",
+            "link_pattern": "/events/paraisosocialnyc/",
+            "reason": "curate 2026-12-24: wired manual -> linkedjsonld on its Ticket Tailor box office. `rendered` was tried FIRST and does not work here, so don't go back to it: headless, li.main-events-listing__event finds the card and .event__title reads 'Paraiso - Tu Noche de Salsa', but Ticket Tailor prints the day and the hours in ONE span (.event-meta__date → 'Fri Jan 15 , 2027 8:00 PM - 2:00 AM'), there is no narrower selector for the date alone, and parse_date cannot read that combined date + time-RANGE string — the source went `empty` with the note 'rendered but no events parsed (1 item; check selectors)'. The detail pages are the way in: probe_venues on /events/paraisosocialnyc/2596144 reports jsonld_events=1 from STATIC html, so linkedjsonld reads each event's own JSON-LD and links the calendar at the event page. The hall is a community of ours (Centro Español de Queens), so watch check-dupes if Centro ever lists the social itself"
+          },
+          "venue": "Centro Español de Queens, 41-01 Broadway"
         },
         {
           "name": "Astoria Swing",
@@ -1525,17 +1525,17 @@
             "found_on": "2026-11-22"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "date": "2026-10-16",
+            "summary": "Checked (curate 2026-12-24), FLAG DELIBERATELY LEFT ON: real and in scope but possibly dormant. Logged-out Instagram served 'Astoria Swing', 985 followers and the bio \"We're Back! Next Astoria Swings: Thursday October 22! At the Last Word 7:30PM Lesson 8:15PM - 10:30 Social Dancing\" — The Last Word is an Astoria bar we already carry, so the venue is in scope. But the newest post thumbnail is 2026-10-16 and the bio still advertises an Oct 22 date that has long passed, i.e. nothing in nine weeks. That is 'leave it if you cannot tell': not enough to call it closed, not enough to call it active",
             "where": "www.instagram.com",
             "source_url": "https://www.instagram.com/astoriaswing/",
-            "confidence": "unknown"
+            "confidence": "medium"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-11-22; unverified"
+            "reason": "curate 2026-12-24: nothing to wire and the unverified flag stays. Instagram is the only channel, the logged-out profile serves no bio link, and captions are not served logged out, so there is no feed, form or ticket page to point at. The bio itself is the freshness signal: re-read it next pass — if it names a new date, wire the night as a manual_events rule at The Last Word; if it still reads 'Thursday October 22' well into 2027, close the card"
           },
-          "members": "~940 followers"
+          "members": "~985 followers"
         },
         {
           "name": "Astoria Woodworkers Collective",
@@ -2015,21 +2015,20 @@
             "social",
             "outdoors"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "web search: Girls Who Walk Queens Astoria walking group; confirmed @walkingqueensastoria is Astoria-specific",
             "found_on": "2026-08-23"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
-            "where": "www.instagram.com",
-            "source_url": "https://www.instagram.com/walkingqueensastoria/",
-            "confidence": "unknown"
+            "date": "2026-12-20",
+            "summary": "Verified (curate 2026-12-24): real, active and in scope — IG bio 'Walking club in Astoria, Queens NYC 🗽 Join us! 👟: Jan TBD ✉ walkingqueensastoria@gmail.com' (2,912 followers, newest post 2026-12-20), and its linktree sign-up goes to a Clyx community page headed 'Walking Queens' with 88 members, 35 events and 281 attendees, most recently '12/20: ASTORIA WALK' (Sun, Dec 20), the '3rd Annual Dyker Heights Xmas Lights Outing' (Dec 17) and the 'Walking Queens Holiday Mingle' (Dec 12)",
+            "where": "clyx.com",
+            "source_url": "https://clyx.com/community/d1de24c6-8779-42c3-837d-520d2f6cd8c4",
+            "confidence": "high"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-08-23; unverified"
+            "reason": "curate 2026-12-24: verified real + active + in scope, so the unverified flag is cleared, but there is nothing dated to fetch right now — its sign-ups live on CLYX (clyx.com/community/d1de24c6-8779-42c3-837d-520d2f6cd8c4, reached from linktr.ee/WalkingQueens), whose page today reads 'No upcoming events yet / Join to hear about the next one first' and lists only past walks; the IG bio agrees ('👟: Jan TBD'). The Clyx list is plain HTML event cards, so it is probably renderable once dates return — but its cards show location only as 'New York', with no street address, so a wired source would publish unpinned unless a location_override is added. The other linktree link is a small-business Google Form, not events. Recheck Clyx when the bio names a January date"
           },
           "members": "~2,300"
         },
@@ -3086,23 +3085,22 @@
             "advocacy",
             "tennis"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "Astoria Live newsletter (Sept 2026 community board meeting listing); Instagram checked, with several posts in Nov 2026.",
             "found_on": "2026-11-22"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
-            "where": "www.instagram.com",
-            "source_url": "https://www.instagram.com/poptheastoriabubble/",
-            "confidence": "unknown"
+            "date": "2026-12-23",
+            "summary": "Verified (curate 2026-12-24): real, active and in scope — IG bio \"Fighting to save Astoria Park's public tennis courts from a 20-year private commercial lease. Keep our parks public!\" (1,746 followers, newest post 2026-12-23), its own campaign site astoriatennis.com ('Astoria Park, in Queens, has 14 free public tennis courts') and a flyer naming 'the Astoria Park Tennis Courts, 21st Street and Hoyt Avenue'. Queens NY, no Oregon marker. Most recent dated item on its linktree is '12/19 - Holiday Party & Coat Drive!'",
+            "where": "astoriatennis.com",
+            "source_url": "http://astoriatennis.com/",
+            "confidence": "high"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-11-22; unverified"
+            "reason": "curate 2026-12-24: verified real + active + in scope, so the unverified flag is cleared, but there is nothing of its OWN to wire. astoriatennis.com is a research/petition site with no events list, calendar or feed (its dated items are the June 12 2026 RFP and a July 17 proposal deadline), and the campaign does not host events on a platform of its own: the one dated thing on linktr.ee/poptheastoriabubble, the 12/19 Holiday Party & Coat Drive, is an actionnetwork.org event belonging to NYC-DSA's Queens branch, not to this campaign, and its other links are a petition (c.org), an email-your-reps letter and news coverage. Its turnout events are Community Board 1 meetings, which we already fetch as their own source"
           },
-          "members": "~1,500 followers"
+          "members": "~1,746 followers"
         },
         {
           "name": "Hellgate CSA",
@@ -3280,6 +3278,36 @@
             "reason": "curate 2026-12-19: VERIFIED real, active and in scope; flag cleared; UPGRADED manual → `squarespace` the Hour Children / ANSOB way — wired NOW so it self-heals the moment they post a dated event, rather than leaving a manual card that needs a human each time. IN SCOPE and ASTORIA NY, not Oregon: the footer of every page prints \"ASHREYNU / 31-21 31st St / Astoria, NY 11103\" (11103 is inside 11101-11106/11109) and the home page calls itself \"A creative kehilah (Jewish community) in Astoria, Queens\"; no 97103 ZIP, no 503 number, no Clatsop marker anywhere on the five pages fetched. ACTIVE — and this is the decisive evidence, since /events alone reads dormant: sitemap.xml lastmods run to 2026-12-09 (/ashreynu-team and /ashreynu-team/rabbi-jonathan-pearl) and 2026-12-02 (/arts-workshops, /arts-workshops/ikat-festival), and the /dear-torah-prompts collection is a WEEKLY parashah series whose entries march straight through the autumn cycle in order — bereisheet and noach (lastmod 2026-10-30), vayeira, chayei-sarah, toldot and vayeitzei (2026-11-25). A dormant site does not publish the Torah portion every week. Founding Rabbi Jonathan Pearl is named on /about, donations run through ashreynu.raiselysite.com and a /join page exists. WHY `squarespace` AND NOT `manual`: probe_venues.py classifies the site `squarespace` with signal `squarespace_events=upcoming=0`, i.e. /events IS a real Squarespace Events collection (collection.title \"Events\", collection.itemCount 0) and not a plain text page — the endpoint answers, there is simply nothing in it today. EXPECT `empty` UNTIL THEY POST, and do not read that as a break: /events renders only nav + footer, /events?format=json returns `itemCount: 0` with mainContent an empty `sqs-layout … empty` div and the string \"There are no upcoming events at this time.\", and tickettailor.com/events/ashreynu — a LIVE account, titled \"Buy tickets – Ashreynu\" with the org's own blurb — currently reads \"No events currently listed.\" The discovery note's Chanukah Gelt Together & Mini Arts Market is NOT corroborated on the org's own site (no dated listing on any page served), so nothing was curated from it. URL TRAPS so nobody re-probes: /calendar is HTTP 404, and /events-calendar — which the HOME PAGE ITSELF links as \"Upcoming Events\" — is ALSO HTTP 404, i.e. the site's own nav link is broken and is not an alternative collection; there is no collection-level .ics or RSS (the \"iCal\":\"ICS\" string in the JSON is a Squarespace UI label, not a feed), and no Eventbrite organizer. Ticket Tailor is the only other channel and it has no per-event feed. Re-probe only if `url` changes."
           },
           "venue": "Ashreynu, 31-21 31st St, Astoria, NY 11103"
+        },
+        {
+          "name": "Civic Pulse",
+          "url": "https://partiful.com/u/jE6nnrMMhn4iSaiq8P5m",
+          "platform": "web",
+          "description": "Civic group focused on transportation, housing and city life that hosted Astoria History Night at The Ditty in December and has a Nerd Night on the future of Queens transit listed for January 7.",
+          "tags": [
+            "civic",
+            "transit",
+            "housing",
+            "local history",
+            "talks",
+            "partiful"
+          ],
+          "discovery": {
+            "found_via": "Astoria Live newsletter, Nov 30-Dec 6, 2026; Partiful organizer page lists upcoming and past events (the January venue was not confirmed)",
+            "found_on": "2026-12-24"
+          },
+          "last_activity": {
+            "date": "2027-01-07",
+            "summary": "Verified (curate 2026-12-24): real and active — the Partiful profile is headed 'Civic Pulse', bio 'Civic Pulse is a community-driven platform focused on transportation, housing, and civic life in New York City', with 'Nerd Night: The Future of Transit in Queens' Thu 1/7 6:30pm upcoming and 'Astoria History Night: Short Talks, Local Stories' (12/3), 'Nerd Night: Housing 101' (10/1) and 'Nerd Night: Open Streets 101' (7/20) past",
+            "where": "partiful.com",
+            "source_url": "https://partiful.com/u/jE6nnrMMhn4iSaiq8P5m",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "partiful",
+            "url": "https://partiful.com/u/jE6nnrMMhn4iSaiq8P5m",
+            "reason": "curate 2026-12-24: wired manual -> partiful. The org's own bio says 'New York City', not Astoria, so scope is the open question — partiful.py's fail-closed gate IS that scope gate: an event with an address publishes only if its ZIP is one of ours, and a hidden-address event only if Partiful's own neighborhood field names Astoria/LIC/Sunnyside/Ditmars. Its Astoria footprint is real (Astoria History Night ran at The Ditty, a venue we already carry; Open Streets 101 and the Queens transit night are neighborhood subjects), so the gate is a better instrument than leaving it manual. The profile listings themselves name no venue, so expect some rows to publish unpinned (the Malikah pattern) and some to be dropped as out of area"
+          }
         }
       ]
     },
@@ -3500,14 +3528,14 @@
           },
           "last_activity": {
             "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "summary": "Checked (curate 2026-12-24), STILL UNVERIFIABLE FROM HERE: @hellgatefarm was the one profile in tonight's Instagram batch that served the LOGIN SHELL ONLY — no display name, no bio, no follower count, no post thumbnails, just two base64 PNGs — while the other six profiles checked the same way served theirs. So there is no activity signal to read, and hellgatefarm.com answers non-browser clients with 403 (recorded 2026-09-06, not retried and not worked around). Neither real-and-active nor gone can be established: 'leave it if you cannot tell'",
             "where": "www.instagram.com",
             "source_url": "https://www.instagram.com/hellgatefarm/",
             "confidence": "unknown"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-09-06; unverified"
+            "reason": "curate 2026-12-24: nothing to wire and the unverified flag stays — both of its channels are closed to us (Instagram served only its login shell tonight; hellgatefarm.com returns 403 to non-browser clients and no user agent was spoofed to get past it). Needs a human with a browser, or a mention on a source we already fetch"
           }
         },
         {
@@ -3687,6 +3715,37 @@
             "url": "https://www.eventbrite.com/o/newtown-creek-alliance-6350090643",
             "reason": "curate 2026-12-12: VERIFIED real, active and partly in scope — flag cleared and upgraded `manual` → `eventbrite`. REAL: site and Eventbrite organizer carry the same mission text ('a community-based organization dedicated to restoring, revealing and revitalizing Newtown Creek', 'Since 2002…'); WordPress (wp-content/themes/Minamaze_Pro), footed 'Copyright 2026'. Queens/Brooklyn, no Oregon marker. SCOPE, the close call: it is a single-waterway org, not borough-wide or virtual-first, but most of its 2026 field work sits OUTSIDE 11101-11106/11109 — Plank Road planting is 'Plank Road in Maspeth, Queens' (11378), Penny Bridge Park (Meeker Avenue) and the Manhattan Avenue Street End are the Greenpoint side, and the Tidal Toast gala was '100 Sutton Street Brooklyn, NY 11222'. It is kept because its Dutch Kills programming IS in 11101 (the 'WALKING DUTCH KILLS' tour and the Dutch Kills Marsh survey) — same call as Queensboro Dance Festival, and safe for the same reason: the `eventbrite` fetcher drops out-of-area rows itself, so a Maspeth or Greenpoint planting day can never publish here. Expect `empty` much of the year: the organizer page reads 'December 2026 — Nothing planned right now' (fall planting season ended 11/21; plantings and tours resume in spring). DEAD ENDS, don't re-probe: probe_venues returns 'wordpress / rss (freshness only)' with tribe_rest=HTTPError and no tribe iCal; /events/ has no .ics, RSS events feed, FullCalendar or JSON-LD Event data, and its listings link straight out to Eventbrite/GiveLively rather than to /event/ detail pages, so there is no richer fetcher to write. Its own site also mislinks (the 'Planting @ Penny Bridge!' row points at the Plank Road Eventbrite URL), which is a second reason to read Eventbrite rather than the page"
           }
+        },
+        {
+          "name": "Sky Farm LIC",
+          "url": "https://www.eventbrite.com/o/99430568751",
+          "platform": "eventbrite",
+          "description": "Rooftop farm in Long Island City with public workshops, including a January 10 vision board party and a January 29 pickling class, and Friday morning volunteer sessions during the growing season.",
+          "tags": [
+            "urban farm",
+            "volunteering",
+            "workshops",
+            "gardening",
+            "lic",
+            "eventbrite"
+          ],
+          "discovery": {
+            "found_via": "Astoria Live newsletter, Oct 19-25, 2026; Eventbrite organizer page shows upcoming events (run by the already tracked Variety Boys & Girls Club of Queens, but with its own site and event calendar)",
+            "found_on": "2026-12-24"
+          },
+          "last_activity": {
+            "date": "2027-01-10",
+            "summary": "Verified (curate 2026-12-24): real, active and in scope — bgcqueens.org/sky-farm-lic calls it 'a 1 acre rooftop farm and education program run by the Variety Boys and Girls Club of Queens (VBGCQ), located in Long Island City', and both upcoming Eventbrite listings carry the Location block 'Sky Farm LIC / 37-18 Northern Boulevard / Long Island City, NY 11101': 'Sky Farm LIC Vision Board Party' Sun Jan 10 2027 2-4 PM and 'Make Your Own Pickles Workshop' Fri Jan 29 2027 6-8 PM",
+            "where": "www.eventbrite.com",
+            "source_url": "https://www.eventbrite.com/o/99430568751",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "eventbrite",
+            "url": "https://www.eventbrite.com/o/99430568751",
+            "reason": "curate 2026-12-24: wired manual -> eventbrite. The organizer page is headed 'Variety Boys and Girls Club of Queens' and Sky Farm LIC is the program label on each card, but the club's own card stays manual because bgcqueens.org/siteevents carries no dated events — this organizer feed is the only machine-readable one, and it is the farm's. The default neighborhood ZIP gate is the scope gate; the club also programs at I.S. 10Q and 30-55 21st St, all in 11102/11103"
+          },
+          "venue": "Sky Farm LIC, 37-18 Northern Blvd, Long Island City, NY 11101"
         }
       ]
     },
@@ -7434,6 +7493,99 @@
             "link_pattern": "ma.to/event/",
             "reason": "curate 2026-12-23 VERIFIED real, active and in scope; flag cleared and wired to its ma.to venue page (same setup as Pancakes Records / Mayahuel / Mosaic; ma.to event pages carry Event JSON-LD). IN SCOPE: the ma.to page states it verbatim — 'Agenda Astoria is located at 28-18 31st St, Astoria, NY 11102' — ZIP 11102, Astoria QUEENS, with no 97103 ZIP or 503 number; it describes 'Latin flavors and cocktails in Astoria'. ACTIVE: 'listings updated 23 Dec 2026', 3 dates coming up — 'The Friday After Next' Fri 25 Dec 22:00-04:00 (free), 'Premiere Saturdays: DJ Dance Party' Sat 26 Dec 22:00-04:00, 'The Last Toast 2026' Thu 31 Dec 21:00-05:00. A `venue` default is set because ma.to's own 'Where' field prints a location NAME and no street address, so without it these could not pin. CORRECTION to the discovery note, which said no official site turned up: it has one, and `url` was repointed there off the aggregator — agendaastoria.com is live (HTTP 200, Webflow, 'Agenda | Latin Restaurant in Astoria Queens | Dining, Catering, Brunch & Events', 'Restaurant & lounge', phone (718) 926-4444), prints the same address in its header ('28-18 31st St, astoria, Queens, NY 11102') and footer, and is plainly not parked or spam. DON'T RE-PROBE THAT SITE FOR A CALENDAR: /events exists and is EMPTY — it reads 'Weekly Events' then 'Check back soon!', with one undated birthday promo and no dates anywhere; the only schedule it publishes is opening hours ('Wednesday to Friday 4 pm - Midnight', 'Saturday 11:30 am - Midnight', 'Sunday 11:40 am - Midnight', lounge 'Friday, Saturday & Sunday 11 pm - 4 am'), reservations go to its own /reservations, and there is no iCal/RSS/Eventbrite. So ma.to stays the fetch URL. A nightlife venue whose parties run past midnight — the JSON-LD startDate is the 22:00 door, which is what we want published. EXPECT 2-4 rows, posted a week or two out."
           }
+        },
+        {
+          "name": "Green Space",
+          "url": "https://www.greenspacestudio.org/upcoming",
+          "platform": "web",
+          "description": "Dance studio and performance space at 37-24 24th Street in Long Island City that hosts the open Fertile Ground new-works showcase, with the next one listed for January 24, plus the Take Root series, classes and workshops.",
+          "tags": [
+            "dance",
+            "performance",
+            "classes",
+            "workshops",
+            "lic",
+            "squarespace"
+          ],
+          "discovery": {
+            "found_via": "web search: Green Space Long Island City dance studio; address and January 24 showcase confirmed on its own site (Squarespace; the events load from a calendar block, so ?format=json on /upcoming returns no items)",
+            "found_on": "2026-12-24"
+          },
+          "last_activity": {
+            "date": "2027-01-09",
+            "summary": "Verified (curate 2026-12-24): real, active and in scope — '37-24 24th Street, Suite 211 / Long Island City, NY 11101', (718) 956-3037, run by Dance Entropy; the /performances-1 collection ('Performances & Events CALENDAR', itemCount 523) lists dated shows from Sat Jan 9 2027 through Jun 2027, next up 'Digging in Group (D.I.G.)' Jan 9 11 AM, 'Fertile Ground: New Works Showcase' Jan 24 7 PM and 'Skimming the Surface® at Green Space' Jan 26 7 PM",
+            "where": "www.greenspacestudio.org",
+            "source_url": "https://www.greenspacestudio.org/performances-1",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "squarespace",
+            "url": "https://www.greenspacestudio.org/performances-1",
+            "exclude_titles": [
+              "Somatic Healing Group"
+            ],
+            "reason": "curate 2026-12-24: wired manual -> squarespace. The /upcoming page the nav links is a PAGE (collection typeName 'page', itemCount 0) carrying only a JS calendar block, which is why probe_venues and ?format=json both read 0 there and a headless render of /upcoming returns no event links; the events themselves live in the separate collection /performances-1 (typeName 'events', itemCount 523), whose ?format=json serves a proper `upcoming` array. 'Somatic Healing Group' is excluded as a paid 10-session enrolment series ($500 / $475 early bird), not a public night — it would otherwise be half of every month's listings"
+          },
+          "venue": "Green Space, 37-24 24th St, Long Island City, NY 11101"
+        },
+        {
+          "name": "Astoria Players",
+          "url": "https://www.instagram.com/astoriaplayers/",
+          "platform": "instagram",
+          "description": "Astoria-based theater company that brings free Shakespeare to the neighborhood in Astoria Park and is now raising funds for its summer 2027 production.",
+          "tags": [
+            "theater",
+            "shakespeare",
+            "free",
+            "astoria park",
+            "outdoor"
+          ],
+          "discovery": {
+            "found_via": "web search: Astoria Queens community theater; Instagram shows posts through December 2026",
+            "found_on": "2026-12-24"
+          },
+          "last_activity": {
+            "date": "2026-12-01",
+            "summary": "Verified (curate 2026-12-24): real, active and in Astoria QUEENS, not Astoria Oregon — IG bio 'Astoria Based Theatre Company bringing free Shakespeare to the Astoria Community!' (1,036 followers, posts Aug 25 - Dec 1 2026), linktr.ee/astoriaplayers bio 'A Queens based theater troupe performing free Shakespeare in Astoria Park!', and its GoFundMe is filed from 'Astoria, NY' and reads 'we have now completed two successful summers of Shakespeare in Astoria Park'",
+            "where": "linktr.ee",
+            "source_url": "https://linktr.ee/astoriaplayers",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-24: verified real + active + in scope, so the unverified flag is cleared, but nothing is wireable. Its linktree holds only Instagram, Facebook, YouTube, a GoFundMe for the summer 2027 production ($170 of $5K as of tonight) and a Google Forms mailing list — no Eventbrite/Luma/.ics/Google Calendar and no website (astoriaplayers.org and .com both fail DNS). Shakespeare in Astoria Park is a summer season, so expect dates no earlier than spring 2027; recheck the linktree then"
+          },
+          "members": "~1,000 followers"
+        },
+        {
+          "name": "Astoria Anime Fest",
+          "url": "https://www.instagram.com/astoriaanimefest/",
+          "platform": "instagram",
+          "description": "Free, family-friendly mini anime and gaming festival that held its first edition on the 31st Avenue Open Street on November 1, 2026, with local vendors, cosplay and community activities.",
+          "tags": [
+            "anime",
+            "gaming",
+            "cosplay",
+            "festival",
+            "free",
+            "family-friendly"
+          ],
+          "discovery": {
+            "found_via": "Astoria Live newsletter, Oct 26-Nov 1, 2026; confirmed via Time Out and Instagram posts through December 2026 (no next date found yet)",
+            "found_on": "2026-12-24"
+          },
+          "last_activity": {
+            "date": "2026-12-02",
+            "summary": "Verified (curate 2026-12-24): real, active and in Astoria QUEENS — IG bio 'Astoria Anime Fest | NYC … A mini anime & gaming festival coming to Astoria, NYC. Episode 1: Nov 1st from 1-5pm on the 31st Ave Open Streets' (3,920 followers, posts Oct 16 - Dec 2 2026, highlights 'Episode One', 'Sponsors', 'Tabling', 'Schedule')",
+            "where": "www.instagram.com",
+            "source_url": "https://www.instagram.com/astoriaanimefest/",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-24: verified real + active + in scope, so the unverified flag is cleared, but there is nothing dated to carry. Episode 1 (2026-11-01, 31st Ave Open Street) has run and no Episode 2 date is announced; the only bio link that resolves is a Google Form (forms.gle/yRqwSVUWFXehwHDS9, a vendor/tabling signup) — no ticketing page, calendar or website. Logged-out Instagram serves the bio and post dates but no captions, so a next date will have to come from the bio or a partner calendar (the 31st Ave Open Street Airtable, which we already fetch)"
+          },
+          "members": "~3,900 followers"
         }
       ]
     },
@@ -7860,6 +8012,36 @@
             "type": "manual",
             "reason": "curate 2026-12-23 VERIFIED real, active and in scope; flag cleared, stays `manual`, and NO NEW EVENT WAS CREATED — read this before adding one. IN SCOPE, Astoria QUEENS not Oregon: its own page prints '25-82 Steinway Street, Astoria, NY 11103', the Astoria Food Pantry address we already carry and geocode (it is the Astoria Mutual Aid Network source, and the Rolling Library and two other communities meet there); no 97103 ZIP, 503 number or Clatsop marker. ACTIVE and self-attested: the page heads 'Free Store (Free Clothing Shopping) Wednesdays 11:30AM-2:30PM & 4:30PM-6:30PM' with '(CLOSED the first Wednesday of each month)' — the same hours /get-help.html lists under 'At 25-82 Steinway St', so two pages of the host site agree. NOT A NEW PROGRAM, A RE-DISCOVERY: the 2026-12-17 pass already curated these hours as the recurring `manual_events` row 'Free Store — Free Clothing' (Wed 11:30). Rather than publish it twice or leave this card eventless, that ONE row was RE-POINTED to this community (community 'Free Store Astoria', url/source_url now the /free-store.html page it actually documents) — exactly the shape The Rolling Library already has: its own card, its own row, same roof. Nothing was duplicated and nothing was lost; the pantry card keeps its food, diaper and Rolling Library rows. STILL DELIBERATELY NOT MODELLED, and don't 'fix' these: the second Wednesday window (16:30-18:30) and the '1st Wednesday closed' exception — the recurring-rule engine has no exception syntax, so one row per day is published rather than inventing one. ALSO DELIBERATELY OUT: 'Clothing donations are only accepted on the last Sunday of the month from 11AM to 2PM'. A last-Sunday rule is expressible (freq monthly, byday Sun, nth -1), but that is a DROP-OFF window, not a public event — the 2026-12-17 pass corrected this very source's rules for exactly that confusion, having first read them off the 'Open Donation Hours' block. Keep drop-off hours off the calendar. NOTHING TO WIRE, don't re-probe: Weebly, no calendar embed, no iCal/RSS, and the only outbound links are Instagram and Givebutter."
           }
+        },
+        {
+          "name": "Trinity Lutheran Church (Astoria/LIC)",
+          "url": "https://www.trinitylic.org/this-week-at-trinity",
+          "platform": "web",
+          "description": "Century-old church building at 31-18 37th Street with a food pantry open the 2nd and 4th Wednesdays of the month from 1 to 3 p.m., and a home for handbell choirs, scout groups and The Astoria Choir.",
+          "tags": [
+            "food pantry",
+            "church",
+            "handbells",
+            "scouts",
+            "volunteering",
+            "squarespace"
+          ],
+          "discovery": {
+            "found_via": "Queens Community Board 1 list of community-based organizations; pantry hours and fall 2026 posts confirmed on its own site (Squarespace; events are blog posts, not a calendar feed)",
+            "found_on": "2026-12-24"
+          },
+          "last_activity": {
+            "date": "2026-11-22",
+            "summary": "Verified (curate 2026-12-24): real, active and in scope — 'Trinity Lutheran Church of Long Island City and Astoria', Sunday worship 10:30am in person / 12:15pm on Zoom, pantry line 'Food Pantry is open 2nd & 4th Wednesdays of the month from 1-3' with contact tfp@trinitylic.org and 718/440-0672. Newest dated post 'GIVE THANKS WITH TRINITY' (November 22, 2026); the weekly bulletin image is named TWTRINITY_12_20_26 and the page's content-modified stamp is about Dec 20 2026, so the site is current. The street number is not printed on the site, but a 2022 post places it 'at 31st Avenue and 37th Street' and The Astoria Choir's Eventbrite gives the same building as 31-18 37th Street, Queens NY 11103",
+            "where": "www.trinitylic.org",
+            "source_url": "https://www.trinitylic.org/this-week-at-trinity",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-24: verified real + active + in scope, so the unverified flag is cleared, but it stays manual — /this-week-at-trinity is a PAGE (collection itemCount 0) whose news items are hand-written blocks, and the real Squarespace events collection at /trinitylic.org/events has not been touched since October 2019 (every entry is a 2019 Troop 70 meeting), so wiring it would publish seven-year-old scout nights. /calendar 404s. The one dated thing that recurs is the food pantry, curated below as two monthly manual_events rules (2nd and 4th Wednesday); recheck /events if the 2019 collection ever refreshes"
+          },
+          "venue": "Trinity Lutheran Church, 31-18 37th St, Astoria, NY 11103"
         }
       ]
     },
@@ -8341,6 +8523,32 @@
     "Chateau Le Woof": "Château le Woof"
   },
   "dupe_supersedes": [
+    {
+      "keep": {
+        "community": "Green Space",
+        "source_url": "greenspacestudio.org/performances-1/",
+        "title_contains": "Fertile Ground"
+      },
+      "defer": {
+        "community": "Green Space",
+        "source_url": "longislandcityqueens.com/event/",
+        "title_contains": "Fertile Ground"
+      },
+      "reason": "standing (curate 2026-12-24, caught on the pass that wired Green Space): a PROVENANCE INVERSION the automatic chain made on its own, not a missed duplicate. dedupe_subset already merged the two 2027-01-24 7:00 PM listings of Fertile Ground — 'Fertile Ground: New Works Showcase' from the studio's own collection and 'Fertile Ground New Works Showcase: January 24th' from the longislandcityqueens.com aggregator — but its provenance tie-break is SOURCE ORDER in this file ('kept the earlier (more authoritative) source'), and the aggregator sits earlier than the arts card, so it dropped the venue's own event page and kept the aggregator's. Same happening either way, so the calendar count is right; what was wrong was the link an attendee clicks. apply_dupe_supersedes runs BEFORE dedupe_subset, so deferring the aggregator copy here settles it first and the studio's page survives. Deliberately STANDING (no `date`) because Fertile Ground recurs monthly — Jan 24, Feb 28, Mar 21, Apr 11, May 9, Jun 6 2027 on the studio's own calendar — and the aggregator will keep re-listing single months; being date-paired, the aggregator's copy is hidden only on a date the studio's own page also covers, so a month the studio hasn't posted yet still publishes from the aggregator. `title_contains` on BOTH sides keeps it off every other Green Space row: the studio also rents the room out, so an aggregator listing for some other show the same evening must not be hidden by a Fertile Ground keeper."
+    },
+    {
+      "keep": {
+        "date": "2027-01-08",
+        "community": "Queens LGBT Center (Q-Center)",
+        "source_url": "lgbtnetwork.org/events/q-lounge-youth-drop-in-13-18-in-person"
+      },
+      "defer": {
+        "date": "2027-01-08",
+        "community": "NY LGBT Network Queens LGBT Center",
+        "source_url": "events.qns.com/event/q-lounge-youth-drop-in-hours"
+      },
+      "reason": "one-off (curate 2026-12-24, the single new check-dupes cluster tonight): CONFIRMED same happening — both pages fetched. The Q Center's Friday youth drop-in was double-listed on 2027-01-08 at the same minute, 'Q-Lounge: Youth Drop-In (13-18) (In-Person)' (lgbtnetwork.org, @15:30) and 'Q Lounge Youth Drop In Hours✨🌈' (events.qns.com, @15:30). Same program: the org's own page reads 'January 8, 2027 3:30 pm - 6:30 pm' at 'LGBT Network Queens LGBT Center, 35-11 35th Ave' and the QNS page reads 'Fridays, 3:30 – 6:30 pm, Jan. 8 through Jan. 29, 2027' at '35-11 35th Avenue, Astoria, New York 11106' — same address, same hours, same Q Youth Space description. KEEPING THE ORG'S OWN PAGE: lgbtnetwork.org runs the centre (contact qcenter@lgbtnetwork.org). DEFERRING THE AGGREGATOR: events.qns.com is QNS To Do's citywide feed; it names no organizer, links back to lgbtnetwork.org as its 'Event website' and carries the centre's own 718-514-2155 number, and its iCal link points at a sister site (events.newyorkfamily.com). Scoped to the one date and pinned by source_url on both sides, so the QNS feed's OTHER January sessions (Jan 11, 22 and 29, which the org's own page does not list at all) still publish. apply_dupe_supersedes resurfaces the QNS copy on its own if the org's listing disappears."
+    },
     {
       "keep": {
         "date": "2026-12-31",
@@ -10873,6 +11081,16 @@
       "reason": "curate 2026-12-23 (new source, MISPIN caught on the same pass that wired it): MODEGA was wired to `linkedjsonld` on ma.to/venue/moversbodega and its events harvest with the JSON-LD location \"Mover’s Bodega, New York\" — a bare business name with no street address. That did NOT fail safe: Google resolved it to 40.769027, inside the Astoria bbox so the guard passed it, but roughly 2 km north of the studio, up in Astoria proper near 31st St instead of Hunters Point. A wrong pin that clears the guard is worse than no pin, which is why this is an override and not a `venue`. The real address is the studio's own: moversbodega.com's About page prints 'Modega 11-05 44th Avenue Long Island City, NY 11101' and the site-wide footer repeats it unhyphenated ('1105 44th Ave, Long Island City, NY 11101') — ZIP 11101, in scope. NOTE WHY THE CARD'S `venue` KEY COULD NOT DO THIS: a community `venue` only fills events that scraped with NO location, and ma.to always supplies one, so the venue default never fired; an override is applied unconditionally (resolve_locations overwrites `location`) and is the only lever that wins over a scraped value. The `venue` key is kept on the card as documentation of the same address, but this override is what pins the events. Community-wide with no `title_contains` on purpose: MODEGA is ONE studio — unlike The DEN below, there is no second, out-of-borough room for a blanket override to mispin — so this covers every future class automatically."
     },
     {
+      "community": "Paraíso Social NYC",
+      "location": "Centro Español de Queens, 41-01 Broadway",
+      "reason": "curate 2026-12-24 (new source, applied on the pass that wired it): the Ticket Tailor detail page's Event JSON-LD gives its location as the bare doubled name 'Centro Espanol de Queens, Centro Espanol de Queens' — no street address and no ZIP, the exact shape that mispinned MODEGA (a name Google answers with a neighbourhood-ish centroid that can still clear the bbox guard). It happens to resolve right, but on a name rather than an address, so this override replaces it with the hall's real string — the SAME one the Centro Español de Queens card uses, so both communities share one cached point (40.758754/-73.917841) instead of two spellings of one building. The card's `venue` key cannot do it: linkedjsonld always supplies a location, so a venue default never fires. Community-wide with no `title_contains`: Paraíso is a monthly social in that one hall ('🏤 Historic Venue!!'), and if it ever moves, this override must move with it — re-read the box office listing's own location line before trusting it"
+    },
+    {
+      "community": "Green Space",
+      "location": "Green Space, 37-24 24th St, Long Island City, NY 11101",
+      "reason": "curate 2026-12-24 (new source, applied on the pass that wired it): Green Space's Squarespace events collection supplies an inconsistent location on every row and a wrong one on some. Of the upcoming items, the Fertile Ground rows carry addressTitle 'Green Space' / addressLine1 '3724 24th St Fl 2 Suite 212' / addressLine2 'Long Island City' — no state or ZIP, and an unhyphenated house number the geocoder has no reason to place — while the D.I.G. and residency rows carry a BLANK address block with markerLat/markerLng 40.7207559/-74.0007613, which is in Manhattan, not LIC. A community `venue` cannot fix the first group (a venue default only fills events that scraped with NO location, and the Fertile Ground rows scrape with one), so this override is what pins them; the `venue` key on the card stays as documentation and as the fallback for the blank rows. Community-wide with no `title_contains` on purpose: Green Space is ONE room — '37-24 24th Street, Suite 211, Long Island City, NY 11101', (718) 956-3037 on its own site — and its whole /performances-1 calendar happens there, so this covers every future show. (The one upcoming row with a non-blank, non-LIC marker, 'Skimming the Surface®' at 40.7207559/-74.0007613, is the same Manhattan default rather than a real second venue: its address block still reads 'Green Space'.)"
+    },
+    {
       "community": "The DEN",
       "title_contains": "Dread Ball",
       "location": "Medusa Art Studios, 18-14 Astoria Blvd, Astoria, NY 11102",
@@ -11847,17 +12065,47 @@
       }
     },
     {
-      "title": "Astoria Runners — Party Pace Run/Walk",
+      "title": "Astoria Runners — Friday Interval Run",
       "time": "07:30",
       "community": "Astoria Runners",
       "category": "sports",
-      "url": "https://www.meetup.com/astoriarunners/events/",
-      "location": "Astoria Park",
-      "source_url": "https://www.meetup.com/astoriarunners/events/",
+      "url": "https://astoriarunners.com/#schedule",
+      "location": "Astoria Park Track",
+      "source_url": "https://astoriarunners.com/",
       "confidence": "high",
       "recurring": {
         "freq": "weekly",
         "byday": "Fri"
+      }
+    },
+    {
+      "title": "Trinity Food Pantry — 2nd Wednesday",
+      "time": "13:00",
+      "community": "Trinity Lutheran Church (Astoria/LIC)",
+      "category": "mutualaid",
+      "url": "https://www.trinitylic.org/this-week-at-trinity",
+      "location": "Trinity Lutheran Church, 31-18 37th St, Astoria, NY 11103",
+      "source_url": "https://www.trinitylic.org/this-week-at-trinity",
+      "confidence": "high",
+      "recurring": {
+        "freq": "monthly",
+        "byday": "Wed",
+        "nth": 2
+      }
+    },
+    {
+      "title": "Trinity Food Pantry — 4th Wednesday",
+      "time": "13:00",
+      "community": "Trinity Lutheran Church (Astoria/LIC)",
+      "category": "mutualaid",
+      "url": "https://www.trinitylic.org/this-week-at-trinity",
+      "location": "Trinity Lutheran Church, 31-18 37th St, Astoria, NY 11103",
+      "source_url": "https://www.trinitylic.org/this-week-at-trinity",
+      "confidence": "high",
+      "recurring": {
+        "freq": "monthly",
+        "byday": "Wed",
+        "nth": 4
       }
     },
     {

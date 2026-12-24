@@ -502,5 +502,18 @@
       "Free Store Astoria -> mutualaid"
     ],
     "skipped": []
+  },
+  {
+    "ran_at": "2026-12-24T01:41:20",
+    "returned": 6,
+    "added": [
+      "Green Space -> arts",
+      "Sky Farm LIC -> parks",
+      "Civic Pulse -> neighborhood",
+      "Astoria Players -> arts",
+      "Astoria Anime Fest -> arts",
+      "Trinity Lutheran Church (Astoria/LIC) -> mutualaid"
+    ],
+    "skipped": []
   }
 ]

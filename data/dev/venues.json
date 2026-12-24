@@ -1779,6 +1779,13 @@
     "name": "Cathy's Dance Studio, 33-19 Crescent St, Astoria, NY 11106",
     "verified": false
   },
+  "Centro Espanol de Queens, Centro Espanol de Queens": {
+    "lat": 40.758754,
+    "lng": -73.917841,
+    "source": "google",
+    "name": "Centro Espanol de Queens, Centro Espanol de Queens",
+    "verified": false
+  },
   "Centro Español de Queens , 41-01 Broadway": {
     "lat": 40.758754,
     "lng": -73.917841,
@@ -2910,6 +2917,13 @@
     "lng": -73.936487,
     "source": "google",
     "name": "Green Space, 37-24 24th St, Long Island City",
+    "verified": false
+  },
+  "Green Space, 37-24 24th St, Long Island City, NY 11101": {
+    "lat": 40.756627,
+    "lng": -73.936487,
+    "source": "google",
+    "name": "Green Space, 37-24 24th St, Long Island City, NY 11101",
     "verified": false
   },
   "Green Space, 37-24 24th St, Long Island City, New York, 11101": {
@@ -5729,6 +5743,13 @@
     "name": "Sky Farm LIC, 37-18 Northern Blvd, Long Island City, NY 11101",
     "verified": false
   },
+  "Sky Farm LIC, 37-18 Northern Boulevard, Long Island City, NY 11101, Long Island City": {
+    "lat": 40.751924,
+    "lng": -73.925419,
+    "source": "google",
+    "name": "Sky Farm LIC, 37-18 Northern Boulevard, Long Island City, NY 11101, Long Island City",
+    "verified": false
+  },
   "Sky Farm LIC, Long Island City": {
     "lat": 40.75195,
     "lng": -73.925414,
@@ -6374,6 +6395,13 @@
     "lng": -73.908506,
     "source": "google",
     "name": "The Ditty, 3503 Ditmars Blvd, Astoria",
+    "verified": false
+  },
+  "The Ditty, 3503 Ditmars Blvd, Astoria, NY 11105": {
+    "lat": 40.77485,
+    "lng": -73.908506,
+    "source": "google",
+    "name": "The Ditty, 3503 Ditmars Blvd, Astoria, NY 11105",
     "verified": false
   },
   "The Ditty, Astoria": {
@@ -7037,6 +7065,13 @@
     "lng": -73.95789,
     "source": "google",
     "name": "Top Dogs Club, 2-22 51st Avenue, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "Trinity Lutheran Church, 31-18 37th St, Astoria, NY 11103": {
+    "lat": 40.761665,
+    "lng": -73.919262,
+    "source": "google",
+    "name": "Trinity Lutheran Church, 31-18 37th St, Astoria, NY 11103",
     "verified": false
   },
   "Trinity Lutheran Church, 31-18 37th Street, Queens, NY 11103, Queens": {
