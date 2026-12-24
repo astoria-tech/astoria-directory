@@ -789,6 +789,11 @@ matinee + evening — and refresh adds them back after `merge_retained` (which r
 title+date and would eat them again). Same-page is the safety: a curated 7:00 row and a
 scraped 7:30 copy still merge. `cap_series` counts DATES, not rows. `check_dupes` skips
 `is_second_showing` pairs so the dupe job doesn't re-merge them.
+**That covers dated rows only.** Two weekly `manual_events` rules at one venue on the same
+weekday merge if their titles match (`event_key` has no time in it; `collapseSeries` in
+app.js and the iCal UID don't either). Give the later one its own words BEFORE the venue:
+"Drag Brunch, Second Seating at Kween" (2026-12-23). "Drag Brunch at Kween (second
+seating)" still merged, because the venue-suffix strip drops everything after "at Kween".
 **Handled elsewhere, not by dedupe:** the same event listed in two *languages* (Socrates'
 bilingual MexFest EN/ES pages) is dropped at the source via the socrates fetcher's
 `english_only` flag — safer than a cross-language title merge (the fuzzy pass's

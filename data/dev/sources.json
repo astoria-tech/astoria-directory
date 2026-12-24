@@ -11351,7 +11351,21 @@
       "time": "13:00",
       "community": "Kween",
       "category": "arts",
-      "url": "https://www.kweenastoria.com/",
+      "url": "https://www.opentable.com/r/kween-astoria",
+      "location": "Kween, 34-10 30th Ave, Astoria, NY 11103",
+      "source_url": "https://www.kweenastoria.com/",
+      "confidence": "high",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Sat"
+      }
+    },
+    {
+      "title": "Drag Brunch, Second Seating at Kween",
+      "time": "15:30",
+      "community": "Kween",
+      "category": "arts",
+      "url": "https://www.opentable.com/r/kween-astoria",
       "location": "Kween, 34-10 30th Ave, Astoria, NY 11103",
       "source_url": "https://www.kweenastoria.com/",
       "confidence": "high",
@@ -11365,7 +11379,21 @@
       "time": "13:00",
       "community": "Kween",
       "category": "arts",
-      "url": "https://www.kweenastoria.com/",
+      "url": "https://www.opentable.com/r/kween-astoria",
+      "location": "Kween, 34-10 30th Ave, Astoria, NY 11103",
+      "source_url": "https://www.kweenastoria.com/",
+      "confidence": "high",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Sun"
+      }
+    },
+    {
+      "title": "Drag Brunch, Second Seating at Kween",
+      "time": "15:30",
+      "community": "Kween",
+      "category": "arts",
+      "url": "https://www.opentable.com/r/kween-astoria",
       "location": "Kween, 34-10 30th Ave, Astoria, NY 11103",
       "source_url": "https://www.kweenastoria.com/",
       "confidence": "high",
