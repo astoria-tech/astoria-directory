@@ -515,5 +515,18 @@
       "Trinity Lutheran Church (Astoria/LIC) -> mutualaid"
     ],
     "skipped": []
+  },
+  {
+    "ran_at": "2026-12-25T01:38:53",
+    "returned": 6,
+    "added": [
+      "Hellenic Film Society USA -> arts",
+      "Solacido Cards and Collectibles -> meetups",
+      "Finback Brewery LIC -> arts",
+      "The Irish Rover -> arts",
+      "Millie's Coffee Co -> meetups",
+      "Queens F1 Racing -> meetups"
+    ],
+    "skipped": []
   }
 ]

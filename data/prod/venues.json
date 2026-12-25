@@ -3752,6 +3752,13 @@
     "name": "Maggie Hall's, 34-06 30th Ave, Astoria",
     "verified": false
   },
+  "Maggie Hall's, 34-06 30th Avenue, Astoria, NY 11103": {
+    "lat": 40.76551,
+    "lng": -73.918884,
+    "source": "google",
+    "name": "Maggie Hall's, 34-06 30th Avenue, Astoria, NY 11103",
+    "verified": false
+  },
   "Maggie Hall's, Astoria": {
     "lat": 40.76551,
     "lng": -73.918884,
@@ -5846,6 +5853,13 @@
     "lng": -73.919761,
     "source": "google",
     "name": "Soiree, Astoria Blvd, Astoria",
+    "verified": false
+  },
+  "Solacido Cards and Collectibles": {
+    "lat": 40.752572,
+    "lng": -73.939312,
+    "source": "google",
+    "name": "Solacido Cards and Collectibles",
     "verified": false
   },
   "Somedays Bakery, Astoria": {

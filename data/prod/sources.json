@@ -160,21 +160,22 @@
             "listserv",
             "google-group"
           ],
-          "unverified": true,
+          "status": "closed",
+          "closed_on": "2026-12-25",
           "discovery": {
             "found_via": "web search: Astoria Queens WhatsApp/parents families community",
             "found_on": "2026-07-26"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "date": "2017-02-27",
+            "summary": "Newest and only recent thread, 'Queens Community Yardsale' — the group has three messages in total",
             "where": "groups.google.com",
             "source_url": "https://groups.google.com/g/astoriaparents",
-            "confidence": "unknown"
+            "confidence": "high"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-07-26; unverified"
+            "reason": "curate 2026-12-25: CLOSED — verified DEAD, not merely unverified, so the flag is replaced with status/closed_on rather than carried forward again. The group list renders fully WITHOUT sign-in (HTTP 200, title 'Astoria Parents - Google Groups'), so this is a real reading of its contents and not a login wall: it holds '1-3 of 3' threads in its entire history — 'Queens Community Yardsale' 2/27/17, 'photo session' 1/14/13 and 'Welcome' 12/23/09 — and the Welcome message itself says the group was set up long ago and that nothing has ever really been posted to it. Nine years dormant with three lifetime messages is not a community this directory can list. No feed existed to wire either (no iCal, RSS or JSON-LD on the group). The live Astoria parents' communities we already carry — Raising Astoria and MOMally Astoria — are where this audience actually is."
           }
         }
       ]
@@ -1709,6 +1710,93 @@
             "link_pattern": "/events/queens/",
             "reason": "curate 2026-12-23 VERIFIED real, active and in scope; flag cleared and wired. READ THIS BEFORE CHANGING THE LINK PATTERN — it is the scope filter. /events/queens renders the WHOLE network's card list, ~40 events across Harlem, Williamsburg, Bushwick, Greenpoint, Prospect Heights, Bronx, Midtown, Upper East/West Side, Lower Manhattan, DC, Austin and Toronto, each card carrying `data-event-chapter`. Wiring the list itself would have injected every one of them (the American Outlaws trap). Detail pages are pathed `/events/<chapter>/<slug>`, so `link_pattern: '/events/queens/'` is what keeps this to the Queens chapter, and each detail page does carry schema.org Event JSON-LD (probe_venues: jsonld_events=1) with a real startDate — which also fixes the OTHER problem: the cards themselves print year-less dates ('JAN' + '6') that parse_date would read as 2026 and drop. IN SCOPE: the two Queens dates are 'Craft & Listen: An Audiobook and Crafting Reading Party!: Long Island City' Wed 2027-01-06 18:30 at 'Greats of Craft LIC, 10-15 43rd Ave, Long Island City, NY 11101' and 'RR Queens Books & Brews' Thu 2027-01-14 18:00 at 'Millie's Coffee Co, 25-83 31st Street' (Astoria 11102 — already in our geocode cache). A ROVING SERIES: it books a different cafe/bar each time (Q.E.D. in Nov 2026, Greats of Craft and Millie's in Jan 2027), so no community `venue` was set — the JSON-LD's own location is what pins it, and a `location_override` is the lever if a future card omits one. Tickets are Luma ($20-30, luma.com/reading-<slug>) but the chapter has no Luma CALENDAR id, so there is no iCal to prefer. WATCH FOR DUPES: Greats of Craft and Millie's are both carried as their own cards and Q.E.D. is scraped daily, so the same party can surface twice — keep the host venue's listing if it does. EXPECT 0-3 events: the chapter runs roughly two parties a month."
           }
+        },
+        {
+          "name": "Solacido Cards and Collectibles",
+          "url": "https://www.solacido.com/",
+          "platform": "web",
+          "description": "Long Island City card shop at 24-11 41st Ave, 3rd floor (11101), with listed Saturday-noon Magic Commander and Disney Lorcana play, plus Riftbound pre-release events in January 2027 sold through its store site (likely Shopify; see /collections/events).",
+          "tags": [
+            "trading cards",
+            "magic the gathering",
+            "lorcana",
+            "riftbound",
+            "games",
+            "lic",
+            "shopify"
+          ],
+          "discovery": {
+            "found_via": "Oazis Long Island City listings, then web search: Solacido Cards Long Island City",
+            "found_on": "2026-12-25"
+          },
+          "last_activity": {
+            "date": "2027-01-22",
+            "summary": "Riftbound: Legacy Pre-Rift sessions listed on /collections/events (Jan 22-27); not published — see the fetch reason",
+            "where": "www.solacido.com",
+            "source_url": "https://www.solacido.com/collections/events",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-25: VERIFIED real, active and in scope, so the unverified flag is cleared — but it is left `manual` because NO EXISTING FETCHER CAN READ IT FROM CONFIG, and both candidates were actually TRIED AND MEASURED tonight. DON'T RE-TRY EITHER; read this first. IN SCOPE and LIC NY, not Oregon: the store's own pages print '24-11 41st Ave FL 3 / Long Island City, NY 11101', contact@solacido.com, (646) 347-1537, hours Mon-Fri 2-9 PM / Sat-Sun 12-8 PM — 11101 is inside 11101-11106/11109, no 97103 ZIP and no 503 number anywhere. ACTIVE: 'We're an official play store for Magic: The Gathering, Riftbound, Pokémon, and more', live Add-to-cart/Register buttons, and /collections/events currently carries 12 `.card` products: '(12/20) Digimon: Evolution Cup Vol. 4' (already run), '(12/27) Riftbound Radiance December Booster Box Case Skirmish', seven '(1/22)-(1/27) Riftbound: Legacy Pre-Rift' sessions, and two UNDATED weeklies, 'Monday Nexus Night!' and 'Wednesday Nexus Night!' ($10 play nights). (1) `shopify` FAILS — it is a HEADLESS Shopify: the frontend is a custom Hydrogen/Remix app (Tailwind/daisyUI markup, a /api/cart form posting gid://shopify/ProductVariant/..., images off cdn.shopify.com/s/files/1/0696/8642/7954/), and NO products.json exists anywhere. Deployed it and got 'error … JSONDecodeError: Expecting value: line 1 column 1 (char 0)': www.solacido.com/collections/events/products.json answers BOTH a plain client and headless Chromium with the HTML storefront, so even the fetcher's headless fallback gets markup. The backing store solacido.myshopify.com does resolve (429 local_rate_limited to a plain client, the Chateau le Woof shape) but rendering both /collections/events/products.json and /products.json in headless Chromium returns the literal body {\"errors\":\"Not Found\"} — the JSON endpoints are disabled, not throttled. Nothing was spoofed or worked around. (2) `rendered` FAILS WORSE — IT FABRICATES DATES, measured, not theorised. Selectors themselves are fine and findable (item `.card` = 12, title `h2.card-title`, link `a.btn[href*='/products/']`), but THE ONLY DATE ANYWHERE IS THE YEAR-LESS '(1/22)' INSIDE THE TITLE: the product detail pages carry no JSON-LD, no date text and no description date, and the cards have no date element. Pointing `date` at the title makes rendered._date call parse_date(fuzzy=True) on the whole title, which (a) reads the year-less 1/22-1/27 as Jan 2026, eleven months PAST, so seven real January sessions were silently dropped, and (b) worse, fuzzy-parses the WEEKDAY WORD in the two undated weeklies into an invented date+time — the deploy published 'Monday Nexus Night!' as 2026-12-28 18:30 and 'Wednesday Nexus Night!' as 2026-12-30 18:30, dates and clock times that appear NOWHERE on the site (dateutil filled them from 'Monday'/'Wednesday' plus the refresh's own wall clock). 2 of 12 published, both fabricated: reverted the same pass. WHAT WOULD UNLOCK IT is a small CODE change, logged for a human: `rendered` resolves dates with parse_date only, while sessions.find_sessions already does exactly the right thing for this shape — its _NUMERIC pattern reads '(1/22)' ('(' clears the lookbehind) and _resolve rolls a year-less date FORWARD to the nearest of last/this/next year, which is how the shopify fetcher reads Chateau le Woof's in-title dates. A `date_sessions: true`-style opt-in on `rendered` (use find_sessions on the item text, require a future hit, skip items with none) would wire this store and would ALSO fix the fabrication, since find_sessions does not invent a date from a bare weekday. Until then the two Nexus Nights are the only thing config could carry, via a hand-written `manual_events` recurring rule — NOT added here, because the site states no start time for them anywhere and the 18:30 above was invented, so there is no verified time to publish."
+          },
+          "venue": "Solacido Cards and Collectibles, 24-11 41st Ave, Long Island City, NY 11101"
+        },
+        {
+          "name": "Millie's Coffee Co",
+          "url": "https://www.instagram.com/milliescoffeenyc/",
+          "platform": "instagram",
+          "description": "Coffee shop at 25-83 31st St in Astoria (11102) that hosted a write night, a cake swap and an off-the-apps dating evening in fall 2026, with current updates on Instagram.",
+          "tags": [
+            "cafe",
+            "writing",
+            "social",
+            "community events"
+          ],
+          "discovery": {
+            "found_via": "Astoria Live weekly newsletters (Sept and Dec 2026)",
+            "found_on": "2026-12-25"
+          },
+          "last_activity": {
+            "date": "2026-12-22",
+            "summary": "Newest post on @milliescoffeenyc's own grid; hosting RR Queens Books & Brews on 2027-01-14",
+            "where": "www.instagram.com",
+            "source_url": "https://www.instagram.com/milliescoffeenyc/",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-25: VERIFIED real, active and in scope, so the unverified flag is cleared, but Instagram-only with NO feed to wire — left `manual`. ALREADY CORROBORATED INSIDE THIS REPO, which settles the address without trusting the discovery note: a top-level location_override already carries \"Millie's Coffee Co, 25-83 31st St, Astoria, NY 11102\", that string is in data/dev/venues.json's geocode cache, and the wired Reading Rhythms Queens source has the cafe hosting 'RR Queens Books & Brews' on Thu 2027-01-14 18:00 — so Millie's is a venue this calendar already pins and publishes events at. IN SCOPE and ASTORIA NY, not Oregon: 11102 is inside 11101-11106/11109; no 97103 ZIP or 503 number anywhere. ACTIVE: @milliescoffeenyc is Meta-VERIFIED, 4,963 followers, own posts through 2026-12-22, bio 'Coffee | Community | Creative Culture' with current hours (M-Thu, Sun 7am-7pm / Fri-Sat 7am-8pm). NO CALENDAR AND NO SITE: milliescoffeeco.com does NOT resolve (getaddrinfo ENOTFOUND — nothing to repoint at), and the only link in bio is a Google Maps share link (maps.app.goo.gl/rUteVi1Yik1Azjh7A), not a website or ticketing page; logged-out Instagram serves no captions, so the fall-2026 write night / cake swap / off-the-apps dating evening cannot be dated from the profile and NOTHING was curated from the newsletter mentions. WATCH FOR DUPES, don't double-wire: the cafe's events already reach the calendar two ways — Reading Rhythms Queens' own JSON-LD (keep the host venue's listing per that source's note) and the @astorialive / @weheartastoria roundups via ig-events, which is where the 'Millie's Coffee Co.' community row in the per-community counts comes from. Revisit only if they publish a real calendar."
+          }
+        },
+        {
+          "name": "Queens F1 Racing",
+          "url": "https://www.instagram.com/queens.f1racing/",
+          "platform": "instagram",
+          "description": "Small Formula 1 fan group that organizes race watches and meet-ups in Queens, including a September 2026 Azerbaijan GP watch party at Kitty Sullivan's in Astoria.",
+          "tags": [
+            "formula 1",
+            "watch party",
+            "motorsport",
+            "fans"
+          ],
+          "unverified": true,
+          "discovery": {
+            "found_via": "Astoria Live weekly newsletter (Sept 21-27, 2026)",
+            "found_on": "2026-12-25"
+          },
+          "last_activity": {
+            "date": "2026-12-01",
+            "summary": "Newest post on @queens.f1racing's own grid (posts roughly weekly Aug-Dec 2026)",
+            "where": "www.instagram.com",
+            "source_url": "https://www.instagram.com/queens.f1racing/",
+            "confidence": "medium"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-25: REAL and ACTIVE but SCOPE UNRESOLVED, so the unverified flag is DELIBERATELY LEFT UP — this is a 'cannot tell' under the Astoria/LIC/Sunnyside-only rule, not an un-checked card, so DON'T RE-RUN THE SAME CHECKS. What IS established: the profile is live with its own posts on 2026-12-01, 11-24, 11-17, 11-03, 10-27, 10-20, 10-06, 09-29, 09-21, 09-08, 09-01 and 08-20 (roughly weekly through the season, quiet since the F1 calendar ended), bio 'Your home for F1 Racing in Queens! Join us for race watches, meet-ups, and much more!', 82 followers, no verification badge. WHY SCOPE IS THE PROBLEM: the group self-describes BOROUGH-WIDE ('in Queens'), and the override says borough-wide orgs stay out. The only Astoria anchor is the discovery note's September 2026 Azerbaijan GP watch party at Kitty Sullivan's (itself an Astoria bar we carry, also still unverified) — which comes from the Astoria Live newsletter, i.e. a third party, and CANNOT be corroborated from the group's own channel: the profile shows no address, no neighborhood text and no link in bio, and logged-out Instagram serves post dates but no captions, so there is no way from config to tell whether its watch parties are an Astoria fixture or rotate across Astoria, Forest Hills, Jackson Heights and Flushing. Nothing was spoofed or worked around. A HUMAN CALL: keep it if its race watches really are Astoria-anchored, or close it as borough-wide. Nothing was curated from it either way, so leaving the flag publishes no events and risks nothing."
+          },
+          "members": "~80 followers"
         }
       ]
     },
@@ -3035,14 +3123,14 @@
           },
           "last_activity": {
             "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "summary": "Not verifiable from any page we can read — Facebook-only, login-walled",
             "where": "www.facebook.com",
             "source_url": "https://www.facebook.com/p/Kiwanis-Club-of-AstoriaLIC-100064521737136/",
             "confidence": "unknown"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-09-23; unverified"
+            "reason": "curate 2026-12-25: TRIAGED, and the unverified flag is DELIBERATELY LEFT UP as a 'cannot tell' — don't re-run these same checks. EVERY READABLE CHANNEL IS EXHAUSTED: the club's only presence is the Facebook page in `url`, which answers an automated fetch with a 39-character body containing nothing but the page name 'Kiwanis Club of Astoria/LIC' — no posts, no dates, no About text, no address. That is Facebook's login wall, and per this job's rules it was NOT worked around (no UA spoofing, no logged-in fetch). There is no site of its own: kiwanisastorialic.org does NOT resolve (getaddrinfo ENOTFOUND), and kiwanis.org answers 403 to automated clients, so the parent org's club directory could not be read either — also left alone. So nothing CONTRADICTS the card (the Queens Gazette coverage of its first 2026 meeting is real, the 31st Street Festival is an Astoria event, and a club chartered in 1987 plausibly still meets on the fourth Wednesday), but nothing we can fetch CONFIRMS it is still active in 2026 either. A HUMAN CALL: one look at that Facebook page while logged in settles both the activity question and the fourth-Wednesday meeting rule; if it is active, the meeting is a straightforward monthly `manual_events` rule (nth 4, byday Wed) once a time and venue are known. Nothing is published from this card meanwhile, so leaving the flag risks nothing."
           }
         },
         {
@@ -5685,21 +5773,20 @@
             "bar",
             "no cover"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "web search: Astoria bars with live jazz (Time Out listing)",
             "found_on": "2026-09-23"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "date": "2026-11-02",
+            "summary": "Newest post on @theletloveinn's own grid; profile category reads 'Bar - Astoria, NYC'",
             "where": "www.instagram.com",
             "source_url": "https://www.instagram.com/theletloveinn/",
-            "confidence": "unknown"
+            "confidence": "medium"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-09-23; unverified"
+            "reason": "curate 2026-12-25: VERIFIED real and in scope (first triage of a card carried unverified since 2026-09-23), so the flag is cleared, but Instagram-only with NO feed to wire — left `manual`. IN SCOPE and ASTORIA NY, not Oregon: the profile's own category line reads 'Bar - Astoria, NYC', and 27-20 23rd Avenue is 11105, inside 11101-11106/11109; no 97103 ZIP or 503 number anywhere. ACTIVE but SLOW: 5,105 followers with its own posts on 2026-11-02, 10-14, 10-05, 09-08 and 09-06, i.e. roughly monthly and nothing in the last eight weeks — no closure notice anywhere, but note the pace before treating silence as a sign. ITS OWN SITE STILL CANNOT BE FETCHED: letloveinn.com continues to serve an EXPIRED TLS CERTIFICATE (the condition recorded in this card's description back in September is unchanged, not stale) — that is a broken server, not a bot wall, and it was NOT worked around, so there is nothing to repoint `url` at and Instagram stays the card's link. NO RECURRING RULE INVENTED: the 'free live jazz most nights, DJs on weekends' line comes from a Time Out listing, and logged-out Instagram serves no captions and no bio text beyond the category, so the venue itself corroborates neither a night nor a time — unlike Maggie Hall's, whose bio publishes its own weekly schedule and which did get `manual_events` rules this pass. Revisit if the certificate is fixed (then probe letloveinn.com for a calendar) or if a readable schedule post appears."
           }
         },
         {
@@ -5772,21 +5859,20 @@
             "watch parties",
             "women-owned"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "web search: Astoria new bar trivia karaoke 2026 (QNS opening article); Instagram verified active Sept–Oct 2026",
             "found_on": "2026-10-04"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "date": "2026-12-17",
+            "summary": "Newest post on @kittysullivans's own grid; current highlights include 'Open Christmas' and 'New Years Eve'",
             "where": "www.instagram.com",
             "source_url": "https://www.instagram.com/kittysullivans/",
-            "confidence": "unknown"
+            "confidence": "high"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-10-04; unverified"
+            "reason": "curate 2026-12-25: VERIFIED real, active and in scope (first triage of a card carried unverified since 2026-10-04), so the flag is cleared, but Instagram-only with NO feed to wire — left `manual`. IN SCOPE and ASTORIA NY, not Oregon: the profile display name is literally \"Kitty Sullivan's Astoria\" and it carries a Meta VERIFIED badge; 27-01 23rd Ave is 11105, and that address is ALREADY in data/dev/venues.json's geocode cache (as \"Kitty Sullivan's, 27-01 23rd Ave, Astoria\"), so this bar is a venue this calendar already pins. No 97103 ZIP or 503 number anywhere. ACTIVE AND OPEN RIGHT NOW: 3,028 followers, own posts on 2026-12-17, 11-26 and 11-07, bio 'Female owned sports bar. Great drinks, good vibes & a welcoming atmosphere are served.', and its story highlights are 'Open Christmas' and 'New Years Eve' — a bar advertising holiday hours this week is trading. NO CALENDAR TO WIRE: the only link in bio is a YouTube video (youtu.be/elTavRUjTIE), there is no website, and logged-out Instagram serves no captions, so the card's Tuesday trivia / karaoke / darts / Liberty + F1 watch-party claims (from the QNS opening article) are NOT corroborated by the venue itself — no `manual_events` rule was invented for any of them. CROSS-REFERENCE for a future pass: this profile's grid surfaces @queens.f1racing posts dated 2026-12-01, 11-24, 11-17 and 11-03, which matches that group's own posting dates exactly and is the only lead tying Queens F1 Racing's watch parties to an Astoria venue — but treat it as WEAK: the same panel on other Astoria bar profiles mixes in plainly unrelated accounts (Hamburger Helper on @astoriatavern), so it is Instagram's related-content rail, not proof of a tag. See the Queens F1 Racing card, which stays unverified on exactly that doubt."
           },
           "members": "~2,800"
         },
@@ -6336,21 +6422,20 @@
             "ditmars",
             "weekly"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "web search: Astoria Tavern 23rd Ave events; its old site theastoriatavern.com no longer resolves, so this points at Instagram. Manual source with a weekly Wednesday 8 PM trivia rule at 33-16 23rd Ave, Astoria 11105.",
             "found_on": "2026-10-25"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "date": "2026-10-31",
+            "summary": "Newest post on @astoriatavern's own grid; bio still trading ('Your neighborhood Irish pub…')",
             "where": "www.instagram.com",
             "source_url": "https://www.instagram.com/astoriatavern/",
-            "confidence": "unknown"
+            "confidence": "medium"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-10-25; unverified"
+            "reason": "curate 2026-12-25: VERIFIED real and in scope (first triage of a card carried unverified since 2026-10-25), so the flag is cleared, but Instagram/Facebook-only with NO feed to wire — left `manual`. CORRECTION, read this before trusting the discovery note above: theastoriatavern.com DOES resolve. It is not a dead domain — it answers HTTP 301 and redirects to facebook.com/astoriatavern, and the Instagram bio links it as the venue's site. So the 'no longer resolves' line in the discovery note is STALE and should not be repeated; the domain was simply repointed at the pub's Facebook page, which is login-walled to automated clients (not worked around), so there is still nothing machine-readable behind it. IN SCOPE and ASTORIA NY, not Oregon: 33-16 23rd Ave is 11105, inside 11101-11106/11109, and the venue is already in data/dev/venues.json's geocode cache (it appears in the folded string \"Hashtag Cafe, Maggie Hall's, Astoria Tavern, The Wolfhound, Astoria\"); no 97103 ZIP or 503 number anywhere. ACTIVE but SLOW: 1,229 followers, bio current ('Your neighborhood Irish pub serving more than the perfect pint of Guinness… Great beer & wine selection'), own posts on 2026-10-31, 10-09, 09-09, 08-07 and 07-01 — roughly monthly and quiet for eight weeks, so judge silence against that pace rather than as a closure. NO RECURRING RULE INVENTED: the Wednesday 8 PM trivia (credited to Trivia NYC), the every-other-Friday karaoke and the Saturday DJ all come from third-party guides; the bio's own schedule line is truncated before any of them and logged-out Instagram serves no captions, so the venue corroborates no weekday or time — contrast Maggie Hall's, whose bio publishes its own schedule and which DID get `manual_events` rules this pass. Revisit if the pub posts a readable schedule or moves the domain to a real site."
           }
         },
         {
@@ -6365,21 +6450,20 @@
             "family",
             "bohemian hall"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "web search: Dance Astoria festival 2026; the dance.nyc listing confirms the 12th summer festival on June 7, 2026 at Bohemian Hall, and QNS covered a January 2026 Winterfest there. It's a once- or twice-a-year event, so mainly a directory listing.",
             "found_on": "2026-10-25"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
-            "where": "www.instagram.com",
-            "source_url": "https://www.instagram.com/danceastoria2014/",
-            "confidence": "unknown"
+            "date": "2027-02-07",
+            "summary": "Dance Astoria 2027 at Bohemian Hall & Beer Garden, Sun Feb 7 2027 1-3 PM — curated into manual_events",
+            "where": "www.dance.nyc",
+            "source_url": "https://www.dance.nyc/for-artists/listings/2026/10/Call-for-Queens-Based-Choreographers-Dance-Astoria-2027-Deadline-127",
+            "confidence": "high"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-10-25; unverified"
+            "reason": "curate 2026-12-25: VERIFIED real, active and in scope (first triage of a card carried unverified since 2026-10-25), so the flag is cleared — AND THE 2027 EDITION WAS CURATED THIS PASS, see the 'Dance Astoria 2027' row in `manual_events`. Stays `manual` because the organiser publishes no calendar of her own: there is no Dance Astoria website, the Instagram bio links only a dance.nyc call for choreographers, and applications run through a Google Form. ACTIVE: @danceastoria2014 (the account display name is the organiser, Nicole Ohr) posts steadily — own posts on 2026-12-14, 12-07, 12-05, 11-30, 11-23, 11-16, 11-08, 11-03, 11-01, 10-27, 10-23 and 10-22 — 1,514 followers. IN SCOPE: the festival is held at Bohemian Hall & Beer Garden, 29-19 24th Ave, Astoria NY 11102, which is its own community here and already in the geocode cache; the dance.nyc listing names 'Bohemian Hall & Beer Garden, in Astoria, NY' and the call is specifically for QUEENS-BASED choreographers. Organiser contact on the listing: Nicole Ohr, DanceAstoria2014@gmail.com. WHY ONE HAND ROW AND NOT A FETCHER: dance.nyc carries the organiser's CALLS, not a festival calendar, so there is no feed shape to wire — the next edition has to be re-curated by hand the same way. Check the Instagram and dance.nyc after Feb 2027 for the summer edition (the 12th was June 7 2026, and there was a January 2026 Winterfest), and watch for a Bohemian Hall or ig-events copy of the same date before adding another row."
           }
         },
         {
@@ -6488,21 +6572,20 @@
             "live music",
             "30th Ave"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "web search: Astoria trivia nights (Astoria Live guide, BOAST venue page, nyctrivialist); no website of its own, Instagram is the live channel",
             "found_on": "2026-11-08"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "date": "2026-12-08",
+            "summary": "Newest post on @maggiehallsastoria's own grid; bio publishes the weekly Mon trivia / Thu live-music schedule",
             "where": "www.instagram.com",
             "source_url": "https://www.instagram.com/maggiehallsastoria/",
-            "confidence": "unknown"
+            "confidence": "high"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-11-08; unverified"
+            "reason": "curate 2026-12-25: VERIFIED real, active and in scope (first triage of a card carried unverified since 2026-11-08), flag cleared — AND ITS WEEKLY PROGRAMME WAS CURATED THIS PASS into `manual_events` (Monday 'Trivia Night' 20:00, Thursday 'Live Music' 20:00-23:00). Stays `manual` because THERE IS NO PUBLIC CALENDAR, and the 'no website of its own' line in the discovery note is now CORRECTED: maggiehalls.com exists and the bio links maggiehalls.com/events — but that page was rendered this pass and it is a PRIVATE-HIRE enquiry page, not a listing. Its entire readable content is the heading 'Book Your Event at Maggie Hall's!' and the address; probe_venues reads the site as Squarespace with squarespace_events upcoming=0, i.e. the events collection is genuinely empty rather than selector-rotted, so `squarespace` would publish nothing and was deliberately NOT wired. DON'T RE-PROBE IT unless they start posting shows. IN SCOPE and ASTORIA NY, not Oregon: that same /events page prints '34-06 30th Avenue Astoria, NY 11103' in its own text, which independently confirms the address and the ZIP (inside 11101-11106/11109) and matches the geocode cache entry \"Maggie Hall's, 34-06 30th Ave, Astoria\"; no 97103 ZIP or 503 number anywhere. ACTIVE: 3,521 followers, own posts on 2026-12-08, 12-05, 10-28, 10-06, 09-30, 09-14, 08-27, 07-24, 07-21 and 06-18. WHY THE RULES ARE TRUSTWORTHY HERE, unlike the other Instagram-only bars triaged tonight: the bio itself publishes the schedule in plain text — 'Mon - Trivia 8pm @paulhoststrivia', 'Wed - Wine $7 glass $28 bottle all day!', 'Thurs - Live music 8-11pm' — so the weekday AND the clock time are the VENUE's own words rather than a trivia directory's. The Wednesday line is a drinks special and was NOT curated as an event. `make verify-rules` will re-check these two rows against the page each pass; if the bio's schedule changes, move the `byday`."
           }
         },
         {
@@ -6724,21 +6807,20 @@
             "songwriters",
             "irish pub"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "Astoria Live weekly newsletter (Oct–Nov 2026 issues); Instagram checked, with posts as recent as Nov 20, 2026. Its own Instagram is the main live channel and no separate website turned up.",
             "found_on": "2026-11-22"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "date": "2026-12-19",
+            "summary": "Newest post on @thegafastoria's own grid; bio gives the address, 47-22 30th Ave",
             "where": "www.instagram.com",
             "source_url": "https://www.instagram.com/thegafastoria/",
-            "confidence": "unknown"
+            "confidence": "high"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-11-22; unverified"
+            "reason": "curate 2026-12-25: VERIFIED real, active and in scope (first triage of a card carried unverified since 2026-11-22), so the flag is cleared, but Instagram-only with NO feed to wire — left `manual`. ADDRESS RECORDED for the first time (no earlier note on this card carried one): the bio states '📍47-22 30th Ave Astoria, NY' — 30th Avenue, 11103. In scope (inside 11101-11106/11109) and Astoria NY, not Oregon; no 97103 ZIP or 503 number anywhere. ALREADY ON THIS CALENDAR, which is the strongest corroboration: 'The GAF Astoria' is an existing community carrying events, the venue shows up in dupe_review_queue.json (the 2026-10-25 'Video Tape Horror Brunch' entry under 'The Gaf Astoria'), and its songwriter showcases arrive via Astoria Music Collective — so this is a live venue we publish, not a discovery guess. ACTIVE: 6,598 followers with its own posts on 2026-12-19, 12-18, 12-17, 12-16, 11-22 and 10-07. NO CALENDAR AND NO SHARED SITE: www.thegafbars.com does NOT resolve (getaddrinfo ENOTFOUND — so don't repoint `url` at it), the bio's only link is a Google Form (forms.gle/pZngQvJoZa26XRLa6), and the sibling bars are just the accounts @gafwestnyc and @thegafeast (both Manhattan, out of scope). Logged-out Instagram serves no captions, so the Tuesday bingo and the seasonal events named in this card's description are NOT corroborated by the venue itself and no `manual_events` rule was invented. The existing route in is ig-events (its own handle plus the @astorialive / @weheartastoria roundups). Revisit only if they publish a real calendar."
           },
           "members": "~5,400 followers"
         },
@@ -6783,21 +6865,20 @@
             "staged readings",
             "local writers"
           ],
-          "unverified": true,
           "discovery": {
             "found_via": "Astoria Live newsletter plus web search: Astoria New Play Festival (BroadwayWorld, NYC Playwrights call for 2026 submissions); Instagram checked, with posts through Nov 16, 2026.",
             "found_on": "2026-11-22"
           },
           "last_activity": {
-            "date": null,
-            "summary": "Discovered automatically; not yet verified",
+            "date": "2026-12-21",
+            "summary": "Newest post on @astorianewplayfest's own grid; bio is currently calling for director and actor submissions",
             "where": "www.instagram.com",
             "source_url": "https://www.instagram.com/astorianewplayfest/",
-            "confidence": "unknown"
+            "confidence": "medium"
           },
           "fetch": {
             "type": "manual",
-            "reason": "discovered 2026-11-22; unverified"
+            "reason": "curate 2026-12-25: VERIFIED real, active and in scope (first triage of a card carried unverified since 2026-11-22), so the flag is cleared, but Instagram-only with NO feed to wire and NOTHING DATED to carry — left `manual`. ACTIVE AND MID-CYCLE: @astorianewplayfest posts on 2026-12-21, 12-07, 11-04, 11-03 and 10-29, 650 followers, and the bio is an open call — 'Director & actor submissions link available below!' — which is what a festival casting its next edition looks like, so the quiet calendar is a season gap, not a dead org. IN SCOPE: the festival stages its readings at Q.E.D., 27-16 23rd Ave, Astoria NY 11105, which is this calendar's third-largest community (~53 events) and is scraped daily — so WHEN THE 2027 EDITION IS BOOKED IT WILL MOST LIKELY ARRIVE VIA QED'S OWN FEED, and a hand row here would duplicate it. Check QED before curating anything for this card. NO DATE TO PUBLISH YET: nothing on the profile names a 2027 edition or a performance date, and the only links are Google Forms (forms.gle/vk49Y5ttg4R6uxHD6 plus four more), so there is no ticketing page or calendar to probe; logged-out Instagram serves no captions. The festival has historically run each NOVEMBER, so expect the next dates to surface around autumn 2027."
           },
           "members": "~600 followers"
         },
@@ -7586,6 +7667,89 @@
             "reason": "curate 2026-12-24: verified real + active + in scope, so the unverified flag is cleared, but there is nothing dated to carry. Episode 1 (2026-11-01, 31st Ave Open Street) has run and no Episode 2 date is announced; the only bio link that resolves is a Google Form (forms.gle/yRqwSVUWFXehwHDS9, a vendor/tabling signup) — no ticketing page, calendar or website. Logged-out Instagram serves the bio and post dates but no captions, so a next date will have to come from the bio or a partner calendar (the 31st Ave Open Street Airtable, which we already fetch)"
           },
           "members": "~3,900 followers"
+        },
+        {
+          "name": "Hellenic Film Society USA",
+          "url": "https://hellenicfilmsociety.org/always-on-sunday",
+          "platform": "web",
+          "description": "Astoria-based nonprofit at 35-07 Broadway (11106) that screens Greek films with English subtitles in its Always on Sunday series at the Museum of the Moving Image and runs the New York Greek Film Expo each October.",
+          "tags": [
+            "film",
+            "greek",
+            "screenings",
+            "nonprofit",
+            "festival"
+          ],
+          "discovery": {
+            "found_via": "Astoria Live weekly newsletter (Dec 7-13, 2026), then web search: Hellenic Film Society Astoria 2026",
+            "found_on": "2026-12-25"
+          },
+          "last_activity": {
+            "date": "2026-12-13",
+            "summary": "Always on Sunday: THE CHRISTMAS CAROLS / ΤΑ ΚΑΛΑΝΤΑ ΤΩΝ ΧΡΙΣΤΟΥΓΕΝΝΩΝ at the Museum of the Moving Image",
+            "where": "hellenicfilmsociety.org",
+            "source_url": "https://hellenicfilmsociety.org/always-on-sunday",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-25: VERIFIED real, active and in scope, so the unverified flag is cleared, but there is NOTHING SCRAPABLE and nothing dated to carry — left `manual` deliberately. IN SCOPE and ASTORIA NY, not Oregon: every page footer prints 'Hellenic Film Society, 35-07 Broadway, Astoria, NY 11106', (347) 934-9497, info@hellenicfilmsociety.org, and the mission text reads 'The Hellenic Film Society (USA), Inc. is a 501(c)(3)' — 11106 is inside 11101-11106/11109, no 97103 and no 503 number anywhere. ALSO MOSTLY REDUNDANT WITH A SOURCE WE ALREADY FETCH: its Always on Sunday series screens AT the Museum of the Moving Image (35 Ave at 37 St), and the current listing's ticket link goes to movingimage.org/event/the-christmas-carols/, i.e. MoMI's own iCal feed — already our largest community at ~97 events — is where these screenings reach the calendar, so wiring HFS too would mostly manufacture dupes. NOTHING UPCOMING: /always-on-sunday carries only 'Sunday, December 13 at 3:30pm' (Dec 13 2026, already run), / has stale Greek Independence Day copy from a past March, and the 2027 Always on Sunday slate is not posted. NO FEED TO WIRE, all four candidate paths checked: probe_venues reads the site as wordpress+tribe, but that is a FALSE SIGNAL — there are no /event/<slug>/ URLs anywhere (its own paths are /always-on-sunday, /special-screenings, /conversations-about-film, /past-events/...), /wp-json is not exposed, /events/ is a password-protected 2021 Greek Film Expo post, and /feed/ returns a 200 RSS document with channel metadata only (lastBuildDate Tue, 15 Dec 2026) and ZERO <item> entries, so even freshness-only `rss` would publish nothing. Revisit when the spring Always on Sunday slate posts; if it ever lists several dates on one page, `rendered` against /always-on-sunday is the fetcher to try, but check MoMI's feed for the same screenings first."
+          }
+        },
+        {
+          "name": "Finback Brewery LIC",
+          "url": "https://www.instagram.com/finbacklic/",
+          "platform": "instagram",
+          "description": "Brewery taproom at 29-37 41st Ave in Long Island City (11101) with a Wednesday 7:30pm trivia night listed by NYC Trivialist and event updates on its active Instagram.",
+          "tags": [
+            "brewery",
+            "trivia",
+            "taproom",
+            "lic"
+          ],
+          "discovery": {
+            "found_via": "NYC Trivialist venue listings, then web search: Finback Brewery Long Island City taproom events",
+            "found_on": "2026-12-25"
+          },
+          "last_activity": {
+            "date": "2026-12-18",
+            "summary": "Newest post on @finbacklic's own grid; the taproom's LIC menu pages were last updated 2026-11-24",
+            "where": "www.instagram.com",
+            "source_url": "https://www.instagram.com/finbacklic/",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-25: VERIFIED real, active and in scope, so the unverified flag is cleared, but there is NOTHING MACHINE-READABLE to wire — left `manual` deliberately, and DON'T RE-PROBE the website. IN SCOPE and LIC NY, not Oregon: @finbacklic's bio is literally the address, '29-37 41st Ave, Queens, NY 11101' (3,070 followers), and the brewery's sitemap carries a full set of location-scoped menu pages — /lic-menu, /lic-beer-menu, /lic-cocktail-menu, /lic-mezcal-menu, /lic-wine-menu, /lic-food-menu — refreshed 2026-11-24, alongside separate /bk-* and /glendale-* sets, so the LIC taproom is current and distinct from Brooklyn and Glendale. ACTIVE: own posts through 2026-12-18. THE SITE CANNOT BE SCRAPED FROM CONFIG: finbackbrewery.com is a Cargo-style JS app behind a YES/NO age gate — a plain fetch returns a 33-character body ('Finback Brewery_Current260106') and a headless render returns only the gate's two buttons, with no event markup past it (this is an interstitial the site shows everyone, not a bot wall, and nothing was worked around). /pages/events, /pages/lic and /collections/events/products.json are all 404, and its 84KB sitemap has NO dated event pages at all — the only event-ish paths (/events-set, /navdesktopevents, /infofooterevents, /pizzawine, /nsdj) are Cargo layout fragments stamped 2026-06-05, not listings. The Instagram bio's linktr.ee/finbackbrewery was checked too and holds seven links, none of them a calendar: gift guide, a Tripleseat PRIVATE-event request form, a DOGGO '26 submission, a Mailchimp newsletter, two BeerMenus menu pages and Halftone Spirits tours. CARRIED FORWARD, NOT ACTED ON: the discovery note's Wednesday 7:30pm trivia comes from NYC Trivialist, a third party — the profile's own 'Trivia' and 'Events' highlights need a login to read, so the weekday is uncorroborated by the venue itself and no `manual_events` recurring rule was invented for it. Revisit if they publish a real calendar or a readable trivia post."
+          }
+        },
+        {
+          "name": "The Irish Rover",
+          "url": "https://www.instagram.com/irishrovernyc/",
+          "platform": "instagram",
+          "description": "Neighborhood Irish pub at 37-18 28th Ave in Astoria, listed in a February 2026 QNS guide as having traditional Irish music on Saturdays, trivia on Thursdays and darts, with current updates on Instagram.",
+          "tags": [
+            "irish pub",
+            "live music",
+            "trad session",
+            "trivia",
+            "darts"
+          ],
+          "discovery": {
+            "found_via": "Astoria Live weekly newsletter and QNS guide to Irish pubs in western Queens (Feb 2026)",
+            "found_on": "2026-12-25"
+          },
+          "last_activity": {
+            "date": "2026-11-14",
+            "summary": "Newest post on @irishrovernyc's own grid; bio currently reads 'Pop In Over The Festive Season!'",
+            "where": "www.instagram.com",
+            "source_url": "https://www.instagram.com/irishrovernyc/",
+            "confidence": "medium"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-25: VERIFIED real, active and in scope, so the unverified flag is cleared, but Instagram-only with NO feed to wire — left `manual`. CORROBORATED BY THIS CALENDAR'S OWN HISTORY, which is the strongest evidence here: Irish Rover is already a venue on our events (the 2026-11-17 'Queensgiving: A Walk & Potluck' potluck leg at 19:30, ruled a real two-phase event in dupe_review_queue.json, and the standing dupe_supersedes keyed to community 'Irish Rover'), so the pub is a live Astoria venue we have carried events at, not a discovery guess. IN SCOPE and ASTORIA NY, not Oregon: 37-18 28th Ave is 11103, inside 11101-11106/11109; no 97103 ZIP or 503 number appears anywhere. ACTIVE: @irishrovernyc (2,375 followers) posts through 2026-11-14 and its bio is seasonal and current ('Pop In Over The Festive Season!'); the newer grid tiles are other Astoria accounts' posts (Murphy's Bar, The Wolfhound), not its own. NO WEBSITE AND NO CALENDAR: theirishrovernyc.com does NOT resolve (getaddrinfo ENOTFOUND — a dead/never-registered domain, so nothing to repoint at), the profile shows no link-in-bio and no address line, and logged-out Instagram serves no captions, so the QNS guide's Saturday trad session / Thursday trivia / darts cannot be confirmed from the pub itself — NO `manual_events` recurring rule was invented for it. The existing route in is @astorialive / @weheartastoria roundups via the ig-events source, which is how the Queensgiving legs reached us. Revisit only if the pub publishes a site or a readable calendar."
+          }
         }
       ]
     },
@@ -7950,7 +8114,7 @@
           "fetch": {
             "type": "tribe",
             "url": "https://hourchildren.org",
-            "reason": "curate 2026-12-14 VERIFIED real, active and in scope; flag cleared, UPGRADED manual → `tribe`, and the three weekly distributions are captured as recurring rules in `manual_events` (the Astoria Mutual Aid Network pattern). IN SCOPE and LONG ISLAND CITY NY, not Oregon: the site's 'Visit Us' block on every page gives '40-09 21ST Street, 4th Floor Long Island City, NY 11101' with phone 718-433-4724, the pantry page gives 718-482-8226, and the only Astoria mention is their Steinway Street thrift shop — no 97103 ZIP, no 503 number, no Clatsop marker. ACTIVE, with a dated 2026/27 notice rather than stale copy: the homepage currently reads 'Hour Children is not accepting donated items through January 7, 2027. Drop-offs resume January 8', and the pantry page states operations in the present tense ('Pantry distribution takes place during the following days and times', 'The pantry fed over 9,600 people last fiscal year'). Ignore the '© 2023' footer and the leftover COVID paragraph — they are not evidence of dormancy against a notice dated into 2027. WIRED AS `tribe` DELIBERATELY even though it publishes nothing today: probe_venues confirms the WordPress site runs The Events Calendar and that /wp-json/tribe/events/v1/events ANSWERS (events=0) rather than 401ing the way Greater Astoria Historical Society's does, so the REST path is usable and this source will go `ok` on its own the moment they post an event. Expect `empty` until then — the human calendar at /events/ reads '0 events found.' / 'There are no upcoming events.' and its newest listing is 'After Words: Exploring Motherhood, Justice & The Impact of Incarceration' (Jun 2026), with 2023 benefit concerts behind it. /events/?ical=1 was not relied on; the REST API is strictly better (the iCal export caps at 30). NO STREET ADDRESS FOR THE PANTRY EXISTS on the site and none was invented: the pantry page says only 'We are located inside a gated parking lot on 11th Street between 36th and 37th Avenues. Look for the green awning that says Hour Children.' The recurring rules therefore pin the stated corner, 11th St & 36th Ave, rather than guessing a house number; note the page's donation drop-off address '36-11 12th Street, Long Island City' is the MAIN OFFICE, not the pantry, and it already conflicts with the 40-09 21st Street main address on the contact page, so neither was used. Their own URL scheme is a trap for a future pass: /contact/, /locations/, /about/ and /our-programs/ are all HTTP 404 — the real contact page is /about-hour-children/contact-us/"
+            "reason": "curate 2026-12-14 VERIFIED real, active and in scope; flag cleared, UPGRADED manual → `tribe`, and the three weekly distributions are captured as recurring rules in `manual_events` (the Astoria Mutual Aid Network pattern). IN SCOPE and LONG ISLAND CITY NY, not Oregon: the site's 'Visit Us' block on every page gives '40-09 21ST Street, 4th Floor Long Island City, NY 11101' with phone 718-433-4724, the pantry page gives 718-482-8226, and the only Astoria mention is their Steinway Street thrift shop — no 97103 ZIP, no 503 number, no Clatsop marker. ACTIVE, with a dated 2026/27 notice rather than stale copy: the homepage currently reads 'Hour Children is not accepting donated items through January 7, 2027. Drop-offs resume January 8', and the pantry page states operations in the present tense ('Pantry distribution takes place during the following days and times', 'The pantry fed over 9,600 people last fiscal year'). Ignore the '© 2023' footer and the leftover COVID paragraph — they are not evidence of dormancy against a notice dated into 2027. WIRED AS `tribe` DELIBERATELY even though it publishes nothing today: probe_venues confirms the WordPress site runs The Events Calendar and that /wp-json/tribe/events/v1/events ANSWERS (events=0) rather than 401ing the way Greater Astoria Historical Society's does, so the REST path is usable and this source will go `ok` on its own the moment they post an event. Expect `empty` until then — the human calendar at /events/ reads '0 events found.' / 'There are no upcoming events.' and its newest listing is 'After Words: Exploring Motherhood, Justice & The Impact of Incarceration' (Jun 2026), with 2023 benefit concerts behind it. /events/?ical=1 was not relied on; the REST API is strictly better (the iCal export caps at 30). NO STREET ADDRESS FOR THE PANTRY EXISTS on the site and none was invented: the pantry page says only 'We are located inside a gated parking lot on 11th Street between 36th and 37th Avenues. Look for the green awning that says Hour Children.' The recurring rules therefore pin the stated corner, 11th St & 36th Ave, rather than guessing a house number; note the page's donation drop-off address '36-11 12th Street, Long Island City' is the MAIN OFFICE, not the pantry, and it already conflicts with the 40-09 21st Street main address on the contact page, so neither was used. Their own URL scheme is a trap for a future pass: /contact/, /locations/, /about/ and /our-programs/ are all HTTP 404 — the real contact page is /about-hour-children/contact-us/. UPDATE curate 2026-12-25: the three recurring rules were RE-VERIFIED against the pantry page and ALL THREE ARE EXACTLY RIGHT — the page still reads 'Pantry distribution takes place during the following days and times:' / 'Mondays, 2:00 p.m. - 4:00 p.m.' / 'Tuesdays, 10:30 a.m. - 12:30 p.m.' / 'Thursdays, 2:00 p.m. - 4:00 p.m.', matching our Mon 14:00, Tue 10:30 and Thu 14:00 rows, and the gated-lot location line on 11th Street is unchanged. So IGNORE the two `make verify-rules` warnings this source draws every pass — \"'food pantry' found but near ['monday'], not tuesday/thursday — possible day drift\" — they are FALSE POSITIVES, an artifact of the checker scanning for a weekday adjacent to the keyword and only reaching the first of the three lines. Don't move either `byday`. (The separate '9:00 a.m. - 4:00 p.m. Monday through Friday' line on the page is general resource/drop-in hours, NOT distribution, and was deliberately not curated.)"
           }
         },
         {
@@ -11396,6 +11560,50 @@
   ],
   "manual_events": [
     {
+      "title": "Dance Astoria 2027",
+      "date": "2027-02-07",
+      "time": "13:00",
+      "end": "15:00",
+      "community": "Dance Astoria",
+      "category": "arts",
+      "url": "https://www.dance.nyc/for-artists/listings/2026/10/Call-for-Queens-Based-Choreographers-Dance-Astoria-2027-Deadline-127",
+      "location": "Bohemian Hall & Beer Garden, 29-19 24th Ave, Astoria, NY 11102",
+      "source_url": "https://www.dance.nyc/for-artists/listings/2026/10/Call-for-Queens-Based-Choreographers-Dance-Astoria-2027-Deadline-127",
+      "confidence": "high",
+      "reason": "curate 2026-12-25: curated by hand while verifying the Dance Astoria card, because the organiser publishes NO calendar of her own — the Instagram bio links only a dance.nyc call for choreographers and the festival has no website. The dance.nyc listing (posted 2026-10-21 by the organiser, Nicole Ohr, DanceAstoria2014@gmail.com) states the edition outright: the festival runs 'from 1:00pm to 3:00pm on Sunday, February 7, 2027' at 'Bohemian Hall & Beer Garden, in Astoria, NY', free to submit to, to perform in and to attend, works up to 5 minutes, compensation 'based on donations'. The listing's own deadlines have already passed (submissions closed Mon 2026-12-07, choreographers notified Fri 2026-12-19), which is what makes the 2027-02-07 performance date firm rather than provisional. IN SCOPE: Bohemian Hall is 29-19 24th Ave, Astoria NY 11102, already in data/dev/venues.json's geocode cache under this exact string, so the row pins without a new lookup. ONE ROW ONLY, and not recurring: this is an annual-to-twice-yearly festival (12th summer edition June 7 2026, a January 2026 Winterfest), so no `recurring` rule was invented — re-curate the next edition when dance.nyc or the Instagram announces it. WATCH FOR A DUPE: Bohemian Hall & Beer Garden is its own community here and the ig-events roundups cover it, so if the venue or a curator posts this festival too, keep whichever listing names the date and drop this hand row."
+    },
+    {
+      "title": "Trivia Night",
+      "time": "20:00",
+      "community": "Maggie Hall's",
+      "category": "arts",
+      "url": "https://www.instagram.com/maggiehallsastoria/",
+      "location": "Maggie Hall's, 34-06 30th Avenue, Astoria, NY 11103",
+      "source_url": "https://www.instagram.com/maggiehallsastoria/",
+      "confidence": "high",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Mon"
+      },
+      "reason": "curate 2026-12-25: the venue states this itself. @maggiehallsastoria's own bio lists its weekly schedule in plain text — 'Mon - Trivia 8pm @paulhoststrivia', 'Wed - Wine $7 glass $28 bottle all day!', 'Thurs - Live music 8-11pm' — so the weekday and 8 PM start are the bar's own words, not a third-party trivia directory. Host credited is @paulhoststrivia. The Wednesday line was deliberately NOT curated: it is a drinks special, not an event."
+    },
+    {
+      "title": "Live Music",
+      "time": "20:00",
+      "end": "23:00",
+      "community": "Maggie Hall's",
+      "category": "arts",
+      "url": "https://www.instagram.com/maggiehallsastoria/",
+      "location": "Maggie Hall's, 34-06 30th Avenue, Astoria, NY 11103",
+      "source_url": "https://www.instagram.com/maggiehallsastoria/",
+      "confidence": "high",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Thu"
+      },
+      "reason": "curate 2026-12-25: from the same self-published bio schedule as the Monday trivia row above — 'Thurs - Live music 8-11pm', which is where both the 20:00 start and the 23:00 end come from. No performer is named because the bio names none; it is a standing weekly slot."
+    },
+    {
       "title": "Lions Club Monthly Meeting",
       "time": "19:30",
       "community": "Long Island City/Astoria Lions Club",
@@ -12076,7 +12284,8 @@
       "recurring": {
         "freq": "weekly",
         "byday": "Fri"
-      }
+      },
+      "reason": "curate 2026-12-25: `make verify-rules` flags this row every pass as \"'run' found but near ['saturday', 'sunday', 'wednesday'], not friday — possible day drift\". THAT IS A FALSE POSITIVE; DON'T MOVE THE `byday` AND DON'T DELETE THE ROW. Checked both ends. (1) The website really does not name the day: astoriarunners.com (the # fragment is the same page, not separate content) lists four programs — Weekly Evening Run, INTERVAL TRACK RUN ('a 45-minute interval run at the Astoria Park track'), Weekend Long Run and Party Pace Walk/Run — and gives NO weekday and NO start time for any of them except in the prose header, 'We have weekly Wednesday evening 5ks and brewery runs the 2nd Wednesday and last Thursday of the month'. So the only weekdays the checker can see near 'run' are Wednesday and the weekend, which is exactly what it reported. (2) The group's OWN Meetup feed confirms Friday is right: meetup.com/astoriarunners publishes 'FRIDAY 7:30AM INTERVAL Run' on 2026-12-18 and 2026-12-25 — the same weekday and the same 07:30 as this rule. Also relevant, the FAQ warns 'Weekend runs will switch from Saturday to Sunday every three months', which is why the weekend words drift around the page. NOTE ON OVERLAP: because the Meetup feed carries the same Friday run under its own title, the published row is normally the Meetup one and this hand rule is deduped away — it is the belt-and-braces copy for weeks the feed is empty, not a second event. Meeting place per the FAQ: 'the benches in front of the restrooms by the Astoria Park Track'."
     },
     {
       "title": "Trinity Food Pantry — 2nd Wednesday",
