@@ -146,6 +146,13 @@
     "name": "2nd Chance Candles, Astoria",
     "verified": false
   },
+  "2nd Chance Candles, Long Island City": {
+    "lat": 40.761166,
+    "lng": -73.940666,
+    "source": "google",
+    "name": "2nd Chance Candles, Long Island City",
+    "verified": false
+  },
   "30th Ave (31st St to Steinway), 30th Ave, Astoria": {
     "lat": null,
     "tried": "2026-10-04"
@@ -2145,6 +2152,13 @@
     "lng": -73.915638,
     "source": "google",
     "name": "DIWINE BAR, 41-15 31st Avenue",
+    "verified": false
+  },
+  "DK PubLIC Restaurant Bar, 38-40 29th St, Long Island City": {
+    "lat": 40.753714,
+    "lng": -73.934544,
+    "source": "google",
+    "name": "DK PubLIC Restaurant Bar, 38-40 29th St, Long Island City",
     "verified": false
   },
   "DK PubLIC Restaurant Bar, 3840 29th Street, Long Island City": {
