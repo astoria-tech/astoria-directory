@@ -1379,6 +1379,13 @@
     "name": "Bar Dalia, Astoria",
     "verified": false
   },
+  "Bar Dalia, New York": {
+    "lat": 40.763458,
+    "lng": -73.921225,
+    "source": "google",
+    "name": "Bar Dalia, New York",
+    "verified": false
+  },
   "Bareburger, 31st Ave, Astoria": {
     "lat": 40.763439,
     "lng": -73.92107,
