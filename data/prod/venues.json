@@ -3854,6 +3854,13 @@
     "name": "Mars, Astoria",
     "verified": false
   },
+  "Materials for the Arts, 33-00 Northern Boulevard, 3rd Floor, Long Island City, NY, 11101": {
+    "lat": 40.751561,
+    "lng": -73.931038,
+    "source": "google",
+    "name": "Materials for the Arts, 33-00 Northern Boulevard, 3rd Floor, Long Island City, NY, 11101",
+    "verified": false
+  },
   "Mayahuel, 32-07 34th Ave, Astoria, NY 11106": {
     "lat": 40.759375,
     "lng": -73.926019,
@@ -4703,6 +4710,13 @@
     "lng": -73.919761,
     "source": "google",
     "name": "Oliver's Astoria",
+    "verified": false
+  },
+  "Oliver's Astoria, 37-19 Broadway at 38th Street, Astoria, NY 11103, USA": {
+    "lat": 40.759654,
+    "lng": -73.919713,
+    "source": "google",
+    "name": "Oliver's Astoria, 37-19 Broadway at 38th Street, Astoria, NY 11103, USA",
     "verified": false
   },
   "Oliver's Astoria, Astoria": {
