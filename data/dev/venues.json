@@ -1,4 +1,11 @@
 {
+  "00:00 New York, 21-38 44th Rd, Long Island City": {
+    "lat": 40.74832,
+    "lng": -73.945505,
+    "source": "google",
+    "name": "00:00 New York, 21-38 44th Rd, Long Island City",
+    "verified": false
+  },
   "10-34 49th Ave, 10-34 49th Ave, Long Island City, NY 11101, USA": {
     "lat": 40.761333,
     "lng": -73.907402,
@@ -1944,6 +1951,13 @@
     "name": "Citrico, Astoria",
     "verified": false
   },
+  "Citrico, Long Island City": {
+    "lat": 40.757897,
+    "lng": -73.923359,
+    "source": "google",
+    "name": "Citrico, Long Island City",
+    "verified": false
+  },
   "CityPickle Long Island City, 9-03 44th Road, Long Island City": {
     "lat": 40.750119,
     "lng": -73.951228,
@@ -3329,6 +3343,13 @@
     "name": "John Murray Playground, 11th St & 45th Rd, Long Island City, NY 11101",
     "verified": false
   },
+  "Jora, 47-46 11th St, Long Island City": {
+    "lat": 40.744348,
+    "lng": -73.951316,
+    "source": "google",
+    "name": "Jora, 47-46 11th St, Long Island City",
+    "verified": false
+  },
   "Joseph Grant, 8-16 43rd Avenue, Long Island City, NY, 11101": {
     "lat": 40.752528,
     "lng": -73.949989,
@@ -3489,6 +3510,13 @@
     "lng": -73.92468,
     "source": "google",
     "name": "LGBT Network Queens LGBT Center, 35-11 35th Ave",
+    "verified": false
+  },
+  "LIC Bar, Long Island City": {
+    "lat": 40.755523,
+    "lng": -73.927896,
+    "source": "google",
+    "name": "LIC Bar, Long Island City",
     "verified": false
   },
   "LIC Warehouse, New York": {
@@ -3657,6 +3685,13 @@
   "Long Island City, Long Island City": {
     "lat": null,
     "tried": "2026-10-27"
+  },
+  "Lost in Paradise Rooftop Lounge, 11-01 43rd Ave, Long Island City": {
+    "lat": 40.752077,
+    "lng": -73.947321,
+    "source": "google",
+    "name": "Lost in Paradise Rooftop Lounge, 11-01 43rd Ave, Long Island City",
+    "verified": false
   },
   "Lost in Paradise Rooftop, 11-01 43rd Ave, Long Island City, NY, 11101": {
     "lat": 40.752077,
@@ -4164,6 +4199,13 @@
     "lng": -73.938738,
     "source": "google",
     "name": "Mettra, 28-17 Jackson Ave, Long Island City, NY, 11101",
+    "verified": false
+  },
+  "Mettra, Long Island City": {
+    "lat": 40.748856,
+    "lng": -73.938451,
+    "source": "google",
+    "name": "Mettra, Long Island City",
     "verified": false
   },
   "Mighty Oak Roasters, 28-01 24th Ave, Astoria, NY 11102, USA": {
@@ -6197,6 +6239,13 @@
     "name": "TIGER J TAEKWONDO, 4-20 49th AVE, Long Island City, NY, 11101",
     "verified": false
   },
+  "Teagather, Long Island City": {
+    "lat": 40.753918,
+    "lng": -73.919213,
+    "source": "google",
+    "name": "Teagather, Long Island City",
+    "verified": false
+  },
   "The Afterschool Collective, 1145 47th Ave, Long Island City, N, 11101": {
     "lat": 40.744952,
     "lng": -73.949128,
@@ -6223,6 +6272,13 @@
     "lng": -73.9223,
     "source": "google",
     "name": "The Astoria World Manor / The Marquee Astoria, Astoria",
+    "verified": false
+  },
+  "The Beast Next Door Cafe & Bar, Long Island City": {
+    "lat": 40.748907,
+    "lng": -73.940737,
+    "source": "google",
+    "name": "The Beast Next Door Cafe & Bar, Long Island City",
     "verified": false
   },
   "The Bier & Cheese Collective, Astoria": {
@@ -7150,6 +7206,13 @@
     "lng": -73.925415,
     "source": "google",
     "name": "UkeHut, Astoria",
+    "verified": false
+  },
+  "Ukehut, 36-01 36th Ave, Queens": {
+    "lat": 40.754816,
+    "lng": -73.925375,
+    "source": "google",
+    "name": "Ukehut, 36-01 36th Ave, Queens",
     "verified": false
   },
   "Uncle Louie G's Italian Ices & Ice Cream, 29-22 Ditmars Blvd, Astoria": {
