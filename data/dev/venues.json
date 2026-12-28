@@ -4712,6 +4712,13 @@
     "name": "Oliver's Astoria",
     "verified": false
   },
+  "Oliver's Astoria, 37-19 Broadway at 38th Street, Astoria, NY 11103, USA": {
+    "lat": 40.759654,
+    "lng": -73.919713,
+    "source": "google",
+    "name": "Oliver's Astoria, 37-19 Broadway at 38th Street, Astoria, NY 11103, USA",
+    "verified": false
+  },
   "Oliver's Astoria, Astoria": {
     "lat": 40.759588,
     "lng": -73.919761,
