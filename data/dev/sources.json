@@ -1022,7 +1022,7 @@
           },
           "fetch": {
             "type": "manual",
-            "reason": "curate 2026-11-29: verified real + active + in scope — the home page is headed 'Monday, November 23rd, 2026 through Sunday, November 29th, 2026' with items 'coming Tuesday, December 1st, 2026', and its listed venues include Astoria (Oliver's, Lily's, Mosaic), LIC and Sunnyside (Cousin Larry's, The Skillman, Sanger Hall) bars we already track. The league itself is citywide; this entry is the Astoria slice. No iCal, RSS-only, no JSON-LD, so it stays manual"
+            "reason": "2026-12-28, at Peter's request: its in-scope weekly nights are curated in manual_events under each host bar, sourced from the home page's 'THIS WEEK IN TRIVIA' list, which also prints hiatus notes. Re-read that list to check them. Left out on purpose: nights marked bi-weekly, monthly or ON HIATUS, Sanger Hall and Mosaic (their own feeds carry trivia) and Cousin Larry's (11377, out of scope). || curate 2026-11-29: verified real + active + in scope — the home page is headed 'Monday, November 23rd, 2026 through Sunday, November 29th, 2026' with items 'coming Tuesday, December 1st, 2026', and its listed venues include Astoria (Oliver's, Lily's, Mosaic), LIC and Sunnyside (Cousin Larry's, The Skillman, Sanger Hall) bars we already track. The league itself is citywide; this entry is the Astoria slice. No iCal, RSS-only, no JSON-LD, so it stays manual"
           }
         },
         {
@@ -4621,8 +4621,8 @@
             "found_on": "2026-07-17"
           },
           "last_activity": {
-            "date": "2026-12-16",
-            "summary": "Restaurant open and trading, but the shared ticket store now carries NOTHING for the Astoria room: its three remaining cards are 'Y2K FRIDAYS AT MOM'S!' 10/16 8 PM, 'Y2K FRIDAYS AT MOM'S!' 12/18 8 PM (both Hell's Kitchen) and 'Drag Race Trivia - Mom's Midtown' 01/19 7 PM, and the category filter now offers only 'All' and \"Tipsy Trivia- Hell's Kitchen\" — the 'Tipsy Trivia- Astoria' category is gone",
+            "date": "2026-12-28",
+            "summary": "Astoria 'Tipsy Trivia' is back on its own ticket store: Jan 13, Jan 27, Feb 10 and Feb 24 2027, 7 to 9 PM, each page printing the 31st Ave address",
             "where": "www.eatatmomsnyc.com",
             "source_url": "https://www.eatatmomsnyc.com/store/events/",
             "confidence": "high"
@@ -4630,7 +4630,7 @@
           "venue": "Mom's Kitchen & Bar, 33-01 31st Ave, Astoria, NY 11106",
           "fetch": {
             "type": "manual",
-            "reason": "curate 2026-12-12: VERIFIED real, in scope and trading after 5 months as `unverified` — flag cleared, url repointed to the ticket store, and the one live dated night curated as a one-off (see manual_events). REAL AND IN SCOPE: location page titled 'Astoria | Hours + Location | Mom's Kitchen & Bar | American Restaurant in NYC', '33-01 31st Ave., Queens, NY 11106' (ZIP 11106), phone (718) 267-0142. DESCRIPTION CORRECTED: the discovery text claimed 'ticketed pop-ups sold through its own Eventbrite organizer page' — there is NO Eventbrite link anywhere on the site and no organizer page; tickets are sold on the site's own BentoBox store at /store/events/. It also claimed 'weekend drag brunch' and 'monthly themed trivia': no drag brunch appears anywhere, and trivia is not stated to be monthly — the store shows individual dated Tipsy Trivia nights. Both claims pulled. WHY NOT WIRED, don't re-probe the same way: /store/events/ renders, but its two cards expose no usable DOM — probe_venues says 'custom/unknown — manual / no machine-readable', '.store-item' matches 0 nodes, '[class*=event]' matches only <html> and <body> (via the body class 'store-events-index-template'), there is no <time>, no '.date' and no per-event link, and BOTH the title and the date string sit in bare heading tags, so a `rendered` block has no item container to key on. Second and harder blocker: the store is SHARED by the whole group — the page's own keywords read 'Brunch Restaurant, Midtown Restaurant, Hell's Kitchen Bar, Astoria, Milkshakes' and its social links are the Midtown handle @momsmidtown — so even a working rendered block would pull Hell's Kitchen and Midtown events with no way to filter to Astoria. The ONLY location marker is a heading like 'Tipsy Trivia- Astoria' beside the card. Curate dated one-offs by hand from that heading instead. NOT CURATED as a weekly rule: 'Y2K FRIDAYS AT MOM'S!' reads 'Kick back at Mom's every Friday as we blast the hottest Y2K jams and vibes all night long!', which sounds weekly, but its only listing is dated '10/16 08:00 PM' (past) and carries no Astoria marker — it may well be the Midtown room, so no rule was written off it. || curate 2026-12-16 UPDATE — the Astoria one-off was REMOVED, and Y2K is now settled as OUT OF SCOPE for good. (a) DELETED the manual_events one-off 'Mom's Tipsy Trivia: Holiday Movie Classics' (2026-12-16 19:00). check-links flagged its url `unconfirmed`, and rather than wave that through as the documented JS-rendering case I rendered the store: it now holds exactly THREE cards — 'Y2K FRIDAYS AT MOM'S!' 10/16 8 PM, 'Y2K FRIDAYS AT MOM'S!' 12/18 8 PM and 'Drag Race Trivia - Mom's Midtown' 01/19 7 PM (that last one labelled \"Tipsy Trivia- Hell's Kitchen\") — and the Holiday Movie Classics card is gone, with the 'Tipsy Trivia- Astoria' option gone from the category filter too, which now lists only 'All' and \"Tipsy Trivia- Hell's Kitchen\". DECISIVE that this is a delisting and not a same-day ticket cutoff: this store RETAINS past cards — the 10/16 Y2K card is still published two months after its date — so a card that disappears was unpublished on purpose. We would have sent readers to a store page with no such event on the night itself (the DiWine failure mode), so the row came out. (b) Y2K FRIDAYS IS HELL'S KITCHEN, NOT ASTORIA — never curate it: the detail page /store/event/y2k-fridays-at-moms-4/ prints 'December 18 2026 | 8:00 PM - 11:00 PM', the address '701 9th Ave., New York, NY 10019', and the copy \"Y2K Fridays at Mom's in Hell's Kitchen!\" / 'Perfect Pre-Game Spot in Hell's Kitchen'. 10019 is Manhattan. The earlier pass's suspicion is now confirmed evidence. (c) So the store currently has ZERO in-scope content and the Astoria room has no listed programming at all; leave this card `manual` and re-check only whether a 'Tipsy Trivia- Astoria' category reappears in the filter — that dropdown is the cheapest in-scope signal on the whole site."
+            "reason": "2026-12-28 UPDATE, supersedes the notes below: the 'Tipsy Trivia- Astoria' category is back, and its four dated nights (through 2027-02-24) are curated in manual_events from their own /store/event/ pages, which print the 31st Ave address and year. Re-read the store for March dates once these pass. || curate 2026-12-12: VERIFIED real, in scope and trading after 5 months as `unverified` — flag cleared, url repointed to the ticket store, and the one live dated night curated as a one-off (see manual_events). REAL AND IN SCOPE: location page titled 'Astoria | Hours + Location | Mom's Kitchen & Bar | American Restaurant in NYC', '33-01 31st Ave., Queens, NY 11106' (ZIP 11106), phone (718) 267-0142. DESCRIPTION CORRECTED: the discovery text claimed 'ticketed pop-ups sold through its own Eventbrite organizer page' — there is NO Eventbrite link anywhere on the site and no organizer page; tickets are sold on the site's own BentoBox store at /store/events/. It also claimed 'weekend drag brunch' and 'monthly themed trivia': no drag brunch appears anywhere, and trivia is not stated to be monthly — the store shows individual dated Tipsy Trivia nights. Both claims pulled. WHY NOT WIRED, don't re-probe the same way: /store/events/ renders, but its two cards expose no usable DOM — probe_venues says 'custom/unknown — manual / no machine-readable', '.store-item' matches 0 nodes, '[class*=event]' matches only <html> and <body> (via the body class 'store-events-index-template'), there is no <time>, no '.date' and no per-event link, and BOTH the title and the date string sit in bare heading tags, so a `rendered` block has no item container to key on. Second and harder blocker: the store is SHARED by the whole group — the page's own keywords read 'Brunch Restaurant, Midtown Restaurant, Hell's Kitchen Bar, Astoria, Milkshakes' and its social links are the Midtown handle @momsmidtown — so even a working rendered block would pull Hell's Kitchen and Midtown events with no way to filter to Astoria. The ONLY location marker is a heading like 'Tipsy Trivia- Astoria' beside the card. Curate dated one-offs by hand from that heading instead. NOT CURATED as a weekly rule: 'Y2K FRIDAYS AT MOM'S!' reads 'Kick back at Mom's every Friday as we blast the hottest Y2K jams and vibes all night long!', which sounds weekly, but its only listing is dated '10/16 08:00 PM' (past) and carries no Astoria marker — it may well be the Midtown room, so no rule was written off it. || curate 2026-12-16 UPDATE — the Astoria one-off was REMOVED, and Y2K is now settled as OUT OF SCOPE for good. (a) DELETED the manual_events one-off 'Mom's Tipsy Trivia: Holiday Movie Classics' (2026-12-16 19:00). check-links flagged its url `unconfirmed`, and rather than wave that through as the documented JS-rendering case I rendered the store: it now holds exactly THREE cards — 'Y2K FRIDAYS AT MOM'S!' 10/16 8 PM, 'Y2K FRIDAYS AT MOM'S!' 12/18 8 PM and 'Drag Race Trivia - Mom's Midtown' 01/19 7 PM (that last one labelled \"Tipsy Trivia- Hell's Kitchen\") — and the Holiday Movie Classics card is gone, with the 'Tipsy Trivia- Astoria' option gone from the category filter too, which now lists only 'All' and \"Tipsy Trivia- Hell's Kitchen\". DECISIVE that this is a delisting and not a same-day ticket cutoff: this store RETAINS past cards — the 10/16 Y2K card is still published two months after its date — so a card that disappears was unpublished on purpose. We would have sent readers to a store page with no such event on the night itself (the DiWine failure mode), so the row came out. (b) Y2K FRIDAYS IS HELL'S KITCHEN, NOT ASTORIA — never curate it: the detail page /store/event/y2k-fridays-at-moms-4/ prints 'December 18 2026 | 8:00 PM - 11:00 PM', the address '701 9th Ave., New York, NY 10019', and the copy \"Y2K Fridays at Mom's in Hell's Kitchen!\" / 'Perfect Pre-Game Spot in Hell's Kitchen'. 10019 is Manhattan. The earlier pass's suspicion is now confirmed evidence. (c) So the store currently has ZERO in-scope content and the Astoria room has no listed programming at all; leave this card `manual` and re-check only whether a 'Tipsy Trivia- Astoria' category reappears in the filter — that dropdown is the cheapest in-scope signal on the whole site."
           }
         },
         {
@@ -13492,6 +13492,236 @@
       "location": "BrickHouse Ceramic Art Center, 10-34 44th Dr, Long Island City, NY 11101",
       "source_url": "https://brickhouseny.com/pages/holiday-craft-show",
       "confidence": "high"
+    },
+    {
+      "title": "Tipsy Trivia: Disney Princess Edition",
+      "date": "2027-01-13",
+      "time": "19:00",
+      "end": "21:00",
+      "community": "Mom's Kitchen & Bar (Astoria)",
+      "category": "meetups",
+      "url": "https://www.eatatmomsnyc.com/store/event/astoria-tispsy-trivia-disney-princess-edition/",
+      "location": "Mom's Kitchen & Bar, 33-01 31st Ave, Astoria, NY 11106",
+      "source_url": "https://www.eatatmomsnyc.com/store/event/astoria-tispsy-trivia-disney-princess-edition/",
+      "confidence": "high"
+    },
+    {
+      "title": "Tipsy Trivia: Disney Channel Edition",
+      "date": "2027-01-27",
+      "time": "19:00",
+      "end": "21:00",
+      "community": "Mom's Kitchen & Bar (Astoria)",
+      "category": "meetups",
+      "url": "https://www.eatatmomsnyc.com/store/event/astoria-tipsy-trivia-disney-channel-edition/",
+      "location": "Mom's Kitchen & Bar, 33-01 31st Ave, Astoria, NY 11106",
+      "source_url": "https://www.eatatmomsnyc.com/store/event/astoria-tipsy-trivia-disney-channel-edition/",
+      "confidence": "high"
+    },
+    {
+      "title": "Tipsy Trivia: Sex & the City Edition",
+      "date": "2027-02-10",
+      "time": "19:00",
+      "end": "21:00",
+      "community": "Mom's Kitchen & Bar (Astoria)",
+      "category": "meetups",
+      "url": "https://www.eatatmomsnyc.com/store/event/astoria-tipsy-trivia-sex-the-city-edition/",
+      "location": "Mom's Kitchen & Bar, 33-01 31st Ave, Astoria, NY 11106",
+      "source_url": "https://www.eatatmomsnyc.com/store/event/astoria-tipsy-trivia-sex-the-city-edition/",
+      "confidence": "high"
+    },
+    {
+      "title": "Tipsy Trivia: Friends Edition",
+      "date": "2027-02-24",
+      "time": "19:00",
+      "end": "21:00",
+      "community": "Mom's Kitchen & Bar (Astoria)",
+      "category": "meetups",
+      "url": "https://www.eatatmomsnyc.com/store/event/tipsy-trivia-friends-edition/",
+      "location": "Mom's Kitchen & Bar, 33-01 31st Ave, Astoria, NY 11106",
+      "source_url": "https://www.eatatmomsnyc.com/store/event/tipsy-trivia-friends-edition/",
+      "confidence": "high"
+    },
+    {
+      "title": "Mixtape Bingo at SingleCut",
+      "time": "19:30",
+      "community": "SingleCut Beersmiths",
+      "category": "meetups",
+      "url": "https://www.singlecut.com/tap-room-events",
+      "location": "SingleCut Beersmiths, 19-33 37th St, Astoria, NY 11105",
+      "source_url": "https://nyctrivialeague.com/listings/singlecut-beersmiths/",
+      "confidence": "high",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Thu"
+      }
+    },
+    {
+      "title": "Trivia Night at SingleCut",
+      "time": "20:00",
+      "community": "SingleCut Beersmiths",
+      "category": "meetups",
+      "url": "https://www.singlecut.com/tap-room-events",
+      "location": "SingleCut Beersmiths, 19-33 37th St, Astoria, NY 11105",
+      "source_url": "https://nyctrivialeague.com/listings/singlecut-beersmiths/",
+      "confidence": "high",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Fri"
+      }
+    },
+    {
+      "title": "Trivia Night at The Skillman",
+      "time": "19:00",
+      "community": "The Skillman",
+      "category": "meetups",
+      "url": "https://theskillman.nyc/events/",
+      "location": "The Skillman, 45-20 Skillman Ave, Sunnyside, NY 11104",
+      "source_url": "https://theskillman.nyc/contact-us/",
+      "confidence": "high",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Thu"
+      }
+    },
+    {
+      "title": "Trivia Night at DK PubLIC",
+      "time": "19:00",
+      "community": "DK PubLIC",
+      "category": "meetups",
+      "url": "https://nyctrivialeague.com/listings/dk-public/",
+      "location": "DK PubLIC, 38-40 29th St, Long Island City, NY 11101",
+      "source_url": "https://nyctrivialeague.com/listings/dk-public/",
+      "confidence": "medium",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Tue"
+      }
+    },
+    {
+      "title": "Trivia Night at Finback LIC",
+      "time": "19:00",
+      "community": "Finback Brewery LIC",
+      "category": "meetups",
+      "url": "https://nyctrivialeague.com/listings/finback-brewery-lic/",
+      "location": "Finback Brewery, 29-37 41st Ave, Long Island City, NY 11101",
+      "source_url": "https://nyctrivialeague.com/listings/finback-brewery-lic/",
+      "confidence": "medium",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Wed"
+      }
+    },
+    {
+      "title": "Trivia Night at Focal Point",
+      "time": "19:30",
+      "community": "Focal Point Beer Co.",
+      "category": "meetups",
+      "url": "https://nyctrivialeague.com/listings/focal-point-beer-co/",
+      "location": "43-50 12th Street, Long Island City, NY 11101",
+      "source_url": "https://nyctrivialeague.com/listings/focal-point-beer-co/",
+      "confidence": "medium",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Wed"
+      }
+    },
+    {
+      "title": "Trivia Night at Sunswick 35/35",
+      "time": "20:00",
+      "community": "Sunswick 35/35",
+      "category": "meetups",
+      "url": "https://nyctrivialeague.com/listings/sunswick-astoria/",
+      "location": "Sunswick 35/35, 35-02 35th St, Astoria, NY 11106",
+      "source_url": "https://nyctrivialeague.com/listings/sunswick-astoria/",
+      "confidence": "medium",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Wed"
+      }
+    },
+    {
+      "title": "Mixtape Bingo at Rockaway Brewing",
+      "time": "19:00",
+      "community": "Rockaway Brewing Co. (LIC taproom)",
+      "category": "meetups",
+      "url": "https://nyctrivialeague.com/listings/rockaway-brewing-lic/",
+      "location": "Rockaway Brewing Company, 46-01 5th St, Long Island City, NY 11101",
+      "source_url": "https://nyctrivialeague.com/listings/rockaway-brewing-lic/",
+      "confidence": "medium",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Wed"
+      }
+    },
+    {
+      "title": "Trivia Night at Rockaway Brewing",
+      "time": "20:00",
+      "community": "Rockaway Brewing Co. (LIC taproom)",
+      "category": "meetups",
+      "url": "https://nyctrivialeague.com/listings/rockaway-brewing-lic/",
+      "location": "Rockaway Brewing Company, 46-01 5th St, Long Island City, NY 11101",
+      "source_url": "https://nyctrivialeague.com/listings/rockaway-brewing-lic/",
+      "confidence": "medium",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Thu"
+      }
+    },
+    {
+      "title": "Mixtape Bingo at Chano's Cantina",
+      "time": "19:30",
+      "community": "Chano's Cantina",
+      "category": "meetups",
+      "url": "https://nyctrivialeague.com/listings/chanos-cantina/",
+      "location": "Chano's Cantina, 35-55 31st St, Astoria, NY 11106",
+      "source_url": "https://nyctrivialeague.com/listings/chanos-cantina/",
+      "confidence": "medium",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Wed"
+      }
+    },
+    {
+      "title": "Trivia Night at The Bier & Cheese Collective",
+      "time": "19:00",
+      "community": "The Bier & Cheese Collective",
+      "category": "meetups",
+      "url": "https://nyctrivialeague.com/listings/astoria-bier-cheese-ditmars/",
+      "location": "The Bier & Cheese Collective, 35-11 Ditmars Blvd, Astoria, NY 11105",
+      "source_url": "https://nyctrivialeague.com/listings/astoria-bier-cheese-ditmars/",
+      "confidence": "medium",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Thu"
+      }
+    },
+    {
+      "title": "Trivia Night at The Huntress",
+      "time": "20:00",
+      "community": "The Huntress",
+      "category": "meetups",
+      "url": "https://nyctrivialeague.com/listings/the-huntress-lic/",
+      "location": "The Huntress, 24-03 41st Ave, Long Island City, NY 11101",
+      "source_url": "https://nyctrivialeague.com/listings/the-huntress-lic/",
+      "confidence": "medium",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Thu"
+      }
+    },
+    {
+      "title": "Mixtape Bingo at Pig Beach BBQ",
+      "time": "19:00",
+      "community": "Pig Beach BBQ (Queens)",
+      "category": "meetups",
+      "url": "https://nyctrivialeague.com/listings/pig-beach-queens/",
+      "location": "Pig Beach BBQ, 35-37 36th St, Astoria, NY 11106",
+      "source_url": "https://nyctrivialeague.com/listings/pig-beach-queens/",
+      "confidence": "medium",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Fri"
+      }
     }
   ]
 }
