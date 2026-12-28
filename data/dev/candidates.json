@@ -528,5 +528,16 @@
       "Queens F1 Racing -> meetups"
     ],
     "skipped": []
+  },
+  {
+    "ran_at": "2026-12-28T01:43:16",
+    "returned": 4,
+    "added": [
+      "Materials for the Arts (MFTA) -> arts",
+      "Studio 41 -> arts",
+      "Rock Rising Theater -> arts",
+      "NYRR Open Run: Astoria Park -> sports"
+    ],
+    "skipped": []
   }
 ]
