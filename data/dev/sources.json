@@ -12505,12 +12505,12 @@
     },
     {
       "title": "Trivia Night at Lily's",
-      "time": "20:00",
+      "time": "19:00",
       "community": "Lily's Astoria",
       "category": "meetups",
       "url": "https://www.lilysastoria.com/",
       "location": "Lily's Astoria",
-      "source_url": "https://www.lilysastoria.com/",
+      "source_url": "https://nyctrivialeague.com/listings/lilys/",
       "confidence": "medium",
       "recurring": {
         "freq": "weekly",
@@ -12519,12 +12519,12 @@
     },
     {
       "title": "Mixtape Bingo at Lily's",
-      "time": "20:00",
+      "time": "19:00",
       "community": "Lily's Astoria",
       "category": "meetups",
       "url": "https://www.lilysastoria.com/",
       "location": "Lily's Astoria",
-      "source_url": "https://www.lilysastoria.com/",
+      "source_url": "https://nyctrivialeague.com/listings/lilys/",
       "confidence": "medium",
       "recurring": {
         "freq": "weekly",
