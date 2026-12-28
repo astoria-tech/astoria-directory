@@ -115,6 +115,11 @@ names, an event re-posted with a different time.
   can never remove coverage.
 - **Standing rules** (no `date` in `keep`) are date-paired: a deferred copy is
   dropped only when a keeper exists on the same date.
+- **`"same_time": true`** (on the rule, beside `keep` and `defer`) also requires a
+  keeper at the same date and start minute. Use it for a venue-wide rule with no
+  `title_contains`, where an aggregator re-posts a venue's whole program under
+  another venue name and reworded titles. Events the venue doesn't list itself
+  still publish.
 - **One-off rules** pin a `date`. Expired one-offs are harmless.
 - Always write a `reason`.
 

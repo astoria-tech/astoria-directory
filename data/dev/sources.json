@@ -11340,6 +11340,18 @@
         "title_contains": "Gus"
       },
       "reason": "one-off, curate 2026-12-28, found by check-dupes (8 clusters; this was the only new genuine one). SAME HAPPENING, both pages fetched: licbar.com/event-details/lic-bar-new-years-eve-celebration (HTTP 200) prints 'LIC Bar New Year's Eve Celebration', 'Dec 31, 2026, 10:00 PM - Jan 01, 2027, 1:00 AM', '45-58 Vernon Blvd. Long Island City, NY 11101', '$20 cover includes show and champagne toast' and — decisively — '**Live music by Gus and Isaac**', which is exactly the deferred row's title, 'New Year's Eve at LIC Bar with Gus & Isaac' (same community, same 22:00 start, same 01:00 end). KEEP THE VENUE'S OWN EVENT PAGE and defer the CURATOR copy: the deferred row comes from instagram.com/p/DhbTqdKn8it, which is not LIC Bar's post at all but a roundup by @lictodo ('Long Island City To Do's') whose caption reads 'Here are 10 handpicked New Year's Eve events in LIC! Avoid the Manhattan crowds and ring in 2027 right in the neighborhood.' — LIC Bar's own account only left an emoji comment on it. `prefer_primary_over_curator` cannot catch this one because the authoritative copy comes from a WEBSITE source rather than an ig-parser primary (the documented gap in CLAUDE.md), and the titles share only {year, eve, bar, lic} in forms the fuzzy floor misses. The keeper is also the correctly-geocoded copy: it pins at 40.747058/-73.952636 (Vernon Blvd) while the roundup copy's bare 'LIC Bar, Long Island City' geocoded to 40.755523/-73.927896, about 2 km away in Astoria. Keyed on date + title so it cannot touch the OTHER row this same roundup post produced — 'New Year's Eve Party at Jora: Early Show' (Jora, 18:30), which has no competing copy, is correctly pinned at 47-46 11th St and STAYS PUBLISHED. That Jora/The Ditty pair check-dupes also flagged is NOT a duplicate: two different venues at two different times (18:30 vs 21:00), surfaced only because both are titled some variant of 'New Year's Eve Party'."
+    },
+    {
+      "keep": {
+        "community": "Queens LGBT Center (Q-Center)",
+        "source_url": "lgbtnetwork.org"
+      },
+      "defer": {
+        "community": "NY LGBT Network Queens LGBT Center",
+        "source_url": "events.qns.com"
+      },
+      "same_time": true,
+      "reason": "standing, venue-wide: events.qns.com re-posts the Queens LGBT Center's own program under the venue name 'NY LGBT Network Queens LGBT Center' with reworded titles ('Gayme Night' for 'GAYme Night: Solstice Showdown', 12/28 18:30, reported by a reader), which no title pass can match. Keep the centre's own lgbtnetwork.org page. Paired on date AND start minute, so a QNS listing the centre doesn't carry itself still publishes. Covers new programs without a rule per title. Both sites' pages were compared for five of the nine pairs live on 2026-12-28 (same date, address and program)."
     }
   ],
   "location_overrides": [

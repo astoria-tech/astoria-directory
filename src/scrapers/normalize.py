@@ -595,7 +595,11 @@ def apply_dupe_supersedes(events, supersedes, report=None):
     `keep`) is DATE-PAIRED — a deferred copy is dropped only when a keeper exists on the
     SAME date, so a keeper on one week can't suppress a defer copy on a week it doesn't
     cover (that once dropped a QED board-game night the group's Meetup hadn't listed yet).
-    A dated `keep` already pins the date. The curated long-tail fallback — the
+    A dated `keep` already pins the date. A rule with `same_time: true` also needs a
+    keeper at the SAME date and start minute (a missing time never matches), so one
+    venue-wide rule can cover an aggregator that re-posts a venue's whole program under
+    another name without touching anything the venue doesn't list itself (2026-12-28,
+    the Queens LGBT Center on events.qns.com). The curated long-tail fallback — the
     deterministic passes handle the mechanical cases. Only actual drops are logged."""
     def _sel_match(e, sel):
         if not sel:
@@ -619,6 +623,7 @@ def apply_dupe_supersedes(events, supersedes, report=None):
         # keeper sharing its date. A dated keep is already pinned to one date.
         date_paired = not (keep_sel or {}).get("date")
         keeper_dates = {e.get("date") for e in keepers}
+        same_time = bool(rule.get("same_time"))
         for e in events:
             if id(e) in drop or _sel_match(e, keep_sel):
                 continue  # never drop a keeper itself
@@ -627,6 +632,11 @@ def apply_dupe_supersedes(events, supersedes, report=None):
             if date_paired and e.get("date") not in keeper_dates:
                 continue  # no keeper on this defer's date -> keep it (coverage)
             keeper = next((k for k in keepers if k.get("date") == e.get("date")), keepers[0])
+            if same_time:
+                keeper = next((k for k in keepers if e.get("time") and k.get("time") == e["time"]
+                               and k.get("date") == e.get("date")), None)
+                if keeper is None:
+                    continue  # nothing of the keeper's at that minute -> keep it (coverage)
             drop.add(id(e))
             if report is not None:
                 report.append({"method": f"dupe_supersede: {rule.get('reason', '')}",

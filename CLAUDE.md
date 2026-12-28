@@ -1010,7 +1010,9 @@ agent: it snapshots git HEAD + the prod event count, and after the agent finishe
 independently re-runs the suite (`test-dedupe` + `test-dupescan`), re-audits prod
 (`check-dupes ENV=prod`), and bounds the event-count drop (`MAX_EVENT_DROP=8`); if any
 gate fails it `git reset --hard`s to the pre-run commit and redeploys both envs, so a bad
-run self-reverts. Because that recovery is a `git reset --hard`, the job **refuses to
+run self-reverts. **A big correct fix also reverts:** on 2026-12-28 the agent found and fixed
+nine Q-Center/QNS duplicates, one over the limit, and the whole run was rolled back. If the
+job rolls back, read `dupes_job.log` for the fix it lost before assuming it was a bad one. Because that recovery is a `git reset --hard`, the job **refuses to
 start on a dirty tree** — it would eat your uncommitted work. That means anything
 writing tracked files on a timer has to commit itself, or it silently costs a night's
 run (see `commit_geocache` in the geocode section). **A stale `.git/index.lock`
@@ -1099,6 +1101,11 @@ agent's summary block as the commit body. Red → `git reset --hard` + redeploy 
   own `"Grove34"` source and hides its own page. When the defer target is an
   aggregator/IG copy, add a `source_url` substring (e.g. `events.qns.com`) to the
   defer. Caught 2026-12-01: grove34.com's 12/4 show was being dropped for OANA's copy.
+  **`same_time: true`** on a rule (2026-12-28) pairs on date AND start minute, for one
+  venue-wide rule with no title. Used for events.qns.com re-posting the whole Queens LGBT
+  Center program as "NY LGBT Network Queens LGBT Center" with reworded titles. Don't fix
+  that pair with a `venue_aliases` entry: the older title-scoped Q-Center rules match on
+  `community` alone, so an alias makes the QNS copy match their `keep` and none of them fire.
 - **The agent gets no arbitrary python.** `src/scripts/curate_brief.py` prints counts,
   problem sources, unpinned events and open queue entries; `src/scripts/render_probe.py`
   renders a JS page and tests selectors (added after the first unattended run couldn't

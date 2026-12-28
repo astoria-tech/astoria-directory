@@ -1256,6 +1256,31 @@ check("Queer Youth Group supersede drops the QNS aggregator copy",
 check("Queer Youth Group supersede fallback: aggregator copy survives when the centre's own listing is gone",
       len(apply_dupe_supersedes([_queeryouth_events[1]], _queeryouth_rule)) == 1)
 
+# 2026-12-28: the QNS relabel again, for nine more programs whose titles share too little to
+# match ("GAYme Night: Solstice Showdown" vs "Gayme Night"). One venue-wide standing rule
+# with `same_time` replaces a rule per program title.
+_qc_rule = [{"keep": {"community": "Queens LGBT Center (Q-Center)", "source_url": "lgbtnetwork.org"},
+             "defer": {"community": "NY LGBT Network Queens LGBT Center", "source_url": "events.qns.com"},
+             "same_time": True, "reason": "centre's own listing vs QNS aggregator relabel"}]
+
+def _qc(title, date, time, own=True):
+    return evu(title, "Queens LGBT Center (Q-Center)" if own else "NY LGBT Network Queens LGBT Center",
+               date, "https://lgbtnetwork.org/events/x/" if own else "https://events.qns.com/event/x/", time=time)
+
+_qc_own = _qc("GAYme Night: Solstice Showdown (18+) (In Person)", "2026-12-28", "18:30")
+_qc_agg = _qc("Gayme Night\U0001f0cf(18+)", "2026-12-28", "18:30", own=False)
+check("same_time supersede drops the aggregator copy at the same date + minute",
+      apply_dupe_supersedes([_qc_agg, _qc_own], _qc_rule) == [_qc_own])
+check("same_time supersede keeps an aggregator event at another time that day",
+      len(apply_dupe_supersedes([_qc_own, _qc("Q Lounge", "2026-12-28", "15:30", own=False)], _qc_rule)) == 2)
+check("same_time supersede keeps an aggregator event on another date",
+      len(apply_dupe_supersedes([_qc_own, _qc("Gayme Night", "2026-12-29", "18:30", own=False)], _qc_rule)) == 2)
+check("same_time supersede treats a missing time as no match",
+      len(apply_dupe_supersedes([_qc("A", "2026-12-28", None), _qc("B", "2026-12-28", None, own=False)],
+                                _qc_rule)) == 2)
+check("same_time supersede fallback: aggregator copy survives without the centre's listing",
+      apply_dupe_supersedes([_qc_agg], _qc_rule) == [_qc_agg])
+
 # --- host venue lists a visiting series by the SERIES' NAME -------------------------
 # 2026-10-12: The Ditty's monthly-events page lists 'Astoria Horror Club' at 19:00 while
 # the club's own site lists that night's film, 'The Descent (2005)', at The Ditty, 19:00.
