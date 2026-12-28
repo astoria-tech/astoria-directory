@@ -745,6 +745,13 @@
     "name": "Agenda Astoria, 28-18 31st Street, Astoria, NY 11102, New York",
     "verified": false
   },
+  "Agenda Nightclub, 28-18 31st St, Astoria, NY, Astoria": {
+    "lat": 40.76816,
+    "lng": -73.920574,
+    "source": "google",
+    "name": "Agenda Nightclub, 28-18 31st St, Astoria, NY, Astoria",
+    "verified": false
+  },
   "Agenda Nightclub, 28-18 31st St, Astoria, NY, New York": {
     "lat": 40.76816,
     "lng": -73.920574,
@@ -1669,6 +1676,14 @@
     "source": "google",
     "name": "Broadway Library, Astoria",
     "verified": false
+  },
+  "Brooklyn Art Haus, 24 Marcy Avenue, Brooklyn, NY 11211, Brooklyn": {
+    "lat": null,
+    "tried": "2026-12-28"
+  },
+  "Brooklyn Art Haus, 24 Marcy Avenue, Brooklyn, NY 11211, United States, Brooklyn": {
+    "lat": null,
+    "tried": "2026-12-28"
   },
   "Brooklyn Boulders Queensbridge, 23-10 41st Ave, Queens": {
     "lat": 40.752757,
@@ -3245,6 +3260,10 @@
     "name": "Hunters Point Library & Environmental Education Center, 47-40 Center Blvd, Long Island City, NY, 11109",
     "verified": false
   },
+  "Hunters Point Park, Long Island City": {
+    "lat": null,
+    "tried": "2026-12-28"
+  },
   "Hunters Point South Park (The Oval), Long Island City": {
     "lat": 40.742294,
     "lng": -73.960683,
@@ -3418,6 +3437,13 @@
     "lng": -73.918791,
     "source": "google",
     "name": "Judy and Punch, Astoria",
+    "verified": false
+  },
+  "KWEEN Lounge, Astoria": {
+    "lat": 40.765472,
+    "lng": -73.918759,
+    "source": "google",
+    "name": "KWEEN Lounge, Astoria",
     "verified": false
   },
   "Karaoke Shout, Astoria": {
