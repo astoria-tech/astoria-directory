@@ -1677,6 +1677,10 @@
     "name": "Broadway Library, Astoria",
     "verified": false
   },
+  "Brooklyn Art Haus, 24 Marcy Ave, Brooklyn, NY 11211, Brooklyn": {
+    "lat": null,
+    "tried": "2026-12-28"
+  },
   "Brooklyn Art Haus, 24 Marcy Avenue, Brooklyn, NY 11211, Brooklyn": {
     "lat": null,
     "tried": "2026-12-28"
@@ -6053,6 +6057,13 @@
     "name": "Stathakion Cultural Center, Astoria",
     "verified": false
   },
+  "Steinway Library, 21-45 31 Street, Astoria, Woodhaven, United States": {
+    "lat": 40.776872,
+    "lng": -73.9095,
+    "source": "google",
+    "name": "Steinway Library, 21-45 31 Street, Astoria, Woodhaven, United States",
+    "verified": false
+  },
   "Steinway Street (28th Ave to 34th Ave), Astoria": {
     "lat": null,
     "tried": "2026-10-04"
@@ -6948,6 +6959,10 @@
     "source": "google",
     "name": "The Marquee at Astoria, 25-22 Astoria Blvd",
     "verified": false
+  },
+  "The Mouth, 20 Marcy Avenue, Brooklyn, NY 11211, United States, Brooklyn": {
+    "lat": null,
+    "tried": "2026-12-28"
   },
   "The Museum of Nostalgia, Astoria": {
     "lat": 40.763582,
