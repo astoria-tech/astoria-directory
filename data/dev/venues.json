@@ -614,6 +614,13 @@
     "name": "41-04 31st Ave, Astoria, NY 11103",
     "verified": false
   },
+  "43-50 12th Street, Long Island City, NY 11101": {
+    "lat": 40.750153,
+    "lng": -73.948353,
+    "source": "google",
+    "name": "43-50 12th Street, Long Island City, NY 11101",
+    "verified": false
+  },
   "45-02 Ditmars Boulevard, Astoria, NY 11105": {
     "lat": 40.770077,
     "lng": -73.903373,
@@ -1821,6 +1828,13 @@
     "name": "Centro Español de Queens, 41-01 Broadway",
     "verified": false
   },
+  "Chano's Cantina, 35-55 31st St, Astoria, NY 11106": {
+    "lat": 40.756623,
+    "lng": -73.929355,
+    "source": "google",
+    "name": "Chano's Cantina, 35-55 31st St, Astoria, NY 11106",
+    "verified": false
+  },
   "Chano's Cantina, Astoria": {
     "lat": 40.756725,
     "lng": -73.929535,
@@ -2194,6 +2208,13 @@
     "lng": -73.934544,
     "source": "google",
     "name": "DK PubLIC, 38-40 29th St, Long Island City",
+    "verified": false
+  },
+  "DK PubLIC, 38-40 29th St, Long Island City, NY 11101": {
+    "lat": 40.753714,
+    "lng": -73.934544,
+    "source": "google",
+    "name": "DK PubLIC, 38-40 29th St, Long Island City, NY 11101",
     "verified": false
   },
   "DK PubLIC, 38-40 29th Street, Long Island City": {
@@ -2653,6 +2674,13 @@
     "lng": -73.951562,
     "source": "google",
     "name": "Fifth Hammer Brewing, 10-28 46th Avenue",
+    "verified": false
+  },
+  "Finback Brewery, 29-37 41st Ave, Long Island City, NY 11101": {
+    "lat": 40.749994,
+    "lng": -73.93646,
+    "source": "google",
+    "name": "Finback Brewery, 29-37 41st Ave, Long Island City, NY 11101",
     "verified": false
   },
   "Fit Club NY, Astoria": {
@@ -5473,6 +5501,13 @@
     "name": "Rockaway Brew, Long Island City",
     "verified": false
   },
+  "Rockaway Brewing Company, 46-01 5th St, Long Island City, NY 11101": {
+    "lat": 40.747193,
+    "lng": -73.954898,
+    "source": "google",
+    "name": "Rockaway Brewing Company, 46-01 5th St, Long Island City, NY 11101",
+    "verified": false
+  },
   "Rockaway Brewing, Long Island City": {
     "lat": 40.747179,
     "lng": -73.954928,
@@ -6161,6 +6196,13 @@
     "name": "Sunshine Cafe, Astoria",
     "verified": false
   },
+  "Sunswick 35/35, 35-02 35th St, Astoria, NY 11106": {
+    "lat": 40.75658,
+    "lng": -73.925488,
+    "source": "google",
+    "name": "Sunswick 35/35, 35-02 35th St, Astoria, NY 11106",
+    "verified": false
+  },
   "Sunswick 35/35, Astoria": {
     "lat": 40.756569,
     "lng": -73.925539,
@@ -6300,6 +6342,13 @@
     "lng": -73.940737,
     "source": "google",
     "name": "The Beast Next Door Cafe & Bar, Long Island City",
+    "verified": false
+  },
+  "The Bier & Cheese Collective, 35-11 Ditmars Blvd, Astoria, NY 11105": {
+    "lat": 40.77474,
+    "lng": -73.908357,
+    "source": "google",
+    "name": "The Bier & Cheese Collective, 35-11 Ditmars Blvd, Astoria, NY 11105",
     "verified": false
   },
   "The Bier & Cheese Collective, Astoria": {
@@ -6751,6 +6800,13 @@
     "name": "The Honey House, 33-22 23rd Ave, Astoria, NY 11105",
     "verified": false
   },
+  "The Huntress, 24-03 41st Ave, Long Island City, NY 11101": {
+    "lat": 40.752727,
+    "lng": -73.939587,
+    "source": "google",
+    "name": "The Huntress, 24-03 41st Ave, Long Island City, NY 11101",
+    "verified": false
+  },
   "The Irish Rover, Astoria": {
     "lat": 40.765715,
     "lng": -73.914771,
@@ -7061,6 +7117,13 @@
     "lng": -73.908876,
     "source": "google",
     "name": "The Shillelagh, Astoria",
+    "verified": false
+  },
+  "The Skillman, 45-20 Skillman Ave, Sunnyside, NY 11104": {
+    "lat": 40.746403,
+    "lng": -73.918193,
+    "source": "google",
+    "name": "The Skillman, 45-20 Skillman Ave, Sunnyside, NY 11104",
     "verified": false
   },
   "The Summer Club (LIC rooftop), Long Island City": {
