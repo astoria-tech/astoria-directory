@@ -11560,6 +11560,19 @@
       },
       "same_time": true,
       "reason": "standing, venue-wide: events.qns.com re-posts the Queens LGBT Center's own program under the venue name 'NY LGBT Network Queens LGBT Center' with reworded titles ('Gayme Night' for 'GAYme Night: Solstice Showdown', 12/28 18:30, reported by a reader), which no title pass can match. Keep the centre's own lgbtnetwork.org page. Paired on date AND start minute, so a QNS listing the centre doesn't carry itself still publishes. Covers new programs without a rule per title. Both sites' pages were compared for five of the nine pairs live on 2026-12-28 (same date, address and program)."
+    },
+    {
+      "keep": {
+        "date": "2026-12-31",
+        "community": "Medusa Art Studios",
+        "title_contains": "NYE at Medusa"
+      },
+      "defer": {
+        "date": "2026-12-31",
+        "community": "Medusa Art Studios and Events Bar / Cafe",
+        "title_contains": "Game On 2027"
+      },
+      "reason": "one-off (curate 2026-12-29, found via dupe-scan LLM): both posts name the identical distinctive party 'Game On 2027' at Medusa Art Studios on 2026-12-31, 30 minutes apart (20:30 vs 21:00) — the dedicated promo ('NYE at Medusa: Game On 2027', instagram.com/p/DhCHTaqFp7h) and the venue's own bundled calendar-digest post (instagram.com/p/Dg_EAAeBmqP, already identified above by the Historian Society Christmas Party entry as Medusa's own digest). Keep the dedicated promo over the digest repost, matching the established Medusa dedicated-vs-digest pattern (see the Dance of the Damned / Halloween Weekend Kickoff and Horror Book Club entries above). WebFetch was unavailable this pass to re-confirm DhCHTaqFp7h's posting account directly, so this leans on the already-verified Dg_EAAeBmqP digest identification plus the exact distinctive-title match and close time; worth a human re-check of DhCHTaqFp7h's own caption next time fetch access is available. WIDENED the defer's title_contains from the exact 'Game On 2027 New Year's Eve Party' to the bare 'Game On 2027' on re-verify the same night: a `make deploy` re-pull turned up yet ANOTHER same-night repost of this same party ('Game On 2027 NYE Party', instagram.com/p/DhBPUh8OLCD) that the exact-phrase selector missed — Medusa appears to be repromoting this one party under several caption variants in the run-up to NYE. The bare phrase is still safely date+venue-scoped to 2026-12-31 only and can't touch the kept 'NYE at Medusa: Game On 2027' post (that one matches `keep` first, which always wins)."
     }
   ],
   "location_overrides": [
