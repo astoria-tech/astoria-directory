@@ -5759,6 +5759,13 @@
     "name": "Side-B Astoria, Astoria",
     "verified": false
   },
+  "Simply Creative, 20-29 38th Street, Astoria": {
+    "lat": 40.776175,
+    "lng": -73.902835,
+    "source": "google",
+    "name": "Simply Creative, 20-29 38th Street, Astoria",
+    "verified": false
+  },
   "Single Cut Beersmiths Qns, Astoria": {
     "lat": 40.778297,
     "lng": -73.90168,
@@ -6993,6 +7000,13 @@
     "lng": -73.916236,
     "source": "google",
     "name": "The Local, 41-04 31st Ave, Astoria",
+    "verified": false
+  },
+  "The Marquee Astoria, 25-22 Astoria Blvd., Queens, NY, 11102, United States": {
+    "lat": 40.770941,
+    "lng": -73.922409,
+    "source": "google",
+    "name": "The Marquee Astoria, 25-22 Astoria Blvd., Queens, NY, 11102, United States",
     "verified": false
   },
   "The Marquee at Astoria, 25-22 Astoria Blvd": {
