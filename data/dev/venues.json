@@ -6995,6 +6995,13 @@
     "name": "The Local, 41-04 31st Ave, Astoria",
     "verified": false
   },
+  "The Marquee Astoria, 25-22 Astoria Blvd., Queens, NY, 11102, United States": {
+    "lat": 40.770941,
+    "lng": -73.922409,
+    "source": "google",
+    "name": "The Marquee Astoria, 25-22 Astoria Blvd., Queens, NY, 11102, United States",
+    "verified": false
+  },
   "The Marquee at Astoria, 25-22 Astoria Blvd": {
     "lat": 40.770941,
     "lng": -73.922409,
