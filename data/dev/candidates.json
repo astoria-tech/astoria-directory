@@ -539,5 +539,19 @@
       "NYRR Open Run: Astoria Park -> sports"
     ],
     "skipped": []
+  },
+  {
+    "ran_at": "2026-12-29T01:39:21",
+    "returned": 7,
+    "added": [
+      "Socrates Cafe in Queens -> meetups",
+      "ConnectHer NYC -> meetups",
+      "Alice Lipping Art Studio: Make Your Mark! Paint n' Sip -> arts",
+      "Madam Marie's -> arts",
+      "Chano's Cantina -> arts",
+      "Connect Astoria -> arts",
+      "Immaculate Conception Church (Astoria) -> neighborhood"
+    ],
+    "skipped": []
   }
 ]

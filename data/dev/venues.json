@@ -1386,6 +1386,13 @@
     "name": "Bar Dalia, 33-17 31st Ave, Astoria, NY 11106",
     "verified": false
   },
+  "Bar Dalia, 33-17 31st Avenue, Queens, NY 11106, Queens": {
+    "lat": 40.763426,
+    "lng": -73.921281,
+    "source": "google",
+    "name": "Bar Dalia, 33-17 31st Avenue, Queens, NY 11106, Queens",
+    "verified": false
+  },
   "Bar Dalia, Astoria": {
     "lat": 40.763458,
     "lng": -73.921225,
@@ -2073,6 +2080,13 @@
     "lng": -73.906674,
     "source": "google",
     "name": "Con Edison Soccer Field, Astoria",
+    "verified": false
+  },
+  "Connect Astoria, 32-16 Steinway St, Astoria, NY 11103": {
+    "lat": 40.758651,
+    "lng": -73.919621,
+    "source": "google",
+    "name": "Connect Astoria, 32-16 Steinway St, Astoria, NY 11103",
     "verified": false
   },
   "Connected Chef Community Fresh Market, Astoria": {
@@ -4777,6 +4791,13 @@
     "name": "Oliver's Astoria",
     "verified": false
   },
+  "Oliver's Astoria, 37-19 Broadway": {
+    "lat": 40.759588,
+    "lng": -73.919761,
+    "source": "google",
+    "name": "Oliver's Astoria, 37-19 Broadway",
+    "verified": false
+  },
   "Oliver's Astoria, 37-19 Broadway at 38th Street, Astoria, NY 11103, USA": {
     "lat": 40.759654,
     "lng": -73.919713,
@@ -4940,6 +4961,13 @@
     "lng": -73.903511,
     "source": "google",
     "name": "Pancakes Records, Astoria",
+    "verified": false
+  },
+  "Panera Bread, 38-01 35th Ave, Astoria, NY 11101": {
+    "lat": 40.75553,
+    "lng": -73.922471,
+    "source": "google",
+    "name": "Panera Bread, 38-01 35th Ave, Astoria, NY 11101",
     "verified": false
   },
   "Parklet in front of 43-25 Hunter Street, 43-81 Hunter Street, Long Island City, NY, 11101": {
@@ -5515,6 +5543,13 @@
     "lng": -73.909,
     "source": "google",
     "name": "Rivercrest, 33-15 Ditmars Boulevard, Astoria",
+    "verified": false
+  },
+  "Rivercrest, 33-15 Ditmars Boulevard, Queens, NY 11105, Queens": {
+    "lat": 40.775181,
+    "lng": -73.909,
+    "source": "google",
+    "name": "Rivercrest, 33-15 Ditmars Boulevard, Queens, NY 11105, Queens",
     "verified": false
   },
   "Rivercrest, Astoria": {

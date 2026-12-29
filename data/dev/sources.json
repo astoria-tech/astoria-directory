@@ -1797,6 +1797,64 @@
             "reason": "curate 2026-12-25: REAL and ACTIVE but SCOPE UNRESOLVED, so the unverified flag is DELIBERATELY LEFT UP — this is a 'cannot tell' under the Astoria/LIC/Sunnyside-only rule, not an un-checked card, so DON'T RE-RUN THE SAME CHECKS. What IS established: the profile is live with its own posts on 2026-12-01, 11-24, 11-17, 11-03, 10-27, 10-20, 10-06, 09-29, 09-21, 09-08, 09-01 and 08-20 (roughly weekly through the season, quiet since the F1 calendar ended), bio 'Your home for F1 Racing in Queens! Join us for race watches, meet-ups, and much more!', 82 followers, no verification badge. WHY SCOPE IS THE PROBLEM: the group self-describes BOROUGH-WIDE ('in Queens'), and the override says borough-wide orgs stay out. The only Astoria anchor is the discovery note's September 2026 Azerbaijan GP watch party at Kitty Sullivan's (itself an Astoria bar we carry, also still unverified) — which comes from the Astoria Live newsletter, i.e. a third party, and CANNOT be corroborated from the group's own channel: the profile shows no address, no neighborhood text and no link in bio, and logged-out Instagram serves post dates but no captions, so there is no way from config to tell whether its watch parties are an Astoria fixture or rotate across Astoria, Forest Hills, Jackson Heights and Flushing. Nothing was spoofed or worked around. A HUMAN CALL: keep it if its race watches really are Astoria-anchored, or close it as borough-wide. Nothing was curated from it either way, so leaving the flag publishes no events and risks nothing."
           },
           "members": "~80 followers"
+        },
+        {
+          "name": "Socrates Cafe in Queens",
+          "url": "https://www.meetup.com/philosophy101/",
+          "platform": "meetup",
+          "description": "A friendly philosophy discussion group that votes on questions brought by attendees and meets about twice a month on weekday evenings at the Panera at 38-01 35th Avenue in Astoria, with dates posted through February 2027.",
+          "tags": [
+            "philosophy",
+            "discussion",
+            "conversation",
+            "recurring"
+          ],
+          "discovery": {
+            "found_via": "Meetup listing of social events near Astoria, then the group's own page",
+            "found_on": "2026-12-29"
+          },
+          "last_activity": {
+            "date": "2027-01-04",
+            "summary": "4 upcoming 'In-person: Socrates Cafe in QUEENS' sessions at the Astoria Panera, Jan 4 through Feb 23 2027",
+            "where": "www.meetup.com",
+            "source_url": "https://www.meetup.com/philosophy101/",
+            "confidence": "high"
+          },
+          "venue": "Panera Bread, 38-01 35th Ave, Astoria, NY 11101",
+          "fetch": {
+            "type": "meetup",
+            "url": "https://www.meetup.com/philosophy101/",
+            "reason": "curate 2026-12-29: tonight's find, VERIFIED and wired the same pass — manual -> `meetup`. REAL AND ACTIVE: the group page is HTTP 200 and not bot-walled, 245 members, 4.9 from 688 ratings, 319 past events, and the newest past one is 'Mon, Dec 21 · 6:30 PM EST' — a week old, so this is a running group, not a dormant page. FOUR UPCOMING SESSIONS, all titled 'In-person: Socrates Cafe in QUEENS': Mon Jan 4 2027, Tue Jan 26, Tue Feb 9 and Tue Feb 23, each 6:30 PM EST. IN SCOPE and ASTORIA NY, not Oregon: every one of those four lists the venue 'Panera Bread Cafe, 38-01 35th Avenue (off Steinway street), ASTORIA, Queens 11101, NY, US' — 11101 is inside 11101-11106/11109, and no 97103 ZIP or 503 number appears anywhere. The GROUP's own stated location is 'Sunnyside, NY', which is also in scope, so both readings agree. WHY A `venue` DEFAULT IS REQUIRED HERE, and this is the whole reason to record it: the iCal (meetup.com/philosophy101/events/ical/, HTTP 200 text/calendar, 'Socrates Cafe in Queens, and MORE ....') parses all four VEVENTs — DTSTART 20270104T183000, 20270126T183000, 20270209T183000, 20270223T183000, America/New_York, same SUMMARY — but carries NO LOCATION line on any of them. The address exists only on the HTML group page, which the `meetup` fetcher does not read, so without the `venue` above all four rows would publish unpinned. Single-venue source, so the fixed address is the right instrument rather than per-event overrides: every session in the listing is at the same Panera. The address string is copied from Meetup's own venue block rather than inferred; if Google ever refuses it, note that Meetup's '38-01 35th Avenue (off Steinway street)' is consistent with Steinway St standing in for 38th St. EXPECT the usual Meetup behaviour on later passes: the iCal is the authoritative reading for this type (the Upcoming block is client-side, so a static group-page fetch can never show it), and 'no upcoming events scheduled' between batches is the documented genuine-empty signal, not a break. The group votes on discussion questions brought by attendees and meets about twice a month on weekday evenings."
+          },
+          "members": "~245"
+        },
+        {
+          "name": "ConnectHer NYC",
+          "url": "https://www.eventbrite.com/o/106379150711",
+          "platform": "eventbrite",
+          "description": "A women's social group hosting a free Book Lovers Club at Bar Dalia on January 6, 2027 and a vision board brunch at Rivercrest on January 16.",
+          "tags": [
+            "women",
+            "book club",
+            "social",
+            "eventbrite calendar"
+          ],
+          "discovery": {
+            "found_via": "Eventbrite Astoria events listing, then the organizer page",
+            "found_on": "2026-12-29"
+          },
+          "last_activity": {
+            "date": "2027-01-06",
+            "summary": "Book Lovers Club at Bar Dalia (Jan 6) and 2027 Vision Board Brunch Party at Rivercrest (Jan 16)",
+            "where": "www.eventbrite.com",
+            "source_url": "https://www.eventbrite.com/o/106379150711",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "eventbrite",
+            "url": "https://www.eventbrite.com/o/106379150711",
+            "reason": "curate 2026-12-29: tonight's find, VERIFIED and wired the same pass — manual -> `eventbrite`. The organizer page is HTTP 200, not bot-walled, names itself 'ConnectHer NYC' and lists exactly 2 upcoming events: 'Book Lovers Club by ConnectHer NYC', Wed Jan 6, 6:30 PM, free, at 'Bar Dalia' (/e/book-lovers-club-by-connecther-nyc-tickets-2007739381537), and '2027 Vision Board Brunch Party', Sat Jan 16, 12:00 PM, at 'Rivercrest' (/e/2027-vision-board-brunch-party-tickets-2007737507933). The weekdays confirm the year: Jan 6 2027 is a Wednesday and Jan 16 2027 a Saturday. IN SCOPE BY ITS VENUES, which is the strongest signal available here: BOTH venues are Astoria bars this file already carries as their own communities (Bar Dalia, which also hosts a Sunday NYC Trivia League night, and Rivercrest, which hosts a Wednesday trivia night), so this group's whole visible footprint is inside the neighborhood. THE SCOPE QUESTION IS REAL BUT ALREADY INSTRUMENTED, which is why `eventbrite` beats leaving it manual: the name says 'NYC', the organizer page carries NO description or bio at all (the only location text on it is Eventbrite's own 'New York' footer nav), and the listing cards print venue NAMES but no street addresses, so nothing on that page proves where a future event will be — and the eventbrite fetcher's default neighborhood ZIP gate IS that scope gate, exactly as it is for Dragon Events NYC and Brolly Dating, both of which sit at `empty` tonight with their out-of-area events correctly dropped. A Manhattan or Brooklyn ConnectHer event therefore cannot leak in; an Astoria one publishes and pins at its own venue's address. ASTORIA NY, not Oregon: both named venues are Queens NY bars in this file, and no 97103 ZIP or 503 number appears. WATCH FOR A DUPE on the next pass, since both hosts are tracked separately: if Bar Dalia or Rivercrest lists the same evening on its own page, keep the venue's listing and defer this organizer copy. If this source ever reports '0 events, none in Astoria/LIC/Sunnyside', that is the gate working, not a break."
+          }
         }
       ]
     },
@@ -3395,6 +3453,34 @@
             "type": "partiful",
             "url": "https://partiful.com/u/jE6nnrMMhn4iSaiq8P5m",
             "reason": "curate 2026-12-24: wired manual -> partiful. The org's own bio says 'New York City', not Astoria, so scope is the open question — partiful.py's fail-closed gate IS that scope gate: an event with an address publishes only if its ZIP is one of ours, and a hidden-address event only if Partiful's own neighborhood field names Astoria/LIC/Sunnyside/Ditmars. Its Astoria footprint is real (Astoria History Night ran at The Ditty, a venue we already carry; Open Streets 101 and the Queens transit night are neighborhood subjects), so the gate is a better instrument than leaving it manual. The profile listings themselves name no venue, so expect some rows to publish unpinned (the Malikah pattern) and some to be dropped as out of area"
+          }
+        },
+        {
+          "name": "Immaculate Conception Church (Astoria)",
+          "url": "https://www.immacastoria.net/",
+          "platform": "web",
+          "description": "A Catholic parish at 29th Street and Ditmars Boulevard with an events calendar and groups including a Bible club, a fathers' guild and a young families' guild.",
+          "tags": [
+            "church",
+            "parish",
+            "families",
+            "ditmars",
+            "events calendar"
+          ],
+          "discovery": {
+            "found_via": "web search: Astoria church parish community events calendar",
+            "found_on": "2026-12-29"
+          },
+          "last_activity": {
+            "date": "2026-12-25",
+            "summary": "Christmas 2026 Midnight Mass photo and a Christmas Schedule 2026 notice on the homepage; current Mass, confession and adoration times posted",
+            "where": "www.immacastoria.net",
+            "source_url": "https://www.immacastoria.net/",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-29: tonight's find, VERIFIED real, active and in scope — flag cleared — and KEPT `manual` after FINDING its hidden calendar and reading the feed. This is a deliberate don't-wire, not a miss; read the feed contents below before upgrading it. REAL AND IN SCOPE: immacastoria.net is HTTP 200, titled 'Immaculate Conception CHurch', tagline 'A tower of Faith on 29th Street and Ditmars Boulevard in Astoria', and it calls itself 'Nestled In the heart of Astoria, Queens'. ACTIVE, with current liturgical content, not a stale shell: Mass times ('Saturday 7:00am | 9:00am | 5:00pm Vigil*'; 'Sunday 7:00am | 9:00am* | 10:30am | 1:30pm -English 8:00 am - Italian* | 12:00pm - Spanish*'; 'Monday - Friday | 7:00am & 9:00am'), confession 'Saturday | 4:00 - 4:45pm Upper Church', adoration 'Monday - Saturday | 7:00am - 9:00am', plus a 'Christmas Schedule 2026' notice, a 'Reconciliation Monday 2026' graphic, a 'Christmas 2026 | Midnight Mass' photo and a Dec 8 2026 feast post. THE HIDDEN CALENDAR, recorded so nobody re-discovers it: /events is HTTP 404 (don't fetch it), and /calendar renders as a bare 'Calendar' heading to a static fetch — but RENDERING it shows the page is not empty at all: it wraps a PUBLIC GOOGLE CALENDAR embed in AGENDA mode aggregating TWELVE calendars, eleven '…@group.calendar.google.com' ids plus the parish's own events.immac@gmail.com (base64 'ZXZlbnRzLmltbWFjQGdtYWlsLmNvbQ' in the iframe src). Same shape as the Access Oasis and Smiling Hogshead recoveries, so the matching feed was tested: calendar.google.com/calendar/ical/events.immac%40gmail.com/public/basic.ics is LIVE — HTTP 200, text/calendar, ~41.8 KB, X-WR-CALNAME 'events.immac@gmail.com', roughly 120-130 VEVENTs with about 22 dated on or after today. WHY IT IS STILL NOT WIRED: that feed is the parish's INTERNAL OPERATIONS calendar, not a public events calendar. Its soonest eight entries are 'New Years- Rectory Closed' (20261231), 'No CCD/ OLPS Classes' (20270103), 'KofC Retire Creche' (20270109T140000Z), 'Martin Luther King Day- Rectory Closed' (20270118), 'KofC Pro-Life Prayer Service ' (20270124T150000Z), 'Ash Wednesday ' (20270210), 'No CCD/ OLPS Classes' (20270214) and 'Presidents Day- Rectory Closed' (20270215) — i.e. mostly CLOSURES and class cancellations, which are the opposite of something to put on a neighborhood what's-on calendar, and NOT ONE VEVENT in the feed carries a LOCATION line, so every row would also publish unpinned. Wiring it would add 'Rectory Closed' rows to the calendar; that is worse than publishing nothing. NO `venue` IS SET BECAUSE NO STREET ADDRESS IS RECOVERABLE: the site gives only the corner '29th Street and Ditmars Boulevard' with no street number or ZIP on any page served, and the parish academy site iccaastoria.org returns a near-empty body (HTTP 200, ~94 characters, title 'Immaculate Conception Catholic Academy - Astoria, Queens', no footer text) — not a bot wall, just nothing to read. No address was filled in from memory. Note /calendar also loads an invisible reCAPTCHA iframe, which is the site builder's form widget, not a block (the page itself served fine). NEXT PASS: the eleven group calendars behind the same embed were NOT individually decoded — if one of them turns out to be the parish's PUBLIC events calendar (feasts, concerts, the festa, guild meetings) rather than rectory admin, that one is worth wiring with `ical`; the groups' base64 ids are in the /calendar iframe src. Until then this card stays manual on purpose."
           }
         }
       ]
@@ -5184,7 +5270,8 @@
             "location": "div:has(> .lucide-map-pin) + div span.font-medium",
             "link": "a[href^=\"/events/\"]",
             "wait_for": "[data-slot=\"card\"]",
-            "min_count": 1
+            "min_count": 1,
+            "reason": "curate 2026-12-29: this source has reported `empty` with no triage note, so here is one. The '0 [data-slot=\"card\"] items; check selectors' IS GENUINE and the SELECTORS ARE FINE — don't rewrite them. I rendered /events and the page itself says so: inside <main> it reads 'All Screenings Upcoming Events Subscribe to Our Calendar' and then 'No upcoming events at this time' / 'Check back soon for our next sc…', the h3 being exactly 'No upcoming events at this time'. With nothing booked there are no cards to match, no h2 and no a[href^=\"/events/\"] either, which is precisely the reported shape. THE ORG IS VERY MUCH ALIVE, which is what makes this a holiday gap rather than a dead source: its Partiful profile (partiful.com/u/GGfjIuDoDw3xgbwzkTmf, linked from this site's own footer) lists 36 PAST events with the newest on Mon 12/28 at 7pm — YESTERDAY — behind a weekly Monday horror run (Jack Frost 12/21, Silent Night Bloody Night 12/14, The Fly II 11/30, The House of the Devil 11/23 …) plus Physical Media Fridays, Horror Brunches and a Cronovember season. So expect this to go `ok` on its own as soon as they post January; re-probing the selectors would be chasing a ghost. SITE SHAPE, for whoever reads the next empty: a Next.js/React app (RSC payload, shadcn `data-slot` attributes, Tailwind) — do NOT dump its rendered body to read it, the RSC flight data is enormous; use targeted --select probes instead. 'Subscribe to Our Calendar' is a BUTTON, not an anchor, and no ical/ICS/webcal/calendar href exists anywhere on the page, so there is no feed to upgrade to. Other channels: zerovisioncinema.substack.com, youtube.com/@zerovisioncinema, instagram.com/zerovisioncinema, tiktok, a Discord invite, info@zerovisioncinema.com. Note the footer address '418 Broadway Ste N, Albany, NY 12207' is the LLC's registered agent, not a venue — the screenings are pop-ups at Astoria bars; don't ever stamp it as a location."
           }
         },
         {
@@ -5199,15 +5286,9 @@
             "book club"
           ],
           "fetch": {
-            "type": "rendered",
-            "url": "https://www.zerovisioncinema.com/astoriahorrorclub",
-            "item": "[data-slot=\"card\"]",
-            "title": "h2",
-            "date": "span.font-medium",
-            "time": "span.font-medium",
-            "location": "div:has(> .lucide-map-pin) + div span.font-medium",
-            "wait_for": "[data-slot=\"card\"]",
-            "min_count": 1
+            "type": "partiful",
+            "url": "https://partiful.com/u/GGfjIuDoDw3xgbwzkTmf",
+            "reason": "curate 2026-12-29: REWIRED `rendered` -> `partiful`, because the old wiring could NEVER have worked — this is a structural fix, not selector tuning. WHAT THE OLD BLOCK ASSUMED, and why it was wrong: it rendered /astoriahorrorclub looking for `[data-slot=\"card\"]` event cards. I rendered that page and it has NO EVENT LIST AT ALL. Its entire <main> is a landing page — the h2s are 'About Us' and 'Join Our Newsletter', the h3s are the three descriptive blurbs 'Movie Nights', 'Book Clubs' and 'Community Events', and the only `[data-slot]` elements on the whole page are 'Toggle Menu' and a newsletter 'Subscribe' button. So the reported '0 cards' was not rot and no selector could fix it; the page is prose about the club, and AHC's dates are published elsewhere. WHERE THEY ARE PUBLISHED: the Partiful profile linked from Zero Vision Cinema's own site footer, partiful.com/u/GGfjIuDoDw3xgbwzkTmf — HTTP 200, readable logged-out, titled 'Zero Vision Cinema', bio 'Niche movies, genre films, and cult classics'. It lists 36 events, the newest 'Astoria Horror Club: Underwater (2020)' on Mon 12/28 at 7pm (yesterday), behind a weekly MONDAY horror run — 'Jack Frost (1997)' 12/21, 'Silent Night, Bloody Night (1972)' 12/14, 'The Fly II (1989) on VHS' 11/30, 'The House of the Devil (2009)' 11/23, 'The Kindred (1987)' 11/9, 'Scanners (1981)' 11/2 — plus 'Astoria Horror Book Club', 'Horror Brunch', 'Scaryoke', a Halloween Party and a Cronovember Cronenberg season. This card was publishing ZERO of that. EXPECT 0 TONIGHT, and that is not a failed fix: every listing on the profile is PAST (there is no Upcoming section at all), the same holiday gap the Zero Vision Cinema card documents, so the wiring cannot be proven until they post January — verify it on the next pass. THE SCOPE GATE IS partiful.py's OWN FAIL-CLOSED RULE, as on the Malikah and 00:00 New York cards: the profile listings name no venue, so a row publishes only if its /e/ page shows an in-scope ZIP or Partiful's neighborhood field names Astoria/LIC/Sunnyside/Ditmars. The screenings are pop-ups at Astoria bars (this card's own description says 'mostly at The Ditty', a venue we carry), so some should pass and some may be dropped or publish unpinned — the Malikah pattern. TWO THINGS TO WATCH, stated plainly because they are the cost of this choice: (1) the profile is SHARED by both strands, so non-horror Zero Vision Cinema rows ('Physical Media Friday: Batman Returns') will publish under the 'Astoria Horror Club' community name — cosmetically off, but most of the profile IS AHC and publishing them mislabelled beats not publishing them; (2) if Zero Vision Cinema's /events page repopulates, the SAME screenings will arrive twice, once per card — check-dupes will surface it, and the right resolution then is a `dupe_supersedes` keeping zerovisioncinema.com/events (the org's own page) over the Partiful copy, NOT unwiring this. Do not point this card back at /astoriahorrorclub."
           }
         },
         {
@@ -7567,7 +7648,7 @@
             "type": "linkedjsonld",
             "url": "https://ma.to/venue/agenda.astoria",
             "link_pattern": "ma.to/event/",
-            "reason": "curate 2026-12-23 VERIFIED real, active and in scope; flag cleared and wired to its ma.to venue page (same setup as Pancakes Records / Mayahuel / Mosaic; ma.to event pages carry Event JSON-LD). IN SCOPE: the ma.to page states it verbatim — 'Agenda Astoria is located at 28-18 31st St, Astoria, NY 11102' — ZIP 11102, Astoria QUEENS, with no 97103 ZIP or 503 number; it describes 'Latin flavors and cocktails in Astoria'. ACTIVE: 'listings updated 23 Dec 2026', 3 dates coming up — 'The Friday After Next' Fri 25 Dec 22:00-04:00 (free), 'Premiere Saturdays: DJ Dance Party' Sat 26 Dec 22:00-04:00, 'The Last Toast 2026' Thu 31 Dec 21:00-05:00. A `venue` default is set because ma.to's own 'Where' field prints a location NAME and no street address, so without it these could not pin. CORRECTION to the discovery note, which said no official site turned up: it has one, and `url` was repointed there off the aggregator — agendaastoria.com is live (HTTP 200, Webflow, 'Agenda | Latin Restaurant in Astoria Queens | Dining, Catering, Brunch & Events', 'Restaurant & lounge', phone (718) 926-4444), prints the same address in its header ('28-18 31st St, astoria, Queens, NY 11102') and footer, and is plainly not parked or spam. DON'T RE-PROBE THAT SITE FOR A CALENDAR: /events exists and is EMPTY — it reads 'Weekly Events' then 'Check back soon!', with one undated birthday promo and no dates anywhere; the only schedule it publishes is opening hours ('Wednesday to Friday 4 pm - Midnight', 'Saturday 11:30 am - Midnight', 'Sunday 11:40 am - Midnight', lounge 'Friday, Saturday & Sunday 11 pm - 4 am'), reservations go to its own /reservations, and there is no iCal/RSS/Eventbrite. So ma.to stays the fetch URL. A nightlife venue whose parties run past midnight — the JSON-LD startDate is the 22:00 door, which is what we want published. EXPECT 2-4 rows, posted a week or two out."
+            "reason": "curate 2026-12-23 VERIFIED real, active and in scope; flag cleared and wired to its ma.to venue page (same setup as Pancakes Records / Mayahuel / Mosaic; ma.to event pages carry Event JSON-LD). IN SCOPE: the ma.to page states it verbatim — 'Agenda Astoria is located at 28-18 31st St, Astoria, NY 11102' — ZIP 11102, Astoria QUEENS, with no 97103 ZIP or 503 number; it describes 'Latin flavors and cocktails in Astoria'. ACTIVE: 'listings updated 23 Dec 2026', 3 dates coming up — 'The Friday After Next' Fri 25 Dec 22:00-04:00 (free), 'Premiere Saturdays: DJ Dance Party' Sat 26 Dec 22:00-04:00, 'The Last Toast 2026' Thu 31 Dec 21:00-05:00. A `venue` default is set because ma.to's own 'Where' field prints a location NAME and no street address, so without it these could not pin. CORRECTION to the discovery note, which said no official site turned up: it has one, and `url` was repointed there off the aggregator — agendaastoria.com is live (HTTP 200, Webflow, 'Agenda | Latin Restaurant in Astoria Queens | Dining, Catering, Brunch & Events', 'Restaurant & lounge', phone (718) 926-4444), prints the same address in its header ('28-18 31st St, astoria, Queens, NY 11102') and footer, and is plainly not parked or spam. DON'T RE-PROBE THAT SITE FOR A CALENDAR: /events exists and is EMPTY — it reads 'Weekly Events' then 'Check back soon!', with one undated birthday promo and no dates anywhere; the only schedule it publishes is opening hours ('Wednesday to Friday 4 pm - Midnight', 'Saturday 11:30 am - Midnight', 'Sunday 11:40 am - Midnight', lounge 'Friday, Saturday & Sunday 11 pm - 4 am'), reservations go to its own /reservations, and there is no iCal/RSS/Eventbrite. So ma.to stays the fetch URL. A nightlife venue whose parties run past midnight — the JSON-LD startDate is the 22:00 door, which is what we want published. EXPECT 2-4 rows, posted a week or two out. | curate 2026-12-29: RECORDED HERE BECAUSE IT AFFECTS EVERY ma.to CARD, NOT JUST THIS ONE, and because it is NOT fixable in config — it is in tonight's NEEDS A HUMAN. This source published 'Yalla! NYE Bash' (2026-12-31, ma.to/event/yalla-nye-2026-12-31) with the location 'Brooklyn Art Haus, 24 Marcy Avenue, Brooklyn, NY 11211' under the Agenda community. I fetched that page: the address is NOT a mis-parse and NOT a ma.to data error — the event genuinely IS at Brooklyn Art Haus ('Where: Brooklyn Art Haus, New York / 24 Marcy Avenue, Brooklyn, NY 11211, United States', organizer linked as /venue/bk_arthaus, About text 'Ring in 2027 with the Yalla! Party Project at Brooklyn Art Haus'), and it has nothing to do with Agenda. THE MECHANISM: every ma.to event page carries a 'Related Events in New York' block linking other venues' events, and linkedjsonld collects EVERY anchor whose href contains `link_pattern`, so these related links are harvested and attributed to whichever community we started from. It is not confined to this card — the same night, Victory Garden Cafe published 'FOLKUS: Frank Critelli' (2027-01-03, ma.to/event/folkus-frank-critelli, also verified genuinely at Brooklyn Art Haus), and the 2026-12-28 pass saw Mosaic publish 'Shut Up & Write! (Jan 2)' with the same Brooklyn Art Haus address. So Pancakes Records, Mayahuel, Murphy's Bar, Mosaic, MODEGA, Victory Garden Cafe and this card are all exposed whenever ma.to's related block points out of neighborhood. WHY NO CONFIG FIX WAS APPLIED, each option ruled out deliberately: `link_pattern` cannot separate them (related links use the identical /event/ path); a `scope` block does nothing because linkedjsonld.fetch calls jsonld.harvest DIRECTLY and the ZIP/`contains` gate lives in jsonld.FETCH, not in harvest, so a linkedjsonld source silently ignores `scope`; and a `location_overrides` entry would be actively WRONG — it would stamp Agenda's 28-18 31st St onto a real Brooklyn event and put a false pin on the map, which is worse than the current behaviour. CURRENT BEHAVIOUR, so nobody reads it as broken: the bbox guard refuses the Brooklyn address, so these rows publish UNPINNED and never reach the map — they are list-only noise under the wrong venue, which is why they keep turning up in unpinned triage. THE FIX IS CODE, two candidates: either read `scope` in linkedjsonld (one line, reusing jsonld._in_scope) or restrict anchor collection to the venue's own listing container rather than the whole page. Until then, expect one or two of these per pass and do not chase them as parser rot."
           }
         },
         {
@@ -7840,6 +7921,119 @@
           "fetch": {
             "type": "manual",
             "reason": "curate 2026-12-28: VERIFIED real and in scope, flag cleared, left `manual` — it currently publishes NO dated event anywhere a fetcher can read. REAL: the homepage describes 'an artist-focused, nonprofit production company based in Astoria, Queens', incorporated ('© 2026 Rock Rising, Inc.'), with a tuition-free youth program and tickets sold through Zeffy (a nonprofit ticketing platform). IN SCOPE and ASTORIA NY, not Oregon: self-described Astoria-based, and the only address on the site is the venue it says it is opening — 'we are opening a theater at 23-56 Broadway in Astoria' — which is 11106; no 97103 ZIP or 503 number anywhere. NOTE THE THEATER IS NOT OPEN YET ('Check back with us soon'), so no `venue` was set — pinning 23-56 Broadway today would tell a reader to walk to a venue that is not operating. ACTIVITY IS 2026-ONLY: the newest date anywhere on the site is the season range 'March 2026-December 2026'; the four entries on /events ('Seussical TYA Audition Sign Ups', 'Summer Camp', 'Rock Rising Season Calendar', 'Weekly Workshops / Classes') carry no dates, times or venues at all, and the dated fragments elsewhere are past or year-less ('August 31 -September 4' camp, 'Jan 2026-May 2026' classes). So it is not dormant, it just has not posted 2027. NOTHING TO WIRE, paths checked: probe_venues reports `webflow` / 'no machine-readable' (no iCal, RSS, JSON, Eventbrite or Dice link anywhere); the '2026 SEASON OVERVIEW' is a PDF on their Webflow CDN and its own label bounds it at December 2026, i.e. entirely past, so it was not parsed; audition sign-ups go to a Google Form. ONE DEAD END LEFT FOR A HUMAN, NOT WORKED AROUND: their ticketing page zeffy.com/en-US/organizations/rock-rising-inc answers an automated client with HTTP 403, so if a 2027 show is on sale it is on sale there and unreadable from here — no user agent was spoofed. NEXT PASS: re-read /events for a 2027 season; if Zeffy ever serves us, that organization page is the one feed this company has."
+          }
+        },
+        {
+          "name": "Alice Lipping Art Studio: Make Your Mark! Paint n' Sip",
+          "url": "https://www.alicelipping.art/paintnsip",
+          "platform": "web",
+          "description": "Local artist Alice Lipping leads beginner-friendly abstract painting sessions at neighborhood spots such as Oliver's, Bohemian Hall and SingleCut, with the next one at Oliver's on January 20, 2027.",
+          "tags": [
+            "painting",
+            "workshop",
+            "beginner-friendly",
+            "likely squarespace",
+            "eventbrite: /o/17281797662"
+          ],
+          "discovery": {
+            "found_via": "Astoria Live newsletter, then web search: Alice Lipping Art Studio Astoria",
+            "found_on": "2026-12-29"
+          },
+          "last_activity": {
+            "date": "2027-01-20",
+            "summary": "Make Your Mark! Abstract Paint n' Sip at Oliver's Astoria, Wed Jan 20 2027 7-9 PM",
+            "where": "www.alicelipping.art",
+            "source_url": "https://www.alicelipping.art/paintnsip",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "squarespace",
+            "url": "https://www.alicelipping.art/paintnsip",
+            "reason": "curate 2026-12-29: tonight's find, VERIFIED and wired the same pass — manual -> `squarespace`. /paintnsip is HTTP 200, not bot-walled, and IS a real Squarespace events collection: images come from images.squarespace-cdn.com, the event pages use Squarespace's dated path form (/paintnsip/2026/6/17/...) and each carries a per-event '?format=ical' ICS link. ASTORIA NEW YORK, NOT ASTORIA OREGON — checked explicitly, because an 'art studio in Astoria' is exactly the find that turns out to be 97103: every venue address on the collection is a Queens NY street address, no 97103 ZIP and no 503 number appears anywhere, and the listings call her a 'Queens artist' / 'NYC artist'. ONE UPCOMING EVENT at wiring time: 'Make Your Mark! Abstract Paint n' Sip', Wed Jan 20 2027, 7:00-9:00 PM, at 'Oliver's Astoria, 37-19 Broadway' (map 'Queens, NY, 11103'). NO `venue` DEFAULT WAS SET, ON PURPOSE: this is a touring paint-n-sip, not a studio with a room — her past sessions ran at Bohemian Hall Beer Garden (29-19 24th Ave, Astoria, NY 11105), SingleCut Beersmiths QNS (19-33 37th St, 11105), Fifth Hammer Brewing Co. (10-28 46th Avenue, 11101) and Medusa Art Studios (18-14 Astoria Boulevard, 11102), all four of them bars this file already carries as their own communities, and every single one is inside 11101-11106/11109. A fixed address would mis-pin the next one; the Squarespace collection carries each event's own location through, which is what we want. WATCH FOR A DUPE, and this is the live risk with this card: the host venues are tracked separately, so if Oliver's, Bohemian Hall, SingleCut or Fifth Hammer lists the same session on its own calendar, keep the VENUE's listing and defer this one. WHY `squarespace` AND NOT `eventbrite`: she has an organizer page (eventbrite.com/o/17281797662, HTTP 200, organizer 'Alice Lipping') and each event's 'Get Tickets' button links to an eventbrite.com/e/... page, but that organizer page prints venue NAMES WITHOUT street addresses or ZIPs, so the eventbrite ZIP gate would have nothing to read and the rows would publish unpinned — her own Squarespace collection is the only channel carrying the full addresses. There is no collection-level iCal or RSS (only per-event ?format=ical), so `ical` is not an upgrade. Contact alice@alicelipping.art. EXPECT `empty` BETWEEN SESSIONS: she runs roughly one a month and had a quiet Nov-Dec 2026, so an upcoming=0 report on some pass is genuine, not selector rot."
+          }
+        },
+        {
+          "name": "Madam Marie's",
+          "url": "https://www.madammaries.com/",
+          "platform": "web",
+          "description": "A craft beer and cocktail bar at 35-15 Broadway, Astoria 11106, open till 4am, with trivia every Wednesday at 8pm; neither its site nor its Instagram carries a calendar, so its Wednesday games reach this listing through Troublesome Trivia.",
+          "tags": [
+            "bar",
+            "trivia",
+            "weekly",
+            "craft beer"
+          ],
+          "discovery": {
+            "found_via": "Astoria Live events page, then the bar's website and Instagram",
+            "found_on": "2026-12-29"
+          },
+          "last_activity": {
+            "date": "2026-12-28",
+            "summary": "@madammariesnyc posting (newest post 2026-12-28); bio advertises 'Trivia Wednesdays 8pm'",
+            "where": "www.instagram.com",
+            "source_url": "https://www.instagram.com/madammariesnyc/",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-29: tonight's find, VERIFIED real, active and in scope — flag cleared, and `url` repointed from Instagram to the bar's OWN site, which the discovery note had not found. DELIBERATELY LEFT `manual`, AND NOT BECAUSE IT WAS UNCHECKED: there is nothing to wire, and its one recurring event is ALREADY IN THIS CALENDAR from a better source. THE SITE IS REAL, not parked or spam: www.madammaries.com is HTTP 200 and describes 'Madam Marie's, a bar on Broadway, paying homage to Asbury Park', printing '35-15 Broadway / Astoria, NY 11106' in its Location block and 'Madam Marie's, 35-15 Broadway, Queens, NY, 11106, United States' in the footer, phone '917.745.0297', email madammariesnyc@gmail.com, hours 'M-F 4pm - 4am / Sat 2pm - 4am / Sun 2pm - 4am'. 11106 is inside 11101-11106/11109; no 97103 ZIP or 503 number anywhere, so this is Astoria NY. Built on Squarespace (every image on images.squarespace-cdn.com) but there is NO events, calendar or what's-on page at all — the whole nav is in-page anchors (Home, About Us, Swag, Specials, On Tap, Bottles and Cans, Cocktails, Contact), there is no collection, no iCal, no RSS, and no Eventbrite or Dice link. NOTE THE URL TRAP the discovery note walked into: madammariesnyc.com (with the 'nyc') does NOT resolve — getaddrinfo ENOTFOUND, a DNS failure, not a block; the live domain is madammaries.com, named in the Instagram bio as 'www.madammaries.com'. Don't re-fetch the nyc one. ACTIVE: @madammariesnyc served its profile logged-out (HTTP 200, not a login shell) with 3,278 followers and posts dated 2026-12-28, 12-17 and 12-11, and its bio states the recurring night in the bar's own words — 'Craft Beer 🍺 Cocktails 🍹 Popcorn 🍿 Trivia Wednesdays 8pm ❓❔'. NO WEEKLY RULE WAS CURATED FROM THAT BIO, which is the important part: Troublesome Trivia already runs and publishes this bar's Wednesday 8 PM game (troublesometrivia.com/locations/madam-marie-s), so a hand-added Maggie-Hall's-style rule here would DOUBLE-LIST it. The bio independently corroborates Troublesome Trivia's Wed 8 PM reading, which is worth recording for the recurring-rule audit. AND THE OTHER DIRECTION, so a future pass doesn't 'fix' it: the 6 standing check-dupes clusters pairing 'Trivia night at Madam Marie's' with 'Trivia night at Heart of Gold' at the same minute are TWO DIFFERENT BARS, both correct, and this card's verified 35-15 Broadway address is the evidence for that. Re-check only if the site grows an events page; otherwise the Troublesome Trivia card is where this venue's programming comes from."
+          },
+          "members": "~3,278 followers"
+        },
+        {
+          "name": "Chano's Cantina",
+          "url": "https://chanoscantina.com/events",
+          "platform": "web",
+          "description": "A Mexican cantina at 35-55 31st Street that hosts MixTape Bingo nights; its own events page (SpotHopper) mostly lists holidays, so bingo dates are easier to find through Astoria Live.",
+          "tags": [
+            "bar",
+            "music bingo",
+            "spothopper"
+          ],
+          "discovery": {
+            "found_via": "Astoria Live newsletter and events page, then the venue's website",
+            "found_on": "2026-12-29"
+          },
+          "last_activity": {
+            "date": "2026-12-31",
+            "summary": "New Year's Eve popup on the homepage; SpotHopper /events maintained through Easter 2027",
+            "where": "chanoscantina.com",
+            "source_url": "https://chanoscantina.com/events",
+            "confidence": "high"
+          },
+          "venue": "Chano's Cantina, 35-55 31st St, Astoria, NY 11106",
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-29: tonight's find, VERIFIED real, active and in scope — flag cleared — but DELIBERATELY LEFT `manual` even though a machine-readable events page exists, because wiring it would publish NOISE, not events. Read this before 'upgrading' it. REAL AND IN SCOPE: chanoscantina.com and /events are both HTTP 200 and not bot-walled; the homepage Location block prints 'Chano's Cantina / 35-55 31st Street / Astoria, NY / 11106', contact 'Call us at (917)-832-7261' (tel:+19178327261) and chanoscantinany@gmail.com, hours 'Sunday-Thursday: 11am-12am' and 'Friday-Saturday: 11am-4am'. 11106 is inside 11101-11106/11109; no 97103 ZIP, no 503 number, so Astoria NY. The site runs on SPOTHOPPER, same platform as the Sac's Place card — footer 'Powered by: SpotHopper' linking spothopperapp.com, assets on static.spotapps.co and cdn.spotapps.co, and the spot_id is readable: 527934 (from tmt.spotapps.co/job-listings?spot_id=527934 and the homepage popup links). WHY IT IS NOT WIRED TO `spothopper`: the nine entries on /events are HOLIDAY-HOURS MARKERS, not events. Every one of them carries the identical time '11:00 AM - 12:00 AM' — i.e. the bar's opening hours, not a start time — and they are New Year's Eve (Thu Dec 31), Martin Luther King Day (Mon Jan 18), Mardi Gras (Tue Feb 9), National Pizza Day (Tue Feb 9), Valentine's Day (Sun Feb 14), National Margarita Day (Mon Feb 22), International Women's Day (Mon Mar 8), St. Patrick's Day (Wed Mar 17) and Easter (Sun Mar 28). The weekdays check out against 2027, so the page IS maintained and the dates ARE current — it is the CONTENT that doesn't belong on a neighborhood calendar: 'National Pizza Day, open 11am-midnight' is a promo, and publishing nine of them would bury the real listings. THE ONE THING WORTH HAVING IS NOT THERE: the discovery note found this venue for its MixTape Bingo nights, and neither /events nor the homepage mentions bingo at all — those dates exist only in third-party roundups (Astoria Live), so there is nothing here to parse for them. A `venue` IS set so that any row another source attributes to this bar (a roundup, or Mixtape Bingo's own organizer if it is ever wired) pins at the street address instead of a bare name — the community already carries one such row. NO FEED: no iCal, ICS, RSS or JSON anywhere on either page, and no Eventbrite. Other channels, unchecked: instagram.com/chanos_cantina and facebook.com/103173118947421. RE-VISIT IF /events ever starts listing real dated programming with real start times — then `spothopper` with spot_id 527934 is the wiring; until then this stays manual on purpose."
+          }
+        },
+        {
+          "name": "Connect Astoria",
+          "url": "https://connectastoriany.com/events/",
+          "platform": "web",
+          "description": "A sports bar and lounge at 32-16 Steinway Street whose events page lists game days Monday through Wednesday and DJ nights Thursday through Sunday.",
+          "tags": [
+            "bar",
+            "sports viewing",
+            "dj",
+            "weekly",
+            "events page"
+          ],
+          "discovery": {
+            "found_via": "web search: Astoria events January 2027, then the venue's website",
+            "found_on": "2026-12-29"
+          },
+          "last_activity": {
+            "date": "2026-12-31",
+            "summary": "Full Calendar lists a New Year's Eve Party on Dec 31; weekly DJ-night grid maintained",
+            "where": "connectastoriany.com",
+            "source_url": "https://connectastoriany.com/events/",
+            "confidence": "high"
+          },
+          "venue": "Connect Astoria, 32-16 Steinway St, Astoria, NY 11103",
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-29: tonight's find, VERIFIED real, active and in scope — flag cleared — kept `manual`, with its three named weekend DJ nights curated by hand as weekly rules in `manual_events` (see those three entries for the venue's own wording). REAL AND IN SCOPE: connectastoriany.com and /events are both HTTP 200 and not bot-walled; the homepage prints '32-16 Steinway St / Astoria, NY 11103' and '(347) 242-2526' (tel:+13472422526), titles itself 'Connect Astoria | Sports Bar & Lounge on Steinway St, Queens' and describes 'a sports bar and lounge on Steinway Street serving Astoria, Queens with a full dinner menu, handcrafted drinks, and wall-to-wall screens for every game'. 11103 is inside 11101-11106/11109; no 97103 ZIP, no 503 number — Astoria NY. WHY NO FETCHER, and this is a real finding rather than a shrug: /events has TWO halves and neither is scrapable. (1) The maintained half is a WEEKLY GRID headed 'Every week, like clockwork' — Monday, Tuesday and Wednesday each 'Game Day' / 'Live Sports, Every Screen'; 'Sabor Thursdays', 'Link Up Fridays' and 'Noche Saturdays' each 'Live DJ · Food · Drinks' at '8 PM - Late'; and 'Vibes Sundays', 'Live DJ · Food · Drinks', 'Brunch - Late'. A grid carries no dates, so no fetcher can read it — a hand-written `recurring` rule is the only instrument, exactly as for Maggie Hall's self-published bio schedule. (2) The dated half, 'Full Calendar', is STALE: it is still headed 'This Week · Dec 2 - 6' and its entries run Dec 2 through Dec 31 2026, so all but the last three days are already past; its content is mostly televised game listings ('🏀 Jazz @ Knicks 7:30 PM ET') plus party nights (Christmas Eve, Christmas Day, 'New Year's Eve Party' Dec 31). WHAT WAS CURATED AND WHAT WAS NOT: the three named Thursday/Friday/Saturday DJ nights were curated because the venue states the night, the brand name AND an 8 PM start in its own words. 'Vibes Sundays' was NOT, because the venue gives no start time for it — only 'Brunch - Late' — and inventing one would be a guess. The Monday-Wednesday 'Game Day' slots were NOT curated on purpose: they are 'the TVs are on', not an event, and a neighborhood calendar should not carry three standing rows a week for a bar showing sport. PLATFORM, for a future re-probe: unconfirmed. Asset paths like connectastoriany.com/wp-content/uploads/2026/09/... suggest WordPress but are not proof; the footer credits 'Powered By Website Store' (websitestore.nyc). There is no feed — /events/?ical=1 returns the ordinary HTML page (HTTP 200, same 5,313 bytes as /events/), not a BEGIN:VCALENDAR body — so The Events Calendar is NOT installed. RE-VISIT IF the 'Full Calendar' starts being updated weekly with real start times, or if a tribe/iCal endpoint appears; then wire it and DELETE the three hand rules so the nights are not double-listed."
           }
         }
       ]
@@ -8535,7 +8729,8 @@
               "queens night market",
               "queens farm,",
               "queens county farm",
-              "queens museum"
+              "queens museum",
+              "the wild goose"
             ],
             "exclude_cities": [
               "New York",
@@ -8547,7 +8742,7 @@
               "Corona",
               "Jackson Heights"
             ],
-            "reason": "curate 2026-12-03 (unpinned triage, don't re-investigate the IG rows): a handful of ig-parser events arrive with no usable venue because the POST itself never named one, and they are unrecoverable from here — Instagram is login-walled and this pass does not work around that, so the permalink cannot be re-read to find an address. Tonight's three: 'Zumba class with @fitfamilianyc' (2026-11-29, community 'Astoria') whose whole location string is the bare neighborhood name 'Astoria', which the geocoder rejects on purpose (the centroid guard — a neighborhood pin is worse than none); and '#31DaysOfWalkingQueens Challenge' (2026-12-01) and 'Holiday Book Club: A Married Little Christmas + White Elephant Book Swap' (2026-12-14), both filed under 'Astoria Instagram Events' with no location at all — the first is a month-long borough-wide challenge with no venue by nature. Expect a few of these every pass; they are the known floor of an OCR/LLM extraction over captions, not a regression, and the fix (if ever) is upstream in ig-parser, not in this fetch block. | curate 2026-12-04: re-triaged the same three rows (they are still the only unlocated IG ones) and closed the loop OFF Instagram, so this is now settled: the Curious Astoria curator's Dec 4-12 listings AND its full /guides/holiday-2026 holiday guide contain no Zumba/@fitfamilianyc class and no Dec 14 holiday book club or white-elephant book swap at all, so there is no second source naming a venue for either. Leave them unpinned. | curate 2026-12-07: ONE correction to the note above — a public Instagram PERMALINK can in fact be read logged-out (the caption is in the logged-out HTML behind the login prompt; it is the profile/feed listing that is walled), so a future pass CAN re-read a specific post. Did exactly that for the 2026-12-14 'Holiday Book Club: A Married Little Christmas + White Elephant Book Swap' (instagram.com/p/DfSgcTyhHg8, HTTP 200): posted by @ladiesfirstastoria, caption 'Join us December 14th for a holiday themed book club discussion!' and 'See you in the private back room at 7PM!' — it names a time but NO bar, shop or address, only 'the private back room'. So that one is now confirmed unpinnable from the source itself rather than merely unreachable, and it is settled: don't re-chase it. The other two stand as triaged ('#31DaysOfWalkingQueens Challenge' is borough-wide by nature; the Zumba row's bare 'Astoria' is a centroid the geocoder rejects on purpose). Also triaged tonight and likewise settled: 'California International Marathon (club members racing)' (2026-12-06, instagram.com/p/DglmTUUPg9Y, filed under its own 'California International Marathon' community) carries the location 'California International Marathon, Sacramento' — a race in CALIFORNIA that local runners travelled to, so the Astoria bbox guard rightly refuses it. Correctly unpinned, and correctly still LISTED (it is an Astoria running club's own news); don't try to pin it and don't delete it | curate 2026-12-13: the unpinned count jumped 8 → 12 and ALL FOUR new rows came from ONE @weheartastoria roundup carousel (instagram.com/p/Dg0r0vCEvyt/, 2026-12-12). Triaged all four, and two of them were OUT OF SCOPE events we should never have published, now gated in config above rather than left to the bbox guard: (1) 'Queens Museum Holiday Market', location 'Queens Museum, Queens' — the museum is in the NYC Building, Flushing Meadows Corona Park, ZIP 11368, well outside 11101-11106/11109. It slipped both gates because `exclude_cities` matches the structured `city` field WHOLE and this row's city is the bare borough 'Queens', not 'Corona', so the existing 'Corona' entry never fired. Added 'queens museum' to `exclude` instead, which is a SUBSTRING match on the full location string and therefore catches it however the city is spelled. No in-scope venue's location string can contain 'queens museum' (the Museum of the Moving Image reads 'Museum of the Moving Image'), so this cannot over-match. (2) '\"No Bad Art\" Exhibit Opening Party', location 'Art Retail Therapy, Jackson Heights' — Jackson Heights is ZIP 11372, out of scope; added 'Jackson Heights' to `exclude_cities`, the right gate since the city field is explicit here. Both are the documented fail-open design working as intended ('Name what to exclude') — a curator roundup covers the whole borough, so expect to keep naming neighborhoods as they appear. (3) 'Gingerbread house party for kids' (community 'Art Strong') was RECOVERABLE and is fixed by a new community-wide `location_override` — see that entry for the evidence that Art Strong's one studio is 10-34 49th Ave, LIC 11101 and that the curator's 'Astoria' label was wrong. (4) 'Foodjoyclub Christmas Party', community AND location both the bare string 'Astoria', stays unpinned: the roundup named no venue at all, so this is the same centroid-guard case as the Zumba row above (a neighborhood pin is worse than none) and there is nothing to recover without inventing an address. Don't re-investigate rows 1, 2 or 4. IMPORTANT FOLLOW-UP, so nobody thinks the new gates are broken: after deploying them, the Queens Museum and Art Retail Therapy rows were STILL in the unpinned list, and that is expected, not a failed fix. Both rows carry `\"retained\": true` — they are last-run leftovers held by `retain_started` (refresh.py RETAIN_DAYS=7), which re-adds already-started events from the PREVIOUS artifact, while `exclude`/`exclude_cities` can only gate what the fetcher returns NOW. ig-parser's /api/upcoming no longer returns either (both are 2026-12-12, already past; the source re-read `ok` with 65 events and printed no 'exclude list dropped' note, i.e. nothing out-of-scope was on offer tonight). So the two stale copies age out of the 7-day retention window by 2026-12-19 on their own, and the gates will bite the next time a roundup names either venue while the event is still upcoming. Do NOT 'fix' this by reaching into the retention layer | curate 2026-12-20 (unpinned triage): ONE of tonight's ig rows was RECOVERABLE and is fixed by a new `location_overrides` entry — 'The Dread Ball: Yuletide Revels' (2026-12-21), filed under the community AND location string 'The DEN', which is @dragoneventsnyc's nickname for a room and geocodes to nothing; the organiser's own Eventbrite prints 'Medusa Art Studios and Events / 18-14 Astoria Boulevard / Queens, NY 11102', so see that override for the evidence and for why it is scoped to the title rather than to the whole 'The DEN' community (the same organiser runs a Manhattan night at Bareburger Hell's Kitchen). The other two ig rows tonight stay unpinned and are SETTLED — don't re-chase them: (1) 'Astoria Chess Club Weekly Meetup' (2026-12-16) is the venue-less AGGREGATOR copy of the weekly chess night, which this file already handles with a standing `dupe_supersedes` keeping the venue-attributed copy — the keeper just wasn't listed that week, and the club moves between host venues (Bohemian Beer Garden, Grove34), so hard-coding an address for the aggregator copy would be a guess rather than a recovery; (2) 'Astoria Walk' (2026-12-20) has no location at all and its `url` is this source's own Instagram location-explore page rather than a post, which is the known ceiling of caption extraction (the walking group's destination is deliberately unannounced) — the per-event URL comes from ig-parser upstream, so there is nothing in this fetch block to change | curate 2026-12-28 (unpinned triage, BOTH ROWS RE-READ FROM THEIR OWN PERMALINKS — captions served logged-out, no wall worked around, and BOTH ARE NOW SETTLED): (1) 'Pour. Sip. Connect. Candle-Making and Networking' (2027-01-16, instagram.com/p/DhYRoF3B950) is UNPINNABLE BY THE ORGANISER'S OWN DESIGN, not by extraction failure. Posted by @shehasplansnyc, and the caption gives the location as exactly '📍 Long Island City, Queens' and nothing more — no venue name, no street, no cross street — alongside '📅 January 16, 2027 | 3-7 PM', '🎟 $49.50 per person | TWO for $80' and 'DM CANDLE or tap the link in my bio to secure your seat!'. The venue is released on booking, the same withheld-until-RSVP pattern as Malikah's Partiful rows, so our captured string 'Long Island City' is already everything the source published; a bare neighborhood is the centroid the geocoder rejects on purpose. Don't re-chase it. (2) 'Open Mic Night at The Wild Goose' (2027-01-04, instagram.com/p/DheH7x1NL5v, community 'The Wild Goose') threw up a SCOPE question that outweighs the pin, so it was deliberately left unpinned rather than fixed with a `location_override`. The post is @astoriamusiccollectivenyc's and its caption confirms the DATE is right ('DUE TO THE FORTHCOMING STORM WE ARE CANCELING MONDAY NIGHT'S OPEN MIC AT THE WILD GOOSE' / 'OPEN MIC NIGHT AT THE WILD GOOSE WILL RETURN NEXT MONDAY NIGHT, JANUARY 4TH'), so the row itself is real and stays listed. But the venue is NOT in Astoria: www.thewildgoosenyc.com does not resolve (DNS), and the pub's actual site, wildgoosenyc.com (reached via the link in its @thewildgoosenyc bio, 5,916 followers, newest post 2026-12-24), is titled 'The Wild Goose Bar in Sunnyside/Woodside Queens NYC' and prints its address as '54-20 Roosevelt Ave / Sunnyside / Woodside / Queens NYC', with the IG bio adding '🚉 7 Train 52nd St'. NO PAGE ANYWHERE PRINTS A ZIP, and none was filled in from memory — which is exactly the problem: 54-20 Roosevelt Ave is on the Sunnyside/Woodside line, Sunnyside (11104) is in scope and Woodside (11377) is not (cf. the Troublesome Trivia card, which drops Cousin Larry's as '11377, out of scope'). A `location_override` was NOT added on purpose: this bbox (south 40.735 / west -73.965 / north 40.795 / east -73.885) WOULD accept a Roosevelt Ave point, so pinning it would silently assert a neighborhood the venue's own site contradicts. Left unpinned, and the scope call is in tonight's NEEDS A HUMAN."
+            "reason": "curate 2026-12-03 (unpinned triage, don't re-investigate the IG rows): a handful of ig-parser events arrive with no usable venue because the POST itself never named one, and they are unrecoverable from here — Instagram is login-walled and this pass does not work around that, so the permalink cannot be re-read to find an address. Tonight's three: 'Zumba class with @fitfamilianyc' (2026-11-29, community 'Astoria') whose whole location string is the bare neighborhood name 'Astoria', which the geocoder rejects on purpose (the centroid guard — a neighborhood pin is worse than none); and '#31DaysOfWalkingQueens Challenge' (2026-12-01) and 'Holiday Book Club: A Married Little Christmas + White Elephant Book Swap' (2026-12-14), both filed under 'Astoria Instagram Events' with no location at all — the first is a month-long borough-wide challenge with no venue by nature. Expect a few of these every pass; they are the known floor of an OCR/LLM extraction over captions, not a regression, and the fix (if ever) is upstream in ig-parser, not in this fetch block. | curate 2026-12-04: re-triaged the same three rows (they are still the only unlocated IG ones) and closed the loop OFF Instagram, so this is now settled: the Curious Astoria curator's Dec 4-12 listings AND its full /guides/holiday-2026 holiday guide contain no Zumba/@fitfamilianyc class and no Dec 14 holiday book club or white-elephant book swap at all, so there is no second source naming a venue for either. Leave them unpinned. | curate 2026-12-07: ONE correction to the note above — a public Instagram PERMALINK can in fact be read logged-out (the caption is in the logged-out HTML behind the login prompt; it is the profile/feed listing that is walled), so a future pass CAN re-read a specific post. Did exactly that for the 2026-12-14 'Holiday Book Club: A Married Little Christmas + White Elephant Book Swap' (instagram.com/p/DfSgcTyhHg8, HTTP 200): posted by @ladiesfirstastoria, caption 'Join us December 14th for a holiday themed book club discussion!' and 'See you in the private back room at 7PM!' — it names a time but NO bar, shop or address, only 'the private back room'. So that one is now confirmed unpinnable from the source itself rather than merely unreachable, and it is settled: don't re-chase it. The other two stand as triaged ('#31DaysOfWalkingQueens Challenge' is borough-wide by nature; the Zumba row's bare 'Astoria' is a centroid the geocoder rejects on purpose). Also triaged tonight and likewise settled: 'California International Marathon (club members racing)' (2026-12-06, instagram.com/p/DglmTUUPg9Y, filed under its own 'California International Marathon' community) carries the location 'California International Marathon, Sacramento' — a race in CALIFORNIA that local runners travelled to, so the Astoria bbox guard rightly refuses it. Correctly unpinned, and correctly still LISTED (it is an Astoria running club's own news); don't try to pin it and don't delete it | curate 2026-12-13: the unpinned count jumped 8 → 12 and ALL FOUR new rows came from ONE @weheartastoria roundup carousel (instagram.com/p/Dg0r0vCEvyt/, 2026-12-12). Triaged all four, and two of them were OUT OF SCOPE events we should never have published, now gated in config above rather than left to the bbox guard: (1) 'Queens Museum Holiday Market', location 'Queens Museum, Queens' — the museum is in the NYC Building, Flushing Meadows Corona Park, ZIP 11368, well outside 11101-11106/11109. It slipped both gates because `exclude_cities` matches the structured `city` field WHOLE and this row's city is the bare borough 'Queens', not 'Corona', so the existing 'Corona' entry never fired. Added 'queens museum' to `exclude` instead, which is a SUBSTRING match on the full location string and therefore catches it however the city is spelled. No in-scope venue's location string can contain 'queens museum' (the Museum of the Moving Image reads 'Museum of the Moving Image'), so this cannot over-match. (2) '\"No Bad Art\" Exhibit Opening Party', location 'Art Retail Therapy, Jackson Heights' — Jackson Heights is ZIP 11372, out of scope; added 'Jackson Heights' to `exclude_cities`, the right gate since the city field is explicit here. Both are the documented fail-open design working as intended ('Name what to exclude') — a curator roundup covers the whole borough, so expect to keep naming neighborhoods as they appear. (3) 'Gingerbread house party for kids' (community 'Art Strong') was RECOVERABLE and is fixed by a new community-wide `location_override` — see that entry for the evidence that Art Strong's one studio is 10-34 49th Ave, LIC 11101 and that the curator's 'Astoria' label was wrong. (4) 'Foodjoyclub Christmas Party', community AND location both the bare string 'Astoria', stays unpinned: the roundup named no venue at all, so this is the same centroid-guard case as the Zumba row above (a neighborhood pin is worse than none) and there is nothing to recover without inventing an address. Don't re-investigate rows 1, 2 or 4. IMPORTANT FOLLOW-UP, so nobody thinks the new gates are broken: after deploying them, the Queens Museum and Art Retail Therapy rows were STILL in the unpinned list, and that is expected, not a failed fix. Both rows carry `\"retained\": true` — they are last-run leftovers held by `retain_started` (refresh.py RETAIN_DAYS=7), which re-adds already-started events from the PREVIOUS artifact, while `exclude`/`exclude_cities` can only gate what the fetcher returns NOW. ig-parser's /api/upcoming no longer returns either (both are 2026-12-12, already past; the source re-read `ok` with 65 events and printed no 'exclude list dropped' note, i.e. nothing out-of-scope was on offer tonight). So the two stale copies age out of the 7-day retention window by 2026-12-19 on their own, and the gates will bite the next time a roundup names either venue while the event is still upcoming. Do NOT 'fix' this by reaching into the retention layer | curate 2026-12-20 (unpinned triage): ONE of tonight's ig rows was RECOVERABLE and is fixed by a new `location_overrides` entry — 'The Dread Ball: Yuletide Revels' (2026-12-21), filed under the community AND location string 'The DEN', which is @dragoneventsnyc's nickname for a room and geocodes to nothing; the organiser's own Eventbrite prints 'Medusa Art Studios and Events / 18-14 Astoria Boulevard / Queens, NY 11102', so see that override for the evidence and for why it is scoped to the title rather than to the whole 'The DEN' community (the same organiser runs a Manhattan night at Bareburger Hell's Kitchen). The other two ig rows tonight stay unpinned and are SETTLED — don't re-chase them: (1) 'Astoria Chess Club Weekly Meetup' (2026-12-16) is the venue-less AGGREGATOR copy of the weekly chess night, which this file already handles with a standing `dupe_supersedes` keeping the venue-attributed copy — the keeper just wasn't listed that week, and the club moves between host venues (Bohemian Beer Garden, Grove34), so hard-coding an address for the aggregator copy would be a guess rather than a recovery; (2) 'Astoria Walk' (2026-12-20) has no location at all and its `url` is this source's own Instagram location-explore page rather than a post, which is the known ceiling of caption extraction (the walking group's destination is deliberately unannounced) — the per-event URL comes from ig-parser upstream, so there is nothing in this fetch block to change | curate 2026-12-28 (unpinned triage, BOTH ROWS RE-READ FROM THEIR OWN PERMALINKS — captions served logged-out, no wall worked around, and BOTH ARE NOW SETTLED): (1) 'Pour. Sip. Connect. Candle-Making and Networking' (2027-01-16, instagram.com/p/DhYRoF3B950) is UNPINNABLE BY THE ORGANISER'S OWN DESIGN, not by extraction failure. Posted by @shehasplansnyc, and the caption gives the location as exactly '📍 Long Island City, Queens' and nothing more — no venue name, no street, no cross street — alongside '📅 January 16, 2027 | 3-7 PM', '🎟 $49.50 per person | TWO for $80' and 'DM CANDLE or tap the link in my bio to secure your seat!'. The venue is released on booking, the same withheld-until-RSVP pattern as Malikah's Partiful rows, so our captured string 'Long Island City' is already everything the source published; a bare neighborhood is the centroid the geocoder rejects on purpose. Don't re-chase it. (2) 'Open Mic Night at The Wild Goose' (2027-01-04, instagram.com/p/DheH7x1NL5v, community 'The Wild Goose') threw up a SCOPE question that outweighs the pin, so it was deliberately left unpinned rather than fixed with a `location_override`. The post is @astoriamusiccollectivenyc's and its caption confirms the DATE is right ('DUE TO THE FORTHCOMING STORM WE ARE CANCELING MONDAY NIGHT'S OPEN MIC AT THE WILD GOOSE' / 'OPEN MIC NIGHT AT THE WILD GOOSE WILL RETURN NEXT MONDAY NIGHT, JANUARY 4TH'), so the row itself is real and stays listed. But the venue is NOT in Astoria: www.thewildgoosenyc.com does not resolve (DNS), and the pub's actual site, wildgoosenyc.com (reached via the link in its @thewildgoosenyc bio, 5,916 followers, newest post 2026-12-24), is titled 'The Wild Goose Bar in Sunnyside/Woodside Queens NYC' and prints its address as '54-20 Roosevelt Ave / Sunnyside / Woodside / Queens NYC', with the IG bio adding '🚉 7 Train 52nd St'. NO PAGE ANYWHERE PRINTS A ZIP, and none was filled in from memory — which is exactly the problem: 54-20 Roosevelt Ave is on the Sunnyside/Woodside line, Sunnyside (11104) is in scope and Woodside (11377) is not (cf. the Troublesome Trivia card, which drops Cousin Larry's as '11377, out of scope'). A `location_override` was NOT added on purpose: this bbox (south 40.735 / west -73.965 / north 40.795 / east -73.885) WOULD accept a Roosevelt Ave point, so pinning it would silently assert a neighborhood the venue's own site contradicts. Left unpinned, and the scope call is in tonight's NEEDS A HUMAN. | curate 2026-12-29: THAT SCOPE CALL IS NOW SETTLED — The Wild Goose is WOODSIDE 11377, OUT OF SCOPE, and 'the wild goose' is added to `exclude` above so its rows stop publishing. HOW IT WAS SETTLED, after the three channels the last pass named all failed again: wildgoosenyc.com still prints '54-20 Roosevelt Ave / Sunnyside / Woodside / Queens NYC' with NO ZIP on any page; tools.usps.com serves only an empty lookup FORM to a GET (the address cannot be submitted without a POST); yelp.com/biz/the-wild-goose-woodside answers HTTP 403 (reported, NOT worked around); and the bar's own 'Get Directions' link, maps.app.goo.gl/TvmtH5eZSb2cza7d6, 302s to a Google Maps JS shell that renders 21 characters ('Google Maps') to an automated client, so no address line either — though its URL does carry Google's own coordinates for the place, 40.744773 / -73.9098573. THE ANSWER CAME FROM OPENSTREETMAP, the project's own fallback geocoder, which is authoritative enough to act on precisely because `make geocode` already trusts it: nominatim.openstreetmap.org/search?q=54-20 Roosevelt Avenue, Queens, New York (HTTP 200, not rate-limited) returns ONE result, the bar itself as an `amenity=bar` node (OSM node 2844759182), with display_name 'The Wild Goose, 54-20, Roosevelt Avenue, Sunnyside Gardens, Woodside, Queens, Queens County, New York, 11377, United States' and postcode '11377'. WHY THAT DECIDES IT despite the venue's own 'Sunnyside / Woodside' marketing and OSM's 'Sunnyside Gardens' neighbourhood field: ZIP is this project's scope instrument, not neighborhood branding, and 11377 is the exact ZIP the Troublesome Trivia card already drops Cousin Larry's for — treating the same ZIP two ways would be the inconsistency. WHY `exclude` AND NOT `exclude_cities`: the captured location string is the bare venue name 'The Wild Goose' with no city field at all, and `exclude_cities` matches the structured city WHOLE, so it would never fire; `exclude` is a substring match on the whole location string and catches it however a curator writes it. CANNOT OVER-MATCH: no in-scope venue we carry has 'wild goose' in its name. NOTE THE ROW MAY PERSIST FOR UP TO 7 DAYS after this deploy — the same `retain_started` effect documented above for Queens Museum — so do not read a surviving 2027-01-04 open-mic row as a failed gate. Also recorded for the Astoria Music Collective card, which lists this pub's open mic as its own: that source is `empty` tonight for unrelated reasons (allevents.in emits Event JSON-LD only when something is upcoming), but when it returns, its Wild Goose nights are out of scope by this same ruling and will need gating there too — `jsonld` DOES support a `scope` block, so that one is config-fixable."
           }
         },
         {
@@ -8778,6 +8973,19 @@
     "Chateau Le Woof": "Château le Woof"
   },
   "dupe_supersedes": [
+    {
+      "keep": {
+        "date": "2027-01-01",
+        "community": "Hunters Point Parks Conservancy",
+        "source_url": "hunterspointparks.org/events/first-day-hike"
+      },
+      "defer": {
+        "date": "2027-01-01",
+        "community": "Hunters Point Park",
+        "source_url": "instagram.com/p/DhfrAVCHv2V"
+      },
+      "reason": "one-off (curate 2026-12-29, found during unpinned triage rather than by check-dupes): CONFIRMED same happening, both pages read. The 2027-01-01 noon hike was double-listed as 'First Day Hike' (hunterspointparks.org, @12:00, community 'Hunters Point Parks Conservancy', pinned at 40.742294/-73.960683) and 'First Day Hike Along the Waterfront' (instagram.com/p/DhfrAVCHv2V, @12:00, community 'Hunters Point Park', unpinned). The Conservancy's own event page settles it: 'Friday, January 1, 2027', '12:00 PM 2:00 PM', meeting 'at the plaza in the northern end of Gantry Plaza State Park' 'close to the intersection of Center Blvd and N. Basin Road', walking 'through Gantry Plaza State Park and Hunter's Point South Park' to the Queens Landing Boathouse, led by Jessica Sechrist (Hunters Point Parks Conservancy) with Angela Stangenberg (NYS Parks) — same date, same minute, same park, same walk. KEEPING THE CONSERVANCY'S PAGE: it is the organizer's own listing and the only one carrying the meeting point and the end time; it is also the correctly-pinned copy. DEFERRING THE INSTAGRAM COPY: instagram.com/p/DhfrAVCHv2V is @astorialive's holiday-week ROUNDUP, not the organizer's post — its caption (read logged-out, HTTP 200, no wall worked around) is a general greeting about carolers, a Con Ed fire and its NYE guide, and does not mention the hike at all, which is exactly why the hike's details had to come off the Conservancy site; the row's venue string is the bare park name 'Hunters Point Park, Long Island City', which the geocoder refused on 2026-12-28 (cached `lat: null`) because it is a centroid fallback. WHY NO check-dupes FLAG: the titles differ by the trailing 'Along the Waterfront' and the venue strings differ ('Hunter's Point South Park, Center Blvd, Long Island City, NY 11101' vs the bare park name), so neither the same-venue pass nor the identical-title pass paired them. WHY NO `location_override` INSTEAD: pinning the roundup copy would leave two rows for one hike; the supersede both removes the duplicate AND removes an unpinned row. Date-scoped and pinned by source_url on both sides, so @astorialive's other roundup rows are untouched, and apply_dupe_supersedes resurfaces the Instagram copy on its own if the Conservancy listing disappears."
+    },
     {
       "keep": {
         "community": "Green Space",
@@ -11725,6 +11933,51 @@
       "reason": "curate 2026-12-25: from the same self-published bio schedule as the Monday trivia row above — 'Thurs - Live music 8-11pm', which is where both the 20:00 start and the 23:00 end come from. No performer is named because the bio names none; it is a standing weekly slot."
     },
     {
+      "title": "Sabor Thursdays",
+      "time": "20:00",
+      "community": "Connect Astoria",
+      "category": "arts",
+      "url": "https://connectastoriany.com/events/",
+      "location": "Connect Astoria, 32-16 Steinway St, Astoria, NY 11103",
+      "source_url": "https://connectastoriany.com/events/",
+      "confidence": "high",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Thu"
+      },
+      "reason": "curate 2026-12-29: the venue states this itself, in the same shape as the Maggie Hall's rules above. Its /events page carries a weekly grid headed 'Every week, like clockwork' naming 'Sabor Thursdays' with 'Live DJ · Food · Drinks' and '8 PM - Late' — so the weekday, the brand name and the 20:00 start are all the bar's own words, not a third-party listing. No end time is set because the venue gives only 'Late'. Curated by hand because a weekly grid carries no dates and the site has no feed (/events/?ical=1 returns ordinary HTML, not a VCALENDAR). DELETE THIS RULE if the venue's 'Full Calendar' ever starts publishing these nights with real dates, or a tribe/iCal endpoint appears — see the Connect Astoria card."
+    },
+    {
+      "title": "Link Up Fridays",
+      "time": "20:00",
+      "community": "Connect Astoria",
+      "category": "arts",
+      "url": "https://connectastoriany.com/events/",
+      "location": "Connect Astoria, 32-16 Steinway St, Astoria, NY 11103",
+      "source_url": "https://connectastoriany.com/events/",
+      "confidence": "high",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Fri"
+      },
+      "reason": "curate 2026-12-29: from the same self-published weekly grid as the Sabor Thursdays row above — 'Link Up Fridays', 'Live DJ · Food · Drinks', '8 PM - Late' — which is where both the weekday and the 20:00 start come from. No DJ is named because the grid names none; it is a standing weekly slot. The grid's Monday-Wednesday 'Game Day' slots were deliberately NOT curated: televised sport on the bar's screens is not an event."
+    },
+    {
+      "title": "Noche Saturdays",
+      "time": "20:00",
+      "community": "Connect Astoria",
+      "category": "arts",
+      "url": "https://connectastoriany.com/events/",
+      "location": "Connect Astoria, 32-16 Steinway St, Astoria, NY 11103",
+      "source_url": "https://connectastoriany.com/events/",
+      "confidence": "high",
+      "recurring": {
+        "freq": "weekly",
+        "byday": "Sat"
+      },
+      "reason": "curate 2026-12-29: third and last of the Connect Astoria nights taken from the venue's own weekly grid — 'Noche Saturdays', 'Live DJ · Food · Drinks', '8 PM - Late'. The grid's fourth DJ night, 'Vibes Sundays', was deliberately NOT curated: the venue gives it no start time at all ('Brunch - Late'), and inventing one would be a guess rather than a reading."
+    },
+    {
       "title": "Lions Club Monthly Meeting",
       "time": "19:30",
       "community": "Long Island City/Astoria Lions Club",
@@ -11812,6 +12065,7 @@
     {
       "title": "Community Food Pantry Distribution",
       "time": "14:00",
+      "end": "16:00",
       "community": "Hour Children Community Food Pantry",
       "category": "mutualaid",
       "url": "https://hourchildren.org/our-food-pantry/",
@@ -11821,11 +12075,13 @@
       "recurring": {
         "freq": "weekly",
         "byday": "Mon"
-      }
+      },
+      "reason": "curate 2026-12-29: RE-VERIFIED against hourchildren.org/our-food-pantry/ (HTTP 200, not bot-walled) and all three of this org's rules are CORRECT as written — only `end` times were added, from the page. Under 'Visit the Pantry' it prints 'Pantry distribution takes place during the following days and times:' then 'Mondays, 2:00 p.m. - 4:00 p.m.', 'Tuesdays, 10:30 a.m. - 12:30 p.m.' and 'Thursdays, 2:00 p.m. - 4:00 p.m.' — exactly the Mon 14:00, Tue 10:30 and Thu 14:00 we already had, so nothing drifted. WHY THIS NOTE EXISTS, so the next pass doesn't re-fetch: `make verify-rules` flags the Tuesday and Thursday rules as 'possible day drift' ('food pantry' found but near ['monday'], not tuesday/thursday). Those are FALSE POSITIVES of the keyword proximity check — the page lists all three days in one block, so 'monday' is simply the nearest weekday token to the first 'food pantry' match. Expect both flags on every pass; they are not evidence of a change. The page also carries no closure or holiday-hours notice. LOCATION stays as the cross streets on purpose: the pantry has no numbered address — the page says only 'We are located inside a gated parking lot on 11th Street between 36th and 37th Avenues'. The other addresses on that page belong to other functions and must NOT be used here (donations go to 'Hour Children's main office at 36-11 12th Street, Long Island City'; Contact Us gives '40-09 21ST Street, 4th Floor, Long Island City, NY 11101'). Footer reads '© 2023' and there is no last-updated date, so the schedule is self-reported; phone 718-482-8226 is the only way to confirm it further. Also note the separate Hour Children [tribe] source reporting 'Tribe REST returned no usable events (0 items)' is unrelated to these rules — the pantry schedule lives in page prose, not in their events plugin."
     },
     {
       "title": "Community Food Pantry Distribution",
       "time": "10:30",
+      "end": "12:30",
       "community": "Hour Children Community Food Pantry",
       "category": "mutualaid",
       "url": "https://hourchildren.org/our-food-pantry/",
@@ -11835,11 +12091,13 @@
       "recurring": {
         "freq": "weekly",
         "byday": "Tue"
-      }
+      },
+      "reason": "curate 2026-12-29: confirmed by the same re-read as the Monday rule above — the page prints 'Tuesdays, 10:30 a.m. - 12:30 p.m.', so the 10:30 start was right and 12:30 is the end it gives. The `verify-rules` 'near monday, not tuesday - possible day drift' flag on this rule is a false positive; see the Monday rule's note."
     },
     {
       "title": "Community Food Pantry Distribution",
       "time": "14:00",
+      "end": "16:00",
       "community": "Hour Children Community Food Pantry",
       "category": "mutualaid",
       "url": "https://hourchildren.org/our-food-pantry/",
@@ -11849,7 +12107,8 @@
       "recurring": {
         "freq": "weekly",
         "byday": "Thu"
-      }
+      },
+      "reason": "curate 2026-12-29: confirmed by the same re-read as the Monday rule above — the page prints 'Thursdays, 2:00 p.m. - 4:00 p.m.', so the 14:00 start was right and 16:00 is the end it gives. The `verify-rules` 'near monday, not thursday - possible day drift' flag on this rule is a false positive; see the Monday rule's note."
     },
     {
       "title": "Karaoke at Pig Beach BBQ",
