@@ -89,6 +89,9 @@ venue or organizer's own page over an aggregator or curator; a supersede resurfa
 hidden copy on its own if the keeper disappears, so this is safe). If they are different \
 happenings, leave both. Either way add "ruled_on": "<today>" and "ruling": "<one line>" to \
 the entry. If both pages are unreachable, leave the entry unruled.
+- sources.json is published in a public repository. Never copy a private person's email \
+address or phone number into a note, even when the page prints it; say where it is \
+listed instead. An organisation's own public contact line is fine.
 - The maintainer trusts your judgment. Make every call yourself. Do not ask questions.
 
 Finish by printing exactly this block as your last output:

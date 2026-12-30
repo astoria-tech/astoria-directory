@@ -1,6 +1,6 @@
 ---
 name: calendar-dupe-check
-description: LLM pass that finds calendar duplicates the deterministic dedupe missed, then closes the loop — improve the deterministic checker (rule preferred, manual override fallback), re-scan, and push confident fixes to prod. Use when the user sees duplicate events, says "check for dupes", "dedupe the calendar", or from within the curate pass. Scoped to ~/projects/personal/astoria-directory.
+description: LLM pass that finds calendar duplicates the deterministic dedupe missed, then closes the loop — improve the deterministic checker (rule preferred, manual override fallback), re-scan, and push confident fixes to prod. Use when the user sees duplicate events, says "check for dupes", "dedupe the calendar", or from within the curate pass. Scoped to this repo.
 ---
 
 # calendar-dupe-check

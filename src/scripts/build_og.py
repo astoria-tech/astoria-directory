@@ -1,6 +1,6 @@
 """Render src/web/og.png, the 1200x630 link-preview card every page shares.
 
-Run: python3 src/scripts/build_og.py   (needs /usr/bin/chromium and network
+Run: python3 src/scripts/build_og.py   (needs `chromium` on PATH and network
 for the Google Fonts the site itself uses)
 
 The card is the masthead restated at card size: the eyebrow, the site name,

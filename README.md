@@ -2,8 +2,8 @@
 
 A self-refreshing calendar of community events in Astoria, Queens, plus a
 directory of the groups behind them: civic orgs, venues, parks, clubs, mutual
-aid, subreddits and local media. A Python pipeline scrapes about 180 curated
-sources on a schedule, removes duplicates, pins events on a map and writes one
+aid, subreddits and local media. A Python pipeline reads a curated registry of about 320
+groups and venues, scrapes the 130 or so that publish events on a schedule, removes duplicates, pins events on a map and writes one
 JSON file. A static single-page app renders it. There is no database and no
 application server.
 
@@ -61,10 +61,11 @@ See [docs/architecture.md](docs/architecture.md) for the full picture.
 |---|---|
 | Python 3.11+ | Pipeline and server |
 | `make`, `rsync`, `git` | Build and deploy targets |
-| Chromium at `/usr/bin/chromium` | Headless fetchers (Playwright drives the system browser) |
+| Chromium or Chrome | Headless fetchers. Playwright drives the system browser, found on `PATH` or set with `CHROMIUM_PATH` |
 | systemd (optional) | Scheduled refreshes and long-running servers |
 | Claude Code CLI, authenticated (optional) | Discovery, dupe and curate jobs only |
 | Google Geocoding API key (optional) | Better geocoding; falls back to free Nominatim |
+| An Instagram-extraction service (optional) | The one `ig-events` source reads events from a separate service on `127.0.0.1:3001` that is not part of this repo. Without it that source reports an error on each run and everything else works |
 
 ## Quick start
 
@@ -136,7 +137,9 @@ failure there as a blocker.
 The reference deployment is one Linux host running two environments (dev and
 prod) from the same checkout, each with its own systemd server and refresh
 timer, behind a TLS-terminating reverse proxy and a CDN. `make install` renders
-and installs the units. See [docs/deployment.md](docs/deployment.md).
+and installs the units and starts the servers and refresh timers. The LLM jobs
+are opt-in (`make dupes-install`, `make curate-install`). See
+[docs/deployment.md](docs/deployment.md).
 
 ## FAQ
 

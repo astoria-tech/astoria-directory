@@ -215,7 +215,7 @@ render-units: ## Render systemd/*.{service,timer} templates into RENDER_DIR for 
 	@echo "rendered $(words $(UNITS)) units -> $(RENDER_DIR)"
 
 .PHONY: install
-install: ## Build both dists, render + install units, start servers + timers (sudo)
+install: ## Build both dists, render + install units, start servers + refresh timers (sudo)
 	@$(MAKE) --no-print-directory build ENV=dev
 	@$(MAKE) --no-print-directory build ENV=prod
 	@$(MAKE) --no-print-directory render-units
@@ -223,10 +223,11 @@ install: ## Build both dists, render + install units, start servers + timers (su
 	sudo systemctl daemon-reload
 	sudo systemctl enable --now astoria-calendar-dev.service astoria-calendar-prod.service
 	sudo systemctl enable --now astoria-calendar-dev-refresh.timer astoria-calendar-prod-refresh.timer
-	@# no discover timer: discovery runs inside the nightly curate job (Sundays) since 2026-11-30
-	sudo systemctl enable --now astoria-calendar-dupes.timer
-	sudo systemctl enable --now astoria-calendar-curate.timer
+	@# The LLM jobs are opt-in: they need an authenticated `claude` CLI, and the
+	@# curate job commits and promotes to prod on its own. No discover timer either:
+	@# discovery runs inside the nightly curate job.
 	@systemctl list-timers 'astoria-calendar-*' --no-pager || true
+	@echo "Optional LLM jobs (need the claude CLI): make dupes-install  /  make curate-install"
 
 .PHONY: dupes-install
 dupes-install: ## Install + enable just the daily dupe-job timer (sudo)
@@ -277,6 +278,7 @@ refresh-status: ## Show all astoria-calendar timer schedules
 uninstall: ## Stop + remove all astoria-calendar units (sudo)
 	-sudo systemctl disable --now astoria-calendar-dev.service astoria-calendar-prod.service \
 	    astoria-calendar-dev-refresh.timer astoria-calendar-prod-refresh.timer \
-	    astoria-calendar-dev-discover.timer astoria-calendar-dupes.timer
+	    astoria-calendar-dev-discover.timer astoria-calendar-dupes.timer \
+	    astoria-calendar-curate.timer
 	-sudo rm -f $(addprefix /etc/systemd/system/,$(UNITS))
 	sudo systemctl daemon-reload

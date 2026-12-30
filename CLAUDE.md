@@ -644,10 +644,12 @@ make refresh-report      # last per-source diagnostics for that env's dist
   dir for inspection without installing; `make install` does that render AND copies
   the result into `/etc/systemd/system/`.
 - `make install` (sudo) — builds both dists, renders + installs the systemd units,
-  and starts both servers + timers: `astoria-calendar-dev` (:8780), `astoria-calendar-prod`
-  (:8781), `astoria-calendar-{dev,prod}-refresh.timer` (6h),
-  plus the dupes and curate timers (the dev-discover timer is no longer enabled; discovery
-  runs inside curate). Each service runs from `dist/<env>/`.
+  and starts both servers + the refresh timers: `astoria-calendar-dev` (:8780),
+  `astoria-calendar-prod` (:8781), `astoria-calendar-{dev,prod}-refresh.timer` (6h).
+  **The dupes and curate timers are opt-in since 2026-12-30** (`make dupes-install`,
+  `make curate-install`), so a fresh instance without the `claude` CLI gets no failing
+  nightly jobs and no unattended promotion it didn't ask for. The production host has
+  both enabled. (The dev-discover timer is not enabled; discovery runs inside curate.) Each service runs from `dist/<env>/`.
   `make reinstall` re-renders + re-copies units + restarts; `make svc-restart ENV=…`
   restarts one server (**only needed when `serve.py` itself changed** — content/data
   are read live).
@@ -800,8 +802,8 @@ bilingual MexFest EN/ES pages) is dropped at the source via the socrates fetcher
 containment floor deliberately won't merge EN/ES, since the titles overlap <60%).
 `tests/test_dedupe.py` is the regression check (incl. no-over-merge safety).
 Per-source failures are isolated — one dead site never aborts the run.
-`make setup` needs the system Chromium (`/usr/bin/chromium`) for the headless
-fetchers; `.venv/bin/python -m playwright install-deps` is not needed (we use the
+The headless fetchers need a system Chromium (`headless.CHROMIUM`: `CHROMIUM_PATH`,
+else `chromium`/`chromium-browser`/`google-chrome` on PATH, else `/usr/bin/chromium`); `.venv/bin/python -m playwright install-deps` is not needed (we use the
 system browser). Refresh takes ~3 min end-to-end (dominated by the headless
 renders); the systemd timeout is 600s (below).
 ```bash
@@ -975,7 +977,7 @@ drops them. The old `astoria-calendar-dev-discover.{service,timer}` files are ke
 the timer is disabled.
 
 ### Scheduled (systemd timers)
-`make install` (sudo) enables all of them; `make refresh-status` shows the schedule:
+`make install` (sudo) enables the two refresh timers, `make curate-install` / `make dupes-install` the LLM jobs; `make refresh-status` shows the schedule:
 ```
 astoria-calendar-dev-refresh.timer    every 6h at :15   (dev  refresh)
 astoria-calendar-prod-refresh.timer   every 6h at :15   (prod refresh)

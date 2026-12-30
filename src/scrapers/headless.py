@@ -6,9 +6,17 @@ content is present (unlike `chromium --dump-dom`, which flakes on lazy load).
 Slow (~10-15s/page), so reserve it for high-value sources via dedicated fetchers.
 Import is lazy so the rest of the pipeline runs even if Playwright isn't installed.
 """
+import os
+import shutil
+
 from .http import USER_AGENT
 
-CHROMIUM = "/usr/bin/chromium"
+# The system browser Playwright drives (no bundled download). CHROMIUM_PATH wins;
+# otherwise the first of these found on PATH; otherwise the Debian location.
+CHROMIUM = (os.environ.get("CHROMIUM_PATH")
+            or next((p for p in map(shutil.which, ("chromium", "chromium-browser",
+                                                   "google-chrome", "google-chrome-stable")) if p), None)
+            or "/usr/bin/chromium")
 
 
 def render_html(url, scroll=4, timeout=45000, wait_for=None, min_count=1, attempts=2):

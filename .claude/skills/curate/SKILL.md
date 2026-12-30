@@ -9,7 +9,7 @@ The Astoria directory is only as good as its sources. This routine keeps the
 existing ones healthy and grows the set — first the **deterministic health pass**
 (no LLM), then the **exploratory growth pass** (LLM discovery). Work through the
 phases in order; each builds on the last. Everything runs from the project root
-(`~/projects/personal/astoria-directory`) via its `.venv` and `make` targets.
+(the repo root) via its `.venv` and `make` targets.
 
 **Curate on `dev`.** You edit the **dev source data** (`data/dev/sources.json`) and
 the shared frontend (`src/web/`, now one copy serving both envs) and apply it with

@@ -88,7 +88,7 @@ Targets marked sudo call `sudo`.
 | Target | Description |
 |---|---|
 | `render-units` (alias `units`) | Render `systemd/*.{service,timer}` templates into a dir for inspection, without installing them |
-| `install` | Build both dists, render and install the units, start servers and timers |
+| `install` | Build both dists, render and install the units, start the servers and refresh timers. The LLM job timers are opt-in, below. |
 | `dupes-install` | Install and enable only the daily dupe-job timer |
 | `curate-install` | Install and enable only the nightly curate-job timer |
 | `reinstall` | Re-render and re-copy units, restart both servers |
@@ -131,13 +131,18 @@ Details:
 - Headless Chromium renders run with Playwright's sandbox left on
   (`chromium_sandbox=True` in `scrapers/headless.py`) rather than the
   `--no-sandbox` Playwright defaults to, since these fetchers render arbitrary
-  third-party pages.
+  third-party pages. The browser is the first of `chromium`,
+  `chromium-browser`, `google-chrome` or `google-chrome-stable` on `PATH`; set
+  `CHROMIUM_PATH` to use another binary.
 - All timers are `Persistent=true`, so a missed run happens after the host
   comes back.
 - All jobs run at `Nice=10`.
-- Discovery and the dupe job need the Claude Code CLI installed and
-  authenticated for the service user. If you do not want them, do not enable
-  those two timers.
+- The curate job (which runs discovery) and the dupe job need the Claude Code
+  CLI installed and authenticated for the service user. `make install` does not
+  enable their timers; `make curate-install` and `make dupes-install` do. Read
+  [deduplication.md](deduplication.md) and [operations.md](operations.md) first:
+  both jobs commit to git on their own, and the curate job promotes dev to prod
+  when its gates pass.
 - Refresh logs append to `dist/<env>/data/regenerate.log`. Server logs go to the
   journal (`make svc-logs ENV=<env>`).
 - Stop a server with `systemctl stop astoria-calendar-<env>`, never with
@@ -180,7 +185,7 @@ Notes for Cloudflare:
 
 ## Secrets and env files
 
-Both files are optional, gitignored, and live at the repo root.
+All three files are optional, gitignored, and live at the repo root.
 
 **`.geocode.env`**, loaded by `make refresh`, `make geocode` and the refresh
 units:

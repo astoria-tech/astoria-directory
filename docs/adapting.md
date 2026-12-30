@@ -164,9 +164,9 @@ The environment variables `ASTORIA_BASE`, `ASTORIA_DATA`, `ASTORIA_VENUES` and
 |---|---|
 | `src/prompts/discover.md` | Says "Astoria, Queens, NYC" throughout and gives Astoria-flavored search examples. Rewrite for your area. |
 | `src/prompts/dupes.md` | Generic. No change needed. |
-| `.claude/skills/curate/SKILL.md` | Mentions Astoria and the original checkout path. Update both. |
-| `.claude/skills/calendar-dupe-check/SKILL.md` | Mentions the original checkout path |
-| `src/dupes_scan.py`, `src/dupes_job.py` | Pin a Claude model id. Update if that model is not available to you. |
+| `.claude/skills/curate/SKILL.md` | Mentions Astoria and Astoria examples throughout. Update them. |
+| `src/curate_job.py` | `AGENT_PROMPT` names the Astoria, Long Island City and Sunnyside ZIPs as the scope. Rewrite for your area. |
+| `src/dupes_scan.py`, `src/dupes_job.py`, `src/curate_job.py` | Pin a Claude model id. Update if that model is not available to you. |
 
 ## Suggested order of work
 
@@ -197,7 +197,8 @@ The environment variables `ASTORIA_BASE`, `ASTORIA_DATA`, `ASTORIA_VENUES` and
 11. **Deploy.** Rename units if you like, `make install`, put a reverse proxy in
     front, then promote dev to prod. See [deployment.md](deployment.md).
 12. **Optional: LLM jobs.** Rewrite `discover.md`, install and authenticate the
-    Claude Code CLI, and enable the discovery and dupe timers. Run
+    Claude Code CLI, and enable the timers with `make dupes-install` and
+    `make curate-install`. Run
     `make discover-dry` and `make dupes-job-dry` first.
 
 ## Things that may surprise you
@@ -213,8 +214,9 @@ The environment variables `ASTORIA_BASE`, `ASTORIA_DATA`, `ASTORIA_VENUES` and
   schedule.
 - **The geocode cache is committed by the refresh.** Expect frequent small
   commits to `data/<env>/venues.json`.
-- **The Chromium path is hardcoded** as `/usr/bin/chromium` in
-  `src/scrapers/headless.py` and `src/scripts/build_og.py`. Change it if your
-  system installs Chromium elsewhere.
+- **The headless fetchers use the system browser**, not one Playwright
+  downloads. `src/scrapers/headless.py` looks for `chromium`, `chromium-browser`
+  or `google-chrome` on `PATH`; set `CHROMIUM_PATH` if yours is somewhere else.
+  `src/scripts/build_og.py` runs `chromium` from `PATH`.
 - **Headless renders are the bottleneck.** On small hardware, keep
   `HEADLESS_LIMIT` at 2 and prefer any feed or JSON API over a render.
