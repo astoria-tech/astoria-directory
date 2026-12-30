@@ -65,7 +65,7 @@ See [docs/architecture.md](docs/architecture.md) for the full picture.
 | systemd (optional) | Scheduled refreshes and long-running servers |
 | Claude Code CLI, authenticated (optional) | Discovery, dupe and curate jobs only |
 | Google Geocoding API key (optional) | Better geocoding; falls back to free Nominatim |
-| An Instagram-extraction service (optional) | The one `ig-events` source reads events from a separate service on `127.0.0.1:3001` that is not part of this repo. Without it that source reports an error on each run and everything else works |
+| [ig-parser](https://github.com/azlyth/ig-parser) (optional) | The one `ig-events` source reads events from this separate service on `127.0.0.1:3001`. It turns a list of Instagram handles into an events API and has its own setup. Without it that source reports an error on each run and everything else works |
 
 ## Quick start
 

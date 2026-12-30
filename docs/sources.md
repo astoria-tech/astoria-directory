@@ -211,8 +211,10 @@ Instagram, check that path too.
 
 ### `ig-events` and `curators`
 
-`ig-events` reads JSON from a separate service that extracts events from
-Instagram posts. That service is not part of this repository. Each item it
+`ig-events` reads JSON from [ig-parser](https://github.com/azlyth/ig-parser), a separate service
+that extracts events from Instagram posts. It lives in its own repository and
+runs on the same machine. Which accounts it reads is set there, in its
+`handles.txt`, not here. Each item it
 returns has `title`, `dateTime`, `endTime?`, `eventUrl`, `location` (`{name,
 address, city}`), `confidence` and `source` (the account handle). Events are
 attributed to their host venue, not the Instagram account.

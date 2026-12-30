@@ -77,7 +77,7 @@ and `HEADLESS_FETCHER_TYPES` (`src/refresh.py`), and their tests.
 | `nycparks` | NYC Parks' RSS feed, filtered by a list of Astoria and Long Island City park names (`SCOPE_PARKS`) and the word "astoria". A city parks department with a feed could use a fetcher modeled on it. |
 | `nyccb` | Parses NYC community board calendar pages on nyc.gov |
 | `socrates` | Written for one park's website |
-| `ig-events` | Reads from a separate Instagram-extraction service on `127.0.0.1:3001`. That service is not in this repository. Without it, leave this source out. The curator dedupe passes then do nothing, which is fine. |
+| `ig-events` | Reads from [ig-parser](https://github.com/azlyth/ig-parser), a separate Instagram-extraction service on `127.0.0.1:3001`. To use it, run your own copy with your own handle list. Without it, leave this source out. The curator dedupe passes then do nothing, which is fine. |
 
 ### Categories
 
