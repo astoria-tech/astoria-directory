@@ -2306,6 +2306,13 @@
     "name": "DK Public Restaurant Bar, 3840 29th Street, Long Island City",
     "verified": false
   },
+  "DK Public, 38-40 29th St, Long Island City": {
+    "lat": 40.753714,
+    "lng": -73.934544,
+    "source": "google",
+    "name": "DK Public, 38-40 29th St, Long Island City",
+    "verified": false
+  },
   "DK Public, 38-40 29th Street, Long Island City NY 11101, Long Island City": {
     "lat": 40.753714,
     "lng": -73.934544,
