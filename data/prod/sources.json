@@ -177,6 +177,34 @@
             "type": "manual",
             "reason": "curate 2026-12-25: CLOSED — verified DEAD, not merely unverified, so the flag is replaced with status/closed_on rather than carried forward again. The group list renders fully WITHOUT sign-in (HTTP 200, title 'Astoria Parents - Google Groups'), so this is a real reading of its contents and not a login wall: it holds '1-3 of 3' threads in its entire history — 'Queens Community Yardsale' 2/27/17, 'photo session' 1/14/13 and 'Welcome' 12/23/09 — and the Welcome message itself says the group was set up long ago and that nothing has ever really been posted to it. Nine years dormant with three lifetime messages is not a community this directory can list. No feed existed to wire either (no iCal, RSS or JSON-LD on the group). The live Astoria parents' communities we already carry — Raising Astoria and MOMally Astoria — are where this audience actually is."
           }
+        },
+        {
+          "name": "MTG Astoria",
+          "url": "https://discord.gg/wBcmYqy55Z",
+          "platform": "discord",
+          "description": "A Magic: The Gathering group for Astoria, Queens that gathers mainly on its Discord server, with occasional event posts on Instagram (@mtgastoria).",
+          "tags": [
+            "magic the gathering",
+            "card games",
+            "tabletop",
+            "discord"
+          ],
+          "discovery": {
+            "found_via": "web search: Discord server Astoria Queens gaming/Magic; invite confirmed live with no expiry, about 100 members online when checked. Instagram is quieter (last post seen January 2026)",
+            "found_on": "2026-12-30"
+          },
+          "last_activity": {
+            "date": "2026-12-30",
+            "summary": "Discord invite wBcmYqy55Z is live and non-expiring (expires_at: null) with approximate_member_count 477 and approximate_presence_count 94 — 94 people online at the moment of the check, which is the activity evidence; the invite lands on the server's #introduce-yourself channel",
+            "where": "discord.com",
+            "source_url": "https://discord.com/api/v9/invites/wBcmYqy55Z?with_counts=true",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-30: tonight's find, VERIFIED real, active and in scope — flag cleared — and kept `manual` because a Discord server is a DIRECTORY CARD, not an event source, exactly like the other chat-category entries. REAL AND ACTIVE, read from the public unauthenticated invite endpoint (no login, nothing worked around): https://discord.com/api/v9/invites/wBcmYqy55Z?with_counts=true returns guild.name 'MTG Astoria', approximate_member_count 477, approximate_presence_count 94, expires_at null. 94 of 477 online is a live server, not a shell. IN SCOPE and Astoria QUEENS, not Oregon — the companion Instagram (@mtgastoria, HTTP 200 logged-out, 283 followers) states it outright in its bio: 'Magic the Gathering group for Astoria, Queens! Stay tuned for upcoming events and gatherings. ↓Discord link below↓', and that bio link is this same discord.gg/wBcmYqy55Z, which ties the two channels together. No 97103 ZIP, no 503 number, no Oregon place name anywhere. NOTHING TO WIRE, and this is settled rather than shrugged at: the guild `description` is null, the server exposes no public scheduled-events endpoint without a bot token (which this project has no business holding), and the Instagram carries no dated post — its newest visible grid items are 2026-01-12 and 2026-01-05, about eleven months stale, so even an ig-parser handle would publish nothing. The gatherings its bio promises are organised inside the server, where a public calendar does not reach. NOT THE SAME THING AS Gamestoria, the Astoria game shop whose Friday Night Magic we already carry as a weekly rule: that is a retail store running sanctioned FNM at its own address, this is a players' group with no venue named on any channel I could read. If the two ever turn out to play at the same shop the rule already covers those nights, so there is no coverage gap. RE-CHECK IF the Instagram starts posting dated meetups again (then it becomes an ig-parser handle) or the server publishes a public Discord Scheduled Events list."
+          },
+          "members": "477"
         }
       ]
     },
@@ -1855,6 +1883,62 @@
             "url": "https://www.eventbrite.com/o/106379150711",
             "reason": "curate 2026-12-29: tonight's find, VERIFIED and wired the same pass — manual -> `eventbrite`. The organizer page is HTTP 200, not bot-walled, names itself 'ConnectHer NYC' and lists exactly 2 upcoming events: 'Book Lovers Club by ConnectHer NYC', Wed Jan 6, 6:30 PM, free, at 'Bar Dalia' (/e/book-lovers-club-by-connecther-nyc-tickets-2007739381537), and '2027 Vision Board Brunch Party', Sat Jan 16, 12:00 PM, at 'Rivercrest' (/e/2027-vision-board-brunch-party-tickets-2007737507933). The weekdays confirm the year: Jan 6 2027 is a Wednesday and Jan 16 2027 a Saturday. IN SCOPE BY ITS VENUES, which is the strongest signal available here: BOTH venues are Astoria bars this file already carries as their own communities (Bar Dalia, which also hosts a Sunday NYC Trivia League night, and Rivercrest, which hosts a Wednesday trivia night), so this group's whole visible footprint is inside the neighborhood. THE SCOPE QUESTION IS REAL BUT ALREADY INSTRUMENTED, which is why `eventbrite` beats leaving it manual: the name says 'NYC', the organizer page carries NO description or bio at all (the only location text on it is Eventbrite's own 'New York' footer nav), and the listing cards print venue NAMES but no street addresses, so nothing on that page proves where a future event will be — and the eventbrite fetcher's default neighborhood ZIP gate IS that scope gate, exactly as it is for Dragon Events NYC and Brolly Dating, both of which sit at `empty` tonight with their out-of-area events correctly dropped. A Manhattan or Brooklyn ConnectHer event therefore cannot leak in; an Astoria one publishes and pins at its own venue's address. ASTORIA NY, not Oregon: both named venues are Queens NY bars in this file, and no 97103 ZIP or 503 number appears. WATCH FOR A DUPE on the next pass, since both hosts are tracked separately: if Bar Dalia or Rivercrest lists the same evening on its own page, keep the venue's listing and defer this organizer copy. If this source ever reports '0 events, none in Astoria/LIC/Sunnyside', that is the gate working, not a break."
           }
+        },
+        {
+          "name": "The Quitting Factory (Creative's Hangout)",
+          "url": "https://www.instagram.com/thequittingfactory/",
+          "platform": "instagram",
+          "description": "A community for creatives, makers and small business owners that hosts a casual Creative's Hangout, listed for the first Tuesday of each month at 7pm at Heart of Gold on 31st Ave.",
+          "tags": [
+            "creatives",
+            "networking",
+            "makers",
+            "monthly",
+            "small business"
+          ],
+          "discovery": {
+            "found_via": "Astoria Live arts and crafts guide; Instagram account confirmed active with posts through November 2026. Schedule comes from the guide, not the organizer's page",
+            "found_on": "2026-12-30"
+          },
+          "last_activity": {
+            "date": "2026-12-30",
+            "summary": "Astoria Live's arts-and-crafts guide, 'Updated December 5, 2026', carries Creative's Hangout as a current recurring event for artists ('1st Tuesday of the month · 7:00pm', 'Heart of Gold · Hosted by The Quitting Factory'); the organizer's own Instagram is alive but undated, newest visible post 2026-11-30",
+            "where": "astorialive.com",
+            "source_url": "https://astorialive.com/guides/arts-and-crafts-in-astoria-queens",
+            "confidence": "medium"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-30: tonight's find, VERIFIED in scope and flag cleared, kept `manual` with its monthly hangout curated by hand as a `recurring` rule in `manual_events` — the Dance Astoria precedent, where the organiser publishes no calendar of their own and a maintained third-party listing is the only instrument. WHY A THIRD-PARTY SOURCE IS THE EVIDENCE HERE, stated plainly because it is weaker than a venue's own page: the organizer's own channels say NOTHING about this event. Its Instagram bio reads only 'Informing & uplifting creatives, makers, small business owners, & anyone who opts out of conventional corporate jobs.' (1,096 followers, 179 following) with no location, no Astoria, no Queens and no hangout; its bio link msha.ke/thequittingfactory is a Milkshake page carrying exactly three links — an NYC Vendor Database submission form, the database itself, and a ko-fi donate button — and no schedule, no address and no 2027 dates. THE CORROBORATION IS ASTORIA LIVE'S GUIDE, which is maintained (stamped 'Updated December 5, 2026') and states all four facts in one block under 'Recurring events for Artists': heading 'Creative's Hangout', '1st Tuesday of the month · 7:00pm', 'Heart of Gold (opens Google Maps) · Hosted by The Quitting Factory', 'A casual event for creatives of all kinds to make friends and network.', with transit 'Q101 · Steinway St / 31 Av'. IN SCOPE and Astoria QUEENS, not Oregon: that guide's Google Maps link resolves the venue to 'Heart of Gold, 37-14 31st Ave, Astoria, NY' — 11103, inside 11101-11106/11109, and the exact address this file already carries for Heart of Gold at two other places (a `venue` default and a curated rule). No 97103 ZIP or 503 number anywhere. NO DUPE RISK from the venue side: Heart of Gold is itself a `manual` card with no fetcher, so nothing else publishes its room. WHAT WAS NOT DONE: no specific January or February 2027 instance exists anywhere — the guide lists the cadence, not dated sessions — so the rule carries the cadence and no one-off was invented. NEXT PASS, in priority order: (1) if the Instagram starts posting dated hangouts, wire it as an ig-parser handle and DELETE the hand rule so the night is not double-listed; (2) if Astoria Live's guide ever drops the Creative's Hangout block, drop the rule with it — that guide is the only thing keeping it alive, and a rule whose sole source has gone quiet should not keep publishing. One channel deliberately not chased tonight: the guide also links an Instagram post for a separate Heart of Gold pumpkin-painting night (instagram.com/p/De0MsQOtm0Q/), which is evidence the venue genuinely hosts events but says nothing about this series."
+          },
+          "members": "~1,096"
+        },
+        {
+          "name": "Book Culture LIC",
+          "url": "https://bookculture.com/events/tags/book-culture-lic",
+          "platform": "web",
+          "description": "An independent bookstore at 26-09 Jackson Ave in Long Island City with a bookseller-led monthly book club, next meeting January 28, 2027 at 6pm to discuss One Hundred Years of Solitude.",
+          "tags": [
+            "bookstore",
+            "book club",
+            "long island city",
+            "monthly"
+          ],
+          "discovery": {
+            "found_via": "web search: Book Culture LIC events; dates confirmed on the store's events page, which also covers its other NYC stores, so filter for LIC. No iCal/RSS link seen",
+            "found_on": "2026-12-30"
+          },
+          "last_activity": {
+            "date": "2026-12-30",
+            "summary": "The per-store tag page /events/tags/book-culture-lic is headed 'Upcoming Book Culture LIC Events' and carries a dated January 2027 listing; the chain-wide /upcoming-events list runs from 2027-01-01 to 2027-03-25",
+            "where": "bookculture.com",
+            "source_url": "https://bookculture.com/events/tags/book-culture-lic",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-30: tonight's find, VERIFIED real and in scope — flag cleared — but it CANNOT be wired, and the reason is a bot wall I did not work around. BLOCKED, measured twice: probe_venues reports bookculture.com/upcoming-events 'unreachable (HTTPError)' to our own fetcher, and rendering it in headless Chromium (render_probe.py) returns not the store's page but a Cloudflare interstitial — `<h1>bookculture.com</h1>`, `<h2>Performing security verification</h2>`, 'This website uses a security service to protect against malicious bots', a `cf-turnstile-response` input and `window._cf_chl_opt` with `cType: 'managed'`. That is Cloudflare managed-challenge Turnstile on the whole host. Per standing policy no user agent was spoofed and no challenge was solved; the source is left as it is. REAL AND IN SCOPE: /locations lists 'Book Culture LIC', '26-09 Jackson Ave / Long Island City, NY 11101', phone (718) 440-3120, lic@bookculture.com, hours 'Sun & Mon 10:00 AM - 8:00 PM; Tues - Sat 10:00 AM - 9:00 PM'. 11101 is inside 11101-11106/11109; a 718 number, no 97103 ZIP and no 503 number — LIC Queens NY, not Oregon. THE RIGHT ENDPOINT IS ALREADY IDENTIFIED so nobody has to re-find it: bookculture.com/events/tags/book-culture-lic is a per-store tag page headed 'Upcoming Book Culture LIC Events', upcoming-only, ascending date order, server-rendered with real event text (title, 'Thu, 1/28/2027', '6:00pm - 8:00pm', and a full Place block 'Book Culture LIC, 26-09 Jackson Ave, Long Island City, NY 11101'), with per-event pages at /event/YYYY-MM-DD/slug. The card's `url` is repointed there from /upcoming-events for that reason. THE STORE FILTER IS ESSENTIAL AND THE TAG PAGE IS NOT QUITE IT: of the 12 events on the chain-wide /upcoming-events list, exactly ONE is LIC and ten are 'Book Culture (112th St), 536 W. 112th St., New York, NY 10025-1601' — Manhattan, out of scope — so a fetcher pointed at the chain list would publish ten Morningside Heights author events on an Astoria calendar. Even the LIC tag page carries two items, the second being the chain-wide 'Annual New Year's Day 20% Off Sale' (no Place block; body reads 'Join us at all Book Culture locations'), which is a retail promotion at every store, not an LIC event — so a future fetcher needs a Place-block filter on 'Long Island City', not just the tag. NO FEED: no iCal, .ics, RSS, Atom or ?format= link appears on either listing page. WHAT WAS CURATED INSTEAD: the one real upcoming LIC event is hand-curated as a dated row in `manual_events` (LIC January Book Club, 2027-01-28 18:00-20:00) — the Dance Astoria precedent for a single firm dated event behind an unscrapable wall. NOT curated as a monthly rule even though the card was discovered as a 'monthly book club': the event page says 'Book Culture LIC's first meeting of the year will be for Gabriel García Márquez's classic One Hundred Years of Solitude!' and 'We will meet at 6PM on January 28th on the lower level of the s…' — 'first meeting of the year' is not a stated cadence, the word 'monthly' appears nowhere, and February's list carries no LIC row, so a monthly rule would be invented. RE-VISIT by re-reading the tag page by hand each pass for new LIC rows, and re-test the Cloudflare wall; if it ever drops, this is a two-line `rendered` block."
+          }
         }
       ]
     },
@@ -2443,6 +2527,34 @@
           "fetch": {
             "type": "manual",
             "reason": "curate 2026-12-18: VERIFIED real, active and anchored in scope; flag cleared; held at `manual` as a directory card on the exact precedent of 'NYC Soccer — Astoria Park', the other citywide operator we carry pointed at its own Astoria neighborhood page. REAL AND ACTIVE: footer '©2026 The Footy League | All Rights Reserved.', banner 'Limited Spots Left for Winter. See Final Winter Availability →', and the leagueapps location filter for 'Astoria Park (AST)' returns two divisions marked Live — '2027 Winter | Sundays | Astoria (Astoria Park) | 7v7 Coed | P3/P4', Date Started 2026-12-06, and the Wednesday P4 division, Date Started 2026-12-02 (the listing is internally inconsistent, titling them '2027 Winter' while the season field says 'Winter 2026'); /register-for-astoria-park reads 'Open Registration'. IN SCOPE and Astoria QUEENS, not Oregon: /astoria-lic is headed 'Play Soccer in Astoria/LIC (Long Island City)' and names Astoria Park ('turf field located right on the water in Queens'), 'Gantry Park (Queens West Field)' ('in Long Island City'), Murray Playground, Socceroof LIC and 'Soccer Post Soccer Center (Formerly Upper 90 Soccer Center)' ('A premier location in Astoria'); leagueapps carries the venue codes 'Astoria Park (AST)', 'Astoria Upper 90 Indoor (U90-I)', 'Astoria Upper 90 Rooftop (U90-R)' and 'Gantry Plaza State Park Sports Field (QWST)'. No 97103 ZIP or 503 number anywhere. SCOPE CALL, MADE DELIBERATELY: the parent is multi-city, not merely borough-wide — the nav spans Bronx, Brooklyn, Manhattan, Queens and Westchester, the venue list includes 'Chelsea Piers Manhattan (CPMA)', 'Brooklyn Bridge Park Pier 5 (BBP)' and 'SoFive Meadowlands (NJ-SFJ)', and the company also runs NJ Footy and MIA Footy. It is kept only because /astoria-lic is a real neighborhood division page with named in-scope fields, the same shape as nycsoccer.com/hoods/astoria. NOTHING MAY BE CURATED FROM THE OTHER NEIGHBORHOODS. NOTHING TO WIRE, and here is every path I checked so nobody re-probes: (1) nycfooty.leagueapps.com/leagues/<id>/schedule returns HTTP 200 but ships the filter UI with no game rows in static HTML — the grid is client-side, and the page offers no .ics, iCal or RSS; (2) /all-current-leagues is HTTP 200 with the headings 'CURRENT ACTIVE LEAGUES' and 'SCHEDULES & STANDINGS' and nothing under them (client-side embed); (3) /calendar is not a game calendar at all — it lists holidays ('Christmas through New Year's'), tournament windows ('The Governors Cup: Takes place the 1st weekend in June') and registration windows ('Winter: Season Registration: Opens Early November - Closes Mid January'); (4) /upcoming-events IS a real Squarespace events collection, static-rendered, with per-item 'Google Calendar' and 'ICS' links of the form /upcoming-events/YYYY/M/D/slug?format=ical — and it was NOT wired on purpose, twice over: every one of its ~20 items is PAST (newest 'Saturday, August 29, 2026', Fuchs Fest in Warwick NY; oldest July 2025), so a `squarespace` fetcher reads upcoming=0 today, and the collection is CITYWIDE one-off tournaments (McCarren Park, American Dream NJ, 'Socceroof' at '28 Liberty Street' — Manhattan, not the LIC site the neighborhood page advertises) while `squarespace` takes no fail-closed `scope` gate, only `fetch.filter.contains`, so wiring it would risk publishing Brooklyn and New Jersey tournaments on an Astoria calendar. Only two of its past items touch our ZIPs at all: 'Soccer Post Soccer Center' at '34-22 Steinway Street' (Copa Old Parr II, Mar 8 2025). DISTINCT from the three soccer sources we already carry — 'NYC Soccer — Astoria Park' is nycsoccer.com (Fun Times Soccer NYC, a different operator), 'Astoria Park Recreational Soccer League' is Rodrigo Cortez's Friday-night Meetup league, and Sporting Astoria is a Cosmopolitan-League men's club — so no dupe risk. NEXT PASS: re-read /upcoming-events for an in-scope dated tournament at Soccer Post (34-22 Steinway St) or Astoria Park; if that collection ever carries in-scope upcoming items it becomes wireable the moment `squarespace` gains a `scope` gate, and a one-off can be hand-curated before then"
+          }
+        },
+        {
+          "name": "QBK Sports",
+          "url": "https://www.qbksports.com/",
+          "platform": "web",
+          "description": "An indoor beach volleyball facility at 41-20 39th St, Queens (11104) with adult leagues, adult and teen drop-ins, and youth and adult classes, including a free trial class.",
+          "tags": [
+            "volleyball",
+            "beach volleyball",
+            "leagues",
+            "drop-in",
+            "youth"
+          ],
+          "discovery": {
+            "found_via": "LongIslandCity.info events page, which lists winter leagues starting the week of January 4, 2027 with solo signups; address and programs confirmed on its own site, which links a daily calendar at my.qbksports.com/daily/",
+            "found_on": "2026-12-30"
+          },
+          "last_activity": {
+            "date": "2026-12-30",
+            "summary": "my.qbksports.com/daily/ rendered today with 17 real booked session rows (Level I Class 6:00 pm 1 hr 30 min '4/20 filled', Level II Class 7:00 pm 2 hr, 'Int. 2s Drop-in' and 'Adv. 2s Drop-in' with live roster counts up to '16/16 filled'); /volleyball-leagues is headed '2027 Winter Leagues' with five weeknight/Saturday divisions starting Jan 4-9, 2027",
+            "where": "my.qbksports.com",
+            "source_url": "https://my.qbksports.com/daily/",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-30: tonight's find, VERIFIED real, active and in scope — flag cleared — kept `manual`, and this one is NOT a shrug: it has a genuinely scrapable daily schedule that `rendered` cannot reach for a structural reason worth a code change (see NEEDS A HUMAN in the 2026-12-30 pass). REAL AND IN SCOPE: qbksports.com's contact block prints '41-20 39th St, Queens, NY 11104' and its JSON-LD carries streetAddress '41-20 39th Street' with postalCode '11104-4202'; phone '(718) 475-9694', email info@qbksports.com. 11104 is Sunnyside, inside 11101-11106/11109 — a 718 number, no 97103 ZIP, no 503 number, Queens NY not Oregon. Programs advertised: adult and youth classes, a free trial class, leagues (Intermediate coed 4s, all-abilities recreational coed 6s), Volley Royale, adult and teen drop-ins, birthdays/parties/corporate events and court rental. WHAT IS ACTUALLY THERE, measured with render_probe so the next pass starts from facts: my.qbksports.com/daily/ is a Wix-hosted scheduler that serves 'No matching sessions on the days shown' to a static fetch and then POPULATES UNDER JS — the headless render returns 17 `div.row.has-booking` items, each `data-event=<id>` `data-end='7:30 pm'`, with the start time in `.when b` ('6:00 pm'), the duration in `.when small` ('1 hr 30 min'), the title in `.what strong span` ('Level I Class', 'Level II Class', 'Int. 2s Drop-in', 'Adv. 2s Drop-in'), the instructors in `.what .sub` and a live fill count in `.qbk-fill .note` ('4/20 filled', '16/16 filled'). TWO BLOCKERS, both real, neither fixable in config: (1) THE DATE IS NOT IN A READABLE ATTRIBUTE — it appears only inside each Book link's query string, `href='/event-checkout/?event=28709&date=2026-12-30&source=live&…'`, and `rendered`'s `date_attr`/`date_attr_sel` read an attribute's VALUE as a date, so there is nothing here for them to parse; (2) IT IS A ONE-DAY VIEW — the page has a 7-day tab strip (`#days[role=tablist]` with `button.day-tab[data-key=d0…d6]`) but only the SELECTED day's rows exist in the DOM, and reaching d1-d6 needs either a tab CLICK or a separate fetch per `?date=YYYY-MM-DD`, while `rendered` renders exactly one URL and cannot click. So wiring it today would publish only the current day, re-churned every refresh. NOTHING WAS CURATED BY HAND EITHER, deliberately: /volleyball-leagues gives firm season starts (Mon Intermediate 4x4 'Starts January 4th' playoffs Mar 8, Tue All-Abilities 6x6 Jan 5, Wed Intermediate 4x4 Jan 6, Thu All-Abilities 6x6 Jan 7, Sat All-Abilities 6x6 Jan 9 — with 'No games January 18 (MLK Day) or February 15 (Presidents' Day)') but NO start times, only 'Weeknights at 6 PM or later · Saturdays at 12 PM or later', and inventing one would be a guess — the same call made against Connect Astoria's 'Vibes Sundays'. League nights are also games for registered teams, not something a calendar reader turns up to, and /adult-drop-in-events publishes no dates at all ('Drop-Ins are mostly scheduled during our off-peak hours and might vary by week, check our social media and website for the most updated schedule!'). NO FEED anywhere: no .ics, iCal or RSS link on any page; probe_venues reports wix + 'rss (freshness only)' on the www host and 'custom parser needed (wix)' on the my. host; registration runs through apps.daysmartrecreation.com/dash/x/#/online/qbksports/… which is a JS dashboard, and there is no Eventbrite or LeagueApps organizer. CROSS-CONFIRMED by tonight's other find: LongIslandCity.info lists 'QBK Sports 2027 Winter Volleyball Leagues' as 'Week of Jan 4, 2027' with no time either, which is independent evidence that the per-session times are published nowhere but this scheduler. WIRE IT THE DAY `rendered` gains a per-day URL sweep (fetch `?date=` for the next N days) plus a way to read a date out of a link's query string — the selectors above are already correct and tested."
           }
         }
       ]
@@ -8035,6 +8147,36 @@
             "type": "manual",
             "reason": "curate 2026-12-29: tonight's find, VERIFIED real, active and in scope — flag cleared — kept `manual`, with its three named weekend DJ nights curated by hand as weekly rules in `manual_events` (see those three entries for the venue's own wording). REAL AND IN SCOPE: connectastoriany.com and /events are both HTTP 200 and not bot-walled; the homepage prints '32-16 Steinway St / Astoria, NY 11103' and '(347) 242-2526' (tel:+13472422526), titles itself 'Connect Astoria | Sports Bar & Lounge on Steinway St, Queens' and describes 'a sports bar and lounge on Steinway Street serving Astoria, Queens with a full dinner menu, handcrafted drinks, and wall-to-wall screens for every game'. 11103 is inside 11101-11106/11109; no 97103 ZIP, no 503 number — Astoria NY. WHY NO FETCHER, and this is a real finding rather than a shrug: /events has TWO halves and neither is scrapable. (1) The maintained half is a WEEKLY GRID headed 'Every week, like clockwork' — Monday, Tuesday and Wednesday each 'Game Day' / 'Live Sports, Every Screen'; 'Sabor Thursdays', 'Link Up Fridays' and 'Noche Saturdays' each 'Live DJ · Food · Drinks' at '8 PM - Late'; and 'Vibes Sundays', 'Live DJ · Food · Drinks', 'Brunch - Late'. A grid carries no dates, so no fetcher can read it — a hand-written `recurring` rule is the only instrument, exactly as for Maggie Hall's self-published bio schedule. (2) The dated half, 'Full Calendar', is STALE: it is still headed 'This Week · Dec 2 - 6' and its entries run Dec 2 through Dec 31 2026, so all but the last three days are already past; its content is mostly televised game listings ('🏀 Jazz @ Knicks 7:30 PM ET') plus party nights (Christmas Eve, Christmas Day, 'New Year's Eve Party' Dec 31). WHAT WAS CURATED AND WHAT WAS NOT: the three named Thursday/Friday/Saturday DJ nights were curated because the venue states the night, the brand name AND an 8 PM start in its own words. 'Vibes Sundays' was NOT, because the venue gives no start time for it — only 'Brunch - Late' — and inventing one would be a guess. The Monday-Wednesday 'Game Day' slots were NOT curated on purpose: they are 'the TVs are on', not an event, and a neighborhood calendar should not carry three standing rows a week for a bar showing sport. PLATFORM, for a future re-probe: unconfirmed. Asset paths like connectastoriany.com/wp-content/uploads/2026/09/... suggest WordPress but are not proof; the footer credits 'Powered By Website Store' (websitestore.nyc). There is no feed — /events/?ical=1 returns the ordinary HTML page (HTTP 200, same 5,313 bytes as /events/), not a BEGIN:VCALENDAR body — so The Events Calendar is NOT installed. RE-VISIT IF the 'Full Calendar' starts being updated weekly with real start times, or if a tribe/iCal endpoint appears; then wire it and DELETE the three hand rules so the nights are not double-listed."
           }
+        },
+        {
+          "name": "Partake NYC",
+          "url": "https://www.eventbrite.com/o/partake-nyc-115147170201",
+          "platform": "eventbrite",
+          "description": "A restaurant and event space at 10-29 44th Road in Long Island City that hosts kids' paint-and-munch afternoons and Saturday family movie nights, with dates listed through January 2027.",
+          "tags": [
+            "family",
+            "kids",
+            "movie night",
+            "painting",
+            "long island city",
+            "eventbrite"
+          ],
+          "discovery": {
+            "found_via": "LIC Partnership and QNS event calendars; dated events confirmed on its Eventbrite organizer page, address confirmed on partake.nyc",
+            "found_on": "2026-12-30"
+          },
+          "last_activity": {
+            "date": "2026-12-30",
+            "summary": "The Eventbrite organizer page lists 9 upcoming event cards running 2026-12-31 to 2027-01-30, including a 'Kids Paint + Munch' card marked 'Friday • 4:00 PM and 9+ more' and four Saturday Family Movie Nights (SpongeBob Jan 9, Lilo & Stitch Jan 16, Finding Nemo Jan 23, The Lego Movie Jan 30, all 3:00 PM)",
+            "where": "www.eventbrite.com",
+            "source_url": "https://www.eventbrite.com/o/partake-nyc-115147170201",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "eventbrite",
+            "url": "https://www.eventbrite.com/o/partake-nyc-115147170201",
+            "reason": "curate 2026-12-30: tonight's find, VERIFIED and wired the same pass — manual -> `eventbrite`. REAL AND IN SCOPE: partake.nyc prints '10-29 44th Road · Long Island City, NY' and, in its Visit block, '10-29 44th Road / Long Island City, NY 11101', describing itself as in 'Long Island City · Queens'. 11101 is inside 11101-11106/11109; no 97103 ZIP, no 503 number — LIC Queens NY, not Oregon. The organizer page is HTTP 200, not bot-walled, names itself 'Partake NYC', and every card's venue text reads 'Partake NYC' with no street address, so the eventbrite fetcher's default neighborhood ZIP gate is doing the scope work exactly as it does for Dragon Events NYC, Brolly Dating and ConnectHer NYC. WHY WIRE IT WHEN THE AGGREGATOR ALREADY CARRIES THIS VENUE — the MFTA precedent, and the gain is most of the calendar: the longislandcityqueens.com tribe aggregator publishes five Partake rows ('A Very Merry Paintmas' 2026-12-26, 'Kids NYE Party @ Partake NYC' 2026-12-31 @16:00, 'Mario Kart Paint & Munch' 2027-01-02 @15:00, 'Hello Kitty Paint & Munch' 2027-01-03 @15:00, 'Avengers Paint & Brunch' 2027-01-17 @12:00), while the organizer's own page carries those PLUS the four Saturday Family Movie Nights (Jan 9, 16, 23, 30, 3:00 PM) and a recurring 'Kids Paint + Munch' series the card itself marks 'and 9+ more' — none of which the aggregator lists. SAME DEDUPE BUCKET BY CONSTRUCTION: `venue_key` strips a trailing 'nyc' geo-qualifier, so this card's 'Partake NYC' and the aggregator's scraped 'Partake Nyc' both key to 'partake' and land in the same venue-scoped pass; the overlapping titles are subset-related once punctuation is normalized ('Mario Kart Paint & Munch' vs 'Mario Kart Paint + Munch @ Partake NYC'), which is what dedupe_subset collapses. A STANDING `dupe_supersedes` WAS ADDED ALONGSIDE, not left to the tie-break, because source ORDER in this file decides provenance and the aggregator sits earlier (line ~3118) than this arts card — the Green Space / Fertile Ground inversion exactly. Without it the merge would keep the aggregator's longislandcityqueens.com/event/… link and throw away the organizer's own ticket page. It is date-paired, so an aggregator row on a date Eventbrite does not list still publishes. ONE DISCREPANCY RECORDED RATHER THAN RESOLVED: for 2026-12-31 the aggregator says 16:00 and Eventbrite's card says 3:00 PM for what is plainly the same kids' NYE party. I could not tell from either page which is right, so neither was corrected; the supersede keeps the organizer's time, which is the one its own ticket page sells. partake.nyc itself is NOT the source of truth for dates — its /family page has an 'On the calendar' heading with no dated items under it and sends you to 'follow @PartakeInNYC for the next date', which is why the Eventbrite organizer is the card's fetch URL. If this source ever reports '0 events, none in Astoria/LIC/Sunnyside', that is the ZIP gate working, not a break."
+          }
         }
       ]
     },
@@ -8945,6 +9087,34 @@
             "type": "manual",
             "reason": "curate 2026-12-15: VERIFIED real, active and about Astoria QUEENS NY (posts cover Astoria Park, Ditmars, 31st Ave, MoMI, Queens Community Board 1 — no 97103/503 Oregon marker anywhere); flag cleared. Stays `manual` because there is NOTHING machine-readable and no calendar at all — don't re-probe these: /feed/, /rss, /events and /calendar are all HTTP 404, and the ONLY machine-readable file is /sitemap.xml, which lists exactly 44 URLs (5 static pages + 39 news posts) and no event entries. The nav is only Home / News / Get updates, so its event coverage exists purely as prose news articles (\"Astoria Weekend Guide: Holiday Markets, MoMI and Sunny Skies (Dec. 12–13)\", Dec 11 2026; \"Astoria Holiday Events This Week: Parade, Tree Lighting and Block Party\", Dec 1 2026; \"Astoria Park Holiday Festival and Tree Lighting Set for Dec. 6\", Nov 23 2026) — roundups of what is on, not dated calendar rows a fetcher could parse. Not even an `rss` freshness signal is available. Two honest gaps: the site names no publisher or author on any page it serves, and its own signup box prints \"The signup form could not load. Please use the contact page\", so the newsletter tag was dropped. Many sitemap entries share a lastmod of 2026-10-16T17:47:05 (a bulk re-save, not publish dates); the newest lastmod is 2026-12-12. Re-check only if a /events page or a feed appears"
           }
+        },
+        {
+          "name": "LongIslandCity.info",
+          "url": "https://longislandcity.info/events",
+          "platform": "web",
+          "description": "A Long Island City neighborhood site from the team behind QueensWest.com, with local news, guides, a directory, a weekly newsletter and an events calendar covering LIC and nearby Astoria venues.",
+          "tags": [
+            "events calendar",
+            "local news",
+            "long island city",
+            "newsletter",
+            "aggregator"
+          ],
+          "discovery": {
+            "found_via": "web search: Long Island City community events calendar; January 2027 listings confirmed, each linking to its organizer. Built on Plone; no iCal/RSS link seen, and some listings overlap venues already tracked",
+            "found_on": "2026-12-30"
+          },
+          "last_activity": {
+            "date": "2026-12-30",
+            "summary": "/events reads 'Result 1-10 of 115' with upcoming entries into 2027 (First Day Hike Jan 1 noon-2pm, QBK winter leagues week of Jan 4, MoMA PS1 Winter Talks Jan 11, SculptureCenter Berenice Olmedo opening Jan 28); its /about page dates the 'production launch of the living revival' to 2026-10-09",
+            "where": "longislandcity.info",
+            "source_url": "https://longislandcity.info/events",
+            "confidence": "high"
+          },
+          "fetch": {
+            "type": "manual",
+            "reason": "curate 2026-12-30: tonight's find, VERIFIED real, active and in scope — flag cleared — kept `manual` as a local-media directory card, which is the category it belongs in rather than a source of events. NOT DENYLISTED, and that is a deliberate call: it is neither a citywide aggregator nor an out-of-scope listing site, so the usual grounds do not apply. Its own /events page scopes itself to 'art openings, family days, waterfront festivals, markets, music and civic events in Hunters Point, Court Square, Dutch Kills, Queens Plaza, Ravenswood and Queensbridge' and its neighborhood facets are exactly those six — all 11101/11109. REAL: footer '© 2026 BwaZu, LLC · Directory listings are free.'; /about-this-site calls it the forward-looking half of 'longislandcity.info and its sister archive, QueensWest.com', with QueensWest.com described as an archive running 1998 to 2013. (One inconsistency noted, not resolved: /about-this-site names the founder Jason Atwood while /about says 'I ran it as Jake'.) WHY IT IS NOT WIRED, and this is the whole finding: IT REPUBLISHES SOURCES WE ALREADY CARRY AUTHORITATIVELY. Of the twelve listings read tonight, the organizers are Museum of the Moving Image (four separate rows — we carry its own feed, ~90 events), MoMA PS1, SculptureCenter, Hunters Point Parks Conservancy's First Day Hike, Gantry Plaza State Park, Queens Landing Boathouse, Culture Lab LIC and QBK Sports — eight of which are already their own cards in this file. Wiring it would manufacture a duplicate of nearly every row it carries, and it is a CURATOR rather than a primary, so `prefer_primary_over_curator` would not catch them either; each would need its own `dupe_supersedes`, which is the @weheartastoria failure mode at ten times the size. The site is explicit about being hand-curated, not a feed: 'Know of an event in Long Island City? Send the date, time, place and a link to the organizer's page' and 'We list events we can check against a public source.' THREE MORE REASONS A FETCHER WOULD NOT WORK EVEN IF THE DUPES WERE ACCEPTABLE, so nobody re-probes: (1) NO FEED — /events/RSS is HTTP 404 and /RSS is HTTP 500 (a server error, not a bot wall; nothing worked around), and probe_venues reports 'custom/unknown — manual / no machine-readable'; (2) ITS DATES ARE RANGES, not dates — 'Nov 13 to Jan 24', 'Dec 17 to Jan 3', 'Week of Jan 4, 2027', 'Jan 28 to Apr 19, 2027' — and many rows carry no start time at all; (3) IT IS STALE RELATIVE TO US — its newest past entry tonight is Dec 21 while today is Dec 30, so we would be importing a slower copy of feeds we already read directly. ONE DISCREPANCY RECORDED: the page claims 'Every listing links to the organizer's own page', but every href read tonight was a relative /events/2026/… or /events/2027/… detail page on its own host; the detail pages were not opened, so whether they then link out is unconfirmed. ONE ITEM IT CARRIES THAT WE DO NOT: 'Five Boro Bike Tour with Climate Ride' (May 2, 2027), a citywide route — correctly out of scope for us. USE IT AS A DISCOVERY LEAD, which is how it already earned its keep tonight: QBK Sports came off this page. Re-check only if a real feed appears."
+          }
         }
       ]
     }
@@ -8973,6 +9143,17 @@
     "Chateau Le Woof": "Château le Woof"
   },
   "dupe_supersedes": [
+    {
+      "keep": {
+        "community": "Partake NYC",
+        "source_url": "eventbrite.com"
+      },
+      "defer": {
+        "community": "Partake NYC",
+        "source_url": "longislandcityqueens.com/event/"
+      },
+      "reason": "standing (curate 2026-12-30, added in the same pass that wired the Partake NYC Eventbrite organizer): a PROVENANCE INVERSION pre-empted, not a missed duplicate. The longislandcityqueens.com tribe aggregator already publishes this venue's rows under the scraped community 'Partake Nyc', and `venue_key` strips a trailing 'nyc' geo-qualifier so both spellings key to 'partake' and share every venue-scoped dedupe bucket. dedupe_subset would collapse the overlapping pairs on its own ('Mario Kart Paint & Munch' is a token-subset of 'Mario Kart Paint + Munch @ Partake NYC'), but its provenance tie-break is SOURCE ORDER in this file and the aggregator sits earlier (~line 3118) than the arts card, so it would keep the aggregator's longislandcityqueens.com/event/… detail page and discard the organizer's own Eventbrite ticket page — the Green Space / Fertile Ground inversion exactly. apply_dupe_supersedes runs BEFORE dedupe_subset, so deferring the aggregator copy here settles it first and the organizer's link survives. DATE-PAIRED on purpose (no `date` in `keep`): the organizer lists a rolling window while the aggregator keeps posting single months, so an aggregator row on a date Eventbrite does not cover still publishes and coverage is never lost. Scoped by source_url on BOTH sides so it touches only these two copies of the same venue and nothing else either source carries. Overlapping rows at the time of writing: 2026-12-31 kids' NYE party, 2027-01-02 Mario Kart, 2027-01-03 Hello Kitty, 2027-01-17 Avengers. Note the 2026-12-31 time disagreement (aggregator 16:00, Eventbrite 3:00 PM) — neither page settles which is right, and this rule keeps the organizer's, which is the time its own ticket page sells."
+    },
     {
       "keep": {
         "date": "2027-01-01",
@@ -11989,6 +12170,35 @@
         "byday": "Sat"
       },
       "reason": "curate 2026-12-29: third and last of the Connect Astoria nights taken from the venue's own weekly grid — 'Noche Saturdays', 'Live DJ · Food · Drinks', '8 PM - Late'. The grid's fourth DJ night, 'Vibes Sundays', was deliberately NOT curated: the venue gives it no start time at all ('Brunch - Late'), and inventing one would be a guess rather than a reading."
+    },
+    {
+      "title": "Creative's Hangout",
+      "time": "19:00",
+      "community": "The Quitting Factory (Creative's Hangout)",
+      "category": "meetups",
+      "url": "https://astorialive.com/guides/arts-and-crafts-in-astoria-queens",
+      "location": "Heart of Gold, 37-14 31st Ave, Astoria, NY 11103",
+      "source_url": "https://astorialive.com/guides/arts-and-crafts-in-astoria-queens",
+      "confidence": "medium",
+      "recurring": {
+        "freq": "monthly",
+        "byday": "Tue",
+        "nth": 1
+      },
+      "reason": "curate 2026-12-30: curated by hand while verifying tonight's Quitting Factory find, because the organiser publishes NO schedule of their own — the Instagram bio names no location or event at all and its msha.ke link page carries only a vendor-database form, the database and a ko-fi button. The cadence, time, venue and host all come from ONE maintained third-party listing, Astoria Live's arts-and-crafts guide ('Updated December 5, 2026'), which states them together under 'Recurring events for Artists': 'Creative's Hangout' / '1st Tuesday of the month · 7:00pm' / 'Heart of Gold (opens Google Maps) · Hosted by The Quitting Factory' / 'A casual event for creatives of all kinds to make friends and network.' `confidence` is deliberately 'medium', not 'high', for that reason — one source, and not the organiser's. The location is the address that guide's own Maps link resolves to, 37-14 31st Ave, which is the same string this file already uses for Heart of Gold elsewhere, so it pins off the existing geocode cache. NO DUPE RISK: Heart of Gold is a `manual` card with no fetcher, so nothing else publishes its room. DROP THIS RULE if Astoria Live's guide stops carrying the block, or REPLACE IT with an ig-parser handle if @thequittingfactory starts posting dated hangouts — do not keep both."
+    },
+    {
+      "title": "LIC January Book Club",
+      "date": "2027-01-28",
+      "time": "18:00",
+      "end": "20:00",
+      "community": "Book Culture LIC",
+      "category": "meetups",
+      "url": "https://bookculture.com/event/2027-01-28/lic-january-book-club",
+      "location": "Book Culture LIC, 26-09 Jackson Ave, Long Island City, NY 11101",
+      "source_url": "https://bookculture.com/event/2027-01-28/lic-january-book-club",
+      "confidence": "high",
+      "reason": "curate 2026-12-30: curated by hand because the store's whole host sits behind a Cloudflare managed challenge — render_probe returns the Turnstile interstitial ('Performing security verification') rather than the page, and probe_venues reports it 'unreachable (HTTPError)' — so no fetcher can read it and the wall was not worked around (see the card's own note). Every field here is quoted from the store's own listing: title 'LIC January Book Club', 'Thu, 1/28/2027', '6:00pm - 8:00pm', and the Place block 'Book Culture LIC, 26-09 Jackson Ave, Long Island City, NY 11101'. The weekday confirms the year — 2027-01-28 is a Thursday. The event page reads 'Book Culture LIC's first meeting of the year will be for Gabriel García Márquez's classic One Hundred Years of Solitude!' and 'We will meet at 6PM on January 28th on the lower level of the s…', with sign-ups at forms.gle/fn4M9E8ak5k171Gy5. A DATED ROW RATHER THAN A MONTHLY RULE on purpose: 'first meeting of the year' is not a stated cadence, the word 'monthly' appears nowhere on the store's pages, and February's chain-wide list carries no LIC row — so a recurring rule would be invented. The chain's other ten upcoming events are at 'Book Culture (112th St), 536 W. 112th St., New York, NY 10025-1601' and are correctly absent here. Re-read bookculture.com/events/tags/book-culture-lic by hand next pass for the February meeting."
     },
     {
       "title": "Lions Club Monthly Meeting",

@@ -553,5 +553,18 @@
       "Immaculate Conception Church (Astoria) -> neighborhood"
     ],
     "skipped": []
+  },
+  {
+    "ran_at": "2026-12-30T01:41:57",
+    "returned": 6,
+    "added": [
+      "MTG Astoria -> chat",
+      "The Quitting Factory (Creative's Hangout) -> meetups",
+      "Book Culture LIC -> meetups",
+      "Partake NYC -> arts",
+      "QBK Sports -> sports",
+      "LongIslandCity.info -> media"
+    ],
+    "skipped": []
   }
 ]

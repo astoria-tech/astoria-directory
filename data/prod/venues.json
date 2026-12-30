@@ -1600,6 +1600,13 @@
     "name": "Bonnie, Astoria",
     "verified": false
   },
+  "Book Culture LIC, 26-09 Jackson Ave, Long Island City, NY 11101": {
+    "lat": 40.747417,
+    "lng": -73.942051,
+    "source": "google",
+    "name": "Book Culture LIC, 26-09 Jackson Ave, Long Island City, NY 11101",
+    "verified": false
+  },
   "Boske Astoria, Boske Astoria - 28-43 Steinway St, Queens, NY, 11103": {
     "lat": 40.764321,
     "lng": -73.914316,
@@ -5003,6 +5010,20 @@
     "lng": -73.918154,
     "source": "google",
     "name": "Parkside Panini, Ditmars Blvd, Astoria",
+    "verified": false
+  },
+  "Partake NYC, 10-29 44th Rd, Long Island City, NY 11101, Long Island City": {
+    "lat": 40.749512,
+    "lng": -73.949916,
+    "source": "google",
+    "name": "Partake NYC, 10-29 44th Rd, Long Island City, NY 11101, Long Island City",
+    "verified": false
+  },
+  "Partake NYC, 10-29 44th Road, Queens, NY 11101, Queens": {
+    "lat": 40.749512,
+    "lng": -73.949916,
+    "source": "google",
+    "name": "Partake NYC, 10-29 44th Road, Queens, NY 11101, Queens",
     "verified": false
   },
   "Partake Nyc, 10-29 44th Rd, Long Island city, Ny, 11101": {
